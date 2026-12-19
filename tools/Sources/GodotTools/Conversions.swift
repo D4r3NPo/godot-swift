@@ -52,7 +52,8 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
             let native=n=="bool" ? "UInt8":sn,converter=n=="int" ? "intFromVariant!":"VariantConversions.\(n)_to"
             bridge += ["        var raw: \(native) = 0","        \(converter)(&raw, UnsafeMutableRawPointer(mutating: source))","        return "+(n=="bool" ? "raw != 0":"raw")]
         } else { bridge.append("        return fromVariantUnchecked(source)") }
-        bridge += ["    }","    public static func decodePointer(_ source: UnsafeRawPointer) -> \(sn) {"]
+        let inline = model.primitives[n] != nil ? "@inlinable " : ""
+        bridge += ["    }","    \(inline)public static func decodePointer(_ source: UnsafeRawPointer) -> \(sn) {"]
         if model.primitives[n] != nil { bridge.append("        source.load(as: "+(n=="bool" ? "UInt8":sn)+".self)"+(n=="bool" ? " != 0":"")) }
         else { bridge.append("        \(sn)(copyingNative: source)") }
         bridge += ["    }","    public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {"]
@@ -60,7 +61,7 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
             let converter=n=="int" ? "intToVariant!":"VariantConversions.\(n)_from"
             bridge += ["        let value = copy self","        var raw = "+(n=="bool" ? "value ? UInt8(1) : UInt8(0)":"value"),"        \(converter)(destination, &raw)"]
         } else { bridge.append("        withStorage { VariantConversions.\(n)_from(destination, UnsafeMutableRawPointer(mutating: $0)) }") }
-        bridge += ["    }","    public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {"]
+        bridge += ["    }","    \(inline)public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {"]
         if model.primitives[n] != nil { bridge += ["        let value = copy self","        destination.storeBytes(of: "+(n=="bool" ? "value ? UInt8(1) : UInt8(0)":"value")+", as: "+(n=="bool" ? "UInt8":sn)+".self)"] }
         else { bridge.append("        copyToNative(destination)") }
         bridge += ["    }","}"]

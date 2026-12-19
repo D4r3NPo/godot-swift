@@ -2088,18 +2088,22 @@ extension AStar3D {
     }
 }
 extension AStarGrid2D {
+    @inlinable
     public var `region`: Rect2i {
         get { `get_region`() }
         set { `set_region`(newValue) }
     }
+    @inlinable
     public var `size`: Vector2i {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
     }
+    @inlinable
     public var `cell_size`: Vector2 {
         get { `get_cell_size`() }
         set { `set_cell_size`(newValue) }
@@ -2190,6 +2194,7 @@ extension AnimatedSprite2D {
         get { `is_centered`() }
         set { `set_centered`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -2385,14 +2390,17 @@ extension AnimationNodeBlendSpace2D {
         get { `get_auto_triangles`() }
         set { `set_auto_triangles`(newValue) }
     }
+    @inlinable
     public var `min_space`: Vector2 {
         get { `get_min_space`() }
         set { `set_min_space`(newValue) }
     }
+    @inlinable
     public var `max_space`: Vector2 {
         get { `get_max_space`() }
         set { `set_max_space`(newValue) }
     }
+    @inlinable
     public var `snap`: Vector2 {
         get { `get_snap`() }
         set { `set_snap`(newValue) }
@@ -2423,6 +2431,7 @@ extension AnimationNodeBlendSpace2D {
     }
 }
 extension AnimationNodeBlendTree {
+    @inlinable
     public var `graph_offset`: Vector2 {
         get { `get_graph_offset`() }
         set { `set_graph_offset`(newValue) }
@@ -2643,10 +2652,12 @@ extension Area2D {
         get { `get_gravity_point_unit_distance`() }
         set { `set_gravity_point_unit_distance`(newValue) }
     }
+    @inlinable
     public var `gravity_point_center`: Vector2 {
         get { `get_gravity_point_center`() }
         set { `set_gravity_point_center`(newValue) }
     }
+    @inlinable
     public var `gravity_direction`: Vector2 {
         get { `get_gravity_direction`() }
         set { `set_gravity_direction`(newValue) }
@@ -2705,10 +2716,12 @@ extension Area3D {
         get { `get_gravity_point_unit_distance`() }
         set { `set_gravity_point_unit_distance`(newValue) }
     }
+    @inlinable
     public var `gravity_point_center`: Vector3 {
         get { `get_gravity_point_center`() }
         set { `set_gravity_point_center`(newValue) }
     }
+    @inlinable
     public var `gravity_direction`: Vector3 {
         get { `get_gravity_direction`() }
         set { `set_gravity_direction`(newValue) }
@@ -2783,6 +2796,7 @@ extension AreaLight3D {
         get { `is_area_normalizing_energy`() }
         set { `set_area_normalize_energy`(newValue) }
     }
+    @inlinable
     public var `area_size`: Vector2 {
         get { `get_area_size`() }
         set { `set_area_size`(newValue) }
@@ -2793,6 +2807,7 @@ extension ArrayMesh {
         get { `get_blend_shape_mode`() }
         set { `set_blend_shape_mode`(newValue) }
     }
+    @inlinable
     public var `custom_aabb`: AABB {
         get { `get_custom_aabb`() }
         set { `set_custom_aabb`(newValue) }
@@ -2835,10 +2850,12 @@ extension AtlasTexture {
         get { `get_atlas`() }
         set { `set_atlas`(newValue) }
     }
+    @inlinable
     public var `region`: Rect2 {
         get { `get_region`() }
         set { `set_region`(newValue) }
     }
+    @inlinable
     public var `margin`: Rect2 {
         get { `get_margin`() }
         set { `set_margin`(newValue) }
@@ -3736,39 +3753,5 @@ extension AudioStreamSynchronized {
     public var `stream_count`: Int64 {
         get { `get_stream_count`() }
         set { `set_stream_count`(newValue) }
-    }
-}
-extension AudioStreamWAV {
-    public var `data`: GodotPackedByteArray {
-        get { `get_data`() }
-        set { `set_data`(newValue) }
-    }
-    public var `format`: AudioStreamWAV.Format {
-        get { `get_format`() }
-        set { `set_format`(newValue) }
-    }
-    public var `loop_mode`: AudioStreamWAV.LoopMode {
-        get { `get_loop_mode`() }
-        set { `set_loop_mode`(newValue) }
-    }
-    public var `loop_begin`: Int64 {
-        get { `get_loop_begin`() }
-        set { `set_loop_begin`(newValue) }
-    }
-    public var `loop_end`: Int64 {
-        get { `get_loop_end`() }
-        set { `set_loop_end`(newValue) }
-    }
-    public var `mix_rate`: Int64 {
-        get { `get_mix_rate`() }
-        set { `set_mix_rate`(newValue) }
-    }
-    public var `stereo`: Bool {
-        get { `is_stereo`() }
-        set { `set_stereo`(newValue) }
-    }
-    public var `tags`: GodotDictionary {
-        get { `get_tags`() }
-        set { `set_tags`(newValue) }
     }
 }

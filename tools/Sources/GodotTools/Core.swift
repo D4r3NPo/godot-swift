@@ -71,7 +71,7 @@ func generateCore(_ model: APIModel) throws -> [String: String] {
     for (name,axes) in [("Vector2",["x","y"]),("Vector3",["x","y","z"])] {
         swift.append("@frozen public struct \(name): Equatable, Sendable {")
         swift += axes.map { "    public var \($0): Float" }
-        swift += ["    public init(" + axes.map { "_ \($0): Float = 0" }.joined(separator:", ") + ") { " + axes.map { "self.\($0) = \($0)" }.joined(separator:"; ") + " }", "}"]
+        swift += ["    @inlinable public init(" + axes.map { "_ \($0): Float = 0" }.joined(separator:", ") + ") { " + axes.map { "self.\($0) = \($0)" }.joined(separator:"; ") + " }", "}"]
     }
     let deferred = try method("call_deferred",builtins["Callable"]!)
     swift += ["enum BuiltinMethods {", "    nonisolated(unsafe) static let callableDeferred = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName(\"call_deferred\"), \(string(deferred,"hash")))!"]

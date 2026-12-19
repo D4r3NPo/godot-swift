@@ -109,7 +109,8 @@ See [macros](Macros.md) for signals and `SlowVariant`.
 // try player.rpc_id(1, StringName("hit"), 10)
 ```
 
-`@Rpc` also registers the method as callable; `@Callable` is unnecessary. A normal
+`@Rpc` also registers the method as callable using its [snake_case name](Macros.md#callable-names-and-migration).
+Add `@Callable("custom_name")` to override the name for both registration and RPC. A normal
 Swift call remains local. Use `rpc(...)` or `rpc_id(...)` to send a network call.
 Defaults are `.authority`, `callLocal: false`, `.reliable` and channel `0`.
 Modes are `.authority`, `.anyPeer` and `.disabled`; transfer modes are `.reliable`,

@@ -1,0 +1,10 @@
+backend,primary_bytes,stripped_native_bytes,companion_local_dll_bytes,format
+baseline,46900568,27953896,,Mach-O 64-bit dynamically linked shared library arm64
+current,46967048,27996712,,Mach-O 64-bit dynamically linked shared library arm64
+discovery,46968232,27996728,,Mach-O 64-bit dynamically linked shared library arm64
+swiftgodot,53779416,30783288,,Mach-O 64-bit dynamically linked shared library arm64
+cpp,201112,201144,,Mach-O 64-bit dynamically linked shared library arm64
+rust,4651680,3012616,,Mach-O 64-bit dynamically linked shared library arm64
+csharp,15872,,6158336,"PE32+ executable (DLL) (console) Aarch64 Mono/.Net assembly, for MS Windows"
+registration-explicit,47122088,28046872,,Mach-O 64-bit dynamically linked shared library arm64
+registration-discovery,47122232,28046888,,Mach-O 64-bit dynamically linked shared library arm64

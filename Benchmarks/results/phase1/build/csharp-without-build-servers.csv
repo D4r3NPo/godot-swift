@@ -1,0 +1,4 @@
+backend,mode,repetition,seconds
+csharp,cold,0,1.878790
+csharp,cold,1,1.578788
+csharp,cold,2,1.561989

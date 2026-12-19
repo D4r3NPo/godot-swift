@@ -7,7 +7,7 @@ func run() -> void:
     var parent: Node = ClassDB.instantiate("ReadyChild")
     var mode := OS.get_cmdline_user_args()[0]
     if mode == "early":
-        parent.cachedMesh()
+        parent.cached_mesh()
     elif mode == "wrong":
         var child := Node3D.new()
         child.name = "Mesh"

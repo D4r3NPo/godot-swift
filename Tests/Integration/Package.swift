@@ -14,6 +14,7 @@ let package = Package(
         linkerSettings: [
             .unsafeFlags(["-Xlinker", "-exported_symbol", "-Xlinker", "_godot_swift_tests_init"], .when(platforms: [.macOS])),
             .unsafeFlags(["-Xlinker", "--version-script=" + exports], .when(platforms: [.linux])),
-        ]
+        ],
+        plugins: [.plugin(name: "GodotDiscovery", package: "godot-swift")]
     )]
 )

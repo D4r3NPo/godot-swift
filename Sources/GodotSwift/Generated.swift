@@ -5,13 +5,13 @@ public let godotVariantSize = 24
 @frozen public struct Vector2: Equatable, Sendable {
     public var x: Float
     public var y: Float
-    public init(_ x: Float = 0, _ y: Float = 0) { self.x = x; self.y = y }
+    @inlinable public init(_ x: Float = 0, _ y: Float = 0) { self.x = x; self.y = y }
 }
 @frozen public struct Vector3: Equatable, Sendable {
     public var x: Float
     public var y: Float
     public var z: Float
-    public init(_ x: Float = 0, _ y: Float = 0, _ z: Float = 0) { self.x = x; self.y = y; self.z = z }
+    @inlinable public init(_ x: Float = 0, _ y: Float = 0, _ z: Float = 0) { self.x = x; self.y = y; self.z = z }
 }
 enum BuiltinMethods {
     nonisolated(unsafe) static let callableDeferred = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("call_deferred"), 3286317445)!

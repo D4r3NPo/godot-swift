@@ -1,10 +1,45 @@
 // Generated engine API partition. Do not edit.
 import CGodot
+extension AudioStreamWAV {
+    public var `data`: GodotPackedByteArray {
+        get { `get_data`() }
+        set { `set_data`(newValue) }
+    }
+    public var `format`: AudioStreamWAV.Format {
+        get { `get_format`() }
+        set { `set_format`(newValue) }
+    }
+    public var `loop_mode`: AudioStreamWAV.LoopMode {
+        get { `get_loop_mode`() }
+        set { `set_loop_mode`(newValue) }
+    }
+    public var `loop_begin`: Int64 {
+        get { `get_loop_begin`() }
+        set { `set_loop_begin`(newValue) }
+    }
+    public var `loop_end`: Int64 {
+        get { `get_loop_end`() }
+        set { `set_loop_end`(newValue) }
+    }
+    public var `mix_rate`: Int64 {
+        get { `get_mix_rate`() }
+        set { `set_mix_rate`(newValue) }
+    }
+    public var `stereo`: Bool {
+        get { `is_stereo`() }
+        set { `set_stereo`(newValue) }
+    }
+    public var `tags`: GodotDictionary {
+        get { `get_tags`() }
+        set { `set_tags`(newValue) }
+    }
+}
 extension BackBufferCopy {
     public var `copy_mode`: BackBufferCopy.CopyMode {
         get { `get_copy_mode`() }
         set { `set_copy_mode`(newValue) }
     }
+    @inlinable
     public var `rect`: Rect2 {
         get { `get_rect`() }
         set { `set_rect`(newValue) }
@@ -125,6 +160,7 @@ extension BaseMaterial3D {
         get { `get_flag`(2) }
         set { `set_flag`(2, newValue) }
     }
+    @inlinable
     public var `albedo_color`: Color {
         get { `get_albedo`() }
         set { `set_albedo`(newValue) }
@@ -177,6 +213,7 @@ extension BaseMaterial3D {
         get { `get_feature`(0) }
         set { `set_feature`(0, newValue) }
     }
+    @inlinable
     public var `emission`: Color {
         get { `get_emission`() }
         set { `set_emission`(newValue) }
@@ -341,6 +378,7 @@ extension BaseMaterial3D {
         get { `get_feature`(8) }
         set { `set_feature`(8, newValue) }
     }
+    @inlinable
     public var `subsurf_scatter_transmittance_color`: Color {
         get { `get_transmittance_color`() }
         set { `set_transmittance_color`(newValue) }
@@ -361,6 +399,7 @@ extension BaseMaterial3D {
         get { `get_feature`(9) }
         set { `set_feature`(9, newValue) }
     }
+    @inlinable
     public var `backlight`: Color {
         get { `get_backlight`() }
         set { `set_backlight`(newValue) }
@@ -409,10 +448,12 @@ extension BaseMaterial3D {
         get { `get_texture`(16) }
         set { `set_texture`(16, newValue) }
     }
+    @inlinable
     public var `uv1_scale`: Vector3 {
         get { `get_uv1_scale`() }
         set { `set_uv1_scale`(newValue) }
     }
+    @inlinable
     public var `uv1_offset`: Vector3 {
         get { `get_uv1_offset`() }
         set { `set_uv1_offset`(newValue) }
@@ -429,10 +470,12 @@ extension BaseMaterial3D {
         get { `get_flag`(8) }
         set { `set_flag`(8, newValue) }
     }
+    @inlinable
     public var `uv2_scale`: Vector3 {
         get { `get_uv2_scale`() }
         set { `set_uv2_scale`(newValue) }
     }
+    @inlinable
     public var `uv2_offset`: Vector3 {
         get { `get_uv2_offset`() }
         set { `set_uv2_offset`(newValue) }
@@ -573,6 +616,7 @@ extension BaseMaterial3D {
         get { `get_stencil_reference`() }
         set { `set_stencil_reference`(newValue) }
     }
+    @inlinable
     public var `stencil_color`: Color {
         get { `get_stencil_effect_color`() }
         set { `set_stencil_effect_color`(newValue) }
@@ -589,6 +633,7 @@ extension BlitMaterial {
     }
 }
 extension Bone2D {
+    @inlinable
     public var `rest`: Transform2D {
         get { `get_rest`() }
         set { `set_rest`(newValue) }
@@ -653,6 +698,7 @@ extension BoxContainer {
     }
 }
 extension BoxMesh {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -671,12 +717,14 @@ extension BoxMesh {
     }
 }
 extension BoxOccluder3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
 }
 extension BoxShape3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -815,6 +863,7 @@ extension CPUParticles2D {
         get { `get_emission_sphere_radius`() }
         set { `set_emission_sphere_radius`(newValue) }
     }
+    @inlinable
     public var `emission_rect_extents`: Vector2 {
         get { `get_emission_rect_extents`() }
         set { `set_emission_rect_extents`(newValue) }
@@ -843,6 +892,7 @@ extension CPUParticles2D {
         get { `get_particle_flag`(0) }
         set { `set_particle_flag`(0, newValue) }
     }
+    @inlinable
     public var `direction`: Vector2 {
         get { `get_direction`() }
         set { `set_direction`(newValue) }
@@ -851,6 +901,7 @@ extension CPUParticles2D {
         get { `get_spread`() }
         set { `set_spread`(newValue) }
     }
+    @inlinable
     public var `gravity`: Vector2 {
         get { `get_gravity`() }
         set { `set_gravity`(newValue) }
@@ -971,6 +1022,7 @@ extension CPUParticles2D {
         get { `get_scale_curve_y`() }
         set { `set_scale_curve_y`(newValue) }
     }
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -1073,6 +1125,7 @@ extension CPUParticles3D {
         get { `get_fractional_delta`() }
         set { `set_fractional_delta`(newValue) }
     }
+    @inlinable
     public var `visibility_aabb`: AABB {
         get { `get_visibility_aabb`() }
         set { `set_visibility_aabb`(newValue) }
@@ -1093,6 +1146,7 @@ extension CPUParticles3D {
         get { `get_emission_sphere_radius`() }
         set { `set_emission_sphere_radius`(newValue) }
     }
+    @inlinable
     public var `emission_box_extents`: Vector3 {
         get { `get_emission_box_extents`() }
         set { `set_emission_box_extents`(newValue) }
@@ -1109,6 +1163,7 @@ extension CPUParticles3D {
         get { `get_emission_colors`() }
         set { `set_emission_colors`(newValue) }
     }
+    @inlinable
     public var `emission_ring_axis`: Vector3 {
         get { `get_emission_ring_axis`() }
         set { `set_emission_ring_axis`(newValue) }
@@ -1141,6 +1196,7 @@ extension CPUParticles3D {
         get { `get_particle_flag`(2) }
         set { `set_particle_flag`(2, newValue) }
     }
+    @inlinable
     public var `direction`: Vector3 {
         get { `get_direction`() }
         set { `set_direction`(newValue) }
@@ -1153,6 +1209,7 @@ extension CPUParticles3D {
         get { `get_flatness`() }
         set { `set_flatness`(newValue) }
     }
+    @inlinable
     public var `gravity`: Vector3 {
         get { `get_gravity`() }
         set { `set_gravity`(newValue) }
@@ -1277,6 +1334,7 @@ extension CPUParticles3D {
         get { `get_scale_curve_z`() }
         set { `set_scale_curve_z`(newValue) }
     }
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -1327,6 +1385,7 @@ extension CPUParticles3D {
     }
 }
 extension CSGBox3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -1505,6 +1564,7 @@ extension CSGTorus3D {
     }
 }
 extension Camera2D {
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -1521,6 +1581,7 @@ extension Camera2D {
         get { `is_enabled`() }
         set { `set_enabled`(newValue) }
     }
+    @inlinable
     public var `zoom`: Vector2 {
         get { `get_zoom`() }
         set { `set_zoom`(newValue) }
@@ -1659,6 +1720,7 @@ extension Camera3D {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
+    @inlinable
     public var `frustum_offset`: Vector2 {
         get { `get_frustum_offset`() }
         set { `set_frustum_offset`(newValue) }
@@ -1771,6 +1833,7 @@ extension CameraFeed {
         get { `is_active`() }
         set { `set_active`(newValue) }
     }
+    @inlinable
     public var `feed_transform`: Transform2D {
         get { `get_transform`() }
         set { `set_transform`(newValue) }
@@ -1818,10 +1881,12 @@ extension CanvasItem {
         get { `is_visible`() }
         set { `set_visible`(newValue) }
     }
+    @inlinable
     public var `modulate`: Color {
         get { `get_modulate`() }
         set { `set_modulate`(newValue) }
     }
+    @inlinable
     public var `self_modulate`: Color {
         get { `get_self_modulate`() }
         set { `set_self_modulate`(newValue) }
@@ -1910,6 +1975,7 @@ extension CanvasLayer {
         get { `is_visible`() }
         set { `set_visible`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -1918,10 +1984,12 @@ extension CanvasLayer {
         get { `get_rotation`() }
         set { `set_rotation`(newValue) }
     }
+    @inlinable
     public var `scale`: Vector2 {
         get { `get_scale`() }
         set { `set_scale`(newValue) }
     }
+    @inlinable
     public var `transform`: Transform2D {
         get { `get_transform`() }
         set { `set_transform`(newValue) }
@@ -1936,6 +2004,7 @@ extension CanvasLayer {
     }
 }
 extension CanvasModulate {
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -1954,6 +2023,7 @@ extension CanvasTexture {
         get { `get_specular_texture`() }
         set { `set_specular_texture`(newValue) }
     }
+    @inlinable
     public var `specular_color`: Color {
         get { `get_specular_color`() }
         set { `set_specular_color`(newValue) }
@@ -2024,10 +2094,12 @@ extension CenterContainer {
     }
 }
 extension CharFXTransform {
+    @inlinable
     public var `transform`: Transform2D {
         get { `get_transform`() }
         set { `set_transform`(newValue) }
     }
+    @inlinable
     public var `range`: Vector2i {
         get { `get_range`() }
         set { `set_range`(newValue) }
@@ -2044,10 +2116,12 @@ extension CharFXTransform {
         get { `is_outline`() }
         set { `set_outline`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
     }
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -2082,10 +2156,12 @@ extension CharacterBody2D {
         get { `get_motion_mode`() }
         set { `set_motion_mode`(newValue) }
     }
+    @inlinable
     public var `up_direction`: Vector2 {
         get { `get_up_direction`() }
         set { `set_up_direction`(newValue) }
     }
+    @inlinable
     public var `velocity`: Vector2 {
         get { `get_velocity`() }
         set { `set_velocity`(newValue) }
@@ -2144,6 +2220,7 @@ extension CharacterBody3D {
         get { `get_motion_mode`() }
         set { `set_motion_mode`(newValue) }
     }
+    @inlinable
     public var `up_direction`: Vector3 {
         get { `get_up_direction`() }
         set { `set_up_direction`(newValue) }
@@ -2152,6 +2229,7 @@ extension CharacterBody3D {
         get { `is_slide_on_ceiling_enabled`() }
         set { `set_slide_on_ceiling_enabled`(newValue) }
     }
+    @inlinable
     public var `velocity`: Vector3 {
         get { `get_velocity`() }
         set { `set_velocity`(newValue) }
@@ -2278,18 +2356,22 @@ extension CodeEdit {
     }
 }
 extension CodeHighlighter {
+    @inlinable
     public var `number_color`: Color {
         get { `get_number_color`() }
         set { `set_number_color`(newValue) }
     }
+    @inlinable
     public var `symbol_color`: Color {
         get { `get_symbol_color`() }
         set { `set_symbol_color`(newValue) }
     }
+    @inlinable
     public var `function_color`: Color {
         get { `get_function_color`() }
         set { `set_function_color`(newValue) }
     }
+    @inlinable
     public var `member_variable_color`: Color {
         get { `get_member_variable_color`() }
         set { `set_member_variable_color`(newValue) }
@@ -2376,6 +2458,7 @@ extension CollisionPolygon2D {
         get { `get_one_way_collision_margin`() }
         set { `set_one_way_collision_margin`(newValue) }
     }
+    @inlinable
     public var `one_way_collision_direction`: Vector2 {
         get { `get_one_way_collision_direction`() }
         set { `set_one_way_collision_direction`(newValue) }
@@ -2398,6 +2481,7 @@ extension CollisionPolygon3D {
         get { `get_margin`() }
         set { `set_margin`(newValue) }
     }
+    @inlinable
     public var `debug_color`: Color {
         get { `get_debug_color`() }
         set { `set_debug_color`(newValue) }
@@ -2420,10 +2504,12 @@ extension CollisionShape2D {
         get { `get_one_way_collision_margin`() }
         set { `set_one_way_collision_margin`(newValue) }
     }
+    @inlinable
     public var `one_way_collision_direction`: Vector2 {
         get { `get_one_way_collision_direction`() }
         set { `set_one_way_collision_direction`(newValue) }
     }
+    @inlinable
     public var `debug_color`: Color {
         get { `get_debug_color`() }
         set { `set_debug_color`(newValue) }
@@ -2434,6 +2520,7 @@ extension CollisionShape3D {
         get { `is_disabled`() }
         set { `set_disabled`(newValue) }
     }
+    @inlinable
     public var `debug_color`: Color {
         get { `get_debug_color`() }
         set { `set_debug_color`(newValue) }
@@ -2450,6 +2537,7 @@ extension ColorPalette {
     }
 }
 extension ColorPicker {
+    @inlinable
     public var `color`: Color {
         get { `get_pick_color`() }
         set { `set_pick_color`(newValue) }
@@ -2500,6 +2588,7 @@ extension ColorPicker {
     }
 }
 extension ColorPickerButton {
+    @inlinable
     public var `color`: Color {
         get { `get_pick_color`() }
         set { `set_pick_color`(newValue) }
@@ -2514,6 +2603,7 @@ extension ColorPickerButton {
     }
 }
 extension ColorRect {
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -2621,10 +2711,12 @@ extension Container {
     }
 }
 extension Control {
+    @inlinable
     public var `custom_minimum_size`: Vector2 {
         get { `get_custom_minimum_size`() }
         set { `set_custom_minimum_size`(newValue) }
     }
+    @inlinable
     public var `custom_maximum_size`: Vector2 {
         get { `get_custom_maximum_size`() }
         set { `set_custom_maximum_size`(newValue) }
@@ -2673,12 +2765,15 @@ extension Control {
         get { `get_v_grow_direction`() }
         set { `set_v_grow_direction`(newValue) }
     }
+    @inlinable
     public var `size`: Vector2 {
         get { `get_size`() }
     }
+    @inlinable
     public var `position`: Vector2 {
         get { `get_position`() }
     }
+    @inlinable
     public var `global_position`: Vector2 {
         get { `get_global_position`() }
     }
@@ -2690,14 +2785,17 @@ extension Control {
         get { `get_rotation_degrees`() }
         set { `set_rotation_degrees`(newValue) }
     }
+    @inlinable
     public var `scale`: Vector2 {
         get { `get_scale`() }
         set { `set_scale`(newValue) }
     }
+    @inlinable
     public var `pivot_offset`: Vector2 {
         get { `get_pivot_offset`() }
         set { `set_pivot_offset`(newValue) }
     }
+    @inlinable
     public var `pivot_offset_ratio`: Vector2 {
         get { `get_pivot_offset_ratio`() }
         set { `set_pivot_offset_ratio`(newValue) }
@@ -2718,14 +2816,17 @@ extension Control {
         get { `is_offset_transform_enabled`() }
         set { `set_offset_transform_enabled`(newValue) }
     }
+    @inlinable
     public var `offset_transform_position`: Vector2 {
         get { `get_offset_transform_position`() }
         set { `set_offset_transform_position`(newValue) }
     }
+    @inlinable
     public var `offset_transform_position_ratio`: Vector2 {
         get { `get_offset_transform_position_ratio`() }
         set { `set_offset_transform_position_ratio`(newValue) }
     }
+    @inlinable
     public var `offset_transform_scale`: Vector2 {
         get { `get_offset_transform_scale`() }
         set { `set_offset_transform_scale`(newValue) }
@@ -2734,10 +2835,12 @@ extension Control {
         get { `get_offset_transform_rotation`() }
         set { `set_offset_transform_rotation`(newValue) }
     }
+    @inlinable
     public var `offset_transform_pivot`: Vector2 {
         get { `get_offset_transform_pivot`() }
         set { `set_offset_transform_pivot`(newValue) }
     }
+    @inlinable
     public var `offset_transform_pivot_ratio`: Vector2 {
         get { `get_offset_transform_pivot_ratio`() }
         set { `set_offset_transform_pivot_ratio`(newValue) }
@@ -3036,6 +3139,7 @@ extension DampedSpringJoint2D {
     }
 }
 extension Decal {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -3044,6 +3148,7 @@ extension Decal {
         get { `get_emission_energy`() }
         set { `set_emission_energy`(newValue) }
     }
+    @inlinable
     public var `modulate`: Color {
         get { `get_modulate`() }
         set { `set_modulate`(newValue) }
@@ -3181,6 +3286,7 @@ extension EditorDock {
         get { `get_force_show_icon`() }
         set { `set_force_show_icon`(newValue) }
     }
+    @inlinable
     public var `title_color`: Color {
         get { `get_title_color`() }
         set { `set_title_color`(newValue) }
@@ -3359,6 +3465,7 @@ extension Environment {
         get { `get_background`() }
         set { `set_background`(newValue) }
     }
+    @inlinable
     public var `background_color`: Color {
         get { `get_bg_color`() }
         set { `set_bg_color`(newValue) }
@@ -3387,6 +3494,7 @@ extension Environment {
         get { `get_sky_custom_fov`() }
         set { `set_sky_custom_fov`(newValue) }
     }
+    @inlinable
     public var `sky_rotation`: Vector3 {
         get { `get_sky_rotation`() }
         set { `set_sky_rotation`(newValue) }
@@ -3395,6 +3503,7 @@ extension Environment {
         get { `get_ambient_source`() }
         set { `set_ambient_source`(newValue) }
     }
+    @inlinable
     public var `ambient_light_color`: Color {
         get { `get_ambient_light_color`() }
         set { `set_ambient_light_color`(newValue) }
@@ -3607,6 +3716,7 @@ extension Environment {
         get { `get_fog_mode`() }
         set { `set_fog_mode`(newValue) }
     }
+    @inlinable
     public var `fog_light_color`: Color {
         get { `get_fog_light_color`() }
         set { `set_fog_light_color`(newValue) }
@@ -3659,10 +3769,12 @@ extension Environment {
         get { `get_volumetric_fog_density`() }
         set { `set_volumetric_fog_density`(newValue) }
     }
+    @inlinable
     public var `volumetric_fog_albedo`: Color {
         get { `get_volumetric_fog_albedo`() }
         set { `set_volumetric_fog_albedo`(newValue) }
     }
+    @inlinable
     public var `volumetric_fog_emission`: Color {
         get { `get_volumetric_fog_emission`() }
         set { `set_volumetric_fog_emission`(newValue) }
@@ -3721,6 +3833,7 @@ extension Environment {
     }
 }
 extension ExternalTexture {
+    @inlinable
     public var `size`: Vector2 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -3745,6 +3858,7 @@ extension FastNoiseLite {
         get { `get_frequency`() }
         set { `set_frequency`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector3 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -3949,10 +4063,12 @@ extension FogMaterial {
         get { `get_density`() }
         set { `set_density`(newValue) }
     }
+    @inlinable
     public var `albedo`: Color {
         get { `get_albedo`() }
         set { `set_albedo`(newValue) }
     }
+    @inlinable
     public var `emission`: Color {
         get { `get_emission`() }
         set { `set_emission`(newValue) }
@@ -3971,6 +4087,7 @@ extension FogMaterial {
     }
 }
 extension FogVolume {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -4133,6 +4250,7 @@ extension FontVariation {
         get { `get_variation_embolden`() }
         set { `set_variation_embolden`(newValue) }
     }
+    @inlinable
     public var `variation_transform`: Transform2D {
         get { `get_variation_transform`() }
         set { `set_variation_transform`(newValue) }
@@ -4369,6 +4487,7 @@ extension GLTFDocument {
     }
 }
 extension GLTFLight {
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -4421,6 +4540,7 @@ extension GLTFNode {
         get { `get_height`() }
         set { `set_height`(newValue) }
     }
+    @inlinable
     public var `xform`: Transform3D {
         get { `get_xform`() }
         set { `set_xform`(newValue) }
@@ -4441,14 +4561,17 @@ extension GLTFNode {
         get { `get_skeleton`() }
         set { `set_skeleton`(newValue) }
     }
+    @inlinable
     public var `position`: Vector3 {
         get { `get_position`() }
         set { `set_position`(newValue) }
     }
+    @inlinable
     public var `rotation`: Quaternion {
         get { `get_rotation`() }
         set { `set_rotation`(newValue) }
     }
+    @inlinable
     public var `scale`: Vector3 {
         get { `get_scale`() }
         set { `set_scale`(newValue) }
@@ -4497,26 +4620,32 @@ extension GLTFPhysicsBody {
         get { `get_mass`() }
         set { `set_mass`(newValue) }
     }
+    @inlinable
     public var `linear_velocity`: Vector3 {
         get { `get_linear_velocity`() }
         set { `set_linear_velocity`(newValue) }
     }
+    @inlinable
     public var `angular_velocity`: Vector3 {
         get { `get_angular_velocity`() }
         set { `set_angular_velocity`(newValue) }
     }
+    @inlinable
     public var `center_of_mass`: Vector3 {
         get { `get_center_of_mass`() }
         set { `set_center_of_mass`(newValue) }
     }
+    @inlinable
     public var `inertia_diagonal`: Vector3 {
         get { `get_inertia_diagonal`() }
         set { `set_inertia_diagonal`(newValue) }
     }
+    @inlinable
     public var `inertia_orientation`: Quaternion {
         get { `get_inertia_orientation`() }
         set { `set_inertia_orientation`(newValue) }
     }
+    @inlinable
     public var `inertia_tensor`: Basis {
         get { `get_inertia_tensor`() }
         set { `set_inertia_tensor`(newValue) }
@@ -4527,6 +4656,7 @@ extension GLTFPhysicsShape {
         get { `get_shape_type`() }
         set { `set_shape_type`(newValue) }
     }
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -4613,6 +4743,7 @@ extension GLTFSkin {
     }
 }
 extension GLTFSpecGloss {
+    @inlinable
     public var `diffuse_factor`: Color {
         get { `get_diffuse_factor`() }
         set { `set_diffuse_factor`(newValue) }
@@ -4621,6 +4752,7 @@ extension GLTFSpecGloss {
         get { `get_gloss_factor`() }
         set { `set_gloss_factor`(newValue) }
     }
+    @inlinable
     public var `specular_factor`: Color {
         get { `get_specular_factor`() }
         set { `set_specular_factor`(newValue) }
@@ -4853,6 +4985,7 @@ extension GPUParticles2D {
         get { `get_collision_base_size`() }
         set { `set_collision_base_size`(newValue) }
     }
+    @inlinable
     public var `visibility_rect`: Rect2 {
         get { `get_visibility_rect`() }
         set { `set_visibility_rect`(newValue) }
@@ -4951,6 +5084,7 @@ extension GPUParticles3D {
         get { `get_collision_base_size`() }
         set { `set_collision_base_size`(newValue) }
     }
+    @inlinable
     public var `visibility_aabb`: AABB {
         get { `get_visibility_aabb`() }
         set { `set_visibility_aabb`(newValue) }
@@ -5011,6 +5145,7 @@ extension GPUParticlesAttractor3D {
     }
 }
 extension GPUParticlesAttractorBox3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -5023,6 +5158,7 @@ extension GPUParticlesAttractorSphere3D {
     }
 }
 extension GPUParticlesAttractorVectorField3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -5039,12 +5175,14 @@ extension GPUParticlesCollision3D {
     }
 }
 extension GPUParticlesCollisionBox3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
 }
 extension GPUParticlesCollisionHeightField3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -5067,6 +5205,7 @@ extension GPUParticlesCollisionHeightField3D {
     }
 }
 extension GPUParticlesCollisionSDF3D {
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -5107,6 +5246,7 @@ extension GeometryInstance3D {
         get { `get_extra_cull_margin`() }
         set { `set_extra_cull_margin`(newValue) }
     }
+    @inlinable
     public var `custom_aabb`: AABB {
         get { `get_custom_aabb`() }
         set { `set_custom_aabb`(newValue) }
@@ -5205,10 +5345,12 @@ extension GradientTexture2D {
         get { `get_fill`() }
         set { `set_fill`(newValue) }
     }
+    @inlinable
     public var `fill_from`: Vector2 {
         get { `get_fill_from`() }
         set { `set_fill_from`(newValue) }
     }
+    @inlinable
     public var `fill_to`: Vector2 {
         get { `get_fill_to`() }
         set { `set_fill_to`(newValue) }
@@ -5219,6 +5361,7 @@ extension GradientTexture2D {
     }
 }
 extension GraphEdit {
+    @inlinable
     public var `scroll_offset`: Vector2 {
         get { `get_scroll_offset`() }
         set { `set_scroll_offset`(newValue) }
@@ -5287,6 +5430,7 @@ extension GraphEdit {
         get { `is_minimap_enabled`() }
         set { `set_minimap_enabled`(newValue) }
     }
+    @inlinable
     public var `minimap_size`: Vector2 {
         get { `get_minimap_size`() }
         set { `set_minimap_size`(newValue) }
@@ -5321,6 +5465,7 @@ extension GraphEdit {
     }
 }
 extension GraphElement {
+    @inlinable
     public var `position_offset`: Vector2 {
         get { `get_position_offset`() }
         set { `set_position_offset`(newValue) }
@@ -5367,100 +5512,9 @@ extension GraphFrame {
         get { `is_tint_color_enabled`() }
         set { `set_tint_color_enabled`(newValue) }
     }
+    @inlinable
     public var `tint_color`: Color {
         get { `get_tint_color`() }
         set { `set_tint_color`(newValue) }
-    }
-}
-extension GraphNode {
-    public var `title`: GodotString {
-        get { `get_title`() }
-        set { `set_title`(newValue) }
-    }
-    public var `ignore_invalid_connection_type`: Bool {
-        get { `is_ignoring_valid_connection_type`() }
-        set { `set_ignore_invalid_connection_type`(newValue) }
-    }
-    public var `slots_focus_mode`: Control.FocusMode {
-        get { `get_slots_focus_mode`() }
-        set { `set_slots_focus_mode`(newValue) }
-    }
-}
-extension GridContainer {
-    public var `columns`: Int64 {
-        get { `get_columns`() }
-        set { `set_columns`(newValue) }
-    }
-}
-extension GridMap {
-    public var `mesh_library`: MeshLibrary? {
-        get { `get_mesh_library`() }
-        set { `set_mesh_library`(newValue) }
-    }
-    public var `physics_material`: PhysicsMaterial? {
-        get { `get_physics_material`() }
-        set { `set_physics_material`(newValue) }
-    }
-    public var `cell_size`: Vector3 {
-        get { `get_cell_size`() }
-        set { `set_cell_size`(newValue) }
-    }
-    public var `cell_octant_size`: Int64 {
-        get { `get_octant_size`() }
-        set { `set_octant_size`(newValue) }
-    }
-    public var `cell_center_x`: Bool {
-        get { `get_center_x`() }
-        set { `set_center_x`(newValue) }
-    }
-    public var `cell_center_y`: Bool {
-        get { `get_center_y`() }
-        set { `set_center_y`(newValue) }
-    }
-    public var `cell_center_z`: Bool {
-        get { `get_center_z`() }
-        set { `set_center_z`(newValue) }
-    }
-    public var `cell_scale`: Double {
-        get { `get_cell_scale`() }
-        set { `set_cell_scale`(newValue) }
-    }
-    public var `collision_layer`: Int64 {
-        get { `get_collision_layer`() }
-        set { `set_collision_layer`(newValue) }
-    }
-    public var `collision_mask`: Int64 {
-        get { `get_collision_mask`() }
-        set { `set_collision_mask`(newValue) }
-    }
-    public var `collision_priority`: Double {
-        get { `get_collision_priority`() }
-        set { `set_collision_priority`(newValue) }
-    }
-    public var `collision_visibility_mode`: GridMap.DebugVisibilityMode {
-        get { `get_collision_visibility_mode`() }
-        set { `set_collision_visibility_mode`(newValue) }
-    }
-    public var `bake_navigation`: Bool {
-        get { `is_baking_navigation`() }
-        set { `set_bake_navigation`(newValue) }
-    }
-    public var `debug_show_octants`: Bool {
-        get { `get_debug_show_octants`() }
-        set { `set_debug_show_octants`(newValue) }
-    }
-    public var `debug_octant_color`: Color {
-        get { `get_debug_octant_color`() }
-        set { `set_debug_octant_color`(newValue) }
-    }
-}
-extension GrooveJoint2D {
-    public var `length`: Double {
-        get { `get_length`() }
-        set { `set_length`(newValue) }
-    }
-    public var `initial_offset`: Double {
-        get { `get_initial_offset`() }
-        set { `set_initial_offset`(newValue) }
     }
 }

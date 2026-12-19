@@ -2,15 +2,22 @@
 @_exported import CGodot
 
 @attached(member, names: arbitrary)
+@attached(peer, names: prefixed(__godot_discovery_))
 public macro Godot(tool: Bool = false) = #externalMacro(module: "GodotSwiftPlugin", type: "GodotMacro")
 @attached(peer)
 public macro Callable() = #externalMacro(module: "GodotSwiftPlugin", type: "MarkerMacro")
 @attached(peer)
-public macro Export() = #externalMacro(module: "GodotSwiftPlugin", type: "MarkerMacro")
+public macro Callable(_ name: String) = #externalMacro(module: "GodotSwiftPlugin", type: "MarkerMacro")
+@attached(peer)
+public macro Export(name: String? = nil, usage: Godot.PropertyUsageFlags? = nil, group: String? = nil, subgroup: String? = nil) = #externalMacro(module: "GodotSwiftPlugin", type: "MarkerMacro")
+@attached(peer)
+public macro Export<Value>(_ descriptor: ExportDescriptor<Value>, name: String? = nil, usage: Godot.PropertyUsageFlags? = nil, group: String? = nil, subgroup: String? = nil) = #externalMacro(module: "GodotSwiftPlugin", type: "MarkerMacro")
 @attached(accessor)
-public macro Signal() = #externalMacro(module: "GodotSwiftPlugin", type: "SignalMacro")
+public macro Signal(_ argumentNames: String...) = #externalMacro(module: "GodotSwiftPlugin", type: "SignalMacro")
 @freestanding(declaration, names: named(godotSwiftExtensionEntry))
-public macro initGodotExtension(_ symbol: String, types: Object.Type...) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
+public macro initGodotExtension(_ symbol: String, exclude: [Object.Type] = []) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
+@freestanding(declaration, names: named(godotSwiftExtensionEntry))
+public macro initGodotExtension(_ symbol: String, types first: Object.Type, _ rest: Object.Type...) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
 
 /// Resolves and caches $relative/path or %UniqueName before _ready.
 @attached(accessor)

@@ -1,15 +1,38 @@
 import Godot
 
+enum Difficulty: Int, CaseIterable {
+    case easy = 1, normal = 5, hard = 9
+}
+
 @Godot class TestStats: Resource {
-    @Export var owner: TestActor? = nil
-    @Export var health: Int = 100
+    @Export(.node(TestActor.self)) var owner: TestActor? = nil
+    @Export(.range(0, 100, step: 1), group: "Gameplay") var health: Int = 100
+    @Export(.range(0.0, 10.0)) var speed: Double = 5
+    @Export(.enum(Difficulty.self)) var difficulty: Difficulty = .normal
+    @Export(.flags(["Fire", "Ice", "Poison"])) var resistances: Int = 0
+    @Export(.file(extensions: ["png", "jpg"]), name: "texture_path", subgroup: "Appearance")
+    var texturePath: String = ""
+    @Export(.directory) var folder: String = ""
+    @Export(.multilineText) var notes: String = ""
+    @Export(.placeholder("Player")) var nickname: String = ""
+    @Export(.colorNoAlpha) var tint: Color = Color()
+    @Export(usage: .PROPERTY_USAGE_STORAGE) var hiddenValue: Int = 0
     @Callable func increment(_ amount: Int) -> Int { health += amount; return health }
+    @Callable static func applyTransform(_ t: Transform3D, _ v: Vector3) -> Vector3 { t * v }
+    @Callable static func applyBasis(_ t: Transform3D, _ v: Vector3) -> Vector3 { t.basis * v }
     @Callable static func ownership() -> Bool { ownershipChecks(); return true }
     @Callable static func constructorsAndDefaults() -> Bool {
         precondition(Input.is_action_pressed(StringName("ui_right")) == Input.shared.is_action_pressed(StringName("ui_right")))
         precondition(Engine.get_frames_drawn() == Engine.shared.get_frames_drawn())
         slowVariantChecks()
         typedDictionaryChecks()
+        for text in ["", "A", "Étoile 🚀 123", String(repeating: "東🌍", count: 512)] {
+            precondition(Godot.String(text).asSwiftString() == text)
+        }
+        for length in 123...129 {
+            let text = String(repeating: "a", count: length) + "🚀"
+            precondition(Godot.String(text).asSwiftString() == text)
+        }
         let nativeText = Godot.String("hello")
         let nativeName = StringName("hello")
         precondition(nativeText.asSwiftString() == nativeName.asSwiftString())
@@ -42,7 +65,7 @@ import Godot
         let vector = Vector3(1, 2, 3)
         let echoed = try! user.call(StringName("echo"), vector)
         precondition(echoed.withStorage { try! Vector3.decodeVariant($0) } == vector)
-        let callable = GodotCallable(user, StringName("boostedDamage"))
+        let callable = GodotCallable(user, StringName("boosted_damage"))
         precondition(try! callable.call(2).asInt() == 94)
         let bound = try! callable.bind(1)
         precondition(try! bound.call().asInt() == 91)
@@ -103,6 +126,21 @@ import Godot
     @Export var health: Int = 100
     @Export var doubled: Int { get { health * 2 } set { health = newValue / 2 } }
     @Export var status: String { "hp=\(health)" }
+    @Callable func checkRays(_ body2D: StaticBody2D, _ body3D: StaticBody3D) -> Bool {
+        guard let viewport = get_viewport() else { return false }
+        return rayChecks(viewport, body2D: body2D, body3D: body3D)
+    }
+
+    @Callable func checkHighLevel(_ path: String) -> Bool {
+        guard let tree = get_tree() else { return false }
+        return highLevelChecks(tree, path: path)
+    }
+
+    @Callable func takeDamage(_ amount: Int) -> Int { health - amount }
+    @Callable func getPlayerID() -> Int { 7 }
+    @Callable func loadHTTPResource() -> Bool { true }
+    @Callable func get2DPosition() -> Int { 2 }
+    @Callable("apply_damage") func customDamage(_ amount: Int = 3) -> Int { takeDamage(amount) }
     @Callable static func sum(_ x: Int = 2, _ y: Int = 3) -> Int { x + y }
     @Callable func greeting(_ prefix: String = "héllo") -> String { prefix }
     @Signal var detailed: Signal<Int, Int, Int, Int, Int>
@@ -118,7 +156,7 @@ import Godot
         }
     }
     @Callable func emitDetailed() { detailed.emit(1,2,3,4,5) }
-    @Export var stats: TestStats? = nil
+    @Export(.resource(TestStats.self)) var stats: TestStats? = nil
     @Export var inputCount: Int = 0
     @Export var scores: Godot.Dictionary<StringName, Int> = Godot.Dictionary<StringName, Int>()
     @Callable func echoScores(_ values: borrowing Godot.Dictionary<StringName, Int>) -> Godot.Dictionary<StringName, Int> {
@@ -126,7 +164,7 @@ import Godot
     }
     @Export var items: Godot.Array<TestStats> = Godot.Array<TestStats>()
     @Export var title: String = "héllo"
-    @Signal var damaged: Signal<Int, TestStats?>
+    @Signal("health", "stats") var damaged: Signal<Int, TestStats?>
     @Callable func damage(_ amount: Int) -> Int {
         health -= amount
         stats?.health = health
@@ -160,7 +198,22 @@ import Godot
         if stats.health == 0 { set_physics_process(false); died.emit() }
     }
 }
+#if CHECK_EXPLICIT_REGISTRATION
 #initGodotExtension("godot_swift_tests_init", types: TestActor.self, TestStats.self, TestChild.self, TestPlayer.self, OwnershipResource.self, ReadyBase.self, ReadyChild.self, ReadyWithoutOverride.self, RpcBase.self, RpcChild.self)
+#elseif CHECK_INVALID_DISCOVERY_EXCLUSION
+#initGodotExtension("godot_swift_tests_init", exclude: [TestActor.self])
+#elseif CHECK_DISCOVERY_WITHOUT_EXCLUSIONS
+#initGodotExtension("godot_swift_tests_init")
+#else
+#initGodotExtension("godot_swift_tests_init", exclude: [ExcludedDebugNode.self])
+#endif
+
+@Godot final class ExcludedDebugNode: Node {}
+
+enum DiscoveryNamespace {
+    @Godot final class NestedDiscoveryNode: Node {}
+}
+
 
 @Godot class ReadyBase: Node {
     @OnReady("$Mesh") var mesh: MeshInstance3D
@@ -196,6 +249,6 @@ import Godot
     @Rpc func setValue(_ value: Int) { total = value }
 }
 @Godot final class RpcChild: RpcBase {
-    @Rpc(callLocal: true) func childAdd(_ amount: Int) { total += amount }
+    @Rpc(callLocal: true) @Callable("add_local") func childAdd(_ amount: Int) { total += amount }
     @Callable static func make() -> Node { RpcChild() }
 }

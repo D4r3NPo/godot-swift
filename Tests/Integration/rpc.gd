@@ -44,12 +44,12 @@ func run() -> void:
         await create_timer(0.01).timeout
     check(server.total == 7 and server.sender == client_id, "RPC remote callback, channel and inherited config")
     check(client.total == 0, "RPC explicit target does not call locally")
-    check(server.rpc_id(client_id, "setValue", 23) == OK, "RPC default authority send")
+    check(server.rpc_id(client_id, "set_value", 23) == OK, "RPC default authority send")
     for i in range(300):
         if client.total == 23: break
         await create_timer(0.01).timeout
     check(client.total == 23, "RPC default authority remote callback and Swift constructor")
-    check(server.rpc_id(1, "childAdd", 2) == OK, "RPC call-local send")
+    check(server.rpc_id(1, "add_local", 2) == OK, "RPC call-local send")
     check(server.total == 9, "RPC local child callback")
     server_root.free()
     client_root.free()

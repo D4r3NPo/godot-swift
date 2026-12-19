@@ -1,0 +1,10 @@
+[package]
+name = "binding-bench"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+godot = { path = "../gdext/godot", features = ["api-custom-json"] }

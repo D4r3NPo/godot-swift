@@ -55,11 +55,23 @@ public struct GodotString: ~Copyable {
     }
     public borrowing func asSwiftString() -> String {
         withUnsafePointer(to: storage) { pointer in
-            let count = api.string_to_utf8_chars!(pointer, nil, 0)
-            var buffer = [CChar](repeating: 0, count: Int(count) + 1)
-            return buffer.withUnsafeMutableBufferPointer {
-                _ = api.string_to_utf8_chars!(pointer, $0.baseAddress, count)
-                return String(cString: $0.baseAddress!)
+            // The ABI returns the full UTF-8 length even for a short buffer.
+            // Avoid encoding twice for small strings. A truncated prefix may
+            // end inside a scalar, so only decode a complete result.
+            let encode = api.string_to_utf8_chars!
+            return withUnsafeTemporaryAllocation(of: CChar.self, capacity: 128) { scratch in
+                let count = encode(pointer, scratch.baseAddress, Int64(scratch.count))
+                guard count > 0 else { return "" }
+                if count <= scratch.count {
+                    return scratch.withMemoryRebound(to: UInt8.self) { bytes in
+                        String(decoding: bytes.prefix(Int(count)), as: UTF8.self)
+                    }
+                }
+                return String(unsafeUninitializedCapacity: Int(count)) { buffer in
+                    buffer.withMemoryRebound(to: CChar.self) { bytes in
+                        Int(encode(pointer, bytes.baseAddress, count))
+                    }
+                }
             }
         }
     }
@@ -131,11 +143,11 @@ extension GodotVariant {
 }
 extension Vector2 {
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { self.init(); withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) } }
-    public func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: self) { body(UnsafeRawPointer($0)) } }
+    @inlinable public func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: self) { body(UnsafeRawPointer($0)) } }
 }
 extension Vector3 {
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { self.init(); withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) } }
-    public func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: self) { body(UnsafeRawPointer($0)) } }
+    @inlinable public func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: self) { body(UnsafeRawPointer($0)) } }
 }
 
 extension GodotString { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } } }

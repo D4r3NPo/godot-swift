@@ -1,0 +1,4 @@
+Godot 4.8 stable · SwiftGodot v0.99.1 · 100 itérations, 5 lots de chauffe et 2 lots mesurés
+ERROR: 1 resources still in use at exit.
+Leaked instance: PackedScene:9223372064772064766 - Reference count: 707
+Leaked instance: SceneState:9223372064788841983 - Reference count: 1

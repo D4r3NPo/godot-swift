@@ -22,6 +22,11 @@ tools/run validate --godot /path/to/godot
 Add `--full --check-thread` for RPC and failure checks, or
 `--configuration release` to test an optimized build.
 
+## Benchmarks
+
+The [ARM64 Godot benchmark suite](../Benchmarks/README.md) includes the
+reproduction protocol, adapters and raw results for phase 1.
+
 ## Updating the bindings
 
 Edit the generator rather than the generated files, then run:

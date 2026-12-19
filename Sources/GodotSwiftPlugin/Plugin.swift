@@ -23,8 +23,12 @@ private struct Method {
     let setter: Bool
     let virtual: Bool
     var isStatic: Bool = false
+    var enumType: String? = nil
     var id: String { "__godot_" + name }
     var invocation: String {
+        if let property, let enumType {
+            return setter ? "if let decoded = \(enumType)(rawValue: value0) { receiver.\(property) = decoded }" : "receiver.\(property).rawValue"
+        }
         if let property { return setter ? "receiver.\(property) = value0" : "receiver.\(property)" }
         return "receiver.\(swift)(" + arguments.enumerated().map { i,a in (a.label == "_" ? "" : a.label+": ")+"value\(i)" }.joined(separator: ", ") + ")"
     }
@@ -82,6 +86,53 @@ private func argumentMetadata(_ arg: Argument) -> String {
 public struct MarkerMacro: PeerMacro {
     public static func expansion(of node: AttributeSyntax, providingPeersOf declaration: some DeclSyntaxProtocol, in context: some MacroExpansionContext) throws -> [DeclSyntax] { [] }
 }
+func identifierLiteral(_ expression: ExprSyntax) -> String? {
+    guard let literal = expression.as(StringLiteralExprSyntax.self), literal.segments.count == 1,
+          let name = literal.segments.first?.as(StringSegmentSyntax.self)?.content.text,
+          let first = name.unicodeScalars.first, first == "_" || first.properties.isXIDStart,
+          name.unicodeScalars.allSatisfy({ $0.properties.isXIDContinue }) else { return nil }
+    return name
+}
+
+private func signalArguments(_ variable: VariableDeclSyntax, name: String, type: TypeSyntax,
+                             context: some MacroExpansionContext) throws -> [Argument] {
+    guard let signal = type.as(IdentifierTypeSyntax.self), signal.name.text == "Signal",
+          let types = signal.genericArgumentClause?.arguments else {
+        throw MacroExpansionErrorMessage("Use Signal< > or Signal<T...>")
+    }
+    let attributes = variable.attributes.compactMap { $0.as(AttributeSyntax.self) }
+        .filter { $0.attributeName.trimmedDescription.split(separator: ".").last == "Signal" }
+    guard attributes.count == 1, let attribute = attributes.first else {
+        throw MacroExpansionErrorMessage("Use only one @Signal per property")
+    }
+    // Keep emitting the typed callback after a diagnostic so the accessor still resolves.
+    var arguments = types.enumerated().map {
+        Argument(type: typeName($0.element.argument.trimmedDescription), label: "_", name: "value\($0.offset)")
+    }
+    guard let names = attribute.arguments?.as(LabeledExprListSyntax.self), !names.isEmpty else { return arguments }
+    guard names.count == arguments.count else {
+        context.addDiagnostics(from: MacroExpansionErrorMessage(
+            "Signal '\(name)' expects \(arguments.count) argument names, got \(names.count)"), node: attribute)
+        return arguments
+    }
+    var seen = Set<String>()
+    for (index, argument) in names.enumerated() {
+        guard let text = identifierLiteral(argument.expression) else {
+            context.addDiagnostics(from: MacroExpansionErrorMessage(
+                "Signal '\(name)' argument \(index + 1) requires a string literal containing a valid identifier"),
+                node: argument.expression)
+            continue
+        }
+        guard seen.insert(text).inserted else {
+            context.addDiagnostics(from: MacroExpansionErrorMessage(
+                "Duplicate argument name '\(text)' in signal '\(name)'"), node: argument.expression)
+            continue
+        }
+        arguments[index] = Argument(type: arguments[index].type, label: "_", name: text)
+    }
+    return arguments
+}
+
 public struct SignalMacro: AccessorMacro {
     public static func expansion(of node: AttributeSyntax, providingAccessorsOf declaration: some DeclSyntaxProtocol, in context: some MacroExpansionContext) throws -> [AccessorDeclSyntax] {
         guard let variable = declaration.as(VariableDeclSyntax.self), let binding = variable.bindings.first,
@@ -90,7 +141,14 @@ public struct SignalMacro: AccessorMacro {
         return [AccessorDeclSyntax(stringLiteral: "get { \(type.replacingOccurrences(of: "<>", with: "< >"))(owner: self, name: \(quoted(name)), emitter: Self.__godot_emit_\(name)) }")]
     }
 }
-public struct GodotMacro: MemberMacro {
+public struct GodotMacro: MemberMacro, PeerMacro {
+    public static func expansion(of node: AttributeSyntax, providingPeersOf declaration: some DeclSyntaxProtocol, in context: some MacroExpansionContext) throws -> [DeclSyntax] {
+        guard let cls = declaration.as(ClassDeclSyntax.self),
+              cls.modifiers.contains(where: { ["private", "fileprivate"].contains($0.name.text) }),
+              context.lexicalContext.isEmpty else { return [] }
+        return [DeclSyntax(stringLiteral: "func __godot_discovery_\(cls.name.text)() -> Object.Type { \(cls.name.trimmedDescription).self }")]
+    }
+
     public static func expansion(of node: AttributeSyntax, providingMembersOf declaration: some DeclGroupSyntax, conformingTo protocols: [TypeSyntax], in context: some MacroExpansionContext) throws -> [DeclSyntax] {
         guard let cls = declaration.as(ClassDeclSyntax.self), cls.genericParameterClause == nil,
               let parent = cls.inheritanceClause?.inheritedTypes.first?.type.trimmedDescription else { throw MacroExpansionErrorMessage("@Godot requires a nongeneric Object subclass") }
@@ -111,7 +169,7 @@ public struct GodotMacro: MemberMacro {
         }
         func description(_ node: some SyntaxProtocol) -> String { docXML(markdownHelp(documentation(node))) }
         func parameter(_ name: String, _ type: String, _ index: Int) -> String { "<param index=\"\(index)\" name=\"\(docXML(name))\" type=\"\(helpType(type))\" />" }
-        var methods: [Method] = []; var properties: [(String,String,Bool)] = []; var signals: [(String,[String])] = []
+        var methods: [Method] = []; var properties: [String] = []; var exportNames = Set<String>(); var signals: [(String,[Argument])] = []
         for member in cls.memberBlock.members {
             if let function = member.decl.as(FunctionDeclSyntax.self) {
                 let name = function.name.text
@@ -119,9 +177,10 @@ public struct GodotMacro: MemberMacro {
                 let isVirtual = function.modifiers.contains { $0.name.text == "override" } && (name.hasPrefix("_") || name == "ready" || name == "process")
                 let rpc = try rpcConfiguration(function)
                 guard isVirtual || marked(function.attributes, "Callable") || rpc != nil else { continue }
+                let nativeName = try callableName(function, virtual: isVirtual)
                 if let rpc {
                     guard !isVirtual else { throw MacroExpansionErrorMessage("@Rpc cannot annotate an engine virtual") }
-                    rpcs.append((name,rpc))
+                    rpcs.append((nativeName,rpc))
                 }
                 guard function.genericParameterClause == nil, function.signature.effectSpecifiers == nil,
                       !function.modifiers.contains(where: { $0.name.text == "class" }) else { throw MacroExpansionErrorMessage("Godot callbacks require synchronous nongeneric methods; use static rather than class methods") }
@@ -139,22 +198,22 @@ public struct GodotMacro: MemberMacro {
                 let result = function.signature.returnClause.map { typeName($0.type.trimmedDescription) }
                 if !isVirtual {
                     let qualifier = function.modifiers.contains { $0.name.text == "static" } ? " qualifiers=\"static\"" : ""
-                    var help = "<method name=\"\(docXML(name))\"\(qualifier)><return type=\"\(helpType(result ?? "Void"))\" />"
+                    var help = "<method name=\"\(docXML(nativeName))\"\(qualifier)><return type=\"\(helpType(result ?? "Void"))\" />"
                     help += arguments.enumerated().map { parameter($0.element.name, $0.element.type, $0.offset) }.joined()
                     help += "<description>\(description(function))</description></method>"
                     helpMembers.append(help)
                 }
-                let nativeName = name == "ready" ? "_ready" : (name == "process" ? "_process" : name)
                 methods.append(Method(name: nativeName, swift: name, arguments: arguments, result: ["Void","()"].contains(result ?? "Void") ? nil : result, property: nil, setter: false, virtual: isVirtual, isStatic: function.modifiers.contains { $0.name.text == "static" }))
             }
             if let variable = member.decl.as(VariableDeclSyntax.self), marked(variable.attributes,"Export") || marked(variable.attributes,"Signal") {
                 guard variable.bindings.count == 1, let binding = variable.bindings.first, let name = binding.pattern.as(IdentifierPatternSyntax.self)?.identifier.text, let typeSyntax = binding.typeAnnotation?.type else { throw MacroExpansionErrorMessage("Godot properties require one explicit type") }
                 let type = typeName(typeSyntax.trimmedDescription)
                 if marked(variable.attributes,"Signal") {
-                    let signalType = typeSyntax.as(IdentifierTypeSyntax.self)
-                    let types = signalType?.genericArgumentClause?.arguments.map { typeName($0.argument.trimmedDescription) } ?? []
-                    guard signalType?.name.text == "Signal", signalType?.genericArgumentClause != nil else { throw MacroExpansionErrorMessage("Use Signal< > or Signal<T...>") }
-                    signals.append((name,types)); helpMembers.append("<signal name=\"\(docXML(name))\">" + types.enumerated().map { parameter("value\($0.offset)", $0.element, $0.offset) }.joined() + "<description>\(description(variable))</description></signal>"); continue
+                    let args = try signalArguments(variable, name: name, type: typeSyntax, context: context)
+                    signals.append((name, args))
+                    let parameters = args.enumerated().map { parameter($0.element.name, $0.element.type, $0.offset) }.joined()
+                    helpMembers.append("<signal name=\"\(docXML(name))\">\(parameters)<description>\(description(variable))</description></signal>")
+                    continue
                 }
                 guard !variable.modifiers.contains(where: { ["static","class"].contains($0.name.text) }) else { throw MacroExpansionErrorMessage("Export an instance property") }
                 var writable = variable.bindingSpecifier.text == "var"
@@ -167,10 +226,18 @@ public struct GodotMacro: MemberMacro {
                         writable = kinds.contains("set") || kinds.isSubset(of: ["willSet","didSet"])
                     }
                 }
-                helpMembers.append("<member name=\"\(docXML(name))\" type=\"\(helpType(type))\" setter=\"\(writable ? "__set_"+name : "")\" getter=\"__get_\(name)\">\(description(variable))</member>")
-                properties.append((name,type,writable))
-                methods.append(Method(name:"__get_"+name,swift:"",arguments:[],result:type,property:name,setter:false,virtual:false))
-                if writable { methods.append(Method(name:"__set_"+name,swift:"",arguments:[Argument(type:type,label:"_",name:"value")],result:nil,property:name,setter:true,virtual:false)) }
+                let options = try ExportOptions(variable, name: name)
+                guard exportNames.insert(options.name).inserted else {
+                    throw MacroExpansionErrorMessage("Duplicate exported property '\(options.name)'")
+                }
+                let native = options.isEnum ? "Int" : type
+                let setter = writable ? "__set_"+name : ""
+                let getter = "__get_"+name
+                helpMembers.append("<member name=\"\(docXML(options.name))\" type=\"\(helpType(native))\" setter=\"\(setter)\" getter=\"\(getter)\">\(description(variable))</member>")
+                properties.append("registerGeneratedExport(__godot_name, \(quoted(options.name)), \(type).self, \(native).self, setter: \(quoted(setter)), getter: \(quoted(getter))\(options.arguments))")
+                let enumType = options.isEnum ? type : nil
+                methods.append(Method(name:getter,swift:"",arguments:[],result:native,property:name,setter:false,virtual:false,enumType:enumType))
+                if writable { methods.append(Method(name:setter,swift:"",arguments:[Argument(type:native,label:"_",name:"value")],result:nil,property:name,setter:true,virtual:false,enumType:enumType)) }
             }
         }
         let readyProperties = try cls.memberBlock.members.compactMap { member -> OnReadyProperty? in
@@ -180,13 +247,18 @@ public struct GodotMacro: MemberMacro {
         if !readyProperties.isEmpty && !methods.contains(where:{$0.name == "_ready"}) {
             methods.append(Method(name:"_ready",swift:"_ready",arguments:[],result:nil,property:nil,setter:false,virtual:true))
         }
-        guard Set(methods.map(\.name)).count == methods.count else { throw MacroExpansionErrorMessage("Duplicate native method or virtual") }
+        var nativeNames = Set<String>()
+        for method in methods where !nativeNames.insert(method.name).inserted {
+            throw MacroExpansionErrorMessage("Duplicate Godot method '\(method.name)'. Use @Callable with a unique name.")
+        }
         var members: [String] = [
             "override \(access)class var nativeClassName: String { \(quoted(owner)) }",
             "override \(access)class var nativeConstructionName: String { \(parent).nativeConstructionName }",
             "nonisolated(unsafe) private static var __godot_registered = false",
             "nonisolated(unsafe) private static var __godot_name: UnsafeMutableRawPointer!",
-            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in let native = api.classdb_construct_object2!(makeName(\(parent).nativeConstructionName))!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configure_rpc(); if notify != 0 { postinitialize(native) }; return native }"
+            // Both names use the registration lifetime managed by makeName.
+            "nonisolated(unsafe) private static var __godot_base_name: UnsafeMutableRawPointer!",
+            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in let native = api.classdb_construct_object2!(\(owner).__godot_base_name)!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configure_rpc(); if notify != 0 { postinitialize(native) }; return native }"
         ]
         if !readyProperties.isEmpty {
             members.append("override \(access)func _before_ready() { super._before_ready(); " + readyProperties.map { "\($0.storage).resolve(on: self, path: \(quoted($0.path)), property: \(quoted($0.name)), required: \(!$0.optional))" }.joined(separator:"; ") + " }")
@@ -196,7 +268,7 @@ public struct GodotMacro: MemberMacro {
                 "configureRpc(\(quoted(name)), mode: \(config.mode), callLocal: \(config.callLocal), transferMode: \(config.transferMode), channel: \(config.channel))"
             }.joined(separator:"; ") + " }")
         }
-        var registration = ["override \(access)class func registerGodotClass() {", "if __godot_registered { return }", "\(parent).registerGodotClass()", "__godot_name = registerUserClass(\(quoted(owner)), parent: \(parent).nativeClassName, create: __godot_create, free: { _, _ in }, getVirtual: { _, name, hash in guard let name else { return nil }; return \(owner).godotVirtual(name,hash) }, runtime: \(runtime))", "__godot_registered = true"]
+        var registration = ["override \(access)class func registerGodotClass() {", "if __godot_registered { return }", "\(parent).registerGodotClass()", "__godot_base_name = makeName(\(parent).nativeConstructionName)", "__godot_name = registerUserClass(\(quoted(owner)), parent: \(parent).nativeClassName, create: __godot_create, free: { _, _ in }, getVirtual: { _, name, hash in guard let name else { return nil }; return \(owner).godotVirtual(name,hash) }, runtime: \(runtime))", "__godot_registered = true"]
         var virtuals = ["override \(access)class func godotVirtual(_ name: UnsafeRawPointer, _ hash: UInt32) -> GDExtensionClassCallVirtual? {"]
         for method in methods {
             if method.virtual {
@@ -215,12 +287,11 @@ public struct GodotMacro: MemberMacro {
             }
         }
         virtuals += ["return \(parent).godotVirtual(name, hash)","}"]; members += [virtuals.joined(separator:"\n")]
-        for (name,type,writable) in properties { registration += ["registerGeneratedProperty(__godot_name, \(quoted(name)), type: \(type).godotVariantType, setter: \(quoted(writable ? "__set_"+name : "")), getter: \(quoted("__get_"+name)), className: \(type).godotTypeName, hint: \(type).godotPropertyHint, hintString: \(type).godotHintString, dependencies: \(type).godotDependencies, usage: \(writable ? "6" : "UInt32(Godot.PROPERTY_USAGE_EDITOR.rawValue | Godot.PROPERTY_USAGE_READ_ONLY.rawValue)"))"] }
-        for (name,types) in signals {
-            let args = types.enumerated().map { Argument(type:$0.element,label:"_",name:"value\($0.offset)") }
+        registration += properties
+        for (name,args) in signals {
             registration += ["registerGeneratedSignal(__godot_name, \(quoted(name)), arguments: [\(args.map(argumentMetadata).joined(separator:", "))])"]
-            let params = types.enumerated().map { "_ value\($0.offset): borrowing \($0.element)" }.joined(separator:", ")
-            members += ["private static func __godot_emit_\(name)(_ owner: Object\(params.isEmpty ? "" : ", "+params)) { var arguments = VariantArguments(capacity: \(types.count)); \(types.indices.map { "arguments.append(value\($0).toVariant())" }.joined(separator:"; "))\(types.isEmpty ? "" : "; ")emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments) }"]
+            let params = args.enumerated().map { "_ value\($0.offset): borrowing \($0.element.type)" }.joined(separator:", ")
+            members += ["private static func __godot_emit_\(name)(_ owner: Object\(params.isEmpty ? "" : ", "+params)) { var arguments = VariantArguments(capacity: \(args.count)); \(args.indices.map { "arguments.append(value\($0).toVariant())" }.joined(separator:"; "))\(args.isEmpty ? "" : "; ")emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments) }"]
         }
         let classDoc = markdownHelp(documentation(cls)).components(separatedBy: "\n\n")
         var xml = "<class name=\"\(docXML(owner))\" inherits=\"__DOC_PARENT__\">"
@@ -241,7 +312,14 @@ public struct EntryMacro: DeclarationMacro {
         guard let first = node.arguments.first, let literal = first.expression.as(StringLiteralExprSyntax.self), literal.segments.count == 1,
               let symbol = literal.segments.first?.as(StringSegmentSyntax.self)?.content.text,
               symbol.range(of:"^[A-Za-z_][A-Za-z0-9_]*$",options:.regularExpression) != nil else { throw MacroExpansionErrorMessage("Entry symbol must be a literal C identifier") }
-        let types = node.arguments.dropFirst().map { $0.expression.trimmedDescription.replacingOccurrences(of:".self",with:"") }
+        let arguments = node.arguments.dropFirst()
+        let registration: String
+        if arguments.first?.label?.text == "types" {
+            registration = arguments.map { "(\($0.expression.trimmedDescription)).registerGodotClass()" }.joined(separator: "\n")
+        } else {
+            let exclusions = arguments.first?.expression.trimmedDescription ?? "[]"
+            registration = "registerDiscoveredGodotClasses(__godotDiscoveredClasses(), excluding: \(exclusions))"
+        }
         let source = """
         @_cdecl(\(quoted(symbol)))
         public func godotSwiftExtensionEntry(_ getProc: GDExtensionInterfaceGetProcAddress?, _ token: UnsafeMutableRawPointer?, _ info: UnsafeMutablePointer<GDExtensionInitialization>?) -> UInt8 {
@@ -251,7 +329,7 @@ public struct EntryMacro: DeclarationMacro {
                 if level == GDEXTENSION_INITIALIZATION_EDITOR { loadGodotDocumentation(); return }
                 guard level == GDEXTENSION_INITIALIZATION_SCENE else { return }
                 guard initializeRuntimeABI() else { return }
-                \(types.map { $0+".registerGodotClass()" }.joined(separator:"\n"))
+                \(registration)
             }
             info.pointee.deinitialize = { _, level in
                 guard level == GDEXTENSION_INITIALIZATION_SCENE else { return }

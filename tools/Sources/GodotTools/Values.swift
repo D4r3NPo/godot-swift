@@ -80,6 +80,37 @@ func generateMacroSupport(_ api:Item)->[String:String] {
     let table="// Generated native value-only defaults. No user Resource instances.\nlet knownDefaultValueTypes: Set<String> = [\n"+names.sorted().map{"    "+quote($0)+",\n"}.joined()+"]\n"
     return ["Sources/GodotSwiftPlugin/DefaultValueTypes.swift":table]
 }
+// Only specialize operations whose component semantics match the engine.
+// Keep scalar promotion, division of integers and all other cases in Godot.
+private func inlineMath(_ lhs: String, _ symbol: String, _ rhs: String?, _ result: String) -> [String]? {
+    // Basis storage in the extension ABI is row-major, even though
+    // GDScript exposes basis axes as columns.
+    if symbol == "*", rhs == "Vector3", result == "Vector3",
+       lhs == "Basis" || lhs == "Transform3D" {
+        let basis = lhs == "Basis" ? "value0" : "value0.basis"
+        let rows = ["x", "y", "z"].map { axis in
+            let row = basis + "." + axis
+            let dot = "\(row).x * value1.x + \(row).y * value1.y + \(row).z * value1.z"
+            return lhs == "Basis" ? dot : dot + " + value0.origin." + axis
+        }
+        return ["return Vector3(" + rows.joined(separator: ",\n            ") + ")"]
+    }
+    guard lhs == rhs, lhs == result else { return nil }
+    let axes: [String]
+    switch lhs {
+    case "Vector2", "Vector2i": axes = ["x", "y"]
+    case "Vector3", "Vector3i": axes = ["x", "y", "z"]
+    case "Vector4", "Vector4i": axes = ["x", "y", "z", "w"]
+    default: return nil
+    }
+    let integer = lhs.hasSuffix("i")
+    guard ["+", "-", "*"].contains(symbol) || (!integer && symbol == "/") else { return nil }
+    let op = integer ? "&" + symbol : symbol
+    return ["var value = value0"] + axes.map {
+        "value.\($0) = value0.\($0) \(op) value1.\($0)"
+    } + ["return value"]
+}
+
 func generateOperators(_ model:APIModel)throws->(String,Int) {
     let symbols=["==":"EQUAL","!=":"NOT_EQUAL","<":"LESS","<=":"LESS_EQUAL",">":"GREATER",">=":"GREATER_EQUAL","+":"ADD","-":"SUBTRACT","*":"MULTIPLY","/":"DIVIDE","%":"MODULE","**":"POWER","unary-":"NEGATE","unary+":"POSITIVE","~":"BIT_NEGATE","<<":"SHIFT_LEFT",">>":"SHIFT_RIGHT","&":"BIT_AND","|":"BIT_OR","^":"BIT_XOR","not":"NOT","and":"AND","or":"OR","xor":"XOR","in":"IN"]
     var output=["// Generated direct builtin operators.","import CGodot"],cache:[String]=[],count=0
@@ -93,9 +124,17 @@ func generateOperators(_ model:APIModel)throws->(String,Int) {
             if ["Vector2","Vector3"].contains(n) && ["==","!="].contains(symbol) && right==n { continue }
             let args:[Item]=[["type":n]]+(right.map{[["type":$0]]} ?? [])
             let unary=["unary-","unary+","~","not"].contains(symbol),name=["unary-":"-","unary+":"+","not":"!","and":"godotAnd","or":"godotOr","xor":"godotXor","in":"isContained"][symbol] ?? symbol
-            cache.append("    nonisolated(unsafe) static let op\(count) = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_\(symbols[symbol]!), \(model.kind(n)), "+(right != nil && right != "Variant" ? model.kind(right!):"GDEXTENSION_VARIANT_TYPE_NIL")+")!")
-            body.append("    public "+(unary ? "prefix ":"")+"static func \(name)("+(try model.parameters(args))+") -> "+(try model.swiftType(ret))+" {")
-            body += try model.bridge(args,ret,"NativeOperators.op\(count)(p0, "+(right != nil ? "p1":"nil")+", RESULT)").map{"        "+$0};body.append("    }")
+            let declaration = "    public "+(unary ? "prefix ":"")+"static func \(name)("+(try model.parameters(args))+") -> "+(try model.swiftType(ret))+" {"
+            if let lines = inlineMath(n, symbol, right, ret) {
+                body.append("    @inlinable")
+                body.append(declaration)
+                body += lines.map { "        " + $0 }
+                body.append("    }")
+            } else {
+                cache.append("    nonisolated(unsafe) static let op\(count) = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_\(symbols[symbol]!), \(model.kind(n)), "+(right != nil && right != "Variant" ? model.kind(right!):"GDEXTENSION_VARIANT_TYPE_NIL")+")!")
+                body.append(declaration)
+                body += try model.bridge(args,ret,"NativeOperators.op\(count)(p0, "+(right != nil ? "p1":"nil")+", RESULT)").map{"        "+$0};body.append("    }")
+            }
             if symbol=="==" && right==n && model.pod.contains(n) { equatable=true };count+=1
         }
         if !body.isEmpty { output += ["extension \(owner)"+(equatable ? ": Equatable":"")+" {"]+body+["}"] }

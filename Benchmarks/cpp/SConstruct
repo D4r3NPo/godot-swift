@@ -1,0 +1,4 @@
+import os
+env = SConscript(os.path.join(os.environ["GODOT_CPP"], "SConstruct"))
+extension = env.SharedLibrary("project/bin/libBindingBench", ["bench.cpp"])
+Default(extension)

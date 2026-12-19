@@ -38,7 +38,7 @@ public func start(_ getProc: GDExtensionInterfaceGetProcAddress, _ token: Unsafe
     return true
 }
 
-@inline(__always) func assertBindingThread() {
+@usableFromInline @inline(__always) func assertBindingThread() {
     assert(gs_is_binding_thread() != 0, "GodotSwift objects require the initialization thread")
 }
 public func initializeRuntimeABI() -> Bool {

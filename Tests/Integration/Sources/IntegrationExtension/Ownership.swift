@@ -117,7 +117,7 @@ func ownershipChecks() {
             var receiver = GodotVariant(object: native)
             var result = GodotVariant()
             var error = GDExtensionCallError()
-            let name = makeName("getValue")
+            let name = makeName("get_value")
             result.withMutableStorage { destination in
                 receiver.withMutableStorage { source in
                     api.variant_call!(source, name, nil, 0, destination, &error)
@@ -193,3 +193,5 @@ func slowVariantChecks() {
     precondition(box == nil)
     precondition(api.object_get_instance_from_id!(nativeID) == nil)
 }
+
+@Godot private final class DiscoveredPrivateNode: Node {}

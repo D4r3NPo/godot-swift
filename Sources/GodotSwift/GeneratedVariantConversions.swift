@@ -1049,7 +1049,7 @@ extension Int64: GodotValue {
         intFromVariant!(&raw, UnsafeMutableRawPointer(mutating: source))
         return raw
     }
-    public static func decodePointer(_ source: UnsafeRawPointer) -> Int64 {
+    @inlinable public static func decodePointer(_ source: UnsafeRawPointer) -> Int64 {
         source.load(as: Int64.self)
     }
     public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
@@ -1057,7 +1057,7 @@ extension Int64: GodotValue {
         var raw = value
         intToVariant!(destination, &raw)
     }
-    public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
+    @inlinable public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
         let value = copy self
         destination.storeBytes(of: value, as: Int64.self)
     }
@@ -1070,7 +1070,7 @@ extension Double: GodotValue {
         VariantConversions.float_to(&raw, UnsafeMutableRawPointer(mutating: source))
         return raw
     }
-    public static func decodePointer(_ source: UnsafeRawPointer) -> Double {
+    @inlinable public static func decodePointer(_ source: UnsafeRawPointer) -> Double {
         source.load(as: Double.self)
     }
     public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
@@ -1078,7 +1078,7 @@ extension Double: GodotValue {
         var raw = value
         VariantConversions.float_from(destination, &raw)
     }
-    public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
+    @inlinable public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
         let value = copy self
         destination.storeBytes(of: value, as: Double.self)
     }
@@ -1091,7 +1091,7 @@ extension Bool: GodotValue {
         VariantConversions.bool_to(&raw, UnsafeMutableRawPointer(mutating: source))
         return raw != 0
     }
-    public static func decodePointer(_ source: UnsafeRawPointer) -> Bool {
+    @inlinable public static func decodePointer(_ source: UnsafeRawPointer) -> Bool {
         source.load(as: UInt8.self) != 0
     }
     public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
@@ -1099,7 +1099,7 @@ extension Bool: GodotValue {
         var raw = value ? UInt8(1) : UInt8(0)
         VariantConversions.bool_from(destination, &raw)
     }
-    public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
+    @inlinable public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
         let value = copy self
         destination.storeBytes(of: value ? UInt8(1) : UInt8(0), as: UInt8.self)
     }

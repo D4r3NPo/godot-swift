@@ -40,10 +40,10 @@ open class Object {
         self.handle = handle
         referenceManaged = self is RefCounted
     }
-    @inline(__always) public final func requireHandle() -> UnsafeMutableRawPointer {
+    @inlinable @inline(__always) public final func requireHandle() -> UnsafeMutableRawPointer {
         assertBindingThread()
-        precondition(handle != nil, "Godot object has been destroyed")
-        return handle!
+        guard let handle else { preconditionFailure("Godot object has been destroyed") }
+        return handle
     }
     public final func retainForNativeReturn() {
         if referenceManaged {

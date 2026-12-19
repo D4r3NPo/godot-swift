@@ -1,5 +1,183 @@
 // Generated engine API partition. Do not edit.
 import CGodot
+extension RDPipelineDepthStencilState {
+    public var `enable_depth_test`: Bool {
+        get { `get_enable_depth_test`() }
+        set { `set_enable_depth_test`(newValue) }
+    }
+    public var `enable_depth_write`: Bool {
+        get { `get_enable_depth_write`() }
+        set { `set_enable_depth_write`(newValue) }
+    }
+    public var `depth_compare_operator`: RenderingDevice.CompareOperator {
+        get { `get_depth_compare_operator`() }
+        set { `set_depth_compare_operator`(newValue) }
+    }
+    public var `enable_depth_range`: Bool {
+        get { `get_enable_depth_range`() }
+        set { `set_enable_depth_range`(newValue) }
+    }
+    public var `depth_range_min`: Double {
+        get { `get_depth_range_min`() }
+        set { `set_depth_range_min`(newValue) }
+    }
+    public var `depth_range_max`: Double {
+        get { `get_depth_range_max`() }
+        set { `set_depth_range_max`(newValue) }
+    }
+    public var `enable_stencil`: Bool {
+        get { `get_enable_stencil`() }
+        set { `set_enable_stencil`(newValue) }
+    }
+    public var `front_op_fail`: RenderingDevice.StencilOperation {
+        get { `get_front_op_fail`() }
+        set { `set_front_op_fail`(newValue) }
+    }
+    public var `front_op_pass`: RenderingDevice.StencilOperation {
+        get { `get_front_op_pass`() }
+        set { `set_front_op_pass`(newValue) }
+    }
+    public var `front_op_depth_fail`: RenderingDevice.StencilOperation {
+        get { `get_front_op_depth_fail`() }
+        set { `set_front_op_depth_fail`(newValue) }
+    }
+    public var `front_op_compare`: RenderingDevice.CompareOperator {
+        get { `get_front_op_compare`() }
+        set { `set_front_op_compare`(newValue) }
+    }
+    public var `front_op_compare_mask`: Int64 {
+        get { `get_front_op_compare_mask`() }
+        set { `set_front_op_compare_mask`(newValue) }
+    }
+    public var `front_op_write_mask`: Int64 {
+        get { `get_front_op_write_mask`() }
+        set { `set_front_op_write_mask`(newValue) }
+    }
+    public var `front_op_reference`: Int64 {
+        get { `get_front_op_reference`() }
+        set { `set_front_op_reference`(newValue) }
+    }
+    public var `back_op_fail`: RenderingDevice.StencilOperation {
+        get { `get_back_op_fail`() }
+        set { `set_back_op_fail`(newValue) }
+    }
+    public var `back_op_pass`: RenderingDevice.StencilOperation {
+        get { `get_back_op_pass`() }
+        set { `set_back_op_pass`(newValue) }
+    }
+    public var `back_op_depth_fail`: RenderingDevice.StencilOperation {
+        get { `get_back_op_depth_fail`() }
+        set { `set_back_op_depth_fail`(newValue) }
+    }
+    public var `back_op_compare`: RenderingDevice.CompareOperator {
+        get { `get_back_op_compare`() }
+        set { `set_back_op_compare`(newValue) }
+    }
+    public var `back_op_compare_mask`: Int64 {
+        get { `get_back_op_compare_mask`() }
+        set { `set_back_op_compare_mask`(newValue) }
+    }
+    public var `back_op_write_mask`: Int64 {
+        get { `get_back_op_write_mask`() }
+        set { `set_back_op_write_mask`(newValue) }
+    }
+    public var `back_op_reference`: Int64 {
+        get { `get_back_op_reference`() }
+        set { `set_back_op_reference`(newValue) }
+    }
+}
+extension RDPipelineMultisampleState {
+    public var `sample_count`: RenderingDevice.TextureSamples {
+        get { `get_sample_count`() }
+        set { `set_sample_count`(newValue) }
+    }
+    public var `enable_sample_shading`: Bool {
+        get { `get_enable_sample_shading`() }
+        set { `set_enable_sample_shading`(newValue) }
+    }
+    public var `min_sample_shading`: Double {
+        get { `get_min_sample_shading`() }
+        set { `set_min_sample_shading`(newValue) }
+    }
+    public var `enable_alpha_to_coverage`: Bool {
+        get { `get_enable_alpha_to_coverage`() }
+        set { `set_enable_alpha_to_coverage`(newValue) }
+    }
+    public var `enable_alpha_to_one`: Bool {
+        get { `get_enable_alpha_to_one`() }
+        set { `set_enable_alpha_to_one`(newValue) }
+    }
+    public var `sample_masks`: GodotArrayOf<Int64> {
+        get { `get_sample_masks`() }
+        set { `set_sample_masks`(newValue) }
+    }
+}
+extension RDPipelineRasterizationState {
+    public var `enable_depth_clamp`: Bool {
+        get { `get_enable_depth_clamp`() }
+        set { `set_enable_depth_clamp`(newValue) }
+    }
+    public var `discard_primitives`: Bool {
+        get { `get_discard_primitives`() }
+        set { `set_discard_primitives`(newValue) }
+    }
+    public var `wireframe`: Bool {
+        get { `get_wireframe`() }
+        set { `set_wireframe`(newValue) }
+    }
+    public var `cull_mode`: RenderingDevice.PolygonCullMode {
+        get { `get_cull_mode`() }
+        set { `set_cull_mode`(newValue) }
+    }
+    public var `front_face`: RenderingDevice.PolygonFrontFace {
+        get { `get_front_face`() }
+        set { `set_front_face`(newValue) }
+    }
+    public var `depth_bias_enabled`: Bool {
+        get { `get_depth_bias_enabled`() }
+        set { `set_depth_bias_enabled`(newValue) }
+    }
+    public var `depth_bias_constant_factor`: Double {
+        get { `get_depth_bias_constant_factor`() }
+        set { `set_depth_bias_constant_factor`(newValue) }
+    }
+    public var `depth_bias_clamp`: Double {
+        get { `get_depth_bias_clamp`() }
+        set { `set_depth_bias_clamp`(newValue) }
+    }
+    public var `depth_bias_slope_factor`: Double {
+        get { `get_depth_bias_slope_factor`() }
+        set { `set_depth_bias_slope_factor`(newValue) }
+    }
+    public var `line_width`: Double {
+        get { `get_line_width`() }
+        set { `set_line_width`(newValue) }
+    }
+    public var `patch_control_points`: Int64 {
+        get { `get_patch_control_points`() }
+        set { `set_patch_control_points`(newValue) }
+    }
+}
+extension RDPipelineShader {
+    public var `shader`: GodotRID {
+        get { `get_shader`() }
+        set { `set_shader`(newValue) }
+    }
+    public var `specialization_constants`: GodotArrayOf<RDPipelineSpecializationConstant> {
+        get { `get_specialization_constants`() }
+        set { `set_specialization_constants`(newValue) }
+    }
+}
+extension RDPipelineSpecializationConstant {
+    public var `value`: GodotVariant {
+        get { `get_value`() }
+        set { `set_value`(newValue) }
+    }
+    public var `constant_id`: Int64 {
+        get { `get_constant_id`() }
+        set { `set_constant_id`(newValue) }
+    }
+}
 extension RDSamplerState {
     public var `mag_filter`: RenderingDevice.SamplerFilter {
         get { `get_mag_filter`() }
@@ -361,6 +539,7 @@ extension RayCast2D {
         get { `get_exclude_parent_body`() }
         set { `set_exclude_parent_body`(newValue) }
     }
+    @inlinable
     public var `target_position`: Vector2 {
         get { `get_target_position`() }
         set { `set_target_position`(newValue) }
@@ -391,6 +570,7 @@ extension RayCast3D {
         get { `get_exclude_parent_body`() }
         set { `set_exclude_parent_body`(newValue) }
     }
+    @inlinable
     public var `target_position`: Vector3 {
         get { `get_target_position`() }
         set { `set_target_position`(newValue) }
@@ -415,6 +595,7 @@ extension RayCast3D {
         get { `is_collide_with_bodies_enabled`() }
         set { `set_collide_with_bodies`(newValue) }
     }
+    @inlinable
     public var `debug_shape_custom_color`: Color {
         get { `get_debug_shape_custom_color`() }
         set { `set_debug_shape_custom_color`(newValue) }
@@ -425,12 +606,14 @@ extension RayCast3D {
     }
 }
 extension RectangleShape2D {
+    @inlinable
     public var `size`: Vector2 {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
 }
 extension ReferenceRect {
+    @inlinable
     public var `border_color`: Color {
         get { `get_border_color`() }
         set { `set_border_color`(newValue) }
@@ -461,10 +644,12 @@ extension ReflectionProbe {
         get { `get_max_distance`() }
         set { `set_max_distance`(newValue) }
     }
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
+    @inlinable
     public var `origin_offset`: Vector3 {
         get { `get_origin_offset`() }
         set { `set_origin_offset`(newValue) }
@@ -497,6 +682,7 @@ extension ReflectionProbe {
         get { `get_ambient_mode`() }
         set { `set_ambient_mode`(newValue) }
     }
+    @inlinable
     public var `ambient_color`: Color {
         get { `get_ambient_color`() }
         set { `set_ambient_color`(newValue) }
@@ -563,10 +749,12 @@ extension RenderSceneBuffersConfiguration {
         get { `get_render_target`() }
         set { `set_render_target`(newValue) }
     }
+    @inlinable
     public var `internal_size`: Vector2i {
         get { `get_internal_size`() }
         set { `set_internal_size`(newValue) }
     }
+    @inlinable
     public var `target_size`: Vector2i {
         get { `get_target_size`() }
         set { `set_target_size`(newValue) }
@@ -815,6 +1003,7 @@ extension RigidBody2D {
         get { `get_center_of_mass_mode`() }
         set { `set_center_of_mass_mode`(newValue) }
     }
+    @inlinable
     public var `center_of_mass`: Vector2 {
         get { `get_center_of_mass`() }
         set { `set_center_of_mass`(newValue) }
@@ -859,6 +1048,7 @@ extension RigidBody2D {
         get { `get_max_contacts_reported`() }
         set { `set_max_contacts_reported`(newValue) }
     }
+    @inlinable
     public var `linear_velocity`: Vector2 {
         get { `get_linear_velocity`() }
         set { `set_linear_velocity`(newValue) }
@@ -883,6 +1073,7 @@ extension RigidBody2D {
         get { `get_angular_damp`() }
         set { `set_angular_damp`(newValue) }
     }
+    @inlinable
     public var `constant_force`: Vector2 {
         get { `get_constant_force`() }
         set { `set_constant_force`(newValue) }
@@ -909,10 +1100,12 @@ extension RigidBody3D {
         get { `get_center_of_mass_mode`() }
         set { `set_center_of_mass_mode`(newValue) }
     }
+    @inlinable
     public var `center_of_mass`: Vector3 {
         get { `get_center_of_mass`() }
         set { `set_center_of_mass`(newValue) }
     }
+    @inlinable
     public var `inertia`: Vector3 {
         get { `get_inertia`() }
         set { `set_inertia`(newValue) }
@@ -953,6 +1146,7 @@ extension RigidBody3D {
         get { `get_max_contacts_reported`() }
         set { `set_max_contacts_reported`(newValue) }
     }
+    @inlinable
     public var `linear_velocity`: Vector3 {
         get { `get_linear_velocity`() }
         set { `set_linear_velocity`(newValue) }
@@ -965,6 +1159,7 @@ extension RigidBody3D {
         get { `get_linear_damp`() }
         set { `set_linear_damp`(newValue) }
     }
+    @inlinable
     public var `angular_velocity`: Vector3 {
         get { `get_angular_velocity`() }
         set { `set_angular_velocity`(newValue) }
@@ -977,10 +1172,12 @@ extension RigidBody3D {
         get { `get_angular_damp`() }
         set { `set_angular_damp`(newValue) }
     }
+    @inlinable
     public var `constant_force`: Vector3 {
         get { `get_constant_force`() }
         set { `set_constant_force`(newValue) }
     }
+    @inlinable
     public var `constant_torque`: Vector3 {
         get { `get_constant_torque`() }
         set { `set_constant_torque`(newValue) }
@@ -991,6 +1188,7 @@ extension RootMotionView {
         get { `get_animation_path`() }
         set { `set_animation_path`(newValue) }
     }
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -1156,10 +1354,12 @@ extension ScrollContainer {
     }
 }
 extension SegmentShape2D {
+    @inlinable
     public var `a`: Vector2 {
         get { `get_a`() }
         set { `set_a`(newValue) }
     }
+    @inlinable
     public var `b`: Vector2 {
         get { `get_b`() }
         set { `set_b`(newValue) }
@@ -1232,6 +1432,7 @@ extension ShapeCast2D {
         get { `get_exclude_parent_body`() }
         set { `set_exclude_parent_body`(newValue) }
     }
+    @inlinable
     public var `target_position`: Vector2 {
         get { `get_target_position`() }
         set { `set_target_position`(newValue) }
@@ -1273,6 +1474,7 @@ extension ShapeCast3D {
         get { `get_exclude_parent_body`() }
         set { `set_exclude_parent_body`(newValue) }
     }
+    @inlinable
     public var `target_position`: Vector3 {
         get { `get_target_position`() }
         set { `set_target_position`(newValue) }
@@ -1300,6 +1502,7 @@ extension ShapeCast3D {
         get { `is_collide_with_bodies_enabled`() }
         set { `set_collide_with_bodies`(newValue) }
     }
+    @inlinable
     public var `debug_shape_custom_color`: Color {
         get { `get_debug_shape_custom_color`() }
         set { `set_debug_shape_custom_color`(newValue) }
@@ -1338,6 +1541,7 @@ extension SkeletonIK3D {
         get { `get_tip_bone`() }
         set { `set_tip_bone`(newValue) }
     }
+    @inlinable
     public var `target`: Transform3D {
         get { `get_target_transform`() }
         set { `set_target_transform`(newValue) }
@@ -1350,6 +1554,7 @@ extension SkeletonIK3D {
         get { `is_using_magnet`() }
         set { `set_use_magnet`(newValue) }
     }
+    @inlinable
     public var `magnet`: Vector3 {
         get { `get_magnet_position`() }
         set { `set_magnet_position`(newValue) }
@@ -1430,6 +1635,7 @@ extension SkeletonModification2DJiggle {
         get { `get_use_gravity`() }
         set { `set_use_gravity`(newValue) }
     }
+    @inlinable
     public var `gravity`: Vector2 {
         get { `get_gravity`() }
         set { `set_gravity`(newValue) }
@@ -1777,10 +1983,12 @@ extension SpringBoneCollision3D {
         get { `get_bone`() }
         set { `set_bone`(newValue) }
     }
+    @inlinable
     public var `position_offset`: Vector3 {
         get { `get_position_offset`() }
         set { `set_position_offset`(newValue) }
     }
+    @inlinable
     public var `rotation_offset`: Quaternion {
         get { `get_rotation_offset`() }
         set { `set_rotation_offset`(newValue) }
@@ -1815,6 +2023,7 @@ extension SpringBoneCollisionSphere3D {
     }
 }
 extension SpringBoneSimulator3D {
+    @inlinable
     public var `external_force`: Vector3 {
         get { `get_external_force`() }
         set { `set_external_force`(newValue) }
@@ -1837,6 +2046,7 @@ extension Sprite2D {
         get { `is_centered`() }
         set { `set_centered`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -1861,6 +2071,7 @@ extension Sprite2D {
         get { `get_frame`() }
         set { `set_frame`(newValue) }
     }
+    @inlinable
     public var `frame_coords`: Vector2i {
         get { `get_frame_coords`() }
         set { `set_frame_coords`(newValue) }
@@ -1869,6 +2080,7 @@ extension Sprite2D {
         get { `is_region_enabled`() }
         set { `set_region_enabled`(newValue) }
     }
+    @inlinable
     public var `region_rect`: Rect2 {
         get { `get_region_rect`() }
         set { `set_region_rect`(newValue) }
@@ -1895,6 +2107,7 @@ extension Sprite3D {
         get { `get_frame`() }
         set { `set_frame`(newValue) }
     }
+    @inlinable
     public var `frame_coords`: Vector2i {
         get { `get_frame_coords`() }
         set { `set_frame_coords`(newValue) }
@@ -1903,6 +2116,7 @@ extension Sprite3D {
         get { `is_region_enabled`() }
         set { `set_region_enabled`(newValue) }
     }
+    @inlinable
     public var `region_rect`: Rect2 {
         get { `get_region_rect`() }
         set { `set_region_rect`(newValue) }
@@ -1913,6 +2127,7 @@ extension SpriteBase3D {
         get { `is_centered`() }
         set { `set_centered`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -1925,6 +2140,7 @@ extension SpriteBase3D {
         get { `is_flipped_v`() }
         set { `set_flip_v`(newValue) }
     }
+    @inlinable
     public var `modulate`: Color {
         get { `get_modulate`() }
         set { `set_modulate`(newValue) }
@@ -1995,6 +2211,7 @@ extension StaticBody2D {
         get { `get_physics_material_override`() }
         set { `set_physics_material_override`(newValue) }
     }
+    @inlinable
     public var `constant_linear_velocity`: Vector2 {
         get { `get_constant_linear_velocity`() }
         set { `set_constant_linear_velocity`(newValue) }
@@ -2009,10 +2226,12 @@ extension StaticBody3D {
         get { `get_physics_material_override`() }
         set { `set_physics_material_override`(newValue) }
     }
+    @inlinable
     public var `constant_linear_velocity`: Vector3 {
         get { `get_constant_linear_velocity`() }
         set { `set_constant_linear_velocity`(newValue) }
     }
+    @inlinable
     public var `constant_angular_velocity`: Vector3 {
         get { `get_constant_angular_velocity`() }
         set { `set_constant_angular_velocity`(newValue) }
@@ -2080,6 +2299,7 @@ extension StyleBox {
     }
 }
 extension StyleBoxFlat {
+    @inlinable
     public var `bg_color`: Color {
         get { `get_bg_color`() }
         set { `set_bg_color`(newValue) }
@@ -2088,6 +2308,7 @@ extension StyleBoxFlat {
         get { `is_draw_center_enabled`() }
         set { `set_draw_center`(newValue) }
     }
+    @inlinable
     public var `skew`: Vector2 {
         get { `get_skew`() }
         set { `set_skew`(newValue) }
@@ -2108,6 +2329,7 @@ extension StyleBoxFlat {
         get { `get_border_width`(3) }
         set { `set_border_width`(3, newValue) }
     }
+    @inlinable
     public var `border_color`: Color {
         get { `get_border_color`() }
         set { `set_border_color`(newValue) }
@@ -2152,6 +2374,7 @@ extension StyleBoxFlat {
         get { `get_expand_margin`(3) }
         set { `set_expand_margin`(3, newValue) }
     }
+    @inlinable
     public var `shadow_color`: Color {
         get { `get_shadow_color`() }
         set { `set_shadow_color`(newValue) }
@@ -2160,6 +2383,7 @@ extension StyleBoxFlat {
         get { `get_shadow_size`() }
         set { `set_shadow_size`(newValue) }
     }
+    @inlinable
     public var `shadow_offset`: Vector2 {
         get { `get_shadow_offset`() }
         set { `set_shadow_offset`(newValue) }
@@ -2174,6 +2398,7 @@ extension StyleBoxFlat {
     }
 }
 extension StyleBoxLine {
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -2240,10 +2465,12 @@ extension StyleBoxTexture {
         get { `get_v_axis_stretch_mode`() }
         set { `set_v_axis_stretch_mode`(newValue) }
     }
+    @inlinable
     public var `region_rect`: Rect2 {
         get { `get_region_rect`() }
         set { `set_region_rect`(newValue) }
     }
+    @inlinable
     public var `modulate_color`: Color {
         get { `get_modulate`() }
         set { `set_modulate`(newValue) }
@@ -2254,10 +2481,12 @@ extension StyleBoxTexture {
     }
 }
 extension SubViewport {
+    @inlinable
     public var `size`: Vector2i {
         get { `get_size`() }
         set { `set_size`(newValue) }
     }
+    @inlinable
     public var `size_2d_override`: Vector2i {
         get { `get_size_2d_override`() }
         set { `set_size_2d_override`(newValue) }
@@ -2764,6 +2993,7 @@ extension TextMesh {
         get { `get_width`() }
         set { `set_width`(newValue) }
     }
+    @inlinable
     public var `offset`: Vector2 {
         get { `get_offset`() }
         set { `set_offset`(newValue) }
@@ -2912,6 +3142,7 @@ extension TextureProgressBar {
         get { `get_fill_degrees`() }
         set { `set_fill_degrees`(newValue) }
     }
+    @inlinable
     public var `radial_center_offset`: Vector2 {
         get { `get_radial_center_offset`() }
         set { `set_radial_center_offset`(newValue) }
@@ -2948,18 +3179,22 @@ extension TextureProgressBar {
         get { `get_progress_texture`() }
         set { `set_progress_texture`(newValue) }
     }
+    @inlinable
     public var `texture_progress_offset`: Vector2 {
         get { `get_texture_progress_offset`() }
         set { `set_texture_progress_offset`(newValue) }
     }
+    @inlinable
     public var `tint_under`: Color {
         get { `get_tint_under`() }
         set { `set_tint_under`(newValue) }
     }
+    @inlinable
     public var `tint_over`: Color {
         get { `get_tint_over`() }
         set { `set_tint_over`(newValue) }
     }
+    @inlinable
     public var `tint_progress`: Color {
         get { `get_tint_progress`() }
         set { `set_tint_progress`(newValue) }
@@ -3054,10 +3289,12 @@ extension TileData {
         get { `get_transpose`() }
         set { `set_transpose`(newValue) }
     }
+    @inlinable
     public var `texture_origin`: Vector2i {
         get { `get_texture_origin`() }
         set { `set_texture_origin`(newValue) }
     }
+    @inlinable
     public var `modulate`: Color {
         get { `get_modulate`() }
         set { `set_modulate`(newValue) }
@@ -3172,6 +3409,7 @@ extension TileSet {
         get { `get_tile_offset_axis`() }
         set { `set_tile_offset_axis`(newValue) }
     }
+    @inlinable
     public var `tile_size`: Vector2i {
         get { `get_tile_size`() }
         set { `set_tile_size`(newValue) }
@@ -3186,14 +3424,17 @@ extension TileSetAtlasSource {
         get { `get_texture`() }
         set { `set_texture`(newValue) }
     }
+    @inlinable
     public var `margins`: Vector2i {
         get { `get_margins`() }
         set { `set_margins`(newValue) }
     }
+    @inlinable
     public var `separation`: Vector2i {
         get { `get_separation`() }
         set { `set_separation`(newValue) }
     }
+    @inlinable
     public var `texture_region_size`: Vector2i {
         get { `get_texture_region_size`() }
         set { `set_texture_region_size`(newValue) }
@@ -3309,6 +3550,7 @@ extension Trail3D {
         get { `get_width_curve`() }
         set { `set_width_curve`(newValue) }
     }
+    @inlinable
     public var `color`: Color {
         get { `get_color`() }
         set { `set_color`(newValue) }
@@ -3889,10 +4131,12 @@ extension Viewport {
         get { `get_positional_shadow_atlas_quadrant_subdiv`(3) }
         set { `set_positional_shadow_atlas_quadrant_subdiv`(3, newValue) }
     }
+    @inlinable
     public var `canvas_transform`: Transform2D {
         get { `get_canvas_transform`() }
         set { `set_canvas_transform`(newValue) }
     }
+    @inlinable
     public var `global_canvas_transform`: Transform2D {
         get { `get_global_canvas_transform`() }
         set { `set_global_canvas_transform`(newValue) }
@@ -3937,6 +4181,7 @@ extension VirtualJoystick {
         get { `get_clampzone_ratio`() }
         set { `set_clampzone_ratio`(newValue) }
     }
+    @inlinable
     public var `initial_offset_ratio`: Vector2 {
         get { `get_initial_offset_ratio`() }
         set { `set_initial_offset_ratio`(newValue) }
@@ -3983,6 +4228,7 @@ extension VisibleOnScreenEnabler3D {
     }
 }
 extension VisibleOnScreenNotifier2D {
+    @inlinable
     public var `rect`: Rect2 {
         get { `get_rect`() }
         set { `set_rect`(newValue) }
@@ -3993,6 +4239,7 @@ extension VisibleOnScreenNotifier2D {
     }
 }
 extension VisibleOnScreenNotifier3D {
+    @inlinable
     public var `aabb`: AABB {
         get { `get_aabb`() }
         set { `set_aabb`(newValue) }
@@ -4013,6 +4260,7 @@ extension VisualInstance3D {
     }
 }
 extension VisualShader {
+    @inlinable
     public var `graph_offset`: Vector2 {
         get { `get_graph_offset`() }
         set { `set_graph_offset`(newValue) }
@@ -4079,6 +4327,7 @@ extension VisualShaderNodeClamp {
     }
 }
 extension VisualShaderNodeColorConstant {
+    @inlinable
     public var `constant`: Color {
         get { `get_constant`() }
         set { `set_constant`(newValue) }
@@ -4101,6 +4350,7 @@ extension VisualShaderNodeColorParameter {
         get { `is_default_value_enabled`() }
         set { `set_default_value_enabled`(newValue) }
     }
+    @inlinable
     public var `default_value`: Color {
         get { `get_default_value`() }
         set { `set_default_value`(newValue) }
@@ -4221,6 +4471,7 @@ extension VisualShaderNodeFrame {
         get { `is_tint_color_enabled`() }
         set { `set_tint_color_enabled`(newValue) }
     }
+    @inlinable
     public var `tint_color`: Color {
         get { `get_tint_color`() }
         set { `set_tint_color`(newValue) }
@@ -4372,6 +4623,7 @@ extension VisualShaderNodeReroute {
     }
 }
 extension VisualShaderNodeResizableBase {
+    @inlinable
     public var `size`: Vector2 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -4444,6 +4696,7 @@ extension VisualShaderNodeTextureParameter {
     }
 }
 extension VisualShaderNodeTransformConstant {
+    @inlinable
     public var `constant`: Transform3D {
         get { `get_constant`() }
         set { `set_constant`(newValue) }
@@ -4466,6 +4719,7 @@ extension VisualShaderNodeTransformParameter {
         get { `is_default_value_enabled`() }
         set { `set_default_value_enabled`(newValue) }
     }
+    @inlinable
     public var `default_value`: Transform3D {
         get { `get_default_value`() }
         set { `set_default_value`(newValue) }
@@ -4518,6 +4772,7 @@ extension VisualShaderNodeVarying {
     }
 }
 extension VisualShaderNodeVec2Constant {
+    @inlinable
     public var `constant`: Vector2 {
         get { `get_constant`() }
         set { `set_constant`(newValue) }
@@ -4528,12 +4783,14 @@ extension VisualShaderNodeVec2Parameter {
         get { `is_default_value_enabled`() }
         set { `set_default_value_enabled`(newValue) }
     }
+    @inlinable
     public var `default_value`: Vector2 {
         get { `get_default_value`() }
         set { `set_default_value`(newValue) }
     }
 }
 extension VisualShaderNodeVec3Constant {
+    @inlinable
     public var `constant`: Vector3 {
         get { `get_constant`() }
         set { `set_constant`(newValue) }
@@ -4544,12 +4801,14 @@ extension VisualShaderNodeVec3Parameter {
         get { `is_default_value_enabled`() }
         set { `set_default_value_enabled`(newValue) }
     }
+    @inlinable
     public var `default_value`: Vector3 {
         get { `get_default_value`() }
         set { `set_default_value`(newValue) }
     }
 }
 extension VisualShaderNodeVec4Constant {
+    @inlinable
     public var `constant`: Quaternion {
         get { `get_constant`() }
         set { `set_constant`(newValue) }
@@ -4560,6 +4819,7 @@ extension VisualShaderNodeVec4Parameter {
         get { `is_default_value_enabled`() }
         set { `set_default_value_enabled`(newValue) }
     }
+    @inlinable
     public var `default_value`: Vector4 {
         get { `get_default_value`() }
         set { `set_default_value`(newValue) }
@@ -4588,6 +4848,7 @@ extension VoxelGI {
         get { `get_subdiv`() }
         set { `set_subdiv`(newValue) }
     }
+    @inlinable
     public var `size`: Vector3 {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -4725,10 +4986,12 @@ extension Window {
         get { `get_initial_position`() }
         set { `set_initial_position`(newValue) }
     }
+    @inlinable
     public var `position`: Vector2i {
         get { `get_position`() }
         set { `set_position`(newValue) }
     }
+    @inlinable
     public var `size`: Vector2i {
         get { `get_size`() }
         set { `set_size`(newValue) }
@@ -4737,6 +5000,7 @@ extension Window {
         get { `get_current_screen`() }
         set { `set_current_screen`(newValue) }
     }
+    @inlinable
     public var `nonclient_area`: Rect2i {
         get { `get_nonclient_area`() }
         set { `set_nonclient_area`(newValue) }
@@ -4825,10 +5089,12 @@ extension Window {
         get { `get_force_native`() }
         set { `set_force_native`(newValue) }
     }
+    @inlinable
     public var `min_size`: Vector2i {
         get { `get_min_size`() }
         set { `set_min_size`(newValue) }
     }
+    @inlinable
     public var `max_size`: Vector2i {
         get { `get_max_size`() }
         set { `set_max_size`(newValue) }
@@ -4837,6 +5103,7 @@ extension Window {
         get { `get_keep_title_visible`() }
         set { `set_keep_title_visible`(newValue) }
     }
+    @inlinable
     public var `content_scale_size`: Vector2i {
         get { `get_content_scale_size`() }
         set { `set_content_scale_size`(newValue) }
@@ -4915,6 +5182,7 @@ extension World3D {
     }
 }
 extension WorldBoundaryShape2D {
+    @inlinable
     public var `normal`: Vector2 {
         get { `get_normal`() }
         set { `set_normal`(newValue) }
@@ -4925,6 +5193,7 @@ extension WorldBoundaryShape2D {
     }
 }
 extension WorldBoundaryShape3D {
+    @inlinable
     public var `plane`: Plane {
         get { `get_plane`() }
         set { `set_plane`(newValue) }
@@ -5069,6 +5338,7 @@ extension XRVRS {
         get { `get_vrs_strength`() }
         set { `set_vrs_strength`(newValue) }
     }
+    @inlinable
     public var `vrs_render_region`: Rect2i {
         get { `get_vrs_render_region`() }
         set { `set_vrs_render_region`(newValue) }
@@ -5196,145 +5466,4 @@ extension Material {
 extension MultiplayerPeer {
     public static let TARGET_PEER_BROADCAST: Int64 = 0
     public static let TARGET_PEER_SERVER: Int64 = 1
-}
-extension Node {
-    public static let NOTIFICATION_ENTER_TREE: Int64 = 10
-    public static let NOTIFICATION_EXIT_TREE: Int64 = 11
-    public static let NOTIFICATION_MOVED_IN_PARENT: Int64 = 12
-    public static let NOTIFICATION_READY: Int64 = 13
-    public static let NOTIFICATION_PAUSED: Int64 = 14
-    public static let NOTIFICATION_UNPAUSED: Int64 = 15
-    public static let NOTIFICATION_PHYSICS_PROCESS: Int64 = 16
-    public static let NOTIFICATION_PROCESS: Int64 = 17
-    public static let NOTIFICATION_PARENTED: Int64 = 18
-    public static let NOTIFICATION_UNPARENTED: Int64 = 19
-    public static let NOTIFICATION_SCENE_INSTANTIATED: Int64 = 20
-    public static let NOTIFICATION_DRAG_BEGIN: Int64 = 21
-    public static let NOTIFICATION_DRAG_END: Int64 = 22
-    public static let NOTIFICATION_PATH_RENAMED: Int64 = 23
-    public static let NOTIFICATION_CHILD_ORDER_CHANGED: Int64 = 24
-    public static let NOTIFICATION_INTERNAL_PROCESS: Int64 = 25
-    public static let NOTIFICATION_INTERNAL_PHYSICS_PROCESS: Int64 = 26
-    public static let NOTIFICATION_POST_ENTER_TREE: Int64 = 27
-    public static let NOTIFICATION_DISABLED: Int64 = 28
-    public static let NOTIFICATION_ENABLED: Int64 = 29
-    public static let NOTIFICATION_RESET_PHYSICS_INTERPOLATION: Int64 = 2001
-    public static let NOTIFICATION_EDITOR_PRE_SAVE: Int64 = 9001
-    public static let NOTIFICATION_EDITOR_POST_SAVE: Int64 = 9002
-    public static let NOTIFICATION_WM_MOUSE_ENTER: Int64 = 1002
-    public static let NOTIFICATION_WM_MOUSE_EXIT: Int64 = 1003
-    public static let NOTIFICATION_WM_WINDOW_FOCUS_IN: Int64 = 1004
-    public static let NOTIFICATION_WM_WINDOW_FOCUS_OUT: Int64 = 1005
-    public static let NOTIFICATION_WM_CLOSE_REQUEST: Int64 = 1006
-    public static let NOTIFICATION_WM_GO_BACK_REQUEST: Int64 = 1007
-    public static let NOTIFICATION_WM_SIZE_CHANGED: Int64 = 1008
-    public static let NOTIFICATION_WM_DPI_CHANGE: Int64 = 1009
-    public static let NOTIFICATION_VP_MOUSE_ENTER: Int64 = 1010
-    public static let NOTIFICATION_VP_MOUSE_EXIT: Int64 = 1011
-    public static let NOTIFICATION_WM_POSITION_CHANGED: Int64 = 1012
-    public static let NOTIFICATION_WM_OUTPUT_MAX_LINEAR_VALUE_CHANGED: Int64 = 1013
-    public static let NOTIFICATION_OS_MEMORY_WARNING: Int64 = 2009
-    public static let NOTIFICATION_TRANSLATION_CHANGED: Int64 = 2010
-    public static let NOTIFICATION_WM_ABOUT: Int64 = 2011
-    public static let NOTIFICATION_CRASH: Int64 = 2012
-    public static let NOTIFICATION_OS_IME_UPDATE: Int64 = 2013
-    public static let NOTIFICATION_APPLICATION_RESUMED: Int64 = 2014
-    public static let NOTIFICATION_APPLICATION_PAUSED: Int64 = 2015
-    public static let NOTIFICATION_APPLICATION_FOCUS_IN: Int64 = 2016
-    public static let NOTIFICATION_APPLICATION_FOCUS_OUT: Int64 = 2017
-    public static let NOTIFICATION_TEXT_SERVER_CHANGED: Int64 = 2018
-    public static let NOTIFICATION_APPLICATION_PIP_MODE_ENTERED: Int64 = 2019
-    public static let NOTIFICATION_APPLICATION_PIP_MODE_EXITED: Int64 = 2020
-    public static let NOTIFICATION_ACCESSIBILITY_UPDATE: Int64 = 3000
-    public static let NOTIFICATION_ACCESSIBILITY_INVALIDATE: Int64 = 3001
-}
-extension Node3D {
-    public static let NOTIFICATION_TRANSFORM_CHANGED: Int64 = 2000
-    public static let NOTIFICATION_ENTER_WORLD: Int64 = 41
-    public static let NOTIFICATION_EXIT_WORLD: Int64 = 42
-    public static let NOTIFICATION_VISIBILITY_CHANGED: Int64 = 43
-    public static let NOTIFICATION_LOCAL_TRANSFORM_CHANGED: Int64 = 44
-}
-extension Object {
-    public static let NOTIFICATION_POSTINITIALIZE: Int64 = 0
-    public static let NOTIFICATION_PREDELETE: Int64 = 1
-    public static let NOTIFICATION_EXTENSION_RELOADED: Int64 = 2
-}
-extension RDFramebufferPass {
-    public static let ATTACHMENT_UNUSED: Int64 = -1
-}
-extension RenderingDevice {
-    public static let INVALID_ID: Int64 = -1
-    public static let INVALID_FORMAT_ID: Int64 = -1
-}
-extension RenderingServer {
-    public static let NO_INDEX_ARRAY: Int64 = -1
-    public static let ARRAY_WEIGHTS_SIZE: Int64 = 4
-    public static let CANVAS_ITEM_Z_MIN: Int64 = -4096
-    public static let CANVAS_ITEM_Z_MAX: Int64 = 4096
-    public static let CANVAS_LAYER_MIN: Int64 = -2147483648
-    public static let CANVAS_LAYER_MAX: Int64 = 2147483647
-    public static let MAX_GLOW_LEVELS: Int64 = 7
-    public static let MAX_CURSORS: Int64 = 8
-    public static let MAX_2D_DIRECTIONAL_LIGHTS: Int64 = 8
-    public static let MAX_MESH_SURFACES: Int64 = 256
-    public static let MATERIAL_RENDER_PRIORITY_MIN: Int64 = -128
-    public static let MATERIAL_RENDER_PRIORITY_MAX: Int64 = 127
-    public static let ARRAY_CUSTOM_COUNT: Int64 = 4
-    public static let PARTICLES_EMIT_FLAG_POSITION: Int64 = 1
-    public static let PARTICLES_EMIT_FLAG_ROTATION_SCALE: Int64 = 2
-    public static let PARTICLES_EMIT_FLAG_VELOCITY: Int64 = 4
-    public static let PARTICLES_EMIT_FLAG_COLOR: Int64 = 8
-    public static let PARTICLES_EMIT_FLAG_CUSTOM: Int64 = 16
-}
-extension ResourceUID {
-    public static let INVALID_ID: Int64 = -1
-}
-extension Skeleton3D {
-    public static let NOTIFICATION_UPDATE_SKELETON: Int64 = 50
-}
-extension TileSetAtlasSource {
-    public static let TRANSFORM_FLIP_H: Int64 = 4096
-    public static let TRANSFORM_FLIP_V: Int64 = 8192
-    public static let TRANSFORM_TRANSPOSE: Int64 = 16384
-}
-extension VisualShader {
-    public static let NODE_ID_INVALID: Int64 = -1
-    public static let NODE_ID_OUTPUT: Int64 = 0
-}
-extension Window {
-    public static let NOTIFICATION_VISIBILITY_CHANGED: Int64 = 30
-    public static let NOTIFICATION_THEME_CHANGED: Int64 = 32
-}
-extension Performance {
-    public static var shared: Performance {
-        guard let singleton = Object.resolve(api.global_get_singleton!(makeName("Performance"))) as? Performance else {
-            fatalError("Godot singleton 'Performance' is unavailable. Check engine initialization and runtime support.")
-        }
-        return singleton
-    }
-    @inline(__always) public static func `get_monitor`(_ `monitor`: Performance.Monitor) -> Double {
-        return shared.`get_monitor`(`monitor`)
-    }
-    @inline(__always) public static func `add_custom_monitor`(_ `id`: borrowing GodotStringName, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
-        shared.`add_custom_monitor`(`id`, `callable`, `arguments_value`, `type`)
-    }
-    @inline(__always) public static func `remove_custom_monitor`(_ `id`: borrowing GodotStringName) {
-        shared.`remove_custom_monitor`(`id`)
-    }
-    @inline(__always) public static func `has_custom_monitor`(_ `id`: borrowing GodotStringName) -> Bool {
-        return shared.`has_custom_monitor`(`id`)
-    }
-    @inline(__always) public static func `get_custom_monitor`(_ `id`: borrowing GodotStringName) -> GodotVariant {
-        return shared.`get_custom_monitor`(`id`)
-    }
-    @inline(__always) public static func `get_monitor_modification_time`() -> Int64 {
-        return shared.`get_monitor_modification_time`()
-    }
-    @inline(__always) public static func `get_custom_monitor_names`() -> GodotArrayOf<GodotStringName> {
-        return shared.`get_custom_monitor_names`()
-    }
-    @inline(__always) public static func `get_custom_monitor_types`() -> GodotPackedInt32Array {
-        return shared.`get_custom_monitor_types`()
-    }
 }

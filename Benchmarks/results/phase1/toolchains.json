@@ -1,0 +1,33 @@
+{
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+  "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "scons": "SCons by Steven Knight et al.:\n\tSCons: v4.9.1.39a12f34d532ab2493e78a7b73aeab2250852790, Thu, 27 Mar 2025 11:44:24 -0700, by bdbaddog on M1Dog2021\n\tSCons path: ['/opt/homebrew/Cellar/scons/4.9.1/libexec/lib/python3.13/site-packages/SCons']\nCopyright (c) 2001 - 2025 The SCons Foundation",
+  "dotnet": "11.0.101",
+  "xcode": "Xcode 27.3\nBuild version 27C47",
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "baseline": "7bf505b327ee15ed6a62bac0c8c224a92658ffce",
+  "cpp_static_archive_bytes": 39558144,
+  "engine_api_header": {
+    "version_major": 4,
+    "version_minor": 8,
+    "version_patch": 0,
+    "version_status": "stable",
+    "version_build": "official",
+    "version_full_name": "Godot Engine v4.8.stable.mono.official",
+    "precision": "single"
+  },
+  "engine_dumps_sha256": {
+    "extension_api.json": "88b6b1c6de12d9651386ef2a65f5c0ad23e4c26f48f1c2c5ace3c6d0f8cc4db6",
+    "gdextension_interface.json": "24bf12720a6fdef3f9d270c792c5abe9ef5f645d67335615383d7e42d77143f3"
+  },
+  "swiftgodot_api_header": {
+    "version_major": 4,
+    "version_minor": 7,
+    "version_patch": 0,
+    "version_status": "stable",
+    "version_build": "official",
+    "version_full_name": "Godot Engine v4.7.stable.official",
+    "precision": "single"
+  }
+}

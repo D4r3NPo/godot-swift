@@ -1,5 +1,146 @@
 // Generated engine API partition. Do not edit.
 import CGodot
+extension Node {
+    public static let NOTIFICATION_ENTER_TREE: Int64 = 10
+    public static let NOTIFICATION_EXIT_TREE: Int64 = 11
+    public static let NOTIFICATION_MOVED_IN_PARENT: Int64 = 12
+    public static let NOTIFICATION_READY: Int64 = 13
+    public static let NOTIFICATION_PAUSED: Int64 = 14
+    public static let NOTIFICATION_UNPAUSED: Int64 = 15
+    public static let NOTIFICATION_PHYSICS_PROCESS: Int64 = 16
+    public static let NOTIFICATION_PROCESS: Int64 = 17
+    public static let NOTIFICATION_PARENTED: Int64 = 18
+    public static let NOTIFICATION_UNPARENTED: Int64 = 19
+    public static let NOTIFICATION_SCENE_INSTANTIATED: Int64 = 20
+    public static let NOTIFICATION_DRAG_BEGIN: Int64 = 21
+    public static let NOTIFICATION_DRAG_END: Int64 = 22
+    public static let NOTIFICATION_PATH_RENAMED: Int64 = 23
+    public static let NOTIFICATION_CHILD_ORDER_CHANGED: Int64 = 24
+    public static let NOTIFICATION_INTERNAL_PROCESS: Int64 = 25
+    public static let NOTIFICATION_INTERNAL_PHYSICS_PROCESS: Int64 = 26
+    public static let NOTIFICATION_POST_ENTER_TREE: Int64 = 27
+    public static let NOTIFICATION_DISABLED: Int64 = 28
+    public static let NOTIFICATION_ENABLED: Int64 = 29
+    public static let NOTIFICATION_RESET_PHYSICS_INTERPOLATION: Int64 = 2001
+    public static let NOTIFICATION_EDITOR_PRE_SAVE: Int64 = 9001
+    public static let NOTIFICATION_EDITOR_POST_SAVE: Int64 = 9002
+    public static let NOTIFICATION_WM_MOUSE_ENTER: Int64 = 1002
+    public static let NOTIFICATION_WM_MOUSE_EXIT: Int64 = 1003
+    public static let NOTIFICATION_WM_WINDOW_FOCUS_IN: Int64 = 1004
+    public static let NOTIFICATION_WM_WINDOW_FOCUS_OUT: Int64 = 1005
+    public static let NOTIFICATION_WM_CLOSE_REQUEST: Int64 = 1006
+    public static let NOTIFICATION_WM_GO_BACK_REQUEST: Int64 = 1007
+    public static let NOTIFICATION_WM_SIZE_CHANGED: Int64 = 1008
+    public static let NOTIFICATION_WM_DPI_CHANGE: Int64 = 1009
+    public static let NOTIFICATION_VP_MOUSE_ENTER: Int64 = 1010
+    public static let NOTIFICATION_VP_MOUSE_EXIT: Int64 = 1011
+    public static let NOTIFICATION_WM_POSITION_CHANGED: Int64 = 1012
+    public static let NOTIFICATION_WM_OUTPUT_MAX_LINEAR_VALUE_CHANGED: Int64 = 1013
+    public static let NOTIFICATION_OS_MEMORY_WARNING: Int64 = 2009
+    public static let NOTIFICATION_TRANSLATION_CHANGED: Int64 = 2010
+    public static let NOTIFICATION_WM_ABOUT: Int64 = 2011
+    public static let NOTIFICATION_CRASH: Int64 = 2012
+    public static let NOTIFICATION_OS_IME_UPDATE: Int64 = 2013
+    public static let NOTIFICATION_APPLICATION_RESUMED: Int64 = 2014
+    public static let NOTIFICATION_APPLICATION_PAUSED: Int64 = 2015
+    public static let NOTIFICATION_APPLICATION_FOCUS_IN: Int64 = 2016
+    public static let NOTIFICATION_APPLICATION_FOCUS_OUT: Int64 = 2017
+    public static let NOTIFICATION_TEXT_SERVER_CHANGED: Int64 = 2018
+    public static let NOTIFICATION_APPLICATION_PIP_MODE_ENTERED: Int64 = 2019
+    public static let NOTIFICATION_APPLICATION_PIP_MODE_EXITED: Int64 = 2020
+    public static let NOTIFICATION_ACCESSIBILITY_UPDATE: Int64 = 3000
+    public static let NOTIFICATION_ACCESSIBILITY_INVALIDATE: Int64 = 3001
+}
+extension Node3D {
+    public static let NOTIFICATION_TRANSFORM_CHANGED: Int64 = 2000
+    public static let NOTIFICATION_ENTER_WORLD: Int64 = 41
+    public static let NOTIFICATION_EXIT_WORLD: Int64 = 42
+    public static let NOTIFICATION_VISIBILITY_CHANGED: Int64 = 43
+    public static let NOTIFICATION_LOCAL_TRANSFORM_CHANGED: Int64 = 44
+}
+extension Object {
+    public static let NOTIFICATION_POSTINITIALIZE: Int64 = 0
+    public static let NOTIFICATION_PREDELETE: Int64 = 1
+    public static let NOTIFICATION_EXTENSION_RELOADED: Int64 = 2
+}
+extension RDFramebufferPass {
+    public static let ATTACHMENT_UNUSED: Int64 = -1
+}
+extension RenderingDevice {
+    public static let INVALID_ID: Int64 = -1
+    public static let INVALID_FORMAT_ID: Int64 = -1
+}
+extension RenderingServer {
+    public static let NO_INDEX_ARRAY: Int64 = -1
+    public static let ARRAY_WEIGHTS_SIZE: Int64 = 4
+    public static let CANVAS_ITEM_Z_MIN: Int64 = -4096
+    public static let CANVAS_ITEM_Z_MAX: Int64 = 4096
+    public static let CANVAS_LAYER_MIN: Int64 = -2147483648
+    public static let CANVAS_LAYER_MAX: Int64 = 2147483647
+    public static let MAX_GLOW_LEVELS: Int64 = 7
+    public static let MAX_CURSORS: Int64 = 8
+    public static let MAX_2D_DIRECTIONAL_LIGHTS: Int64 = 8
+    public static let MAX_MESH_SURFACES: Int64 = 256
+    public static let MATERIAL_RENDER_PRIORITY_MIN: Int64 = -128
+    public static let MATERIAL_RENDER_PRIORITY_MAX: Int64 = 127
+    public static let ARRAY_CUSTOM_COUNT: Int64 = 4
+    public static let PARTICLES_EMIT_FLAG_POSITION: Int64 = 1
+    public static let PARTICLES_EMIT_FLAG_ROTATION_SCALE: Int64 = 2
+    public static let PARTICLES_EMIT_FLAG_VELOCITY: Int64 = 4
+    public static let PARTICLES_EMIT_FLAG_COLOR: Int64 = 8
+    public static let PARTICLES_EMIT_FLAG_CUSTOM: Int64 = 16
+}
+extension ResourceUID {
+    public static let INVALID_ID: Int64 = -1
+}
+extension Skeleton3D {
+    public static let NOTIFICATION_UPDATE_SKELETON: Int64 = 50
+}
+extension TileSetAtlasSource {
+    public static let TRANSFORM_FLIP_H: Int64 = 4096
+    public static let TRANSFORM_FLIP_V: Int64 = 8192
+    public static let TRANSFORM_TRANSPOSE: Int64 = 16384
+}
+extension VisualShader {
+    public static let NODE_ID_INVALID: Int64 = -1
+    public static let NODE_ID_OUTPUT: Int64 = 0
+}
+extension Window {
+    public static let NOTIFICATION_VISIBILITY_CHANGED: Int64 = 30
+    public static let NOTIFICATION_THEME_CHANGED: Int64 = 32
+}
+extension Performance {
+    public static var shared: Performance {
+        guard let singleton = Object.resolve(api.global_get_singleton!(makeName("Performance"))) as? Performance else {
+            fatalError("Godot singleton 'Performance' is unavailable. Check engine initialization and runtime support.")
+        }
+        return singleton
+    }
+    @inline(__always) public static func `get_monitor`(_ `monitor`: Performance.Monitor) -> Double {
+        return shared.`get_monitor`(`monitor`)
+    }
+    @inline(__always) public static func `add_custom_monitor`(_ `id`: borrowing GodotStringName, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
+        shared.`add_custom_monitor`(`id`, `callable`, `arguments_value`, `type`)
+    }
+    @inline(__always) public static func `remove_custom_monitor`(_ `id`: borrowing GodotStringName) {
+        shared.`remove_custom_monitor`(`id`)
+    }
+    @inline(__always) public static func `has_custom_monitor`(_ `id`: borrowing GodotStringName) -> Bool {
+        return shared.`has_custom_monitor`(`id`)
+    }
+    @inline(__always) public static func `get_custom_monitor`(_ `id`: borrowing GodotStringName) -> GodotVariant {
+        return shared.`get_custom_monitor`(`id`)
+    }
+    @inline(__always) public static func `get_monitor_modification_time`() -> Int64 {
+        return shared.`get_monitor_modification_time`()
+    }
+    @inline(__always) public static func `get_custom_monitor_names`() -> GodotArrayOf<GodotStringName> {
+        return shared.`get_custom_monitor_names`()
+    }
+    @inline(__always) public static func `get_custom_monitor_types`() -> GodotPackedInt32Array {
+        return shared.`get_custom_monitor_types`()
+    }
+}
 extension Engine {
     public static var shared: Engine {
         guard let singleton = Object.resolve(api.global_get_singleton!(makeName("Engine"))) as? Engine else {

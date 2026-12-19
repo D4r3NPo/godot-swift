@@ -178,6 +178,11 @@ final class EngineGenerator {
                 }
                 let type=try model.swiftResult(rt, required: model.requiredResult(getter))
                 if count(getter["arguments"]) != (index.isEmpty ? 0:1) { continue }
+                // Let callers fold the property wrapper into the existing typed ptrcall.
+                // Keep reference ownership and indexed properties behind their accessors.
+                if index.isEmpty && model.pod.contains(rt) {
+                    properties.append("    @inlinable")
+                }
                 properties += ["    public var `\(name)`: \(type) {","        get { `\(string(getter,"name"))`(\(index)) }"]
                 if let setter, writable { properties.append("        set { `\(string(setter,"name"))`("+(index.isEmpty ? "":index+", ")+"newValue) }") }
                 properties.append("    }")

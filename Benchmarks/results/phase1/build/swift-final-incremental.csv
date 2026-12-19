@@ -1,0 +1,10 @@
+backend,mode,repetition,seconds
+baseline,incremental,0,3.927649
+baseline,incremental,1,3.416108
+baseline,incremental,2,3.410166
+current,incremental,0,3.728379
+current,incremental,1,3.729824
+current,incremental,2,3.726043
+discovery,incremental,0,3.817880
+discovery,incremental,1,3.825364
+discovery,incremental,2,3.821290

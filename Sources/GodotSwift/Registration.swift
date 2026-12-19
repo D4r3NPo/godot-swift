@@ -141,11 +141,11 @@ public func nativeConstructionClassName(_ name: String) -> String {
 }
 
 func trackRegisteredUserInstance(_ name: UnsafeMutableRawPointer?, delta: Int) {
-    guard let name, registrationLiveCounts[name] != nil else { return }
-    registrationLiveCounts[name, default: 0] += delta
+    guard let name else { return }
+    registrationLiveCounts[name]? += delta
 }
 
-@inline(__always) public func validateArgumentRange(_ actual: Int64, minimum: Int64, maximum: Int64, error: UnsafeMutablePointer<GDExtensionCallError>?) -> Bool {
+@inlinable @inline(__always) public func validateArgumentRange(_ actual: Int64, minimum: Int64, maximum: Int64, error: UnsafeMutablePointer<GDExtensionCallError>?) -> Bool {
     assertBindingThread()
     guard actual >= minimum && actual <= maximum else {
         error?.pointee.error = actual < minimum ? GDEXTENSION_CALL_ERROR_TOO_FEW_ARGUMENTS : GDEXTENSION_CALL_ERROR_TOO_MANY_ARGUMENTS
@@ -157,3 +157,58 @@ func trackRegisteredUserInstance(_ name: UnsafeMutableRawPointer?, delta: Int) {
 }
 
 func isRegisteredUserClass(_ name: String) -> Bool { registrationParents[name] != nil }
+
+/// Called by @Godot. The Swift type constrains the descriptor even when the ABI uses Int.
+public func registerGeneratedExport<Value: ~Copyable, Native: GodotValue & ~Copyable>(
+    _ owner: UnsafeMutableRawPointer, _ name: String, _ value: Value.Type, _ native: Native.Type,
+    setter: String, getter: String, descriptor: ExportDescriptor<Value>? = nil,
+    usage: Godot.PropertyUsageFlags? = nil, group: String? = nil, subgroup: String? = nil
+) {
+    if let group {
+        GodotString(group).withStorage { title in
+            GodotString("").withStorage { api.classdb_register_extension_class_property_group!(library, owner, title, $0) }
+        }
+    }
+    if let subgroup {
+        GodotString(subgroup).withStorage { title in
+            GodotString("").withStorage { api.classdb_register_extension_class_property_subgroup!(library, owner, title, $0) }
+        }
+    }
+    var flags = usage ?? (setter.isEmpty ? .PROPERTY_USAGE_EDITOR : .PROPERTY_USAGE_DEFAULT)
+    if setter.isEmpty { flags.insert(.PROPERTY_USAGE_READ_ONLY) }
+    registerGeneratedProperty(owner, name, type: native.godotVariantType, setter: setter, getter: getter,
+        className: native.godotTypeName, hint: descriptor.map { UInt32($0.hint.rawValue) } ?? native.godotPropertyHint,
+        hintString: descriptor?.text ?? native.godotHintString, dependencies: native.godotDependencies,
+        usage: UInt32(truncatingIfNeeded: flags.rawValue))
+}
+
+/// Registers the classes found by the SwiftPM discovery plugin.
+public func registerDiscoveredGodotClasses(_ classes: [Object.Type], excluding exclusions: [Object.Type]) {
+    let discovered = Set(classes.map(ObjectIdentifier.init))
+    let excluded = Set(exclusions.map(ObjectIdentifier.init))
+    for type in exclusions where !discovered.contains(ObjectIdentifier(type)) {
+        Godot.push_error("Godot discovery exclusion is outside this target: \(type.nativeClassName)")
+        return
+    }
+
+    var visited = Set<ObjectIdentifier>()
+    var ordered: [Object.Type] = []
+    for type in classes where !excluded.contains(ObjectIdentifier(type)) {
+        var lineage: [Object.Type] = []
+        var ancestor: Object.Type? = type
+        while let current = ancestor {
+            let id = ObjectIdentifier(current)
+            if excluded.contains(id) {
+                Godot.push_error("Godot discovery cannot exclude \(current.nativeClassName) while retaining \(type.nativeClassName)")
+                return
+            }
+            if visited.contains(id) { break }
+            if discovered.contains(id) { lineage.append(current) }
+            ancestor = _getSuperclass(current) as? Object.Type
+        }
+        for current in lineage.reversed() where visited.insert(ObjectIdentifier(current)).inserted {
+            ordered.append(current)
+        }
+    }
+    for type in ordered { type.registerGodotClass() }
+}

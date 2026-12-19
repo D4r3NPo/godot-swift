@@ -1,0 +1,19 @@
+{
+  "godot": "4.8.stable.mono.official.6b1d9928d",
+  "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M3",
+  "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)\nTarget: arm64-apple-macosx27.2.0",
+  "revision": "5c9915cf2df3c89afa2b5f5fd70049414c88eeea",
+  "backends": [
+    "baseline",
+    "current",
+    "discovery",
+    "swiftgodot",
+    "cpp",
+    "rust",
+    "csharp"
+  ],
+  "rounds": 31,
+  "iterations": 20000,
+  "processes": 5
+}

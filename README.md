@@ -17,7 +17,7 @@ import Godot
 @Godot class Enemy: Node3D {
     @Export var health: Int = 100
     @Signal var died: Signal< >
-    @Signal var health_changed: Signal<Int>
+    @Signal("health") var health_changed: Signal<Int>
 
     @Callable func hit(_ amount: Int = 10) {
         health = max(0, health - amount)
@@ -35,6 +35,7 @@ Requires **Swift 6.4**, **macOS 15+** and a standard single-precision Godot buil
 
 - [Getting started](docs/GettingStarted.md)
 - [Example project](example/README.md)
+- [High-level Swift API](docs/HighLevel.md)
 - [API guide](docs/README.md) · [Macros](docs/Macros.md)
 - [Contributing and development](docs/Development.md)
 

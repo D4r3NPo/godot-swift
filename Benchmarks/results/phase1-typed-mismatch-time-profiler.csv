@@ -1,0 +1,108 @@
+leaf,samples,percent_of_selected
+swift_beginAccess,92,8.80
+0x109e074a0,87,8.33
+0x109d5b7a4,60,5.74
+_xzm_free_tc,51,4.88
+_xzm_malloc_tc,39,3.73
+pthread_mutex_unlock,36,3.44
+0x109e9f108,30,2.87
+<deduplicated_symbol>,28,2.68
+DYLD-STUB$$swift_beginAccess,24,2.30
+Node.get_node(_:),24,2.30
+0x109e9df48,23,2.20
+_malloc_zone_malloc,22,2.11
+_free,21,2.01
+0x107f11138,19,1.82
+0x109e07f10,17,1.63
+0x109e7016c,17,1.63
+0x104feac68,16,1.53
+0x109e94fd4,16,1.53
+swift_dynamicCastClass,16,1.53
+_allASCII(_:),14,1.34
+pthread_mutex_lock,13,1.24
+__isPlatformOrVariantPlatformVersionAtLeast,12,1.15
+closure #1 in GodotString.init(_:),11,1.05
+0x109e70878,11,1.05
+0x10979e0b0,11,1.05
+0x109e94d7c,11,1.05
+0x10979e23c,10,0.96
+0x109e08c1c,10,0.96
+DYLD-STUB$$malloc,9,0.86
+Node.getNode<A>(_:),9,0.86
+0x1050c0a78,8,0.77
+0x1050c06c4,8,0.77
+0x107f29978,8,0.77
+DYLD-STUB$$free,8,0.77
+0x109c0fd3c,8,0.77
+0x105dc857c,8,0.77
+_platform_strlen,7,0.67
+DYLD-STUB$$swift_release,7,0.67
+DYLD-STUB$$std::__1::mutex::lock(),7,0.67
+0x109e070ec,7,0.67
+0x1050be7ac,7,0.67
+validateUTF8(_:),7,0.67
+swift_release,6,0.57
+swift_willThrowTypedImpl,6,0.57
+0x109da2c84,6,0.57
+0x109e08c68,6,0.57
+0x189fb66e9,5,0.48
+_tlv_get_addr,5,0.48
+0x109c0fcc4,5,0.48
+static String._fromUTF8Repairing(_:),5,0.48
+0x104c39f54,5,0.48
+0x109d5c60c,5,0.48
+swift_retain,5,0.48
+swift_endAccess,5,0.48
+0x189fbf3e9,5,0.48
+Node.get_node_or_null(_:),5,0.48
+specialized static String._uncheckedFromUTF8(_:asciiPreScanResult:),5,0.48
+DYLD-STUB$$objc_opt_self,4,0.38
+objc_opt_self,4,0.38
+0x105dc8848,4,0.38
+_platform_memcmp,4,0.38
+0x109e96418,4,0.38
+BenchNode.lookup_throw_mismatch(_:),4,0.38
+0x109da79d4,3,0.29
+DYLD-STUB$$swift_bridgeObjectRelease,3,0.29
+0x109e06e4c,3,0.29
+DYLD-STUB$$swift_retain,3,0.29
+swift_bridgeObjectRelease,3,0.29
+closure #1 in static Object.resolve(_:),3,0.29
+closure #1 in Object.get_class(),3,0.29
+0x189fbf3e1,3,0.29
+0x109ea154c,3,0.29
+static Camera3D.nativeNodeClassName.getter,3,0.29
+0x109e70548,3,0.29
+0x189fbf3c9,3,0.29
+0x10557ccb4,3,0.29
+std::__1::mutex::unlock(),3,0.29
+DYLD-STUB$$swift_willThrowTypedImpl,3,0.29
+_availability_version_check,2,0.19
+InstanceCell.object.getter,2,0.19
+0x109e05ac8,2,0.19
+closure #1 in closure #1 in GodotString.asSwiftString(),2,0.19
+0x109e08914,2,0.19
+_platform_memset,2,0.19
+0x109bfa01c,2,0.19
+static BaseButton.nativeClassName.getter,2,0.19
+0x107f24974,2,0.19
+0x109e05914,2,0.19
+Object.handle.getter,2,0.19
+__bzero,2,0.19
+DYLD-STUB$$_stdlib_isOSVersionAtLeastOrVariantVersionAtLeast(_:_:_:_:_:_:),2,0.19
+specialized swift_willThrowTyped,2,0.19
+DYLD-STUB$$swift_endAccess,2,0.19
+DYLD-STUB$$bzero,2,0.19
+DYLD-STUB$$swift_dynamicCastClass,2,0.19
+0x109e05aa8,2,0.19
+DYLD-STUB$$std::__1::mutex::unlock(),2,0.19
+swift_once,1,0.10
+DYLD-STUB$$memcmp,1,0.10
+DYLD-STUB$$static String._fromUTF8Repairing(_:),1,0.10
+closure #1 in GodotString.deinit,1,0.10
+0x109e06e94,1,0.10
+outlined consume of NodeLookupError,1,0.10
+lazy protocol witness table accessor for type NodeLookupError and conformance NodeLookupError,1,0.10
+0x1097a6ab4,1,0.10
+type metadata accessor for Node,1,0.10
+swift_bridgeObjectRetain,1,0.10
