@@ -48,13 +48,15 @@ private func callback(_ method: Method, owner: String, pointer: Bool) -> String 
     let suffix = method.virtual ? "virtual" : (pointer ? "ptr" : "call")
     let parameters = method.virtual ? "instance, args, result" : (pointer ? "_, instance, args, result" : "_, instance, args, count, result, callError")
     var lines = ["nonisolated(unsafe) private static let \(method.id)_\(suffix): \(kind) = { \(parameters) in"]
+    let inputs = parameters.replacingOccurrences(of: "_, ", with: "")
+    lines.append("GodotMainActor.withCallbackArguments((\(inputs))) { \(inputs) in")
     if !pointer {
         let required = method.arguments.firstIndex { $0.defaultValue != nil } ?? method.arguments.count
         lines += ["guard validateArgumentRange(count, minimum: \(required), maximum: \(method.arguments.count), error: callError) else { return }"]
     }
     if !method.isStatic {
         let failure = pointer ? "return" : "callError?.pointee.error = GDEXTENSION_CALL_ERROR_INVALID_METHOD; return"
-        lines += ["guard let instance, let receiver = boundObjectIfAlive(instance) as? \(owner) else { \(failure) }", "defer { withExtendedLifetime(receiver) {} }"]
+        lines += ["guard let instance, let receiver = boundObjectIfAlive(instance) as? \(owner) else { \(failure) }", "defer { withExtendedLifetime(receiver) { @Sendable in } }"]
     }
     if !pointer { lines += ["var argumentIndex: Int32 = 0", "do {"] }
     for (i,arg) in method.arguments.enumerated() {
@@ -76,7 +78,7 @@ private func callback(_ method: Method, owner: String, pointer: Bool) -> String 
     if !pointer {
         lines += ["} catch let failure as GodotCallError {", "callError?.pointee.error = failure.code; callError?.pointee.argument = argumentIndex; callError?.pointee.expected = failure.expected", "} catch { callError?.pointee.error = GDEXTENSION_CALL_ERROR_INVALID_ARGUMENT }"]
     }
-    lines += ["}"]
+    lines += ["}", "}"]
     return lines.joined(separator: "\n")
 }
 private func argumentMetadata(_ arg: Argument) -> String {
@@ -141,7 +143,25 @@ public struct SignalMacro: AccessorMacro {
         return [AccessorDeclSyntax(stringLiteral: "get { \(type.replacingOccurrences(of: "<>", with: "< >"))(owner: self, name: \(quoted(name)), emitter: Self.__godot_emit_\(name)) }")]
     }
 }
-public struct GodotMacro: MemberMacro, PeerMacro {
+public struct GodotMacro: MemberMacro, MemberAttributeMacro, PeerMacro {
+    public static func expansion(
+        of node: AttributeSyntax, attachedTo declaration: some DeclGroupSyntax,
+        providingAttributesFor member: some DeclSyntaxProtocol, in context: some MacroExpansionContext
+    ) throws -> [AttributeSyntax] {
+        // Preserve explicit isolation, protocol implementations marked nonisolated,
+        // and inherited signatures. Unknown attributes may be custom global actors.
+        guard let method = member.as(FunctionDeclSyntax.self),
+              method.signature.effectSpecifiers?.asyncSpecifier?.text == "async",
+              method.attributes.isEmpty,
+              !method.modifiers.contains(where: {
+                  ["nonisolated", "override", "static", "class"].contains($0.name.text)
+              }),
+              !method.signature.parameterClause.parameters.contains(where: {
+                  $0.type.tokens(viewMode: .sourceAccurate).contains { $0.text == "isolated" }
+              }) else { return [] }
+        return ["@GodotMainActor"]
+    }
+
     public static func expansion(of node: AttributeSyntax, providingPeersOf declaration: some DeclSyntaxProtocol, in context: some MacroExpansionContext) throws -> [DeclSyntax] {
         guard let cls = declaration.as(ClassDeclSyntax.self),
               cls.modifiers.contains(where: { ["private", "fileprivate"].contains($0.name.text) }),
@@ -258,7 +278,7 @@ public struct GodotMacro: MemberMacro, PeerMacro {
             "nonisolated(unsafe) private static var __godot_name: UnsafeMutableRawPointer!",
             // Both names use the registration lifetime managed by makeName.
             "nonisolated(unsafe) private static var __godot_base_name: UnsafeMutableRawPointer!",
-            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in let native = api.classdb_construct_object2!(\(owner).__godot_base_name)!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configure_rpc(); if notify != 0 { postinitialize(native) }; return native }"
+            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in GodotMainActor.withCallbackArguments(notify) { notify in let native = api.classdb_construct_object2!(\(owner).__godot_base_name)!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configure_rpc(); if notify != 0 { postinitialize(native) }; return native } }"
         ]
         if !readyProperties.isEmpty {
             members.append("override \(access)func _before_ready() { super._before_ready(); " + readyProperties.map { "\($0.storage).resolve(on: self, path: \(quoted($0.path)), property: \(quoted($0.name)), required: \(!$0.optional))" }.joined(separator:"; ") + " }")
@@ -268,7 +288,7 @@ public struct GodotMacro: MemberMacro, PeerMacro {
                 "configureRpc(\(quoted(name)), mode: \(config.mode), callLocal: \(config.callLocal), transferMode: \(config.transferMode), channel: \(config.channel))"
             }.joined(separator:"; ") + " }")
         }
-        var registration = ["override \(access)class func registerGodotClass() {", "if __godot_registered { return }", "\(parent).registerGodotClass()", "__godot_base_name = makeName(\(parent).nativeConstructionName)", "__godot_name = registerUserClass(\(quoted(owner)), parent: \(parent).nativeClassName, create: __godot_create, free: { _, _ in }, getVirtual: { _, name, hash in guard let name else { return nil }; return \(owner).godotVirtual(name,hash) }, runtime: \(runtime))", "__godot_registered = true"]
+        var registration = ["override \(access)class func registerGodotClass() {", "if __godot_registered { return }", "\(parent).registerGodotClass()", "__godot_base_name = makeName(\(parent).nativeConstructionName)", "__godot_name = registerUserClass(\(quoted(owner)), parent: \(parent).nativeClassName, create: __godot_create, free: { _, _ in }, getVirtual: { _, name, hash in guard let name else { return nil }; return GodotMainActor.withCallbackArguments(name) { \(owner).godotVirtual($0,hash) } }, runtime: \(runtime))", "__godot_registered = true"]
         var virtuals = ["override \(access)class func godotVirtual(_ name: UnsafeRawPointer, _ hash: UInt32) -> GDExtensionClassCallVirtual? {"]
         for method in methods {
             if method.virtual {
@@ -329,7 +349,7 @@ public struct EntryMacro: DeclarationMacro {
                 if level == GDEXTENSION_INITIALIZATION_EDITOR { loadGodotDocumentation(); return }
                 guard level == GDEXTENSION_INITIALIZATION_SCENE else { return }
                 guard initializeRuntimeABI() else { return }
-                \(registration)
+                GodotMainActor.assumeIsolated { \(registration) }
             }
             info.pointee.deinitialize = { _, level in
                 guard level == GDEXTENSION_INITIALIZATION_SCENE else { return }

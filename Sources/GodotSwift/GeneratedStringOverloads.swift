@@ -4279,7 +4279,7 @@ extension GodotNodePath {
     public init(_ path: Swift.String) { self.init(GodotString(path)) }
 }
 extension GodotCallable {
-    public init(_ `object_value`: Object?, _ `method`: Swift.String) {
+    @GodotMainActor public init(_ `object_value`: Object?, _ `method`: Swift.String) {
         self.init(`object_value`, GodotStringName(`method`))
     }
 }
@@ -4289,7 +4289,7 @@ extension GodotCallable {
     }
 }
 extension GodotSignal {
-    public init(_ `object_value`: Object?, _ `signal`: Swift.String) {
+    @GodotMainActor public init(_ `object_value`: Object?, _ `signal`: Swift.String) {
         self.init(`object_value`, GodotStringName(`signal`))
     }
 }

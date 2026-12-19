@@ -1,0 +1,10 @@
+backend,process,case,iterations_including_warmup,measured_operations,allocation_calls,requested_bytes,swift_retains,swift_releases,managed_bytes_measured_batches
+current,0,frame_interval,365,360,428166,129004071,477,808,
+concurrency-loaded,0,frame_interval,365,360,418646,128428282,427,773,
+concurrency-active,0,frame_interval,365,360,425187,129004623,11619,16440,
+current,1,frame_interval,365,360,418100,128330879,427,737,
+concurrency-loaded,1,frame_interval,365,360,418637,128426615,427,773,
+concurrency-active,1,frame_interval,365,360,425140,128998136,11573,16367,
+current,2,frame_interval,365,360,418092,128329775,427,737,
+concurrency-loaded,2,frame_interval,365,360,418646,128430004,427,773,
+concurrency-active,2,frame_interval,365,360,425137,128995613,11571,16364,

@@ -2,6 +2,7 @@
 @_exported import CGodot
 
 @attached(member, names: arbitrary)
+@attached(memberAttribute)
 @attached(peer, names: prefixed(__godot_discovery_))
 public macro Godot(tool: Bool = false) = #externalMacro(module: "GodotSwiftPlugin", type: "GodotMacro")
 @attached(peer)

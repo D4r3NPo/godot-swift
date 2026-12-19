@@ -36,6 +36,18 @@ final class GeneratorTests {
         #expect(throws: (any Error).self) { try generateUsers(try APIModel(root:root,api:api,interface:interface),declarations) }
     }
     @Test
+    func testUserCallbacksEnterGodotActor() throws {
+        let api = try readJSON(root.appendingPathComponent("api/extension_api.json"))
+        let interface = try readJSON(root.appendingPathComponent("api/gdextension_interface.json"))
+        let fixture = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("Fixtures/users.json")
+        let generated = try generateUsers(APIModel(root: root, api: api, interface: interface), readJSON(fixture))
+        let code = try #require(generated["GeneratedUserBindings.swift"])
+        #expect(code.contains("GodotMainActor.withCallbackArguments(notify)"))
+        #expect(code.contains("GodotMainActor.withCallbackArguments((instance, args, count, result, error))"))
+        #expect(code.contains("GodotMainActor.withCallbackArguments((instance, args, result))"))
+    }
+
+    @Test
     func testUnknownVirtual()throws { try rejected { var values=items($0["virtuals"]);values.append(["name":"_unknown","swift":"unknown"]);$0["virtuals"]=values } }
     @Test
     func testDuplicateVirtual()throws { try rejected { var values=items($0["virtuals"]);values.append(values[0]);$0["virtuals"]=values } }
@@ -48,6 +60,25 @@ final class GeneratorTests {
 }
 
 extension GeneratorTests {
+    @Test
+    func testRayBuffersStayLocalToPtrcall() throws {
+        let model = try APIModel(root: root, api: try readJSON(root.appendingPathComponent("api/extension_api.json")),
+                                 interface: try readJSON(root.appendingPathComponent("api/gdextension_interface.json")))
+        for dimension in ["2D", "3D"] {
+            let args: [Item] = [["name": "query", "type": "PhysicsRayQueryParameters" + dimension],
+                                ["name": "hit", "type": "PhysicsIntersectRayResult" + dimension]]
+            let lines = try model.bridge(args, "bool", "CALL(requireHandle(), ARGS, RESULT)", instance: true)
+            let start = try #require(lines.firstIndex { $0.contains("func __ptrcall") })
+            let end = try #require(lines.lastIndex(of: "}"))
+            #expect(lines[..<start].filter { $0.contains("requireHandle()") }.count == 2)
+            let local = lines[start..<end]
+            #expect(local.contains("    var a0 = __handle0"))
+            #expect(local.contains("    var a1 = __handle1"))
+            #expect(local.contains("    var result: UInt8 = 0"))
+            #expect(local.contains("    return result != 0"))
+        }
+    }
+
     @Test
     func testEngineParameterNames() throws {
         let model=try APIModel(root:root,api:try readJSON(root.appendingPathComponent("api/extension_api.json")),interface:try readJSON(root.appendingPathComponent("api/gdextension_interface.json")))

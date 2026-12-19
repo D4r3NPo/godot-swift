@@ -1,2297 +1,2426 @@
 // Generated engine API partition. Do not edit.
 import CGodot
-extension MeshDataTool {
-    @usableFromInline nonisolated(unsafe) internal static let mb_clear = lookupMethod("MeshDataTool", "clear", 3218959716)
-    @inlinable @inline(__always) public func `clear`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
-}
-    nonisolated(unsafe) private static let mb_create_from_surface = lookupMethod("MeshDataTool", "create_from_surface", 2727020678)
-    public func `create_from_surface`(_ `mesh`: ArrayMesh?, _ `surface`: Int64) -> Godot.Error {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        var a1 = `surface`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_create_from_surface, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return Godot.Error(rawValue: result)
-}
-    nonisolated(unsafe) private static let mb_commit_to_surface = lookupMethod("MeshDataTool", "commit_to_surface", 2021686445)
-    public func `commit_to_surface`(_ `mesh`: ArrayMesh?, _ `compression_flags`: Int64 = 0) -> Godot.Error {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        var a1 = `compression_flags`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_commit_to_surface, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return Godot.Error(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_format = lookupMethod("MeshDataTool", "get_format", 3905245786)
-    @inlinable @inline(__always) public func `get_format`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_format, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_count = lookupMethod("MeshDataTool", "get_vertex_count", 3905245786)
-    @inlinable @inline(__always) public func `get_vertex_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_vertex_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_edge_count = lookupMethod("MeshDataTool", "get_edge_count", 3905245786)
-    @inlinable @inline(__always) public func `get_edge_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_edge_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_face_count = lookupMethod("MeshDataTool", "get_face_count", 3905245786)
-    @inlinable @inline(__always) public func `get_face_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_face_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex = lookupMethod("MeshDataTool", "set_vertex", 1530502735)
-    @inlinable @inline(__always) public func `set_vertex`(_ `idx`: Int64, _ `vertex`: Vector3) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `vertex`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex = lookupMethod("MeshDataTool", "get_vertex", 711720468)
-    @inlinable @inline(__always) public func `get_vertex`(_ `idx`: Int64) -> Vector3 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
+extension GraphNode {
+    nonisolated(unsafe) private static let mb_set_title = lookupMethod("GraphNode", "set_title", 83702148)
+    public func `set_title`(_ `title`: borrowing GodotString) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `title`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex_normal = lookupMethod("MeshDataTool", "set_vertex_normal", 1530502735)
-    @inlinable @inline(__always) public func `set_vertex_normal`(_ `idx`: Int64, _ `normal`: Vector3) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `normal`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_normal, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
+                api.object_method_bind_ptrcall!(Self.mb_set_title, __receiver, &arguments, nil)
             }
         }
+        __ptrcall(requireHandle())
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_normal = lookupMethod("MeshDataTool", "get_vertex_normal", 711720468)
-    @inlinable @inline(__always) public func `get_vertex_normal`(_ `idx`: Int64) -> Vector3 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_normal, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
+    nonisolated(unsafe) private static let mb_get_title = lookupMethod("GraphNode", "get_title", 201670096)
+    public func `get_title`() -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            return GodotString(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_title, __receiver, nil, result)
+            })
         }
+        return __ptrcall(requireHandle())
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex_tangent = lookupMethod("MeshDataTool", "set_vertex_tangent", 1104099133)
-    @inlinable @inline(__always) public func `set_vertex_tangent`(_ `idx`: Int64, _ `tangent`: Plane) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `tangent`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_tangent, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_tangent = lookupMethod("MeshDataTool", "get_vertex_tangent", 1372055458)
-    @inlinable @inline(__always) public func `get_vertex_tangent`(_ `idx`: Int64) -> Plane {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Plane.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_tangent, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex_uv = lookupMethod("MeshDataTool", "set_vertex_uv", 163021252)
-    @inlinable @inline(__always) public func `set_vertex_uv`(_ `idx`: Int64, _ `uv`: Vector2) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `uv`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_uv, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_uv = lookupMethod("MeshDataTool", "get_vertex_uv", 2299179447)
-    @inlinable @inline(__always) public func `get_vertex_uv`(_ `idx`: Int64) -> Vector2 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_uv, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex_uv2 = lookupMethod("MeshDataTool", "set_vertex_uv2", 163021252)
-    @inlinable @inline(__always) public func `set_vertex_uv2`(_ `idx`: Int64, _ `uv2`: Vector2) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `uv2`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_uv2, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_uv2 = lookupMethod("MeshDataTool", "get_vertex_uv2", 2299179447)
-    @inlinable @inline(__always) public func `get_vertex_uv2`(_ `idx`: Int64) -> Vector2 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_uv2, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vertex_color = lookupMethod("MeshDataTool", "set_vertex_color", 2878471219)
-    @inlinable @inline(__always) public func `set_vertex_color`(_ `idx`: Int64, _ `color`: Color) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `color`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_color, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vertex_color = lookupMethod("MeshDataTool", "get_vertex_color", 3457211756)
-    @inlinable @inline(__always) public func `get_vertex_color`(_ `idx`: Int64) -> Color {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_color, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    nonisolated(unsafe) private static let mb_set_vertex_bones = lookupMethod("MeshDataTool", "set_vertex_bones", 3500328261)
-    public func `set_vertex_bones`(_ `idx`: Int64, _ `bones`: borrowing GodotPackedInt32Array) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `bones`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_bones, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_vertex_bones = lookupMethod("MeshDataTool", "get_vertex_bones", 1706082319)
-    public func `get_vertex_bones`(_ `idx`: Int64) -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotPackedInt32Array(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_bones, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_set_vertex_weights = lookupMethod("MeshDataTool", "set_vertex_weights", 1345852415)
-    public func `set_vertex_weights`(_ `idx`: Int64, _ `weights`: borrowing GodotPackedFloat32Array) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `weights`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_weights, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_vertex_weights = lookupMethod("MeshDataTool", "get_vertex_weights", 1542882410)
-    public func `get_vertex_weights`(_ `idx`: Int64) -> GodotPackedFloat32Array {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotPackedFloat32Array(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_weights, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_set_vertex_meta = lookupMethod("MeshDataTool", "set_vertex_meta", 2152698145)
-    public func `set_vertex_meta`(_ `idx`: Int64, _ `meta`: borrowing GodotVariant) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `meta`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_vertex_meta, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_vertex_meta = lookupMethod("MeshDataTool", "get_vertex_meta", 4227898402)
-    public func `get_vertex_meta`(_ `idx`: Int64) -> GodotVariant {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotVariant(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_meta, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_get_vertex_edges = lookupMethod("MeshDataTool", "get_vertex_edges", 1706082319)
-    public func `get_vertex_edges`(_ `idx`: Int64) -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotPackedInt32Array(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_edges, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_get_vertex_faces = lookupMethod("MeshDataTool", "get_vertex_faces", 1706082319)
-    public func `get_vertex_faces`(_ `idx`: Int64) -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotPackedInt32Array(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_vertex_faces, requireHandle(), &arguments, result)
-            }
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_edge_vertex = lookupMethod("MeshDataTool", "get_edge_vertex", 3175239445)
-    @inlinable @inline(__always) public func `get_edge_vertex`(_ `idx`: Int64, _ `vertex`: Int64) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        var a1 = `vertex`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_get_edge_vertex, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return result
-}
-    nonisolated(unsafe) private static let mb_get_edge_faces = lookupMethod("MeshDataTool", "get_edge_faces", 1706082319)
-    public func `get_edge_faces`(_ `idx`: Int64) -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotPackedInt32Array(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_edge_faces, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_set_edge_meta = lookupMethod("MeshDataTool", "set_edge_meta", 2152698145)
-    public func `set_edge_meta`(_ `idx`: Int64, _ `meta`: borrowing GodotVariant) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `meta`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_edge_meta, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_edge_meta = lookupMethod("MeshDataTool", "get_edge_meta", 4227898402)
-    public func `get_edge_meta`(_ `idx`: Int64) -> GodotVariant {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotVariant(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_edge_meta, requireHandle(), &arguments, result)
-            }
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_face_vertex = lookupMethod("MeshDataTool", "get_face_vertex", 3175239445)
-    @inlinable @inline(__always) public func `get_face_vertex`(_ `idx`: Int64, _ `vertex`: Int64) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        var a1 = `vertex`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_get_face_vertex, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_face_edge = lookupMethod("MeshDataTool", "get_face_edge", 3175239445)
-    @inlinable @inline(__always) public func `get_face_edge`(_ `idx`: Int64, _ `edge`: Int64) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        var a1 = `edge`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_get_face_edge, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return result
-}
-    nonisolated(unsafe) private static let mb_set_face_meta = lookupMethod("MeshDataTool", "set_face_meta", 2152698145)
-    public func `set_face_meta`(_ `idx`: Int64, _ `meta`: borrowing GodotVariant) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        withUnsafePointer(to: &a0) { p0 in
-            `meta`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_face_meta, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_face_meta = lookupMethod("MeshDataTool", "get_face_meta", 4227898402)
-    public func `get_face_meta`(_ `idx`: Int64) -> GodotVariant {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return GodotVariant(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_face_meta, requireHandle(), &arguments, result)
-            }
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_face_normal = lookupMethod("MeshDataTool", "get_face_normal", 711720468)
-    @inlinable @inline(__always) public func `get_face_normal`(_ `idx`: Int64) -> Vector3 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `idx`
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_face_normal, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    nonisolated(unsafe) private static let mb_set_material = lookupMethod("MeshDataTool", "set_material", 2757459619)
-    public func `set_material`(_ `material`: Material?) {
-        defer { withExtendedLifetime((self, `material`)) {} }
-        var a0 = `material`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_material, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_material = lookupMethod("MeshDataTool", "get_material", 5934680)
-    public func `get_material`() -> Material? {
-        defer { withExtendedLifetime((self)) {} }
+    nonisolated(unsafe) private static let mb_get_titlebar_hbox = lookupMethod("GraphNode", "get_titlebar_hbox", 3590609951)
+    public func `get_titlebar_hbox`() -> HBoxContainer? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_material, requireHandle(), nil, &nativeResult)
+        api.object_method_bind_ptrcall!(Self.mb_get_titlebar_hbox, requireHandle(), nil, &nativeResult)
         guard let nativeResult else { return nil }
         let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Material
+        return object as? HBoxContainer
 }
-}
-extension MeshInstance2D {
-    nonisolated(unsafe) private static let mb_set_mesh = lookupMethod("MeshInstance2D", "set_mesh", 194775623)
-    public func `set_mesh`(_ `mesh`: Mesh?) {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_mesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_mesh = lookupMethod("MeshInstance2D", "get_mesh", 1808005922)
-    public func `get_mesh`() -> Mesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_mesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Mesh
-}
-    nonisolated(unsafe) private static let mb_set_texture = lookupMethod("MeshInstance2D", "set_texture", 4051416890)
-    public func `set_texture`(_ `texture`: Texture2D?) {
-        defer { withExtendedLifetime((self, `texture`)) {} }
-        var a0 = `texture`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_texture, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_texture = lookupMethod("MeshInstance2D", "get_texture", 3635182373)
-    public func `get_texture`() -> Texture2D? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_texture, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Texture2D
-}
-}
-extension MeshInstance3D {
-    nonisolated(unsafe) private static let mb_set_mesh = lookupMethod("MeshInstance3D", "set_mesh", 194775623)
-    public func `set_mesh`(_ `mesh`: Mesh?) {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_mesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_mesh = lookupMethod("MeshInstance3D", "get_mesh", 1808005922)
-    public func `get_mesh`() -> Mesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_mesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Mesh
-}
-    nonisolated(unsafe) private static let mb_set_skeleton_path = lookupMethod("MeshInstance3D", "set_skeleton_path", 1348162250)
-    public func `set_skeleton_path`(_ `skeleton_path`: borrowing GodotNodePath) {
-        defer { withExtendedLifetime((self)) {} }
-        `skeleton_path`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_skeleton_path, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_skeleton_path = lookupMethod("MeshInstance3D", "get_skeleton_path", 277076166)
-    public func `get_skeleton_path`() -> GodotNodePath {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotNodePath(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_skeleton_path, requireHandle(), nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_set_skin = lookupMethod("MeshInstance3D", "set_skin", 3971435618)
-    public func `set_skin`(_ `skin`: Skin?) {
-        defer { withExtendedLifetime((self, `skin`)) {} }
-        var a0 = `skin`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_skin, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_skin = lookupMethod("MeshInstance3D", "get_skin", 2074563878)
-    public func `get_skin`() -> Skin? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_skin, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Skin
-}
-    nonisolated(unsafe) private static let mb_get_skin_reference = lookupMethod("MeshInstance3D", "get_skin_reference", 2060603409)
-    public func `get_skin_reference`() -> SkinReference? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_skin_reference, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? SkinReference
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_surface_override_material_count = lookupMethod("MeshInstance3D", "get_surface_override_material_count", 3905245786)
-    @inlinable @inline(__always) public func `get_surface_override_material_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_surface_override_material_count, requireHandle(), nil, &result)
-        return result
-}
-    nonisolated(unsafe) private static let mb_set_surface_override_material = lookupMethod("MeshInstance3D", "set_surface_override_material", 3671737478)
-    public func `set_surface_override_material`(_ `surface`: Int64, _ `material`: Material?) {
-        defer { withExtendedLifetime((self, `material`)) {} }
-        var a0 = `surface`
-        var a1 = `material`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_surface_override_material, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_surface_override_material = lookupMethod("MeshInstance3D", "get_surface_override_material", 2897466400)
-    public func `get_surface_override_material`(_ `surface`: Int64) -> Material? {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `surface`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_surface_override_material, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Material
-}
-    nonisolated(unsafe) private static let mb_get_active_material = lookupMethod("MeshInstance3D", "get_active_material", 2897466400)
-    public func `get_active_material`(_ `surface`: Int64) -> Material? {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `surface`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_active_material, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Material
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_create_trimesh_collision = lookupMethod("MeshInstance3D", "create_trimesh_collision", 3218959716)
-    @inlinable @inline(__always) public func `create_trimesh_collision`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_create_trimesh_collision, requireHandle(), nil, nil)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_create_convex_collision = lookupMethod("MeshInstance3D", "create_convex_collision", 2751962654)
-    @inlinable @inline(__always) public func `create_convex_collision`(_ `clean`: Bool = true, _ `simplify`: Bool = false) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `clean` ? UInt8(1) : UInt8(0)
-        var a1 = `simplify` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_create_convex_collision, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_create_multiple_convex_collisions = lookupMethod("MeshInstance3D", "create_multiple_convex_collisions", 628789669)
-    public func `create_multiple_convex_collisions`(_ `settings`: MeshConvexDecompositionSettings? = nil) {
-        defer { withExtendedLifetime((self, `settings`)) {} }
-        var a0 = `settings`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_create_multiple_convex_collisions, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_blend_shape_count = lookupMethod("MeshInstance3D", "get_blend_shape_count", 3905245786)
-    @inlinable @inline(__always) public func `get_blend_shape_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_blend_shape_count, requireHandle(), nil, &result)
-        return result
-}
-    nonisolated(unsafe) private static let mb_find_blend_shape_by_name = lookupMethod("MeshInstance3D", "find_blend_shape_by_name", 4150868206)
-    public func `find_blend_shape_by_name`(_ `name`: borrowing GodotStringName) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        `name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_find_blend_shape_by_name, requireHandle(), &arguments, &result)
-        }
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_blend_shape_value = lookupMethod("MeshInstance3D", "get_blend_shape_value", 2339986948)
-    @inlinable @inline(__always) public func `get_blend_shape_value`(_ `blend_shape_idx`: Int64) -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `blend_shape_idx`
-        var result: Double = 0
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_blend_shape_value, requireHandle(), &arguments, &result)
-        }
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_blend_shape_value = lookupMethod("MeshInstance3D", "set_blend_shape_value", 1602489585)
-    @inlinable @inline(__always) public func `set_blend_shape_value`(_ `blend_shape_idx`: Int64, _ `value`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `blend_shape_idx`
-        var a1 = `value`
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_blend_shape_value, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_create_debug_tangents = lookupMethod("MeshInstance3D", "create_debug_tangents", 3218959716)
-    @inlinable @inline(__always) public func `create_debug_tangents`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_create_debug_tangents, requireHandle(), nil, nil)
-}
-    nonisolated(unsafe) private static let mb_bake_mesh_from_current_blend_shape_mix = lookupMethod("MeshInstance3D", "bake_mesh_from_current_blend_shape_mix", 1457573577)
-    public func `bake_mesh_from_current_blend_shape_mix`(_ `existing`: ArrayMesh? = nil) -> ArrayMesh? {
-        defer { withExtendedLifetime((self, `existing`)) {} }
-        var a0 = `existing`?.requireHandle()
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_bake_mesh_from_current_blend_shape_mix, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? ArrayMesh
-}
-    nonisolated(unsafe) private static let mb_bake_mesh_from_current_skeleton_pose = lookupMethod("MeshInstance3D", "bake_mesh_from_current_skeleton_pose", 1457573577)
-    public func `bake_mesh_from_current_skeleton_pose`(_ `existing`: ArrayMesh? = nil) -> ArrayMesh? {
-        defer { withExtendedLifetime((self, `existing`)) {} }
-        var a0 = `existing`?.requireHandle()
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_bake_mesh_from_current_skeleton_pose, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? ArrayMesh
-}
-}
-extension MeshLibrary {
-    @usableFromInline nonisolated(unsafe) internal static let mb_create_item = lookupMethod("MeshLibrary", "create_item", 1286410249)
-    @inlinable @inline(__always) public func `create_item`(_ `id`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_create_item, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_name = lookupMethod("MeshLibrary", "set_item_name", 501894301)
-    public func `set_item_name`(_ `id`: Int64, _ `name`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            `name`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_name, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_category = lookupMethod("MeshLibrary", "set_item_category", 3780747571)
-    public func `set_item_category`(_ `id`: Int64, _ `category`: borrowing GodotStringName) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            `category`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_category, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_mesh = lookupMethod("MeshLibrary", "set_item_mesh", 969122797)
-    public func `set_item_mesh`(_ `id`: Int64, _ `mesh`: Mesh?) {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `id`
-        var a1 = `mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_mesh, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_item_mesh_transform = lookupMethod("MeshLibrary", "set_item_mesh_transform", 3616898986)
-    @inlinable @inline(__always) public func `set_item_mesh_transform`(_ `id`: Int64, _ `mesh_transform`: Transform3D) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            `mesh_transform`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_mesh_transform, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_item_mesh_cast_shadow = lookupMethod("MeshLibrary", "set_item_mesh_cast_shadow", 3923400443)
-    @inlinable @inline(__always) public func `set_item_mesh_cast_shadow`(_ `id`: Int64, _ `shadow_casting_setting`: RenderingServer.ShadowCastingSetting) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var a1 = `shadow_casting_setting`.rawValue
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_mesh_cast_shadow, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_navigation_mesh = lookupMethod("MeshLibrary", "set_item_navigation_mesh", 3483353960)
-    public func `set_item_navigation_mesh`(_ `id`: Int64, _ `navigation_mesh`: NavigationMesh?) {
-        defer { withExtendedLifetime((self, `navigation_mesh`)) {} }
-        var a0 = `id`
-        var a1 = `navigation_mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_navigation_mesh, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_item_navigation_mesh_transform = lookupMethod("MeshLibrary", "set_item_navigation_mesh_transform", 3616898986)
-    @inlinable @inline(__always) public func `set_item_navigation_mesh_transform`(_ `id`: Int64, _ `navigation_mesh`: Transform3D) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            `navigation_mesh`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_navigation_mesh_transform, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_item_navigation_layers = lookupMethod("MeshLibrary", "set_item_navigation_layers", 3937882851)
-    @inlinable @inline(__always) public func `set_item_navigation_layers`(_ `id`: Int64, _ `navigation_layers`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var a1 = `navigation_layers`
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_navigation_layers, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_shapes = lookupMethod("MeshLibrary", "set_item_shapes", 537221740)
-    public func `set_item_shapes`(_ `id`: Int64, _ `shapes`: borrowing GodotArray) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            `shapes`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_shapes, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_set_item_preview = lookupMethod("MeshLibrary", "set_item_preview", 666127730)
-    public func `set_item_preview`(_ `id`: Int64, _ `texture`: Texture2D?) {
-        defer { withExtendedLifetime((self, `texture`)) {} }
-        var a0 = `id`
-        var a1 = `texture`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_item_preview, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    nonisolated(unsafe) private static let mb_get_item_name = lookupMethod("MeshLibrary", "get_item_name", 844755477)
-    public func `get_item_name`(_ `id`: Int64) -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        return GodotString(initializing: { result in
+    nonisolated(unsafe) private static let mb_set_slot = lookupMethod("GraphNode", "set_slot", 2873310869)
+    public func `set_slot`(_ `slot_index`: Int64, _ `enable_left_port`: Bool, _ `type_left`: Int64, _ `color_left`: Color, _ `enable_right_port`: Bool, _ `type_right`: Int64, _ `color_right`: Color, _ `custom_icon_left`: Texture2D? = nil, _ `custom_icon_right`: Texture2D? = nil, _ `draw_stylebox`: Bool = true) {
+        defer { withExtendedLifetime((self, `custom_icon_left`, `custom_icon_right`)) { @Sendable in } }
+        let __handle7 = `custom_icon_left`?.requireHandle()
+        let __handle8 = `custom_icon_right`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `enable_left_port` ? UInt8(1) : UInt8(0)
+            var a2 = `type_left`
+            var a4 = `enable_right_port` ? UInt8(1) : UInt8(0)
+            var a5 = `type_right`
+            var a7 = __handle7
+            var a8 = __handle8
+            var a9 = `draw_stylebox` ? UInt8(1) : UInt8(0)
             withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_item_name, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_get_item_category = lookupMethod("MeshLibrary", "get_item_category", 659327637)
-    public func `get_item_category`(_ `id`: Int64) -> GodotStringName {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        return GodotStringName(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_item_category, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_get_item_mesh = lookupMethod("MeshLibrary", "get_item_mesh", 1576363275)
-    public func `get_item_mesh`(_ `id`: Int64) -> Mesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_item_mesh, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Mesh
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_item_mesh_transform = lookupMethod("MeshLibrary", "get_item_mesh_transform", 1965739696)
-    @inlinable @inline(__always) public func `get_item_mesh_transform`(_ `id`: Int64) -> Transform3D {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_item_mesh_transform, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_item_mesh_cast_shadow = lookupMethod("MeshLibrary", "get_item_mesh_cast_shadow", 1841766007)
-    @inlinable @inline(__always) public func `get_item_mesh_cast_shadow`(_ `id`: Int64) -> RenderingServer.ShadowCastingSetting {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_item_mesh_cast_shadow, requireHandle(), &arguments, &result)
-        }
-        return RenderingServer.ShadowCastingSetting(rawValue: result)
-}
-    nonisolated(unsafe) private static let mb_get_item_navigation_mesh = lookupMethod("MeshLibrary", "get_item_navigation_mesh", 2729647406)
-    public func `get_item_navigation_mesh`(_ `id`: Int64) -> NavigationMesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_item_navigation_mesh, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? NavigationMesh
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_item_navigation_mesh_transform = lookupMethod("MeshLibrary", "get_item_navigation_mesh_transform", 1965739696)
-    @inlinable @inline(__always) public func `get_item_navigation_mesh_transform`(_ `id`: Int64) -> Transform3D {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_item_navigation_mesh_transform, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_item_navigation_layers = lookupMethod("MeshLibrary", "get_item_navigation_layers", 923996154)
-    @inlinable @inline(__always) public func `get_item_navigation_layers`(_ `id`: Int64) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_item_navigation_layers, requireHandle(), &arguments, &result)
-        }
-        return result
-}
-    nonisolated(unsafe) private static let mb_get_item_shapes = lookupMethod("MeshLibrary", "get_item_shapes", 663333327)
-    public func `get_item_shapes`(_ `id`: Int64) -> GodotArray {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        return GodotArray(initializing: { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_item_shapes, requireHandle(), &arguments, result)
-            }
-        })
-}
-    nonisolated(unsafe) private static let mb_get_item_preview = lookupMethod("MeshLibrary", "get_item_preview", 3536238170)
-    public func `get_item_preview`(_ `id`: Int64) -> Texture2D? {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_item_preview, requireHandle(), &arguments, &nativeResult)
-        }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Texture2D
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_remove_item = lookupMethod("MeshLibrary", "remove_item", 1286410249)
-    @inlinable @inline(__always) public func `remove_item`(_ `id`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_remove_item, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_find_item_by_name = lookupMethod("MeshLibrary", "find_item_by_name", 1321353865)
-    public func `find_item_by_name`(_ `name`: borrowing GodotString) -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        `name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_find_item_by_name, requireHandle(), &arguments, &result)
-        }
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_clear = lookupMethod("MeshLibrary", "clear", 3218959716)
-    @inlinable @inline(__always) public func `clear`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
-}
-    nonisolated(unsafe) private static let mb_get_item_list = lookupMethod("MeshLibrary", "get_item_list", 1930428628)
-    public func `get_item_list`() -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotPackedInt32Array(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_item_list, requireHandle(), nil, result)
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_item_count = lookupMethod("MeshLibrary", "get_item_count", 3905245786)
-    @inlinable @inline(__always) public func `get_item_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_item_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_last_unused_item_id = lookupMethod("MeshLibrary", "get_last_unused_item_id", 3905245786)
-    @inlinable @inline(__always) public func `get_last_unused_item_id`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_last_unused_item_id, requireHandle(), nil, &result)
-        return result
-}
-}
-extension MeshTexture {
-    nonisolated(unsafe) private static let mb_set_mesh = lookupMethod("MeshTexture", "set_mesh", 194775623)
-    public func `set_mesh`(_ `mesh`: Mesh?) {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_mesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_mesh = lookupMethod("MeshTexture", "get_mesh", 1808005922)
-    public func `get_mesh`() -> Mesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_mesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Mesh
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_image_size = lookupMethod("MeshTexture", "set_image_size", 743155724)
-    @inlinable @inline(__always) public func `set_image_size`(_ `size`: Vector2) {
-        defer { withExtendedLifetime((self)) {} }
-        `size`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_image_size, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_image_size = lookupMethod("MeshTexture", "get_image_size", 3341600327)
-    @inlinable @inline(__always) public func `get_image_size`() -> Vector2 {
-        defer { withExtendedLifetime((self)) {} }
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_image_size, requireHandle(), nil, UnsafeMutableRawPointer(result.baseAddress!))
-            return result.baseAddress!.move()
-        }
-}
-    nonisolated(unsafe) private static let mb_set_base_texture = lookupMethod("MeshTexture", "set_base_texture", 4051416890)
-    public func `set_base_texture`(_ `texture`: Texture2D?) {
-        defer { withExtendedLifetime((self, `texture`)) {} }
-        var a0 = `texture`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_base_texture, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_base_texture = lookupMethod("MeshTexture", "get_base_texture", 3635182373)
-    public func `get_base_texture`() -> Texture2D? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_base_texture, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Texture2D
-}
-}
-extension MethodTweener {
-    nonisolated(unsafe) private static let mb_set_delay = lookupMethod("MethodTweener", "set_delay", 266477812)
-    public func `set_delay`(_ `delay`: Double) -> MethodTweener {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `delay`
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_delay, requireHandle(), &arguments, &nativeResult)
-        }
-        let object = Object.resolve(nativeResult)
-        if let nativeResult { releaseNativeReference(nativeResult) }
-        guard let object = object as? MethodTweener else { preconditionFailure("Godot did not return the required MethodTweener.") }
-        return object
-}
-    nonisolated(unsafe) private static let mb_set_trans = lookupMethod("MethodTweener", "set_trans", 3740975367)
-    public func `set_trans`(_ `trans`: Tween.TransitionType) -> MethodTweener {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `trans`.rawValue
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_trans, requireHandle(), &arguments, &nativeResult)
-        }
-        let object = Object.resolve(nativeResult)
-        if let nativeResult { releaseNativeReference(nativeResult) }
-        guard let object = object as? MethodTweener else { preconditionFailure("Godot did not return the required MethodTweener.") }
-        return object
-}
-    nonisolated(unsafe) private static let mb_set_ease = lookupMethod("MethodTweener", "set_ease", 315540545)
-    public func `set_ease`(_ `ease`: Tween.EaseType) -> MethodTweener {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `ease`.rawValue
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_ease, requireHandle(), &arguments, &nativeResult)
-        }
-        let object = Object.resolve(nativeResult)
-        if let nativeResult { releaseNativeReference(nativeResult) }
-        guard let object = object as? MethodTweener else { preconditionFailure("Godot did not return the required MethodTweener.") }
-        return object
-}
-}
-extension MissingNode {
-    nonisolated(unsafe) private static let mb_set_original_class = lookupMethod("MissingNode", "set_original_class", 83702148)
-    public func `set_original_class`(_ `name`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        `name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_original_class, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_original_class = lookupMethod("MissingNode", "get_original_class", 201670096)
-    public func `get_original_class`() -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotString(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_original_class, requireHandle(), nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_set_original_scene = lookupMethod("MissingNode", "set_original_scene", 83702148)
-    public func `set_original_scene`(_ `name`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        `name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_original_scene, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_original_scene = lookupMethod("MissingNode", "get_original_scene", 201670096)
-    public func `get_original_scene`() -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotString(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_original_scene, requireHandle(), nil, result)
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_recording_properties = lookupMethod("MissingNode", "set_recording_properties", 2586408642)
-    @inlinable @inline(__always) public func `set_recording_properties`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_recording_properties, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_recording_properties = lookupMethod("MissingNode", "is_recording_properties", 36873697)
-    @inlinable @inline(__always) public func `is_recording_properties`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_recording_properties, requireHandle(), nil, &result)
-        return result != 0
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_recording_signals = lookupMethod("MissingNode", "set_recording_signals", 2586408642)
-    @inlinable @inline(__always) public func `set_recording_signals`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_recording_signals, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_recording_signals = lookupMethod("MissingNode", "is_recording_signals", 36873697)
-    @inlinable @inline(__always) public func `is_recording_signals`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_recording_signals, requireHandle(), nil, &result)
-        return result != 0
-}
-}
-extension MissingResource {
-    nonisolated(unsafe) private static let mb_set_original_class = lookupMethod("MissingResource", "set_original_class", 83702148)
-    public func `set_original_class`(_ `name`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        `name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_original_class, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_original_class = lookupMethod("MissingResource", "get_original_class", 201670096)
-    public func `get_original_class`() -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotString(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_original_class, requireHandle(), nil, result)
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_recording_properties = lookupMethod("MissingResource", "set_recording_properties", 2586408642)
-    @inlinable @inline(__always) public func `set_recording_properties`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_recording_properties, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_recording_properties = lookupMethod("MissingResource", "is_recording_properties", 36873697)
-    @inlinable @inline(__always) public func `is_recording_properties`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_recording_properties, requireHandle(), nil, &result)
-        return result != 0
-}
-}
-extension MobileVRInterface {
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_eye_height = lookupMethod("MobileVRInterface", "set_eye_height", 373806689)
-    @inlinable @inline(__always) public func `set_eye_height`(_ `eye_height`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `eye_height`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_eye_height, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_eye_height = lookupMethod("MobileVRInterface", "get_eye_height", 1740695150)
-    @inlinable @inline(__always) public func `get_eye_height`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_eye_height, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_iod = lookupMethod("MobileVRInterface", "set_iod", 373806689)
-    @inlinable @inline(__always) public func `set_iod`(_ `iod`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `iod`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_iod, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_iod = lookupMethod("MobileVRInterface", "get_iod", 1740695150)
-    @inlinable @inline(__always) public func `get_iod`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_iod, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_display_width = lookupMethod("MobileVRInterface", "set_display_width", 373806689)
-    @inlinable @inline(__always) public func `set_display_width`(_ `display_width`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `display_width`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_display_width, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_display_width = lookupMethod("MobileVRInterface", "get_display_width", 1740695150)
-    @inlinable @inline(__always) public func `get_display_width`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_display_width, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_display_to_lens = lookupMethod("MobileVRInterface", "set_display_to_lens", 373806689)
-    @inlinable @inline(__always) public func `set_display_to_lens`(_ `display_to_lens`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `display_to_lens`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_display_to_lens, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_display_to_lens = lookupMethod("MobileVRInterface", "get_display_to_lens", 1740695150)
-    @inlinable @inline(__always) public func `get_display_to_lens`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_display_to_lens, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_offset_rect = lookupMethod("MobileVRInterface", "set_offset_rect", 2046264180)
-    @inlinable @inline(__always) public func `set_offset_rect`(_ `offset_rect`: Rect2) {
-        defer { withExtendedLifetime((self)) {} }
-        `offset_rect`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_offset_rect, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_offset_rect = lookupMethod("MobileVRInterface", "get_offset_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_offset_rect`() -> Rect2 {
-        defer { withExtendedLifetime((self)) {} }
-        return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_offset_rect, requireHandle(), nil, UnsafeMutableRawPointer(result.baseAddress!))
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_oversample = lookupMethod("MobileVRInterface", "set_oversample", 373806689)
-    @inlinable @inline(__always) public func `set_oversample`(_ `oversample`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `oversample`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_oversample, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_oversample = lookupMethod("MobileVRInterface", "get_oversample", 1740695150)
-    @inlinable @inline(__always) public func `get_oversample`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_oversample, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_k1 = lookupMethod("MobileVRInterface", "set_k1", 373806689)
-    @inlinable @inline(__always) public func `set_k1`(_ `k`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `k`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_k1, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_k1 = lookupMethod("MobileVRInterface", "get_k1", 1740695150)
-    @inlinable @inline(__always) public func `get_k1`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_k1, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_k2 = lookupMethod("MobileVRInterface", "set_k2", 373806689)
-    @inlinable @inline(__always) public func `set_k2`(_ `k`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `k`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_k2, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_k2 = lookupMethod("MobileVRInterface", "get_k2", 1740695150)
-    @inlinable @inline(__always) public func `get_k2`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_k2, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vrs_min_radius = lookupMethod("MobileVRInterface", "get_vrs_min_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_vrs_min_radius`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_vrs_min_radius, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vrs_min_radius = lookupMethod("MobileVRInterface", "set_vrs_min_radius", 373806689)
-    @inlinable @inline(__always) public func `set_vrs_min_radius`(_ `radius`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `radius`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_vrs_min_radius, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_vrs_strength = lookupMethod("MobileVRInterface", "get_vrs_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_vrs_strength`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_vrs_strength, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_vrs_strength = lookupMethod("MobileVRInterface", "set_vrs_strength", 373806689)
-    @inlinable @inline(__always) public func `set_vrs_strength`(_ `strength`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `strength`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_vrs_strength, requireHandle(), &arguments, nil)
-        }
-}
-}
-extension ModifierBoneTarget3D {
-    nonisolated(unsafe) private static let mb_set_bone_name = lookupMethod("ModifierBoneTarget3D", "set_bone_name", 83702148)
-    public func `set_bone_name`(_ `bone_name`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        `bone_name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_bone_name, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_bone_name = lookupMethod("ModifierBoneTarget3D", "get_bone_name", 201670096)
-    public func `get_bone_name`() -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotString(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_bone_name, requireHandle(), nil, result)
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_bone = lookupMethod("ModifierBoneTarget3D", "set_bone", 1286410249)
-    @inlinable @inline(__always) public func `set_bone`(_ `bone`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `bone`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_bone, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_bone = lookupMethod("ModifierBoneTarget3D", "get_bone", 3905245786)
-    @inlinable @inline(__always) public func `get_bone`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_bone, requireHandle(), nil, &result)
-        return result
-}
-}
-extension MovieWriter {
-    nonisolated(unsafe) private static let mb_add_writer = lookupMethod("MovieWriter", "add_writer", 4023702871)
-    public static func `add_writer`(_ `writer`: MovieWriter?) {
-        defer { withExtendedLifetime((`writer`)) {} }
-        var a0 = `writer`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_add_writer, nil, &arguments, nil)
-        }
-}
-}
-extension MultiMesh {
-    nonisolated(unsafe) private static let mb_set_mesh = lookupMethod("MultiMesh", "set_mesh", 194775623)
-    public func `set_mesh`(_ `mesh`: Mesh?) {
-        defer { withExtendedLifetime((self, `mesh`)) {} }
-        var a0 = `mesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_mesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_mesh = lookupMethod("MultiMesh", "get_mesh", 1808005922)
-    public func `get_mesh`() -> Mesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_mesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Mesh
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_use_colors = lookupMethod("MultiMesh", "set_use_colors", 2586408642)
-    @inlinable @inline(__always) public func `set_use_colors`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_use_colors, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_using_colors = lookupMethod("MultiMesh", "is_using_colors", 36873697)
-    @inlinable @inline(__always) public func `is_using_colors`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_using_colors, requireHandle(), nil, &result)
-        return result != 0
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_use_custom_data = lookupMethod("MultiMesh", "set_use_custom_data", 2586408642)
-    @inlinable @inline(__always) public func `set_use_custom_data`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_use_custom_data, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_using_custom_data = lookupMethod("MultiMesh", "is_using_custom_data", 36873697)
-    @inlinable @inline(__always) public func `is_using_custom_data`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_using_custom_data, requireHandle(), nil, &result)
-        return result != 0
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_transform_format = lookupMethod("MultiMesh", "set_transform_format", 2404750322)
-    @inlinable @inline(__always) public func `set_transform_format`(_ `format`: MultiMesh.TransformFormat) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `format`.rawValue
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_transform_format, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_transform_format = lookupMethod("MultiMesh", "get_transform_format", 2444156481)
-    @inlinable @inline(__always) public func `get_transform_format`() -> MultiMesh.TransformFormat {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_transform_format, requireHandle(), nil, &result)
-        return MultiMesh.TransformFormat(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_instance_count = lookupMethod("MultiMesh", "set_instance_count", 1286410249)
-    @inlinable @inline(__always) public func `set_instance_count`(_ `count`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `count`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_instance_count, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_instance_count = lookupMethod("MultiMesh", "get_instance_count", 3905245786)
-    @inlinable @inline(__always) public func `get_instance_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_instance_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_visible_instance_count = lookupMethod("MultiMesh", "set_visible_instance_count", 1286410249)
-    @inlinable @inline(__always) public func `set_visible_instance_count`(_ `count`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `count`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_visible_instance_count, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_visible_instance_count = lookupMethod("MultiMesh", "get_visible_instance_count", 3905245786)
-    @inlinable @inline(__always) public func `get_visible_instance_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_visible_instance_count, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_physics_interpolation_quality = lookupMethod("MultiMesh", "set_physics_interpolation_quality", 1819488408)
-    @inlinable @inline(__always) public func `set_physics_interpolation_quality`(_ `quality`: MultiMesh.PhysicsInterpolationQuality) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `quality`.rawValue
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_physics_interpolation_quality, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_physics_interpolation_quality = lookupMethod("MultiMesh", "get_physics_interpolation_quality", 1465701882)
-    @inlinable @inline(__always) public func `get_physics_interpolation_quality`() -> MultiMesh.PhysicsInterpolationQuality {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_physics_interpolation_quality, requireHandle(), nil, &result)
-        return MultiMesh.PhysicsInterpolationQuality(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_instance_transform = lookupMethod("MultiMesh", "set_instance_transform", 3616898986)
-    @inlinable @inline(__always) public func `set_instance_transform`(_ `instance`: Int64, _ `transform`: Transform3D) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        withUnsafePointer(to: &a0) { p0 in
-            `transform`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_instance_transform, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_instance_transform_2d = lookupMethod("MultiMesh", "set_instance_transform_2d", 30160968)
-    @inlinable @inline(__always) public func `set_instance_transform_2d`(_ `instance`: Int64, _ `transform`: Transform2D) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        withUnsafePointer(to: &a0) { p0 in
-            `transform`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_instance_transform_2d, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_instance_transform = lookupMethod("MultiMesh", "get_instance_transform", 1965739696)
-    @inlinable @inline(__always) public func `get_instance_transform`(_ `instance`: Int64) -> Transform3D {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_instance_transform, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_instance_transform_2d = lookupMethod("MultiMesh", "get_instance_transform_2d", 3836996910)
-    @inlinable @inline(__always) public func `get_instance_transform_2d`(_ `instance`: Int64) -> Transform2D {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_instance_transform_2d, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_instance_color = lookupMethod("MultiMesh", "set_instance_color", 2878471219)
-    @inlinable @inline(__always) public func `set_instance_color`(_ `instance`: Int64, _ `color`: Color) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        withUnsafePointer(to: &a0) { p0 in
-            `color`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_instance_color, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_instance_color = lookupMethod("MultiMesh", "get_instance_color", 3457211756)
-    @inlinable @inline(__always) public func `get_instance_color`(_ `instance`: Int64) -> Color {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_instance_color, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_instance_custom_data = lookupMethod("MultiMesh", "set_instance_custom_data", 2878471219)
-    @inlinable @inline(__always) public func `set_instance_custom_data`(_ `instance`: Int64, _ `custom_data`: Color) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        withUnsafePointer(to: &a0) { p0 in
-            `custom_data`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_instance_custom_data, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_instance_custom_data = lookupMethod("MultiMesh", "get_instance_custom_data", 3457211756)
-    @inlinable @inline(__always) public func `get_instance_custom_data`(_ `instance`: Int64) -> Color {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_instance_custom_data, requireHandle(), &arguments, UnsafeMutableRawPointer(result.baseAddress!))
-            }
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_reset_instance_physics_interpolation = lookupMethod("MultiMesh", "reset_instance_physics_interpolation", 1286410249)
-    @inlinable @inline(__always) public func `reset_instance_physics_interpolation`(_ `instance`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `instance`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_reset_instance_physics_interpolation, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_reset_instances_physics_interpolation = lookupMethod("MultiMesh", "reset_instances_physics_interpolation", 3218959716)
-    @inlinable @inline(__always) public func `reset_instances_physics_interpolation`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_reset_instances_physics_interpolation, requireHandle(), nil, nil)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_custom_aabb = lookupMethod("MultiMesh", "set_custom_aabb", 259215842)
-    @inlinable @inline(__always) public func `set_custom_aabb`(_ `aabb`: AABB) {
-        defer { withExtendedLifetime((self)) {} }
-        `aabb`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_custom_aabb, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_custom_aabb = lookupMethod("MultiMesh", "get_custom_aabb", 1068685055)
-    @inlinable @inline(__always) public func `get_custom_aabb`() -> AABB {
-        defer { withExtendedLifetime((self)) {} }
-        return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_custom_aabb, requireHandle(), nil, UnsafeMutableRawPointer(result.baseAddress!))
-            return result.baseAddress!.move()
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_aabb = lookupMethod("MultiMesh", "get_aabb", 1068685055)
-    @inlinable @inline(__always) public func `get_aabb`() -> AABB {
-        defer { withExtendedLifetime((self)) {} }
-        return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_aabb, requireHandle(), nil, UnsafeMutableRawPointer(result.baseAddress!))
-            return result.baseAddress!.move()
-        }
-}
-    nonisolated(unsafe) private static let mb_get_buffer = lookupMethod("MultiMesh", "get_buffer", 675695659)
-    public func `get_buffer`() -> GodotPackedFloat32Array {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotPackedFloat32Array(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_buffer, requireHandle(), nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_set_buffer = lookupMethod("MultiMesh", "set_buffer", 2899603908)
-    public func `set_buffer`(_ `buffer`: borrowing GodotPackedFloat32Array) {
-        defer { withExtendedLifetime((self)) {} }
-        `buffer`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_buffer, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_set_buffer_interpolated = lookupMethod("MultiMesh", "set_buffer_interpolated", 3514430332)
-    public func `set_buffer_interpolated`(_ `buffer_curr`: borrowing GodotPackedFloat32Array, _ `buffer_prev`: borrowing GodotPackedFloat32Array) {
-        defer { withExtendedLifetime((self)) {} }
-        `buffer_curr`.withStorage { p0 in
-            `buffer_prev`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_buffer_interpolated, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-}
-extension MultiMeshInstance2D {
-    nonisolated(unsafe) private static let mb_set_multimesh = lookupMethod("MultiMeshInstance2D", "set_multimesh", 2246127404)
-    public func `set_multimesh`(_ `multimesh`: MultiMesh?) {
-        defer { withExtendedLifetime((self, `multimesh`)) {} }
-        var a0 = `multimesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_multimesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_multimesh = lookupMethod("MultiMeshInstance2D", "get_multimesh", 1385450523)
-    public func `get_multimesh`() -> MultiMesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_multimesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? MultiMesh
-}
-    nonisolated(unsafe) private static let mb_set_texture = lookupMethod("MultiMeshInstance2D", "set_texture", 4051416890)
-    public func `set_texture`(_ `texture`: Texture2D?) {
-        defer { withExtendedLifetime((self, `texture`)) {} }
-        var a0 = `texture`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_texture, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_texture = lookupMethod("MultiMeshInstance2D", "get_texture", 3635182373)
-    public func `get_texture`() -> Texture2D? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_texture, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? Texture2D
-}
-}
-extension MultiMeshInstance3D {
-    nonisolated(unsafe) private static let mb_set_multimesh = lookupMethod("MultiMeshInstance3D", "set_multimesh", 2246127404)
-    public func `set_multimesh`(_ `multimesh`: MultiMesh?) {
-        defer { withExtendedLifetime((self, `multimesh`)) {} }
-        var a0 = `multimesh`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_multimesh, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_multimesh = lookupMethod("MultiMeshInstance3D", "get_multimesh", 1385450523)
-    public func `get_multimesh`() -> MultiMesh? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_multimesh, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? MultiMesh
-}
-}
-extension MultiplayerAPI {
-    @usableFromInline nonisolated(unsafe) internal static let mb_has_multiplayer_peer = lookupMethod("MultiplayerAPI", "has_multiplayer_peer", 2240911060)
-    @inlinable @inline(__always) public func `has_multiplayer_peer`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_has_multiplayer_peer, requireHandle(), nil, &result)
-        return result != 0
-}
-    nonisolated(unsafe) private static let mb_get_multiplayer_peer = lookupMethod("MultiplayerAPI", "get_multiplayer_peer", 3223692825)
-    public func `get_multiplayer_peer`() -> MultiplayerPeer? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_multiplayer_peer, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? MultiplayerPeer
-}
-    nonisolated(unsafe) private static let mb_set_multiplayer_peer = lookupMethod("MultiplayerAPI", "set_multiplayer_peer", 3694835298)
-    public func `set_multiplayer_peer`(_ `peer`: MultiplayerPeer?) {
-        defer { withExtendedLifetime((self, `peer`)) {} }
-        var a0 = `peer`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_multiplayer_peer, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_unique_id = lookupMethod("MultiplayerAPI", "get_unique_id", 2455072627)
-    @inlinable @inline(__always) public func `get_unique_id`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_unique_id, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_server = lookupMethod("MultiplayerAPI", "is_server", 2240911060)
-    @inlinable @inline(__always) public func `is_server`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_server, requireHandle(), nil, &result)
-        return result != 0
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_remote_sender_id = lookupMethod("MultiplayerAPI", "get_remote_sender_id", 2455072627)
-    @inlinable @inline(__always) public func `get_remote_sender_id`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_remote_sender_id, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_poll = lookupMethod("MultiplayerAPI", "poll", 166280745)
-    @inlinable @inline(__always) public func `poll`() -> Godot.Error {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_poll, requireHandle(), nil, &result)
-        return Godot.Error(rawValue: result)
-}
-    nonisolated(unsafe) private static let mb_rpc = lookupMethod("MultiplayerAPI", "rpc", 2077486355)
-    public func `rpc`(_ `peer`: Int64, _ `object_value`: Object?, _ `method`: borrowing GodotStringName, _ `arguments_value`: borrowing GodotArray = GodotArray()) -> Godot.Error {
-        defer { withExtendedLifetime((self, `object_value`)) {} }
-        var a0 = `peer`
-        var a1 = `object_value`?.requireHandle()
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                `method`.withStorage { p2 in
-                    `arguments_value`.withStorage { p3 in
-                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
-                        withUnsafePointer(to: &arguments) { arguments in
-                            api.object_method_bind_ptrcall!(Self.mb_rpc, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        `color_left`.withStorage { p3 in
+                            withUnsafePointer(to: &a4) { p4 in
+                                withUnsafePointer(to: &a5) { p5 in
+                                    `color_right`.withStorage { p6 in
+                                        withUnsafePointer(to: &a7) { p7 in
+                                            withUnsafePointer(to: &a8) { p8 in
+                                                withUnsafePointer(to: &a9) { p9 in
+                                                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p4)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p5)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p6)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p7)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p8)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p9)))
+                                                    withUnsafePointer(to: &arguments) { arguments in
+                                                        api.object_method_bind_ptrcall!(Self.mb_set_slot, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
             }
         }
-        return Godot.Error(rawValue: result)
+        __ptrcall(requireHandle())
 }
-    nonisolated(unsafe) private static let mb_object_configuration_add = lookupMethod("MultiplayerAPI", "object_configuration_add", 1171879464)
-    public func `object_configuration_add`(_ `object_value`: Object?, _ `configuration`: borrowing GodotVariant) -> Godot.Error {
-        defer { withExtendedLifetime((self, `object_value`)) {} }
-        var a0 = `object_value`?.requireHandle()
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            `configuration`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_object_configuration_add, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return Godot.Error(rawValue: result)
-}
-    nonisolated(unsafe) private static let mb_object_configuration_remove = lookupMethod("MultiplayerAPI", "object_configuration_remove", 1171879464)
-    public func `object_configuration_remove`(_ `object_value`: Object?, _ `configuration`: borrowing GodotVariant) -> Godot.Error {
-        defer { withExtendedLifetime((self, `object_value`)) {} }
-        var a0 = `object_value`?.requireHandle()
-        var result: Int64 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            `configuration`.withStorage { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_object_configuration_remove, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
-                }
-            }
-        }
-        return Godot.Error(rawValue: result)
-}
-    nonisolated(unsafe) private static let mb_get_peers = lookupMethod("MultiplayerAPI", "get_peers", 969006518)
-    public func `get_peers`() -> GodotPackedInt32Array {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotPackedInt32Array(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_peers, requireHandle(), nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_set_default_interface = lookupMethod("MultiplayerAPI", "set_default_interface", 3304788590)
-    public static func `set_default_interface`(_ `interface_name`: borrowing GodotStringName) {
-        `interface_name`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_default_interface, nil, &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_default_interface = lookupMethod("MultiplayerAPI", "get_default_interface", 2737447660)
-    public static func `get_default_interface`() -> GodotStringName {
-        return GodotStringName(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_default_interface, nil, nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_create_default_interface = lookupMethod("MultiplayerAPI", "create_default_interface", 3294156723)
-    public static func `create_default_interface`() -> MultiplayerAPI? {
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_create_default_interface, nil, nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? MultiplayerAPI
-}
-}
-extension MultiplayerAPIExtension {
-}
-extension MultiplayerPeer {
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_transfer_channel = lookupMethod("MultiplayerPeer", "set_transfer_channel", 1286410249)
-    @inlinable @inline(__always) public func `set_transfer_channel`(_ `channel`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `channel`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_transfer_channel, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_transfer_channel = lookupMethod("MultiplayerPeer", "get_transfer_channel", 3905245786)
-    @inlinable @inline(__always) public func `get_transfer_channel`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_transfer_channel, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_transfer_mode = lookupMethod("MultiplayerPeer", "set_transfer_mode", 950411049)
-    @inlinable @inline(__always) public func `set_transfer_mode`(_ `mode`: MultiplayerPeer.TransferMode) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `mode`.rawValue
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_transfer_mode, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_transfer_mode = lookupMethod("MultiplayerPeer", "get_transfer_mode", 3369852622)
-    @inlinable @inline(__always) public func `get_transfer_mode`() -> MultiplayerPeer.TransferMode {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_transfer_mode, requireHandle(), nil, &result)
-        return MultiplayerPeer.TransferMode(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_target_peer = lookupMethod("MultiplayerPeer", "set_target_peer", 1286410249)
-    @inlinable @inline(__always) public func `set_target_peer`(_ `id`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `id`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_target_peer, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_packet_peer = lookupMethod("MultiplayerPeer", "get_packet_peer", 3905245786)
-    @inlinable @inline(__always) public func `get_packet_peer`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_packet_peer, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_packet_channel = lookupMethod("MultiplayerPeer", "get_packet_channel", 3905245786)
-    @inlinable @inline(__always) public func `get_packet_channel`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_packet_channel, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_packet_mode = lookupMethod("MultiplayerPeer", "get_packet_mode", 3369852622)
-    @inlinable @inline(__always) public func `get_packet_mode`() -> MultiplayerPeer.TransferMode {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_packet_mode, requireHandle(), nil, &result)
-        return MultiplayerPeer.TransferMode(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_poll = lookupMethod("MultiplayerPeer", "poll", 3218959716)
-    @inlinable @inline(__always) public func `poll`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_poll, requireHandle(), nil, nil)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_close = lookupMethod("MultiplayerPeer", "close", 3218959716)
-    @inlinable @inline(__always) public func `close`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_close, requireHandle(), nil, nil)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_disconnect_peer = lookupMethod("MultiplayerPeer", "disconnect_peer", 4023243586)
-    @inlinable @inline(__always) public func `disconnect_peer`(_ `peer`: Int64, _ `force`: Bool = false) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `peer`
-        var a1 = `force` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_disconnect_peer, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
-                }
-            }
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_connection_status = lookupMethod("MultiplayerPeer", "get_connection_status", 2147374275)
-    @inlinable @inline(__always) public func `get_connection_status`() -> MultiplayerPeer.ConnectionStatus {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_connection_status, requireHandle(), nil, &result)
-        return MultiplayerPeer.ConnectionStatus(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_unique_id = lookupMethod("MultiplayerPeer", "get_unique_id", 3905245786)
-    @inlinable @inline(__always) public func `get_unique_id`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_unique_id, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_generate_unique_id = lookupMethod("MultiplayerPeer", "generate_unique_id", 3905245786)
-    @inlinable @inline(__always) public func `generate_unique_id`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_generate_unique_id, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_refuse_new_connections = lookupMethod("MultiplayerPeer", "set_refuse_new_connections", 2586408642)
-    @inlinable @inline(__always) public func `set_refuse_new_connections`(_ `enable`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `enable` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_refuse_new_connections, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_refusing_new_connections = lookupMethod("MultiplayerPeer", "is_refusing_new_connections", 36873697)
-    @inlinable @inline(__always) public func `is_refusing_new_connections`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_refusing_new_connections, requireHandle(), nil, &result)
-        return result != 0
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_server_relay_supported = lookupMethod("MultiplayerPeer", "is_server_relay_supported", 36873697)
-    @inlinable @inline(__always) public func `is_server_relay_supported`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_server_relay_supported, requireHandle(), nil, &result)
-        return result != 0
-}
-}
-extension MultiplayerPeerExtension {
-}
-extension MultiplayerSpawner {
-    nonisolated(unsafe) private static let mb_add_spawnable_scene = lookupMethod("MultiplayerSpawner", "add_spawnable_scene", 83702148)
-    public func `add_spawnable_scene`(_ `path`: borrowing GodotString) {
-        defer { withExtendedLifetime((self)) {} }
-        `path`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_add_spawnable_scene, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_spawnable_scene_count = lookupMethod("MultiplayerSpawner", "get_spawnable_scene_count", 3905245786)
-    @inlinable @inline(__always) public func `get_spawnable_scene_count`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_spawnable_scene_count, requireHandle(), nil, &result)
-        return result
-}
-    nonisolated(unsafe) private static let mb_get_spawnable_scene = lookupMethod("MultiplayerSpawner", "get_spawnable_scene", 844755477)
-    public func `get_spawnable_scene`(_ `index`: Int64) -> GodotString {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `index`
-        return GodotString(initializing: { result in
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_slot = lookupMethod("GraphNode", "clear_slot", 1286410249)
+    @inlinable @inline(__always) public func `clear_slot`(_ `slot_index`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
             withUnsafePointer(to: &a0) { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-                api.object_method_bind_ptrcall!(Self.mb_get_spawnable_scene, requireHandle(), &arguments, result)
+                api.object_method_bind_ptrcall!(Self.mb_clear_slot, __receiver, &arguments, nil)
             }
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_clear_spawnable_scenes = lookupMethod("MultiplayerSpawner", "clear_spawnable_scenes", 3218959716)
-    @inlinable @inline(__always) public func `clear_spawnable_scenes`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_clear_spawnable_scenes, requireHandle(), nil, nil)
-}
-    nonisolated(unsafe) private static let mb_spawn = lookupMethod("MultiplayerSpawner", "spawn", 1991184589)
-    public func `spawn`(_ `data`: borrowing GodotVariant = GodotVariant()) -> Node? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        `data`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_spawn, requireHandle(), &arguments, &nativeResult)
         }
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        return object as? Node
+        __ptrcall(requireHandle())
 }
-    nonisolated(unsafe) private static let mb_get_spawn_path = lookupMethod("MultiplayerSpawner", "get_spawn_path", 4075236667)
-    public func `get_spawn_path`() -> GodotNodePath {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotNodePath(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_spawn_path, requireHandle(), nil, result)
-        })
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_all_slots = lookupMethod("GraphNode", "clear_all_slots", 3218959716)
+    @inlinable @inline(__always) public func `clear_all_slots`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear_all_slots, requireHandle(), nil, nil)
 }
-    nonisolated(unsafe) private static let mb_set_spawn_path = lookupMethod("MultiplayerSpawner", "set_spawn_path", 1348162250)
-    public func `set_spawn_path`(_ `path`: borrowing GodotNodePath) {
-        defer { withExtendedLifetime((self)) {} }
-        `path`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_spawn_path, requireHandle(), &arguments, nil)
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_slot_enabled_left = lookupMethod("GraphNode", "is_slot_enabled_left", 1116898809)
+    @inlinable @inline(__always) public func `is_slot_enabled_left`(_ `slot_index`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `slot_index`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_slot_enabled_left, __receiver, &arguments, &result)
+            }
+            return result != 0
         }
+        return __ptrcall(requireHandle())
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_spawn_limit = lookupMethod("MultiplayerSpawner", "get_spawn_limit", 3905245786)
-    @inlinable @inline(__always) public func `get_spawn_limit`() -> Int64 {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_spawn_limit, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_spawn_limit = lookupMethod("MultiplayerSpawner", "set_spawn_limit", 1286410249)
-    @inlinable @inline(__always) public func `set_spawn_limit`(_ `limit`: Int64) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `limit`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_spawn_limit, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_spawn_function = lookupMethod("MultiplayerSpawner", "get_spawn_function", 1307783378)
-    public func `get_spawn_function`() -> GodotCallable {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotCallable(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_spawn_function, requireHandle(), nil, result)
-        })
-}
-    nonisolated(unsafe) private static let mb_set_spawn_function = lookupMethod("MultiplayerSpawner", "set_spawn_function", 1611583062)
-    public func `set_spawn_function`(_ `spawn_function`: borrowing GodotCallable) {
-        defer { withExtendedLifetime((self)) {} }
-        `spawn_function`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_spawn_function, requireHandle(), &arguments, nil)
-        }
-}
-}
-extension MultiplayerSynchronizer {
-    nonisolated(unsafe) private static let mb_set_root_path = lookupMethod("MultiplayerSynchronizer", "set_root_path", 1348162250)
-    public func `set_root_path`(_ `path`: borrowing GodotNodePath) {
-        defer { withExtendedLifetime((self)) {} }
-        `path`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_root_path, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_root_path = lookupMethod("MultiplayerSynchronizer", "get_root_path", 4075236667)
-    public func `get_root_path`() -> GodotNodePath {
-        defer { withExtendedLifetime((self)) {} }
-        return GodotNodePath(initializing: { result in
-            api.object_method_bind_ptrcall!(Self.mb_get_root_path, requireHandle(), nil, result)
-        })
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_replication_interval = lookupMethod("MultiplayerSynchronizer", "set_replication_interval", 373806689)
-    @inlinable @inline(__always) public func `set_replication_interval`(_ `milliseconds`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `milliseconds`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_replication_interval, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_replication_interval = lookupMethod("MultiplayerSynchronizer", "get_replication_interval", 1740695150)
-    @inlinable @inline(__always) public func `get_replication_interval`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_replication_interval, requireHandle(), nil, &result)
-        return result
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_delta_interval = lookupMethod("MultiplayerSynchronizer", "set_delta_interval", 373806689)
-    @inlinable @inline(__always) public func `set_delta_interval`(_ `milliseconds`: Double) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `milliseconds`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_delta_interval, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_delta_interval = lookupMethod("MultiplayerSynchronizer", "get_delta_interval", 1740695150)
-    @inlinable @inline(__always) public func `get_delta_interval`() -> Double {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Double = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_delta_interval, requireHandle(), nil, &result)
-        return result
-}
-    nonisolated(unsafe) private static let mb_set_replication_config = lookupMethod("MultiplayerSynchronizer", "set_replication_config", 3889206742)
-    public func `set_replication_config`(_ `config`: SceneReplicationConfig?) {
-        defer { withExtendedLifetime((self, `config`)) {} }
-        var a0 = `config`?.requireHandle()
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_replication_config, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_get_replication_config = lookupMethod("MultiplayerSynchronizer", "get_replication_config", 3200254614)
-    public func `get_replication_config`() -> SceneReplicationConfig? {
-        defer { withExtendedLifetime((self)) {} }
-        var nativeResult: UnsafeMutableRawPointer? = nil
-        api.object_method_bind_ptrcall!(Self.mb_get_replication_config, requireHandle(), nil, &nativeResult)
-        guard let nativeResult else { return nil }
-        let object = Object.resolve(nativeResult)
-        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
-        return object as? SceneReplicationConfig
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_visibility_update_mode = lookupMethod("MultiplayerSynchronizer", "set_visibility_update_mode", 3494860300)
-    @inlinable @inline(__always) public func `set_visibility_update_mode`(_ `mode`: MultiplayerSynchronizer.VisibilityUpdateMode) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `mode`.rawValue
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_visibility_update_mode, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_visibility_update_mode = lookupMethod("MultiplayerSynchronizer", "get_visibility_update_mode", 3352241418)
-    @inlinable @inline(__always) public func `get_visibility_update_mode`() -> MultiplayerSynchronizer.VisibilityUpdateMode {
-        defer { withExtendedLifetime((self)) {} }
-        var result: Int64 = 0
-        api.object_method_bind_ptrcall!(Self.mb_get_visibility_update_mode, requireHandle(), nil, &result)
-        return MultiplayerSynchronizer.VisibilityUpdateMode(rawValue: result)
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_update_visibility = lookupMethod("MultiplayerSynchronizer", "update_visibility", 1995695955)
-    @inlinable @inline(__always) public func `update_visibility`(_ `for_peer`: Int64 = 0) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `for_peer`
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_update_visibility, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_visibility_public = lookupMethod("MultiplayerSynchronizer", "set_visibility_public", 2586408642)
-    @inlinable @inline(__always) public func `set_visibility_public`(_ `visible`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `visible` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_set_visibility_public, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_is_visibility_public = lookupMethod("MultiplayerSynchronizer", "is_visibility_public", 36873697)
-    @inlinable @inline(__always) public func `is_visibility_public`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_is_visibility_public, requireHandle(), nil, &result)
-        return result != 0
-}
-    nonisolated(unsafe) private static let mb_add_visibility_filter = lookupMethod("MultiplayerSynchronizer", "add_visibility_filter", 1611583062)
-    public func `add_visibility_filter`(_ `filter`: borrowing GodotCallable) {
-        defer { withExtendedLifetime((self)) {} }
-        `filter`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_add_visibility_filter, requireHandle(), &arguments, nil)
-        }
-}
-    nonisolated(unsafe) private static let mb_remove_visibility_filter = lookupMethod("MultiplayerSynchronizer", "remove_visibility_filter", 1611583062)
-    public func `remove_visibility_filter`(_ `filter`: borrowing GodotCallable) {
-        defer { withExtendedLifetime((self)) {} }
-        `filter`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_remove_visibility_filter, requireHandle(), &arguments, nil)
-        }
-}
-    @usableFromInline nonisolated(unsafe) internal static let mb_set_visibility_for = lookupMethod("MultiplayerSynchronizer", "set_visibility_for", 300928843)
-    @inlinable @inline(__always) public func `set_visibility_for`(_ `peer`: Int64, _ `visible`: Bool) {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `peer`
-        var a1 = `visible` ? UInt8(1) : UInt8(0)
-        withUnsafePointer(to: &a0) { p0 in
-            withUnsafePointer(to: &a1) { p1 in
-                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                withUnsafePointer(to: &arguments) { arguments in
-                    api.object_method_bind_ptrcall!(Self.mb_set_visibility_for, requireHandle(), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_enabled_left = lookupMethod("GraphNode", "set_slot_enabled_left", 300928843)
+    @inlinable @inline(__always) public func `set_slot_enabled_left`(_ `slot_index`: Int64, _ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_enabled_left, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
                 }
             }
         }
+        __ptrcall(requireHandle())
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_get_visibility_for = lookupMethod("MultiplayerSynchronizer", "get_visibility_for", 1116898809)
-    @inlinable @inline(__always) public func `get_visibility_for`(_ `peer`: Int64) -> Bool {
-        defer { withExtendedLifetime((self)) {} }
-        var a0 = `peer`
-        var result: UInt8 = 0
-        withUnsafePointer(to: &a0) { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            api.object_method_bind_ptrcall!(Self.mb_get_visibility_for, requireHandle(), &arguments, &result)
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_type_left = lookupMethod("GraphNode", "set_slot_type_left", 3937882851)
+    @inlinable @inline(__always) public func `set_slot_type_left`(_ `slot_index`: Int64, _ `type`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `type`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_type_left, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
         }
-        return result != 0
+        __ptrcall(requireHandle())
 }
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_slot_type_left = lookupMethod("GraphNode", "get_slot_type_left", 923996154)
+    @inlinable @inline(__always) public func `get_slot_type_left`(_ `slot_index`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `slot_index`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_slot_type_left, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
 }
-extension Mutex {
-    @usableFromInline nonisolated(unsafe) internal static let mb_lock = lookupMethod("Mutex", "lock", 3218959716)
-    @inlinable @inline(__always) public func `lock`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_lock, requireHandle(), nil, nil)
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_color_left = lookupMethod("GraphNode", "set_slot_color_left", 2878471219)
+    @inlinable @inline(__always) public func `set_slot_color_left`(_ `slot_index`: Int64, _ `color`: Color) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            withUnsafePointer(to: &a0) { p0 in
+                `color`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_color_left, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_try_lock = lookupMethod("Mutex", "try_lock", 2240911060)
-    @inlinable @inline(__always) public func `try_lock`() -> Bool {
-        defer { withExtendedLifetime((self)) {} }
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_slot_color_left = lookupMethod("GraphNode", "get_slot_color_left", 3457211756)
+    @inlinable @inline(__always) public func `get_slot_color_left`(_ `slot_index`: Int64) -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            var a0 = `slot_index`
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_slot_color_left, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_slot_custom_icon_left = lookupMethod("GraphNode", "set_slot_custom_icon_left", 666127730)
+    public func `set_slot_custom_icon_left`(_ `slot_index`: Int64, _ `custom_icon`: Texture2D?) {
+        defer { withExtendedLifetime((self, `custom_icon`)) { @Sendable in } }
+        let __handle1 = `custom_icon`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = __handle1
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_custom_icon_left, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_slot_custom_icon_left = lookupMethod("GraphNode", "get_slot_custom_icon_left", 3536238170)
+    public func `get_slot_custom_icon_left`(_ `slot_index`: Int64) -> Texture2D? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `slot_index`
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_slot_custom_icon_left, __receiver, &arguments, &nativeResult)
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? Texture2D
+}
+    nonisolated(unsafe) private static let mb_set_slot_metadata_left = lookupMethod("GraphNode", "set_slot_metadata_left", 2152698145)
+    public func `set_slot_metadata_left`(_ `slot_index`: Int64, _ `value`: borrowing GodotVariant) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            withUnsafePointer(to: &a0) { p0 in
+                `value`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_metadata_left, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_slot_metadata_left = lookupMethod("GraphNode", "get_slot_metadata_left", 4227898402)
+    public func `get_slot_metadata_left`(_ `slot_index`: Int64) -> GodotVariant {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
+            var a0 = `slot_index`
+            return GodotVariant(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_slot_metadata_left, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_slot_enabled_right = lookupMethod("GraphNode", "is_slot_enabled_right", 1116898809)
+    @inlinable @inline(__always) public func `is_slot_enabled_right`(_ `slot_index`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `slot_index`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_slot_enabled_right, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_enabled_right = lookupMethod("GraphNode", "set_slot_enabled_right", 300928843)
+    @inlinable @inline(__always) public func `set_slot_enabled_right`(_ `slot_index`: Int64, _ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_enabled_right, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_type_right = lookupMethod("GraphNode", "set_slot_type_right", 3937882851)
+    @inlinable @inline(__always) public func `set_slot_type_right`(_ `slot_index`: Int64, _ `type`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `type`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_type_right, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_slot_type_right = lookupMethod("GraphNode", "get_slot_type_right", 923996154)
+    @inlinable @inline(__always) public func `get_slot_type_right`(_ `slot_index`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `slot_index`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_slot_type_right, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_color_right = lookupMethod("GraphNode", "set_slot_color_right", 2878471219)
+    @inlinable @inline(__always) public func `set_slot_color_right`(_ `slot_index`: Int64, _ `color`: Color) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            withUnsafePointer(to: &a0) { p0 in
+                `color`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_color_right, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_slot_color_right = lookupMethod("GraphNode", "get_slot_color_right", 3457211756)
+    @inlinable @inline(__always) public func `get_slot_color_right`(_ `slot_index`: Int64) -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            var a0 = `slot_index`
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_slot_color_right, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_slot_custom_icon_right = lookupMethod("GraphNode", "set_slot_custom_icon_right", 666127730)
+    public func `set_slot_custom_icon_right`(_ `slot_index`: Int64, _ `custom_icon`: Texture2D?) {
+        defer { withExtendedLifetime((self, `custom_icon`)) { @Sendable in } }
+        let __handle1 = `custom_icon`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = __handle1
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_custom_icon_right, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_slot_custom_icon_right = lookupMethod("GraphNode", "get_slot_custom_icon_right", 3536238170)
+    public func `get_slot_custom_icon_right`(_ `slot_index`: Int64) -> Texture2D? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `slot_index`
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_slot_custom_icon_right, __receiver, &arguments, &nativeResult)
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? Texture2D
+}
+    nonisolated(unsafe) private static let mb_set_slot_metadata_right = lookupMethod("GraphNode", "set_slot_metadata_right", 2152698145)
+    public func `set_slot_metadata_right`(_ `slot_index`: Int64, _ `value`: borrowing GodotVariant) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            withUnsafePointer(to: &a0) { p0 in
+                `value`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_metadata_right, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_slot_metadata_right = lookupMethod("GraphNode", "get_slot_metadata_right", 4227898402)
+    public func `get_slot_metadata_right`(_ `slot_index`: Int64) -> GodotVariant {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
+            var a0 = `slot_index`
+            return GodotVariant(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_slot_metadata_right, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_slot_draw_stylebox = lookupMethod("GraphNode", "is_slot_draw_stylebox", 1116898809)
+    @inlinable @inline(__always) public func `is_slot_draw_stylebox`(_ `slot_index`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `slot_index`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_slot_draw_stylebox, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slot_draw_stylebox = lookupMethod("GraphNode", "set_slot_draw_stylebox", 300928843)
+    @inlinable @inline(__always) public func `set_slot_draw_stylebox`(_ `slot_index`: Int64, _ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `slot_index`
+            var a1 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_slot_draw_stylebox, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_ignore_invalid_connection_type = lookupMethod("GraphNode", "set_ignore_invalid_connection_type", 2586408642)
+    @inlinable @inline(__always) public func `set_ignore_invalid_connection_type`(_ `ignore`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `ignore` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_ignore_invalid_connection_type, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_ignoring_valid_connection_type = lookupMethod("GraphNode", "is_ignoring_valid_connection_type", 36873697)
+    @inlinable @inline(__always) public func `is_ignoring_valid_connection_type`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
-        api.object_method_bind_ptrcall!(Self.mb_try_lock, requireHandle(), nil, &result)
+        api.object_method_bind_ptrcall!(Self.mb_is_ignoring_valid_connection_type, requireHandle(), nil, &result)
         return result != 0
 }
-    @usableFromInline nonisolated(unsafe) internal static let mb_unlock = lookupMethod("Mutex", "unlock", 3218959716)
-    @inlinable @inline(__always) public func `unlock`() {
-        defer { withExtendedLifetime((self)) {} }
-        api.object_method_bind_ptrcall!(Self.mb_unlock, requireHandle(), nil, nil)
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_slots_focus_mode = lookupMethod("GraphNode", "set_slots_focus_mode", 3232914922)
+    @inlinable @inline(__always) public func `set_slots_focus_mode`(_ `focus_mode`: Control.FocusMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `focus_mode`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_slots_focus_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_slots_focus_mode = lookupMethod("GraphNode", "get_slots_focus_mode", 2132829277)
+    @inlinable @inline(__always) public func `get_slots_focus_mode`() -> Control.FocusMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_slots_focus_mode, requireHandle(), nil, &result)
+        return Control.FocusMode(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_input_port_count = lookupMethod("GraphNode", "get_input_port_count", 2455072627)
+    @inlinable @inline(__always) public func `get_input_port_count`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_input_port_count, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_input_port_position = lookupMethod("GraphNode", "get_input_port_position", 3114997196)
+    @inlinable @inline(__always) public func `get_input_port_position`(_ `port_idx`: Int64) -> Vector2 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
+            var a0 = `port_idx`
+            return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_input_port_position, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_input_port_type = lookupMethod("GraphNode", "get_input_port_type", 3744713108)
+    @inlinable @inline(__always) public func `get_input_port_type`(_ `port_idx`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `port_idx`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_input_port_type, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_input_port_color = lookupMethod("GraphNode", "get_input_port_color", 2624840992)
+    @inlinable @inline(__always) public func `get_input_port_color`(_ `port_idx`: Int64) -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            var a0 = `port_idx`
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_input_port_color, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_input_port_slot = lookupMethod("GraphNode", "get_input_port_slot", 3744713108)
+    @inlinable @inline(__always) public func `get_input_port_slot`(_ `port_idx`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `port_idx`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_input_port_slot, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_output_port_count = lookupMethod("GraphNode", "get_output_port_count", 2455072627)
+    @inlinable @inline(__always) public func `get_output_port_count`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_output_port_count, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_output_port_position = lookupMethod("GraphNode", "get_output_port_position", 3114997196)
+    @inlinable @inline(__always) public func `get_output_port_position`(_ `port_idx`: Int64) -> Vector2 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
+            var a0 = `port_idx`
+            return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_output_port_position, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_output_port_type = lookupMethod("GraphNode", "get_output_port_type", 3744713108)
+    @inlinable @inline(__always) public func `get_output_port_type`(_ `port_idx`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `port_idx`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_output_port_type, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_output_port_color = lookupMethod("GraphNode", "get_output_port_color", 2624840992)
+    @inlinable @inline(__always) public func `get_output_port_color`(_ `port_idx`: Int64) -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            var a0 = `port_idx`
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_output_port_color, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_output_port_slot = lookupMethod("GraphNode", "get_output_port_slot", 3744713108)
+    @inlinable @inline(__always) public func `get_output_port_slot`(_ `port_idx`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `port_idx`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_output_port_slot, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension GridContainer {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_columns = lookupMethod("GridContainer", "set_columns", 1286410249)
+    @inlinable @inline(__always) public func `set_columns`(_ `columns`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `columns`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_columns, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_columns = lookupMethod("GridContainer", "get_columns", 3905245786)
+    @inlinable @inline(__always) public func `get_columns`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_columns, requireHandle(), nil, &result)
+        return result
+}
+}
+extension GridMap {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_layer = lookupMethod("GridMap", "set_collision_layer", 1286410249)
+    @inlinable @inline(__always) public func `set_collision_layer`(_ `layer`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_layer, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_layer = lookupMethod("GridMap", "get_collision_layer", 3905245786)
+    @inlinable @inline(__always) public func `get_collision_layer`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_layer, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_mask = lookupMethod("GridMap", "set_collision_mask", 1286410249)
+    @inlinable @inline(__always) public func `set_collision_mask`(_ `mask`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `mask`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_mask, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_mask = lookupMethod("GridMap", "get_collision_mask", 3905245786)
+    @inlinable @inline(__always) public func `get_collision_mask`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_mask, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_mask_value = lookupMethod("GridMap", "set_collision_mask_value", 300928843)
+    @inlinable @inline(__always) public func `set_collision_mask_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_number`
+            var a1 = `value` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_collision_mask_value, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_mask_value = lookupMethod("GridMap", "get_collision_mask_value", 1116898809)
+    @inlinable @inline(__always) public func `get_collision_mask_value`(_ `layer_number`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer_number`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_collision_mask_value, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_layer_value = lookupMethod("GridMap", "set_collision_layer_value", 300928843)
+    @inlinable @inline(__always) public func `set_collision_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_number`
+            var a1 = `value` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_collision_layer_value, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_layer_value = lookupMethod("GridMap", "get_collision_layer_value", 1116898809)
+    @inlinable @inline(__always) public func `get_collision_layer_value`(_ `layer_number`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer_number`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_collision_layer_value, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_priority = lookupMethod("GridMap", "set_collision_priority", 373806689)
+    @inlinable @inline(__always) public func `set_collision_priority`(_ `priority`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `priority`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_priority, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_priority = lookupMethod("GridMap", "get_collision_priority", 1740695150)
+    @inlinable @inline(__always) public func `get_collision_priority`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_priority, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_visibility_mode = lookupMethod("GridMap", "set_collision_visibility_mode", 4160694578)
+    @inlinable @inline(__always) public func `set_collision_visibility_mode`(_ `visibility_mode`: GridMap.DebugVisibilityMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `visibility_mode`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_visibility_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_visibility_mode = lookupMethod("GridMap", "get_collision_visibility_mode", 3729798365)
+    @inlinable @inline(__always) public func `get_collision_visibility_mode`() -> GridMap.DebugVisibilityMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_visibility_mode, requireHandle(), nil, &result)
+        return GridMap.DebugVisibilityMode(rawValue: result)
+}
+    nonisolated(unsafe) private static let mb_set_physics_material = lookupMethod("GridMap", "set_physics_material", 1784508650)
+    public func `set_physics_material`(_ `material`: PhysicsMaterial?) {
+        defer { withExtendedLifetime((self, `material`)) { @Sendable in } }
+        let __handle0 = `material`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_physics_material, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_physics_material = lookupMethod("GridMap", "get_physics_material", 2521850424)
+    public func `get_physics_material`() -> PhysicsMaterial? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_physics_material, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? PhysicsMaterial
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_bake_navigation = lookupMethod("GridMap", "set_bake_navigation", 2586408642)
+    @inlinable @inline(__always) public func `set_bake_navigation`(_ `bake_navigation`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `bake_navigation` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_bake_navigation, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_baking_navigation = lookupMethod("GridMap", "is_baking_navigation", 2240911060)
+    @inlinable @inline(__always) public func `is_baking_navigation`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_baking_navigation, requireHandle(), nil, &result)
+        return result != 0
+}
+    nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("GridMap", "set_navigation_map", 2722037293)
+    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `navigation_map`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_navigation_map, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("GridMap", "get_navigation_map", 2944877500)
+    public func `get_navigation_map`() -> GodotRID {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
+            return GodotRID(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_navigation_map, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_mesh_library = lookupMethod("GridMap", "set_mesh_library", 1488083439)
+    public func `set_mesh_library`(_ `mesh_library`: MeshLibrary?) {
+        defer { withExtendedLifetime((self, `mesh_library`)) { @Sendable in } }
+        let __handle0 = `mesh_library`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_mesh_library, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_mesh_library = lookupMethod("GridMap", "get_mesh_library", 3350993772)
+    public func `get_mesh_library`() -> MeshLibrary? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_mesh_library, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? MeshLibrary
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell_size = lookupMethod("GridMap", "set_cell_size", 3460891852)
+    @inlinable @inline(__always) public func `set_cell_size`(_ `size`: Vector3) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `size`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_cell_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_size = lookupMethod("GridMap", "get_cell_size", 3360562783)
+    @inlinable @inline(__always) public func `get_cell_size`() -> Vector3 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
+            return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_size, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell_scale = lookupMethod("GridMap", "set_cell_scale", 373806689)
+    @inlinable @inline(__always) public func `set_cell_scale`(_ `scale`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `scale`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_cell_scale, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_scale = lookupMethod("GridMap", "get_cell_scale", 1740695150)
+    @inlinable @inline(__always) public func `get_cell_scale`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_cell_scale, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_octant_size = lookupMethod("GridMap", "set_octant_size", 1286410249)
+    @inlinable @inline(__always) public func `set_octant_size`(_ `size`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `size`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_octant_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_octant_size = lookupMethod("GridMap", "get_octant_size", 3905245786)
+    @inlinable @inline(__always) public func `get_octant_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_octant_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell_item = lookupMethod("GridMap", "set_cell_item", 3449088946)
+    @inlinable @inline(__always) public func `set_cell_item`(_ `position`: Vector3i, _ `item`: Int64, _ `orientation`: Int64 = 0) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `item`
+            var a2 = `orientation`
+            `position`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_cell_item, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_item = lookupMethod("GridMap", "get_cell_item", 3724960147)
+    @inlinable @inline(__always) public func `get_cell_item`(_ `position`: Vector3i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `position`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_item, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_item_orientation = lookupMethod("GridMap", "get_cell_item_orientation", 3724960147)
+    @inlinable @inline(__always) public func `get_cell_item_orientation`(_ `position`: Vector3i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `position`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_item_orientation, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_item_basis = lookupMethod("GridMap", "get_cell_item_basis", 3493604918)
+    @inlinable @inline(__always) public func `get_cell_item_basis`(_ `position`: Vector3i) -> Basis {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Basis {
+            return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
+                `position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_cell_item_basis, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_basis_with_orthogonal_index = lookupMethod("GridMap", "get_basis_with_orthogonal_index", 2816196998)
+    @inlinable @inline(__always) public func `get_basis_with_orthogonal_index`(_ `index`: Int64) -> Basis {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Basis {
+            var a0 = `index`
+            return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_basis_with_orthogonal_index, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_orthogonal_index_from_basis = lookupMethod("GridMap", "get_orthogonal_index_from_basis", 4210359952)
+    @inlinable @inline(__always) public func `get_orthogonal_index_from_basis`(_ `basis`: Basis) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `basis`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_orthogonal_index_from_basis, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_local_to_map = lookupMethod("GridMap", "local_to_map", 1257687843)
+    @inlinable @inline(__always) public func `local_to_map`(_ `local_position`: Vector3) -> Vector3i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3i {
+            return withUnsafeTemporaryAllocation(of: Vector3i.self, capacity: 1) { result in
+                `local_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_local_to_map, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_map_to_local = lookupMethod("GridMap", "map_to_local", 1088329196)
+    @inlinable @inline(__always) public func `map_to_local`(_ `map_position`: Vector3i) -> Vector3 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
+            return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
+                `map_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_map_to_local, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_resource_changed = lookupMethod("GridMap", "resource_changed", 968641751)
+    public func `resource_changed`(_ `resource`: Resource?) {
+        defer { withExtendedLifetime((self, `resource`)) { @Sendable in } }
+        let __handle0 = `resource`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_resource_changed, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_center_x = lookupMethod("GridMap", "set_center_x", 2586408642)
+    @inlinable @inline(__always) public func `set_center_x`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_center_x, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_center_x = lookupMethod("GridMap", "get_center_x", 36873697)
+    @inlinable @inline(__always) public func `get_center_x`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_center_x, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_center_y = lookupMethod("GridMap", "set_center_y", 2586408642)
+    @inlinable @inline(__always) public func `set_center_y`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_center_y, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_center_y = lookupMethod("GridMap", "get_center_y", 36873697)
+    @inlinable @inline(__always) public func `get_center_y`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_center_y, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_center_z = lookupMethod("GridMap", "set_center_z", 2586408642)
+    @inlinable @inline(__always) public func `set_center_z`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_center_z, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_center_z = lookupMethod("GridMap", "get_center_z", 36873697)
+    @inlinable @inline(__always) public func `get_center_z`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_center_z, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear = lookupMethod("GridMap", "clear", 3218959716)
+    @inlinable @inline(__always) public func `clear`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
+}
+    nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("GridMap", "get_used_cells", 3995934104)
+    public func `get_used_cells`() -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_cells, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells_by_item = lookupMethod("GridMap", "get_used_cells_by_item", 663333327)
+    public func `get_used_cells_by_item`(_ `item`: Int64) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            var a0 = `item`
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_used_cells_by_item, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_octants = lookupMethod("GridMap", "get_used_octants", 3995934104)
+    public func `get_used_octants`() -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_octants, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_octants_by_item = lookupMethod("GridMap", "get_used_octants_by_item", 663333327)
+    public func `get_used_octants_by_item`(_ `item`: Int64) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            var a0 = `item`
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_used_octants_by_item, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells_in_octant = lookupMethod("GridMap", "get_used_cells_in_octant", 2658725580)
+    public func `get_used_cells_in_octant`(_ `octant_coords`: Vector3i) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                `octant_coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_used_cells_in_octant, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells_in_octant_by_item = lookupMethod("GridMap", "get_used_cells_in_octant_by_item", 2384667821)
+    public func `get_used_cells_in_octant_by_item`(_ `octant_coords`: Vector3i, _ `item`: Int64) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            var a1 = `item`
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                `octant_coords`.withStorage { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_used_cells_in_octant_by_item, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_octants_in_bounds = lookupMethod("GridMap", "get_octants_in_bounds", 2489849902)
+    public func `get_octants_in_bounds`(_ `bounds`: AABB) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                `bounds`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_octants_in_bounds, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_octants_in_bounds = lookupMethod("GridMap", "get_used_octants_in_bounds", 2489849902)
+    public func `get_used_octants_in_bounds`(_ `bounds`: AABB) -> GodotArrayOf<Vector3i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector3i> {
+            return GodotArrayOf<Vector3i>(initializing: { result in
+                `bounds`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_used_octants_in_bounds, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_octant_coords_from_cell_coords = lookupMethod("GridMap", "get_octant_coords_from_cell_coords", 2075501597)
+    @inlinable @inline(__always) public func `get_octant_coords_from_cell_coords`(_ `cell_coords`: Vector3i) -> Vector3i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3i {
+            return withUnsafeTemporaryAllocation(of: Vector3i.self, capacity: 1) { result in
+                `cell_coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_octant_coords_from_cell_coords, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_meshes = lookupMethod("GridMap", "get_meshes", 3995934104)
+    public func `get_meshes`() -> GodotArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
+            return GodotArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_meshes, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_bake_meshes = lookupMethod("GridMap", "get_bake_meshes", 2915620761)
+    public func `get_bake_meshes`() -> GodotArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
+            return GodotArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_bake_meshes, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_bake_mesh_instance = lookupMethod("GridMap", "get_bake_mesh_instance", 937000113)
+    public func `get_bake_mesh_instance`(_ `idx`: Int64) -> GodotRID {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
+            var a0 = `idx`
+            return GodotRID(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_bake_mesh_instance, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_baked_meshes = lookupMethod("GridMap", "clear_baked_meshes", 3218959716)
+    @inlinable @inline(__always) public func `clear_baked_meshes`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear_baked_meshes, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_make_baked_meshes = lookupMethod("GridMap", "make_baked_meshes", 3609286057)
+    @inlinable @inline(__always) public func `make_baked_meshes`(_ `gen_lightmap_uv`: Bool = false, _ `lightmap_uv_texel_size`: Double = 0.1) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `gen_lightmap_uv` ? UInt8(1) : UInt8(0)
+            var a1 = `lightmap_uv_texel_size`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_make_baked_meshes, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_show_octants = lookupMethod("GridMap", "set_debug_show_octants", 2586408642)
+    @inlinable @inline(__always) public func `set_debug_show_octants`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_debug_show_octants, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_show_octants = lookupMethod("GridMap", "get_debug_show_octants", 36873697)
+    @inlinable @inline(__always) public func `get_debug_show_octants`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_debug_show_octants, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_octant_color = lookupMethod("GridMap", "set_debug_octant_color", 2920490490)
+    @inlinable @inline(__always) public func `set_debug_octant_color`(_ `color`: Color) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `color`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_debug_octant_color, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_octant_color = lookupMethod("GridMap", "get_debug_octant_color", 3444240500)
+    @inlinable @inline(__always) public func `get_debug_octant_color`() -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_debug_octant_color, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension GridMapEditorPlugin {
+    nonisolated(unsafe) private static let mb_get_current_grid_map = lookupMethod("GridMapEditorPlugin", "get_current_grid_map", 1184264483)
+    public func `get_current_grid_map`() -> GridMap? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_current_grid_map, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        return object as? GridMap
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_selection = lookupMethod("GridMapEditorPlugin", "set_selection", 3659408297)
+    @inlinable @inline(__always) public func `set_selection`(_ `begin`: Vector3i, _ `end`: Vector3i) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `begin`.withStorage { p0 in
+                `end`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_selection, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_selection = lookupMethod("GridMapEditorPlugin", "clear_selection", 3218959716)
+    @inlinable @inline(__always) public func `clear_selection`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear_selection, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_selection = lookupMethod("GridMapEditorPlugin", "get_selection", 1068685055)
+    @inlinable @inline(__always) public func `get_selection`() -> AABB {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
+            return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_selection, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_has_selection = lookupMethod("GridMapEditorPlugin", "has_selection", 36873697)
+    @inlinable @inline(__always) public func `has_selection`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_has_selection, requireHandle(), nil, &result)
+        return result != 0
+}
+    nonisolated(unsafe) private static let mb_get_selected_cells = lookupMethod("GridMapEditorPlugin", "get_selected_cells", 3995934104)
+    public func `get_selected_cells`() -> GodotArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
+            return GodotArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_selected_cells, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_selected_palette_item = lookupMethod("GridMapEditorPlugin", "set_selected_palette_item", 998575451)
+    @inlinable @inline(__always) public func `set_selected_palette_item`(_ `item`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `item`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_selected_palette_item, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_selected_palette_item = lookupMethod("GridMapEditorPlugin", "get_selected_palette_item", 3905245786)
+    @inlinable @inline(__always) public func `get_selected_palette_item`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_selected_palette_item, requireHandle(), nil, &result)
+        return result
+}
+}
+extension GrooveJoint2D {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_length = lookupMethod("GrooveJoint2D", "set_length", 373806689)
+    @inlinable @inline(__always) public func `set_length`(_ `length`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `length`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_length, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_length = lookupMethod("GrooveJoint2D", "get_length", 1740695150)
+    @inlinable @inline(__always) public func `get_length`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_length, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_initial_offset = lookupMethod("GrooveJoint2D", "set_initial_offset", 373806689)
+    @inlinable @inline(__always) public func `set_initial_offset`(_ `offset`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `offset`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_initial_offset, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_initial_offset = lookupMethod("GrooveJoint2D", "get_initial_offset", 1740695150)
+    @inlinable @inline(__always) public func `get_initial_offset`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_initial_offset, requireHandle(), nil, &result)
+        return result
+}
+}
+extension HBoxContainer {
+}
+extension HFlowContainer {
+}
+extension HMACContext {
+    nonisolated(unsafe) private static let mb_start = lookupMethod("HMACContext", "start", 3537364598)
+    public func `start`(_ `hash_type`: HashingContext.HashType, _ `key`: borrowing GodotPackedByteArray) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a0 = `hash_type`.rawValue
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `key`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_start, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_update = lookupMethod("HMACContext", "update", 680677267)
+    public func `update`(_ `data`: borrowing GodotPackedByteArray) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var result: Int64 = 0
+            `data`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_update, __receiver, &arguments, &result)
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_finish = lookupMethod("HMACContext", "finish", 2115431945)
+    public func `finish`() -> GodotPackedByteArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
+            return GodotPackedByteArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_finish, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension HScrollBar {
+}
+extension HSeparator {
+}
+extension HSlider {
+}
+extension HSplitContainer {
+}
+extension HTTPClient {
+    nonisolated(unsafe) private static let mb_connect_to_host = lookupMethod("HTTPClient", "connect_to_host", 504540374)
+    public func `connect_to_host`(_ `host`: borrowing GodotString, _ `port`: Int64 = -1, _ `tls_options`: TLSOptions? = nil) -> Godot.Error {
+        defer { withExtendedLifetime((self, `tls_options`)) { @Sendable in } }
+        let __handle2 = `tls_options`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a1 = `port`
+            var a2 = __handle2
+            var result: Int64 = 0
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_connect_to_host, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_connection = lookupMethod("HTTPClient", "set_connection", 3281897016)
+    public func `set_connection`(_ `connection`: StreamPeer?) {
+        defer { withExtendedLifetime((self, `connection`)) { @Sendable in } }
+        let __handle0 = `connection`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_connection, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_connection = lookupMethod("HTTPClient", "get_connection", 2741655269)
+    public func `get_connection`() -> StreamPeer? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_connection, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? StreamPeer
+}
+    nonisolated(unsafe) private static let mb_request_raw = lookupMethod("HTTPClient", "request_raw", 540161961)
+    public func `request_raw`(_ `method`: HTTPClient.Method, _ `url`: borrowing GodotString, _ `headers`: borrowing GodotPackedStringArray, _ `body`: borrowing GodotPackedByteArray) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a0 = `method`.rawValue
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `url`.withStorage { p1 in
+                    `headers`.withStorage { p2 in
+                        `body`.withStorage { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_request_raw, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                            }
+                        }
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_request = lookupMethod("HTTPClient", "request", 3778990155)
+    public func `request`(_ `method`: HTTPClient.Method, _ `url`: borrowing GodotString, _ `headers`: borrowing GodotPackedStringArray, _ `body`: borrowing GodotString = GodotString("")) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a0 = `method`.rawValue
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `url`.withStorage { p1 in
+                    `headers`.withStorage { p2 in
+                        `body`.withStorage { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_request, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                            }
+                        }
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_close = lookupMethod("HTTPClient", "close", 3218959716)
+    @inlinable @inline(__always) public func `close`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_close, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_has_response = lookupMethod("HTTPClient", "has_response", 36873697)
+    @inlinable @inline(__always) public func `has_response`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_has_response, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_response_chunked = lookupMethod("HTTPClient", "is_response_chunked", 36873697)
+    @inlinable @inline(__always) public func `is_response_chunked`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_response_chunked, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_response_code = lookupMethod("HTTPClient", "get_response_code", 3905245786)
+    @inlinable @inline(__always) public func `get_response_code`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_response_code, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_get_response_headers = lookupMethod("HTTPClient", "get_response_headers", 2981934095)
+    public func `get_response_headers`() -> GodotPackedStringArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedStringArray {
+            return GodotPackedStringArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_response_headers, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_response_headers_as_dictionary = lookupMethod("HTTPClient", "get_response_headers_as_dictionary", 2382534195)
+    public func `get_response_headers_as_dictionary`() -> GodotDictionary {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotDictionary {
+            return GodotDictionary(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_response_headers_as_dictionary, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_response_body_length = lookupMethod("HTTPClient", "get_response_body_length", 3905245786)
+    @inlinable @inline(__always) public func `get_response_body_length`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_response_body_length, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_read_response_body_chunk = lookupMethod("HTTPClient", "read_response_body_chunk", 2115431945)
+    public func `read_response_body_chunk`() -> GodotPackedByteArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
+            return GodotPackedByteArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_read_response_body_chunk, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_read_chunk_size = lookupMethod("HTTPClient", "set_read_chunk_size", 1286410249)
+    @inlinable @inline(__always) public func `set_read_chunk_size`(_ `bytes`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `bytes`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_read_chunk_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_read_chunk_size = lookupMethod("HTTPClient", "get_read_chunk_size", 3905245786)
+    @inlinable @inline(__always) public func `get_read_chunk_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_read_chunk_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_blocking_mode = lookupMethod("HTTPClient", "set_blocking_mode", 2586408642)
+    @inlinable @inline(__always) public func `set_blocking_mode`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_blocking_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_blocking_mode_enabled = lookupMethod("HTTPClient", "is_blocking_mode_enabled", 36873697)
+    @inlinable @inline(__always) public func `is_blocking_mode_enabled`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_blocking_mode_enabled, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_status = lookupMethod("HTTPClient", "get_status", 1426656811)
+    @inlinable @inline(__always) public func `get_status`() -> HTTPClient.Status {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_status, requireHandle(), nil, &result)
+        return HTTPClient.Status(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_poll = lookupMethod("HTTPClient", "poll", 166280745)
+    @inlinable @inline(__always) public func `poll`() -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_poll, requireHandle(), nil, &result)
+        return Godot.Error(rawValue: result)
+}
+    nonisolated(unsafe) private static let mb_set_http_proxy = lookupMethod("HTTPClient", "set_http_proxy", 2956805083)
+    public func `set_http_proxy`(_ `host`: borrowing GodotString, _ `port`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `port`
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_http_proxy, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_https_proxy = lookupMethod("HTTPClient", "set_https_proxy", 2956805083)
+    public func `set_https_proxy`(_ `host`: borrowing GodotString, _ `port`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `port`
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_https_proxy, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_query_string_from_dict = lookupMethod("HTTPClient", "query_string_from_dict", 2538086567)
+    public func `query_string_from_dict`(_ `fields`: borrowing GodotDictionary) -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            return GodotString(initializing: { result in
+                `fields`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_query_string_from_dict, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension HTTPRequest {
+    nonisolated(unsafe) private static let mb_request = lookupMethod("HTTPRequest", "request", 3215244323)
+    public func `request`(_ `url`: borrowing GodotString, _ `custom_headers`: borrowing GodotPackedStringArray = GodotPackedStringArray(), _ `method`: HTTPClient.Method = HTTPClient.Method(rawValue: 0), _ `request_data`: borrowing GodotString = GodotString("")) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a2 = `method`.rawValue
+            var result: Int64 = 0
+            `url`.withStorage { p0 in
+                `custom_headers`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        `request_data`.withStorage { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_request, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                            }
+                        }
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_request_raw = lookupMethod("HTTPRequest", "request_raw", 2714829993)
+    public func `request_raw`(_ `url`: borrowing GodotString, _ `custom_headers`: borrowing GodotPackedStringArray = GodotPackedStringArray(), _ `method`: HTTPClient.Method = HTTPClient.Method(rawValue: 0), _ `request_data_raw`: borrowing GodotPackedByteArray = GodotPackedByteArray()) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a2 = `method`.rawValue
+            var result: Int64 = 0
+            `url`.withStorage { p0 in
+                `custom_headers`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        `request_data_raw`.withStorage { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_request_raw, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                            }
+                        }
+                    }
+                }
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_cancel_request = lookupMethod("HTTPRequest", "cancel_request", 3218959716)
+    @inlinable @inline(__always) public func `cancel_request`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_cancel_request, requireHandle(), nil, nil)
+}
+    nonisolated(unsafe) private static let mb_set_tls_options = lookupMethod("HTTPRequest", "set_tls_options", 2210231844)
+    public func `set_tls_options`(_ `client_options`: TLSOptions?) {
+        defer { withExtendedLifetime((self, `client_options`)) { @Sendable in } }
+        let __handle0 = `client_options`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_tls_options, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_http_client_status = lookupMethod("HTTPRequest", "get_http_client_status", 1426656811)
+    @inlinable @inline(__always) public func `get_http_client_status`() -> HTTPClient.Status {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_http_client_status, requireHandle(), nil, &result)
+        return HTTPClient.Status(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_use_threads = lookupMethod("HTTPRequest", "set_use_threads", 2586408642)
+    @inlinable @inline(__always) public func `set_use_threads`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_use_threads, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_using_threads = lookupMethod("HTTPRequest", "is_using_threads", 36873697)
+    @inlinable @inline(__always) public func `is_using_threads`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_using_threads, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_accept_gzip = lookupMethod("HTTPRequest", "set_accept_gzip", 2586408642)
+    @inlinable @inline(__always) public func `set_accept_gzip`(_ `enable`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enable` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_accept_gzip, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_accepting_gzip = lookupMethod("HTTPRequest", "is_accepting_gzip", 36873697)
+    @inlinable @inline(__always) public func `is_accepting_gzip`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_accepting_gzip, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_body_size_limit = lookupMethod("HTTPRequest", "set_body_size_limit", 1286410249)
+    @inlinable @inline(__always) public func `set_body_size_limit`(_ `bytes`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `bytes`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_body_size_limit, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_body_size_limit = lookupMethod("HTTPRequest", "get_body_size_limit", 3905245786)
+    @inlinable @inline(__always) public func `get_body_size_limit`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_body_size_limit, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_max_redirects = lookupMethod("HTTPRequest", "set_max_redirects", 1286410249)
+    @inlinable @inline(__always) public func `set_max_redirects`(_ `amount`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `amount`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_max_redirects, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_max_redirects = lookupMethod("HTTPRequest", "get_max_redirects", 3905245786)
+    @inlinable @inline(__always) public func `get_max_redirects`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_max_redirects, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_set_download_file = lookupMethod("HTTPRequest", "set_download_file", 83702148)
+    public func `set_download_file`(_ `path`: borrowing GodotString) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `path`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_download_file, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_download_file = lookupMethod("HTTPRequest", "get_download_file", 201670096)
+    public func `get_download_file`() -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            return GodotString(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_download_file, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_keep_partial_download = lookupMethod("HTTPRequest", "set_keep_partial_download", 2586408642)
+    @inlinable @inline(__always) public func `set_keep_partial_download`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_keep_partial_download, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_keeping_partial_download = lookupMethod("HTTPRequest", "is_keeping_partial_download", 36873697)
+    @inlinable @inline(__always) public func `is_keeping_partial_download`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_keeping_partial_download, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_append_to_download_file = lookupMethod("HTTPRequest", "set_append_to_download_file", 2586408642)
+    @inlinable @inline(__always) public func `set_append_to_download_file`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_append_to_download_file, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_appending_to_download_file = lookupMethod("HTTPRequest", "is_appending_to_download_file", 36873697)
+    @inlinable @inline(__always) public func `is_appending_to_download_file`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_appending_to_download_file, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_downloaded_bytes = lookupMethod("HTTPRequest", "get_downloaded_bytes", 3905245786)
+    @inlinable @inline(__always) public func `get_downloaded_bytes`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_downloaded_bytes, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_body_size = lookupMethod("HTTPRequest", "get_body_size", 3905245786)
+    @inlinable @inline(__always) public func `get_body_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_body_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_timeout = lookupMethod("HTTPRequest", "set_timeout", 373806689)
+    @inlinable @inline(__always) public func `set_timeout`(_ `timeout`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `timeout`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_timeout, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_timeout = lookupMethod("HTTPRequest", "get_timeout", 191475506)
+    @inlinable @inline(__always) public func `get_timeout`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_timeout, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_download_chunk_size = lookupMethod("HTTPRequest", "set_download_chunk_size", 1286410249)
+    @inlinable @inline(__always) public func `set_download_chunk_size`(_ `chunk_size`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `chunk_size`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_download_chunk_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_download_chunk_size = lookupMethod("HTTPRequest", "get_download_chunk_size", 3905245786)
+    @inlinable @inline(__always) public func `get_download_chunk_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_download_chunk_size, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_set_http_proxy = lookupMethod("HTTPRequest", "set_http_proxy", 2956805083)
+    public func `set_http_proxy`(_ `host`: borrowing GodotString, _ `port`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `port`
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_http_proxy, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_https_proxy = lookupMethod("HTTPRequest", "set_https_proxy", 2956805083)
+    public func `set_https_proxy`(_ `host`: borrowing GodotString, _ `port`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `port`
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_https_proxy, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+}
+extension HashingContext {
+    @usableFromInline nonisolated(unsafe) internal static let mb_start = lookupMethod("HashingContext", "start", 3940338335)
+    @inlinable @inline(__always) public func `start`(_ `type`: HashingContext.HashType) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var a0 = `type`.rawValue
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_start, __receiver, &arguments, &result)
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_update = lookupMethod("HashingContext", "update", 680677267)
+    public func `update`(_ `chunk`: borrowing GodotPackedByteArray) -> Godot.Error {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
+            var result: Int64 = 0
+            `chunk`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_update, __receiver, &arguments, &result)
+            }
+            return Godot.Error(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_finish = lookupMethod("HashingContext", "finish", 2115431945)
+    public func `finish`() -> GodotPackedByteArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
+            return GodotPackedByteArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_finish, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension HeightMapShape3D {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_map_width = lookupMethod("HeightMapShape3D", "set_map_width", 1286410249)
+    @inlinable @inline(__always) public func `set_map_width`(_ `width`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `width`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_map_width, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_map_width = lookupMethod("HeightMapShape3D", "get_map_width", 3905245786)
+    @inlinable @inline(__always) public func `get_map_width`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_map_width, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_map_depth = lookupMethod("HeightMapShape3D", "set_map_depth", 1286410249)
+    @inlinable @inline(__always) public func `set_map_depth`(_ `height`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `height`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_map_depth, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_map_depth = lookupMethod("HeightMapShape3D", "get_map_depth", 3905245786)
+    @inlinable @inline(__always) public func `get_map_depth`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_map_depth, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_set_map_data = lookupMethod("HeightMapShape3D", "set_map_data", 2899603908)
+    public func `set_map_data`(_ `data`: borrowing GodotPackedFloat32Array) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `data`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_map_data, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_map_data = lookupMethod("HeightMapShape3D", "get_map_data", 675695659)
+    public func `get_map_data`() -> GodotPackedFloat32Array {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedFloat32Array {
+            return GodotPackedFloat32Array(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_map_data, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_min_height = lookupMethod("HeightMapShape3D", "get_min_height", 1740695150)
+    @inlinable @inline(__always) public func `get_min_height`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_min_height, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_max_height = lookupMethod("HeightMapShape3D", "get_max_height", 1740695150)
+    @inlinable @inline(__always) public func `get_max_height`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_max_height, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_update_map_data_from_image = lookupMethod("HeightMapShape3D", "update_map_data_from_image", 2636652979)
+    public func `update_map_data_from_image`(_ `image`: Image?, _ `height_min`: Double, _ `height_max`: Double) {
+        defer { withExtendedLifetime((self, `image`)) { @Sendable in } }
+        let __handle0 = `image`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            var a1 = `height_min`
+            var a2 = `height_max`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_update_map_data_from_image, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+}
+extension HingeJoint3D {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_param = lookupMethod("HingeJoint3D", "set_param", 3082977519)
+    @inlinable @inline(__always) public func `set_param`(_ `param`: HingeJoint3D.Param, _ `value`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `param`.rawValue
+            var a1 = `value`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_param, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_param = lookupMethod("HingeJoint3D", "get_param", 4066002676)
+    @inlinable @inline(__always) public func `get_param`(_ `param`: HingeJoint3D.Param) -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
+            var a0 = `param`.rawValue
+            var result: Double = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_param, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_flag = lookupMethod("HingeJoint3D", "set_flag", 1083494620)
+    @inlinable @inline(__always) public func `set_flag`(_ `flag`: HingeJoint3D.Flag, _ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `flag`.rawValue
+            var a1 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_flag, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_flag = lookupMethod("HingeJoint3D", "get_flag", 2841369610)
+    @inlinable @inline(__always) public func `get_flag`(_ `flag`: HingeJoint3D.Flag) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `flag`.rawValue
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_flag, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension IKModifier3D {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_setting_count = lookupMethod("IKModifier3D", "set_setting_count", 1286410249)
+    @inlinable @inline(__always) public func `set_setting_count`(_ `count`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `count`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_setting_count, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_setting_count = lookupMethod("IKModifier3D", "get_setting_count", 3905245786)
+    @inlinable @inline(__always) public func `get_setting_count`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_setting_count, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_settings = lookupMethod("IKModifier3D", "clear_settings", 3218959716)
+    @inlinable @inline(__always) public func `clear_settings`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear_settings, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_mutable_bone_axes = lookupMethod("IKModifier3D", "set_mutable_bone_axes", 2586408642)
+    @inlinable @inline(__always) public func `set_mutable_bone_axes`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_mutable_bone_axes, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_are_bone_axes_mutable = lookupMethod("IKModifier3D", "are_bone_axes_mutable", 36873697)
+    @inlinable @inline(__always) public func `are_bone_axes_mutable`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_are_bone_axes_mutable, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_reset = lookupMethod("IKModifier3D", "reset", 3218959716)
+    @inlinable @inline(__always) public func `reset`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_reset, requireHandle(), nil, nil)
+}
+}
+extension IP {
+    nonisolated(unsafe) private static let mb_resolve_hostname = lookupMethod("IP", "resolve_hostname", 4283295457)
+    public func `resolve_hostname`(_ `host`: borrowing GodotString, _ `ip_type`: IP.ValueType = IP.ValueType(rawValue: 3)) -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            var a1 = `ip_type`.rawValue
+            return GodotString(initializing: { result in
+                `host`.withStorage { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_resolve_hostname, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_resolve_hostname_addresses = lookupMethod("IP", "resolve_hostname_addresses", 773767525)
+    public func `resolve_hostname_addresses`(_ `host`: borrowing GodotString, _ `ip_type`: IP.ValueType = IP.ValueType(rawValue: 3)) -> GodotPackedStringArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedStringArray {
+            var a1 = `ip_type`.rawValue
+            return GodotPackedStringArray(initializing: { result in
+                `host`.withStorage { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_resolve_hostname_addresses, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_resolve_hostname_queue_item = lookupMethod("IP", "resolve_hostname_queue_item", 1749894742)
+    public func `resolve_hostname_queue_item`(_ `host`: borrowing GodotString, _ `ip_type`: IP.ValueType = IP.ValueType(rawValue: 3)) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a1 = `ip_type`.rawValue
+            var result: Int64 = 0
+            `host`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_resolve_hostname_queue_item, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                    }
+                }
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_resolve_item_status = lookupMethod("IP", "get_resolve_item_status", 3812250196)
+    @inlinable @inline(__always) public func `get_resolve_item_status`(_ `id`: Int64) -> IP.ResolverStatus {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> IP.ResolverStatus {
+            var a0 = `id`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_resolve_item_status, __receiver, &arguments, &result)
+            }
+            return IP.ResolverStatus(rawValue: result)
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_resolve_item_address = lookupMethod("IP", "get_resolve_item_address", 844755477)
+    public func `get_resolve_item_address`(_ `id`: Int64) -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            var a0 = `id`
+            return GodotString(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_resolve_item_address, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_resolve_item_addresses = lookupMethod("IP", "get_resolve_item_addresses", 663333327)
+    public func `get_resolve_item_addresses`(_ `id`: Int64) -> GodotArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
+            var a0 = `id`
+            return GodotArray(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_resolve_item_addresses, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_erase_resolve_item = lookupMethod("IP", "erase_resolve_item", 1286410249)
+    @inlinable @inline(__always) public func `erase_resolve_item`(_ `id`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `id`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_erase_resolve_item, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_local_addresses = lookupMethod("IP", "get_local_addresses", 1139954409)
+    public func `get_local_addresses`() -> GodotPackedStringArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedStringArray {
+            return GodotPackedStringArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_local_addresses, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_local_interfaces = lookupMethod("IP", "get_local_interfaces", 3995934104)
+    public func `get_local_interfaces`() -> GodotArrayOf<GodotDictionary> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotDictionary> {
+            return GodotArrayOf<GodotDictionary>(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_local_interfaces, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_clear_cache = lookupMethod("IP", "clear_cache", 3005725572)
+    public func `clear_cache`(_ `hostname`: borrowing GodotString = GodotString("")) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `hostname`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_clear_cache, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
 }
 }

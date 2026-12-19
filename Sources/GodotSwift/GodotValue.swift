@@ -28,7 +28,7 @@ public func checkVariantType(_ source: UnsafeRawPointer, _ expected: GDExtension
         throw GodotCallError(code: GDEXTENSION_CALL_ERROR_INVALID_ARGUMENT, argument: 0, expected: Int32(expected.rawValue))
     }
 }
-extension Object: GodotValue {
+extension Object: @preconcurrency GodotValue {
     public class var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_OBJECT }
     public class var godotTypeName: String? { nativeClassName }
     public class var godotReferenceSlot: Bool { self is RefCounted.Type }
@@ -55,7 +55,7 @@ extension Object: GodotValue {
         else { retainForNativeReturn(); destination.storeBytes(of: Optional(requireHandle()), as: UnsafeMutableRawPointer?.self) }
     }
 }
-extension Optional: GodotValue where Wrapped: Object {
+@GodotMainActor extension Optional: @preconcurrency GodotValue where Wrapped: Object {
     public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_OBJECT }
     public static var godotTypeName: String? { Wrapped.nativeClassName }
     public static var godotReferenceSlot: Bool { Wrapped.godotReferenceSlot }

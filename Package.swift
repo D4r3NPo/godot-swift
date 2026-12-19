@@ -7,6 +7,7 @@ let package = Package(
     platforms: [.macOS(.v15)],
     products: [
         .plugin(name: "GodotDiscovery", targets: ["GodotDiscovery"]),
+        .library(name: "GodotConcurrency", targets: ["GodotConcurrency"]),
         .library(name: "Godot", targets: ["Godot"]),
         .library(name: "GodotSwift", type: .static, targets: ["GodotSwift"]),
     ],
@@ -28,7 +29,8 @@ let package = Package(
             .product(name: "SwiftCompilerPlugin", package: "swift-syntax"),
         ]),
         .target(name: "GodotSwiftMacros", dependencies: ["GodotSwift", "GodotSwiftPlugin"]),
-        .target(name: "Godot", dependencies: ["GodotSwiftMacros"]),
+        .target(name: "Godot", dependencies: ["GodotSwiftMacros", "GodotConcurrency"]),
+        .target(name: "GodotConcurrency", dependencies: ["GodotSwiftMacros", "GodotSwift"]),
         .testTarget(name: "GodotSwiftTests", dependencies: ["GodotSwift"]),
         .testTarget(name: "DocumentationTests", dependencies: ["GodotSwiftPlugin",
             .product(name: "SwiftParser", package: "swift-syntax"),

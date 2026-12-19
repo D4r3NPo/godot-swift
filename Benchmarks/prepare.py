@@ -17,12 +17,13 @@ pins = {
     "godot-cpp": ("https://github.com/godotengine/godot-cpp.git", "7d69bf214ce5f4bd2a75ce9047f606bdd536e679"),
     "gdext": ("https://github.com/godot-rust/gdext.git", "a800399f6ae5017544a17bbb67e37c71168f404c"),
 }
-backends = ("baseline", "current", "discovery", "swiftgodot", "cpp", "rust", "csharp",
-            "registration-explicit", "registration-discovery")
-swift_backends = {"baseline", "current", "discovery", "swiftgodot",
-                  "registration-explicit", "registration-discovery"}
+backends = ("baseline", "before-default", "phase2", "current", "discovery", "swiftgodot", "cpp", "rust", "csharp",
+            "registration-explicit", "registration-discovery", "concurrency-loaded", "concurrency-active", "concurrency-sleep")
+swift_backends = {"phase2", "before-default", "baseline", "current", "discovery", "swiftgodot",
+                  "registration-explicit", "registration-discovery", "concurrency-loaded", "concurrency-active", "concurrency-sleep"}
 discovery_backends = {"discovery", "registration-discovery"}
 registration_count = 32
+concurrency_backends = {"concurrency-loaded", "concurrency-active", "concurrency-sleep"}
 
 def run(*args, **kwargs):
     return subprocess.run(args, check=True, **kwargs)
@@ -55,7 +56,19 @@ def stage(name):
     if name in swift_backends:
         sources = target / "Sources/BindingBench"
         sources.mkdir(parents=True, exist_ok=True)
-        if name == "baseline":
+        if name in {"before-default", "phase2"}:
+            # Compile the current workload against a pinned API revision.
+            revision = {
+                "before-default": "26e2feeaae636abe413d68921a440a628fead464",
+                "phase2": "d7044851a241fe0c908fa9d4e4887dd7f6215fcf",
+            }[name]
+            dependency = deps / revision / "godot-swift"
+            if not (dependency / "Package.swift").exists():
+                dependency.mkdir(parents=True, exist_ok=True)
+                payload = subprocess.check_output(["git", "-C", repo, "archive", revision,
+                    "Package.swift", "Package.resolved", "Sources", "Plugins", "Tests/DocumentationTests", "Tests/GodotSwiftTests"])
+                run("tar", "-xf", "-", "-C", str(dependency), input=payload)
+        elif name == "baseline":
             dependency = deps / "baseline-source"
             if not (dependency / "Package.swift").exists():
                 dependency.mkdir(parents=True, exist_ok=True)
@@ -84,6 +97,15 @@ def stage(name):
                 entry = entry.replace("types: BenchNode.self", "types: BenchNode.self, " +
                                       ", ".join(f"{n}.self" for n in reversed(class_names)))
                 (project / "registration-count.txt").write_text(str(registration_count))
+            if name in concurrency_backends:
+                shutil.copyfile(suite / "swift/Concurrency.swift", sources / "Concurrency.swift")
+                entry = entry.replace("types: BenchNode.self", "types: BenchNode.self, BenchConcurrency.self")
+            if name == "concurrency-sleep":
+                shutil.copyfile(suite / "sleep/Sleep.swift", sources / "Sleep.swift")
+                shutil.copyfile(suite / "sleep/run.gd", project / "sleep.gd")
+                entry = entry.replace("BenchConcurrency.self)", "BenchConcurrency.self, BenchSleep.self)")
+            if name == "concurrency-active":
+                (project / "concurrency-active.txt").touch()
             (sources / "Entry.swift").write_text(entry)
         identity = dependency.name.lower()
         additional_packages = ""
@@ -93,12 +115,13 @@ def stage(name):
                 ', .package(url: "https://github.com/apple/swift-argument-parser", exact: "1.8.2")'
             )
         extra = f', swiftSettings: [.define("DISCOVERY")], plugins: [.plugin(name: "GodotDiscovery", package: "{identity}") ]' if name in discovery_backends else ""
+        optional_module = f', .product(name: "GodotConcurrency", package: "{identity}")' if name in concurrency_backends else ""
         (target / "Package.swift").write_text(
             '// swift-tools-version: 6.4\nimport PackageDescription\n'
             f'let package = Package(name: "BindingBench", platforms: [.macOS(.v15)], products: ['
             '.library(name: "BindingBench", type: .dynamic, targets: ["BindingBench"])], '
             f'dependencies: [.package(path: {json.dumps(str(dependency))}){additional_packages}], '
-            f'targets: [.target(name: "BindingBench", dependencies: [.product(name: "{product}", package: "{identity}")]{extra})])\n')
+            f'targets: [.target(name: "BindingBench", dependencies: [.product(name: "{product}", package: "{identity}"){optional_module}]{extra})])\n')
     elif name == "cpp":
         for file in ("SConstruct", "bench.cpp"):
             shutil.copyfile(suite / "cpp" / file, target / file)

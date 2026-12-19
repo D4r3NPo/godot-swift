@@ -1,0 +1,105 @@
+import Darwin
+import Dispatch
+import Synchronization
+
+package final class EngineExecutor: SerialExecutor, TaskExecutor {
+    private struct Queue: Sendable {
+        var active = false
+        var jobs: [UnownedJob] = []
+    }
+
+    private let queue = Synchronization.Mutex(Queue())
+
+    package func enqueue(_ job: consuming ExecutorJob) {
+        let job = UnownedJob(job)
+        let queued = queue.withLock {
+            guard $0.active else { return false }
+            $0.jobs.append(job)
+            return true
+        }
+        if !queued { DispatchQueue.main.async { self.run([job]) } }
+    }
+
+    package func checkIsolated() {
+        precondition(pthread_main_np() != 0, "GodotMainActor requires the macOS main thread")
+    }
+
+    package func start() {
+        checkIsolated()
+        queue.withLock {
+            precondition(!$0.active, "Install a single GodotConcurrencyHost")
+            $0.active = true
+        }
+    }
+
+    package func drain() {
+        checkIsolated()
+        run(takeJobs(stopping: false))
+    }
+
+    package func stop() {
+        checkIsolated()
+        // Once the host leaves the tree, pending Swift jobs still get a main-queue executor.
+        let jobs = takeJobs(stopping: true)
+        if !jobs.isEmpty { DispatchQueue.main.async { self.run(jobs) } }
+    }
+
+    private func takeJobs(stopping: Bool) -> [UnownedJob] {
+        queue.withLock {
+            if stopping { $0.active = false }
+            let jobs = $0.jobs
+            $0.jobs = []
+            return jobs
+        }
+    }
+
+    private func run(_ jobs: [UnownedJob]) {
+        checkIsolated()
+        for job in jobs {
+            job.runSynchronously(
+                isolatedTo: asUnownedSerialExecutor(),
+                taskExecutor: asUnownedTaskExecutor()
+            )
+        }
+    }
+}
+
+@globalActor
+public actor GodotMainActor {
+    public static let shared = GodotMainActor()
+    package static let executor = EngineExecutor()
+
+    /// Prefer the engine queue for the entire task, including nonisolated
+    /// continuation work between actor hops in accelerated simulations.
+    @discardableResult
+    public static func task(_ operation: @escaping @GodotMainActor () async -> Void) -> Task<Void, Never> {
+        Task(executorPreference: executor) { await operation() }
+    }
+
+    private init() {}
+
+    public nonisolated var unownedExecutor: UnownedSerialExecutor {
+        Self.executor.asUnownedSerialExecutor()
+    }
+
+    /// For synchronous GDExtension callbacks only. Borrowed C arguments must
+    /// stay in this call. No task, executor hop or pointer transfer is involved.
+    @inlinable @inline(__always)
+    public static func withCallbackArguments<Arguments, Result>(
+        _ arguments: Arguments, _ body: @GodotMainActor (Arguments) -> Result
+    ) -> Result {
+        precondition(pthread_main_np() != 0, "Godot callbacks require the main thread")
+        return withoutActuallyEscaping(body) { operation in
+            unsafeBitCast(operation, to: ((Arguments) -> Result).self)(arguments)
+        }
+    }
+
+    /// Enters isolation from a synchronous Godot callback on macOS.
+    public static func assumeIsolated<T: Sendable>(_ operation: @GodotMainActor () throws -> T) rethrows -> T {
+        Self.executor.checkIsolated()
+        return try withoutActuallyEscaping(operation) { operation in
+            let isolated = unsafeBitCast(operation, to: (() throws -> T).self)
+            return try isolated()
+        }
+    }
+}

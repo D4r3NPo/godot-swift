@@ -6459,8 +6459,8 @@ extension GodotCallable {
         })
     }
     nonisolated(unsafe) private static let constructor2 = api.variant_get_ptr_constructor!(GDEXTENSION_VARIANT_TYPE_CALLABLE, 2)!
-    public init(_ `object_value`: Object?, _ `method`: borrowing GodotStringName) {
-        defer { withExtendedLifetime((`object_value`)) {} }
+    @GodotMainActor public init(_ `object_value`: Object?, _ `method`: borrowing GodotStringName) {
+        defer { withExtendedLifetime((`object_value`)) { @Sendable in } }
         var a0 = `object_value`?.requireHandle()
         self.init(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6520,7 +6520,7 @@ extension GodotCallable {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_object = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_object"), 4008621732)!
-    public borrowing func `get_object`() -> Object? {
+    @GodotMainActor public borrowing func `get_object`() -> Object? {
         var nativeResult: UnsafeMutableRawPointer? = nil
         withStorage { base in Self.builtin_get_object(UnsafeMutableRawPointer(mutating: base), nil, &nativeResult, 0) }
         guard let nativeResult else { return nil }
@@ -6633,8 +6633,8 @@ extension GodotSignal {
         })
     }
     nonisolated(unsafe) private static let constructor2 = api.variant_get_ptr_constructor!(GDEXTENSION_VARIANT_TYPE_SIGNAL, 2)!
-    public init(_ `object_value`: Object?, _ `signal`: borrowing GodotStringName) {
-        defer { withExtendedLifetime((`object_value`)) {} }
+    @GodotMainActor public init(_ `object_value`: Object?, _ `signal`: borrowing GodotStringName) {
+        defer { withExtendedLifetime((`object_value`)) { @Sendable in } }
         var a0 = `object_value`?.requireHandle()
         self.init(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6654,7 +6654,7 @@ extension GodotSignal {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_object = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("get_object"), 4008621732)!
-    public borrowing func `get_object`() -> Object? {
+    @GodotMainActor public borrowing func `get_object`() -> Object? {
         var nativeResult: UnsafeMutableRawPointer? = nil
         withStorage { base in Self.builtin_get_object(UnsafeMutableRawPointer(mutating: base), nil, &nativeResult, 0) }
         guard let nativeResult else { return nil }

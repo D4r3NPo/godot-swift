@@ -1,0 +1,16 @@
+{
+  "godot": "4.8.stable.mono.official.6b1d9928d",
+  "host": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M3",
+  "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)\nTarget: arm64-apple-macosx27.3.0",
+  "revision": "c770921a43f83e5cea955bb00726e5e405a9a909",
+  "backends": [
+    "concurrency-active"
+  ],
+  "rounds": 90,
+  "iterations": 1,
+  "processes": 5,
+  "max_fps": 120,
+  "paced": false,
+  "case": "async_frame"
+}

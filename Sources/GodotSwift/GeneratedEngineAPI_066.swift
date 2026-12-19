@@ -1,1098 +1,2484 @@
 // Generated engine API partition. Do not edit.
 import CGodot
-extension DisplayServer {
-    public static var shared: DisplayServer {
-        guard let singleton = Object.resolve(api.global_get_singleton!(makeName("DisplayServer"))) as? DisplayServer else {
-            fatalError("Godot singleton 'DisplayServer' is unavailable. Check engine initialization and runtime support.")
+extension TileData {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_h = lookupMethod("TileData", "set_flip_h", 2586408642)
+    @inlinable @inline(__always) public func `set_flip_h`(_ `flip_h`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `flip_h` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_flip_h, __receiver, &arguments, nil)
+            }
         }
-        return singleton
-    }
-    @inline(__always) public static func `has_feature`(_ `feature`: DisplayServer.Feature) -> Bool {
-        return shared.`has_feature`(`feature`)
-    }
-    @inline(__always) public static func `get_name`() -> GodotString {
-        return shared.`get_name`()
-    }
-    @inline(__always) public static func `help_set_search_callbacks`(_ `search_callback`: borrowing GodotCallable, _ `action_callback`: borrowing GodotCallable) {
-        shared.`help_set_search_callbacks`(`search_callback`, `action_callback`)
-    }
-    @inline(__always) public static func `global_menu_set_popup_callbacks`(_ `menu_root`: borrowing GodotString, _ `open_callback`: borrowing GodotCallable, _ `close_callback`: borrowing GodotCallable) {
-        shared.`global_menu_set_popup_callbacks`(`menu_root`, `open_callback`, `close_callback`)
-    }
-    @inline(__always) public static func `global_menu_add_submenu_item`(_ `menu_root`: borrowing GodotString, _ `label`: borrowing GodotString, _ `submenu`: borrowing GodotString, _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_submenu_item`(`menu_root`, `label`, `submenu`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_item`(_ `menu_root`: borrowing GodotString, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_item`(`menu_root`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_check_item`(_ `menu_root`: borrowing GodotString, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_check_item`(`menu_root`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_icon_item`(_ `menu_root`: borrowing GodotString, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_icon_item`(`menu_root`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_icon_check_item`(_ `menu_root`: borrowing GodotString, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_icon_check_item`(`menu_root`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_radio_check_item`(_ `menu_root`: borrowing GodotString, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_radio_check_item`(`menu_root`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_icon_radio_check_item`(_ `menu_root`: borrowing GodotString, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_icon_radio_check_item`(`menu_root`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_multistate_item`(_ `menu_root`: borrowing GodotString, _ `label`: borrowing GodotString, _ `max_states`: Int64, _ `default_state`: Int64, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_multistate_item`(`menu_root`, `label`, `max_states`, `default_state`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `global_menu_add_separator`(_ `menu_root`: borrowing GodotString, _ `index`: Int64 = -1) -> Int64 {
-        return shared.`global_menu_add_separator`(`menu_root`, `index`)
-    }
-    @inline(__always) public static func `global_menu_get_item_index_from_text`(_ `menu_root`: borrowing GodotString, _ `text`: borrowing GodotString) -> Int64 {
-        return shared.`global_menu_get_item_index_from_text`(`menu_root`, `text`)
-    }
-    @inline(__always) public static func `global_menu_get_item_index_from_tag`(_ `menu_root`: borrowing GodotString, _ `tag`: borrowing GodotVariant) -> Int64 {
-        return shared.`global_menu_get_item_index_from_tag`(`menu_root`, `tag`)
-    }
-    @inline(__always) public static func `global_menu_is_item_checked`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Bool {
-        return shared.`global_menu_is_item_checked`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_is_item_checkable`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Bool {
-        return shared.`global_menu_is_item_checkable`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_is_item_radio_checkable`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Bool {
-        return shared.`global_menu_is_item_radio_checkable`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_callback`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotCallable {
-        return shared.`global_menu_get_item_callback`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_key_callback`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotCallable {
-        return shared.`global_menu_get_item_key_callback`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_tag`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotVariant {
-        return shared.`global_menu_get_item_tag`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_text`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotString {
-        return shared.`global_menu_get_item_text`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_submenu`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotString {
-        return shared.`global_menu_get_item_submenu`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_accelerator`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Godot.Key {
-        return shared.`global_menu_get_item_accelerator`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_is_item_disabled`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Bool {
-        return shared.`global_menu_is_item_disabled`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_is_item_hidden`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Bool {
-        return shared.`global_menu_is_item_hidden`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_tooltip`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> GodotString {
-        return shared.`global_menu_get_item_tooltip`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_state`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Int64 {
-        return shared.`global_menu_get_item_state`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_max_states`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Int64 {
-        return shared.`global_menu_get_item_max_states`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_icon`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Texture2D? {
-        return shared.`global_menu_get_item_icon`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_get_item_indentation_level`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) -> Int64 {
-        return shared.`global_menu_get_item_indentation_level`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_set_item_checked`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `checked`: Bool) {
-        shared.`global_menu_set_item_checked`(`menu_root`, `idx`, `checked`)
-    }
-    @inline(__always) public static func `global_menu_set_item_checkable`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `checkable`: Bool) {
-        shared.`global_menu_set_item_checkable`(`menu_root`, `idx`, `checkable`)
-    }
-    @inline(__always) public static func `global_menu_set_item_radio_checkable`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `checkable`: Bool) {
-        shared.`global_menu_set_item_radio_checkable`(`menu_root`, `idx`, `checkable`)
-    }
-    @inline(__always) public static func `global_menu_set_item_callback`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `callback`: borrowing GodotCallable) {
-        shared.`global_menu_set_item_callback`(`menu_root`, `idx`, `callback`)
-    }
-    @inline(__always) public static func `global_menu_set_item_hover_callbacks`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `callback`: borrowing GodotCallable) {
-        shared.`global_menu_set_item_hover_callbacks`(`menu_root`, `idx`, `callback`)
-    }
-    @inline(__always) public static func `global_menu_set_item_key_callback`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `key_callback`: borrowing GodotCallable) {
-        shared.`global_menu_set_item_key_callback`(`menu_root`, `idx`, `key_callback`)
-    }
-    @inline(__always) public static func `global_menu_set_item_tag`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `tag`: borrowing GodotVariant) {
-        shared.`global_menu_set_item_tag`(`menu_root`, `idx`, `tag`)
-    }
-    @inline(__always) public static func `global_menu_set_item_text`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `text`: borrowing GodotString) {
-        shared.`global_menu_set_item_text`(`menu_root`, `idx`, `text`)
-    }
-    @inline(__always) public static func `global_menu_set_item_submenu`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `submenu`: borrowing GodotString) {
-        shared.`global_menu_set_item_submenu`(`menu_root`, `idx`, `submenu`)
-    }
-    @inline(__always) public static func `global_menu_set_item_accelerator`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `keycode`: Godot.Key) {
-        shared.`global_menu_set_item_accelerator`(`menu_root`, `idx`, `keycode`)
-    }
-    @inline(__always) public static func `global_menu_set_item_disabled`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `disabled`: Bool) {
-        shared.`global_menu_set_item_disabled`(`menu_root`, `idx`, `disabled`)
-    }
-    @inline(__always) public static func `global_menu_set_item_hidden`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `hidden`: Bool) {
-        shared.`global_menu_set_item_hidden`(`menu_root`, `idx`, `hidden`)
-    }
-    @inline(__always) public static func `global_menu_set_item_tooltip`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `tooltip`: borrowing GodotString) {
-        shared.`global_menu_set_item_tooltip`(`menu_root`, `idx`, `tooltip`)
-    }
-    @inline(__always) public static func `global_menu_set_item_state`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `state`: Int64) {
-        shared.`global_menu_set_item_state`(`menu_root`, `idx`, `state`)
-    }
-    @inline(__always) public static func `global_menu_set_item_max_states`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `max_states`: Int64) {
-        shared.`global_menu_set_item_max_states`(`menu_root`, `idx`, `max_states`)
-    }
-    @inline(__always) public static func `global_menu_set_item_icon`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `icon`: Texture2D?) {
-        shared.`global_menu_set_item_icon`(`menu_root`, `idx`, `icon`)
-    }
-    @inline(__always) public static func `global_menu_set_item_indentation_level`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64, _ `level`: Int64) {
-        shared.`global_menu_set_item_indentation_level`(`menu_root`, `idx`, `level`)
-    }
-    @inline(__always) public static func `global_menu_get_item_count`(_ `menu_root`: borrowing GodotString) -> Int64 {
-        return shared.`global_menu_get_item_count`(`menu_root`)
-    }
-    @inline(__always) public static func `global_menu_remove_item`(_ `menu_root`: borrowing GodotString, _ `idx`: Int64) {
-        shared.`global_menu_remove_item`(`menu_root`, `idx`)
-    }
-    @inline(__always) public static func `global_menu_clear`(_ `menu_root`: borrowing GodotString) {
-        shared.`global_menu_clear`(`menu_root`)
-    }
-    @inline(__always) public static func `global_menu_get_system_menu_roots`() -> GodotDictionary {
-        return shared.`global_menu_get_system_menu_roots`()
-    }
-    @inline(__always) public static func `tts_is_speaking`() -> Bool {
-        return shared.`tts_is_speaking`()
-    }
-    @inline(__always) public static func `tts_is_paused`() -> Bool {
-        return shared.`tts_is_paused`()
-    }
-    @inline(__always) public static func `tts_get_voices`() -> GodotArrayOf<GodotDictionary> {
-        return shared.`tts_get_voices`()
-    }
-    @inline(__always) public static func `tts_get_voices_for_language`(_ `language`: borrowing GodotString) -> GodotPackedStringArray {
-        return shared.`tts_get_voices_for_language`(`language`)
-    }
-    @inline(__always) public static func `tts_speak`(_ `text`: borrowing GodotString, _ `voice`: borrowing GodotString, _ `volume`: Int64 = 50, _ `pitch`: Double = 1.0, _ `rate`: Double = 1.0, _ `utterance_id`: Int64 = 0, _ `interrupt`: Bool = false) {
-        shared.`tts_speak`(`text`, `voice`, `volume`, `pitch`, `rate`, `utterance_id`, `interrupt`)
-    }
-    @inline(__always) public static func `tts_pause`() {
-        shared.`tts_pause`()
-    }
-    @inline(__always) public static func `tts_resume`() {
-        shared.`tts_resume`()
-    }
-    @inline(__always) public static func `tts_stop`() {
-        shared.`tts_stop`()
-    }
-    @inline(__always) public static func `tts_set_utterance_callback`(_ `event`: DisplayServer.TTSUtteranceEvent, _ `callable`: borrowing GodotCallable) {
-        shared.`tts_set_utterance_callback`(`event`, `callable`)
-    }
-    @inline(__always) public static func `is_dark_mode_supported`() -> Bool {
-        return shared.`is_dark_mode_supported`()
-    }
-    @inline(__always) public static func `is_dark_mode`() -> Bool {
-        return shared.`is_dark_mode`()
-    }
-    @inline(__always) public static func `get_accent_color`() -> Color {
-        return shared.`get_accent_color`()
-    }
-    @inline(__always) public static func `get_base_color`() -> Color {
-        return shared.`get_base_color`()
-    }
-    @inline(__always) public static func `set_system_theme_change_callback`(_ `callable`: borrowing GodotCallable) {
-        shared.`set_system_theme_change_callback`(`callable`)
-    }
-    @inline(__always) public static func `mouse_set_mode`(_ `mouse_mode`: DisplayServer.MouseMode) {
-        shared.`mouse_set_mode`(`mouse_mode`)
-    }
-    @inline(__always) public static func `mouse_get_mode`() -> DisplayServer.MouseMode {
-        return shared.`mouse_get_mode`()
-    }
-    @inline(__always) public static func `warp_mouse`(_ `position`: Vector2i) {
-        shared.`warp_mouse`(`position`)
-    }
-    @inline(__always) public static func `mouse_get_position`() -> Vector2i {
-        return shared.`mouse_get_position`()
-    }
-    @inline(__always) public static func `mouse_get_button_state`() -> Godot.MouseButtonMask {
-        return shared.`mouse_get_button_state`()
-    }
-    @inline(__always) public static func `clipboard_set`(_ `clipboard`: borrowing GodotString) {
-        shared.`clipboard_set`(`clipboard`)
-    }
-    @inline(__always) public static func `clipboard_get`() -> GodotString {
-        return shared.`clipboard_get`()
-    }
-    @inline(__always) public static func `clipboard_get_image`() -> Image? {
-        return shared.`clipboard_get_image`()
-    }
-    @inline(__always) public static func `clipboard_has`() -> Bool {
-        return shared.`clipboard_has`()
-    }
-    @inline(__always) public static func `clipboard_has_image`() -> Bool {
-        return shared.`clipboard_has_image`()
-    }
-    @inline(__always) public static func `clipboard_set_primary`(_ `clipboard_primary`: borrowing GodotString) {
-        shared.`clipboard_set_primary`(`clipboard_primary`)
-    }
-    @inline(__always) public static func `clipboard_get_primary`() -> GodotString {
-        return shared.`clipboard_get_primary`()
-    }
-    @inline(__always) public static func `get_display_cutouts`(_ `screen`: Int64 = -1) -> GodotArrayOf<Rect2> {
-        return shared.`get_display_cutouts`(`screen`)
-    }
-    @inline(__always) public static func `get_display_safe_area`(_ `screen`: Int64 = -1) -> Rect2i {
-        return shared.`get_display_safe_area`(`screen`)
-    }
-    @inline(__always) public static func `get_screen_count`() -> Int64 {
-        return shared.`get_screen_count`()
-    }
-    @inline(__always) public static func `get_primary_screen`() -> Int64 {
-        return shared.`get_primary_screen`()
-    }
-    @inline(__always) public static func `get_keyboard_focus_screen`() -> Int64 {
-        return shared.`get_keyboard_focus_screen`()
-    }
-    @inline(__always) public static func `get_screen_from_rect`(_ `rect`: Rect2) -> Int64 {
-        return shared.`get_screen_from_rect`(`rect`)
-    }
-    @inline(__always) public static func `screen_get_position`(_ `screen`: Int64 = -1) -> Vector2i {
-        return shared.`screen_get_position`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_size`(_ `screen`: Int64 = -1) -> Vector2i {
-        return shared.`screen_get_size`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_usable_rect`(_ `screen`: Int64 = -1) -> Rect2i {
-        return shared.`screen_get_usable_rect`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_dpi`(_ `screen`: Int64 = -1) -> Int64 {
-        return shared.`screen_get_dpi`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_scale`(_ `screen`: Int64 = -1) -> Double {
-        return shared.`screen_get_scale`(`screen`)
-    }
-    @inline(__always) public static func `is_touchscreen_available`() -> Bool {
-        return shared.`is_touchscreen_available`()
-    }
-    @inline(__always) public static func `screen_get_max_scale`() -> Double {
-        return shared.`screen_get_max_scale`()
-    }
-    @inline(__always) public static func `screen_get_refresh_rate`(_ `screen`: Int64 = -1) -> Double {
-        return shared.`screen_get_refresh_rate`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_pixel`(_ `position`: Vector2i) -> Color {
-        return shared.`screen_get_pixel`(`position`)
-    }
-    @inline(__always) public static func `screen_get_image`(_ `screen`: Int64 = -1) -> Image? {
-        return shared.`screen_get_image`(`screen`)
-    }
-    @inline(__always) public static func `screen_get_image_rect`(_ `rect`: Rect2i) -> Image? {
-        return shared.`screen_get_image_rect`(`rect`)
-    }
-    @inline(__always) public static func `screen_set_orientation`(_ `orientation`: DisplayServer.ScreenOrientation, _ `screen`: Int64 = -1) {
-        shared.`screen_set_orientation`(`orientation`, `screen`)
-    }
-    @inline(__always) public static func `screen_get_orientation`(_ `screen`: Int64 = -1) -> DisplayServer.ScreenOrientation {
-        return shared.`screen_get_orientation`(`screen`)
-    }
-    @inline(__always) public static func `screen_set_keep_on`(_ `enable`: Bool) {
-        shared.`screen_set_keep_on`(`enable`)
-    }
-    @inline(__always) public static func `screen_is_kept_on`() -> Bool {
-        return shared.`screen_is_kept_on`()
-    }
-    @inline(__always) public static func `get_window_list`() -> GodotPackedInt32Array {
-        return shared.`get_window_list`()
-    }
-    @inline(__always) public static func `get_window_at_screen_position`(_ `position`: Vector2i) -> Int64 {
-        return shared.`get_window_at_screen_position`(`position`)
-    }
-    @inline(__always) public static func `window_get_native_handle`(_ `handle_type`: DisplayServer.HandleType, _ `window_id`: Int64 = 0) -> Int64 {
-        return shared.`window_get_native_handle`(`handle_type`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_active_popup`() -> Int64 {
-        return shared.`window_get_active_popup`()
-    }
-    @inline(__always) public static func `window_set_popup_safe_rect`(_ `window`: Int64, _ `rect`: Rect2i) {
-        shared.`window_set_popup_safe_rect`(`window`, `rect`)
-    }
-    @inline(__always) public static func `window_get_popup_safe_rect`(_ `window`: Int64) -> Rect2i {
-        return shared.`window_get_popup_safe_rect`(`window`)
-    }
-    @inline(__always) public static func `window_set_title`(_ `title`: borrowing GodotString, _ `window_id`: Int64 = 0) {
-        shared.`window_set_title`(`title`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_title_size`(_ `title`: borrowing GodotString, _ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_title_size`(`title`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_mouse_passthrough`(_ `region`: borrowing GodotPackedVector2Array, _ `window_id`: Int64 = 0) {
-        shared.`window_set_mouse_passthrough`(`region`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_current_screen`(_ `window_id`: Int64 = 0) -> Int64 {
-        return shared.`window_get_current_screen`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_current_screen`(_ `screen`: Int64, _ `window_id`: Int64 = 0) {
-        shared.`window_set_current_screen`(`screen`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_position`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_position`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_position_with_decorations`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_position_with_decorations`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_position`(_ `position`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_position`(`position`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_size`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_size`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_size`(_ `size`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_size`(`size`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_rect_changed_callback`(_ `callback`: borrowing GodotCallable, _ `window_id`: Int64 = 0) {
-        shared.`window_set_rect_changed_callback`(`callback`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_window_event_callback`(_ `callback`: borrowing GodotCallable, _ `window_id`: Int64 = 0) {
-        shared.`window_set_window_event_callback`(`callback`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_input_event_callback`(_ `callback`: borrowing GodotCallable, _ `window_id`: Int64 = 0) {
-        shared.`window_set_input_event_callback`(`callback`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_input_text_callback`(_ `callback`: borrowing GodotCallable, _ `window_id`: Int64 = 0) {
-        shared.`window_set_input_text_callback`(`callback`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_drop_files_callback`(_ `callback`: borrowing GodotCallable, _ `window_id`: Int64 = 0) {
-        shared.`window_set_drop_files_callback`(`callback`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_attached_instance_id`(_ `window_id`: Int64 = 0) -> Int64 {
-        return shared.`window_get_attached_instance_id`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_max_size`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_max_size`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_max_size`(_ `max_size`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_max_size`(`max_size`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_min_size`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_min_size`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_min_size`(_ `min_size`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_min_size`(`min_size`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_size_with_decorations`(_ `window_id`: Int64 = 0) -> Vector2i {
-        return shared.`window_get_size_with_decorations`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_mode`(_ `window_id`: Int64 = 0) -> DisplayServer.WindowMode {
-        return shared.`window_get_mode`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_mode`(_ `mode`: DisplayServer.WindowMode, _ `window_id`: Int64 = 0) {
-        shared.`window_set_mode`(`mode`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_flag`(_ `flag`: DisplayServer.WindowFlags, _ `enabled`: Bool, _ `window_id`: Int64 = 0) {
-        shared.`window_set_flag`(`flag`, `enabled`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_flag`(_ `flag`: DisplayServer.WindowFlags, _ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_get_flag`(`flag`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_icon`(_ `icon`: Image?, _ `window_id`: Int64 = 0) {
-        shared.`window_set_icon`(`icon`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_window_buttons_offset`(_ `offset`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_window_buttons_offset`(`offset`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_safe_title_margins`(_ `window_id`: Int64 = 0) -> Vector3i {
-        return shared.`window_get_safe_title_margins`(`window_id`)
-    }
-    @inline(__always) public static func `window_request_attention`(_ `window_id`: Int64 = 0) {
-        shared.`window_request_attention`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_taskbar_progress_value`(_ `value`: Double, _ `window_id`: Int64 = 0) {
-        shared.`window_set_taskbar_progress_value`(`value`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_taskbar_progress_state`(_ `state`: DisplayServer.ProgressState, _ `window_id`: Int64 = 0) {
-        shared.`window_set_taskbar_progress_state`(`state`, `window_id`)
-    }
-    @inline(__always) public static func `window_move_to_foreground`(_ `window_id`: Int64 = 0) {
-        shared.`window_move_to_foreground`(`window_id`)
-    }
-    @inline(__always) public static func `window_is_focused`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_is_focused`(`window_id`)
-    }
-    @inline(__always) public static func `window_can_draw`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_can_draw`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_transient`(_ `window_id`: Int64, _ `parent_window_id`: Int64) {
-        shared.`window_set_transient`(`window_id`, `parent_window_id`)
-    }
-    @inline(__always) public static func `window_set_exclusive`(_ `window_id`: Int64, _ `exclusive`: Bool) {
-        shared.`window_set_exclusive`(`window_id`, `exclusive`)
-    }
-    @inline(__always) public static func `window_set_ime_active`(_ `active`: Bool, _ `window_id`: Int64 = 0) {
-        shared.`window_set_ime_active`(`active`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_ime_position`(_ `position`: Vector2i, _ `window_id`: Int64 = 0) {
-        shared.`window_set_ime_position`(`position`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_vsync_mode`(_ `vsync_mode`: DisplayServer.VSyncMode, _ `window_id`: Int64 = 0) {
-        shared.`window_set_vsync_mode`(`vsync_mode`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_vsync_mode`(_ `window_id`: Int64 = 0) -> DisplayServer.VSyncMode {
-        return shared.`window_get_vsync_mode`(`window_id`)
-    }
-    @inline(__always) public static func `window_is_hdr_output_supported`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_is_hdr_output_supported`(`window_id`)
-    }
-    @inline(__always) public static func `window_request_hdr_output`(_ `enable`: Bool, _ `window_id`: Int64 = 0) {
-        shared.`window_request_hdr_output`(`enable`, `window_id`)
-    }
-    @inline(__always) public static func `window_is_hdr_output_requested`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_is_hdr_output_requested`(`window_id`)
-    }
-    @inline(__always) public static func `window_is_hdr_output_enabled`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_is_hdr_output_enabled`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_hdr_output_reference_luminance`(_ `reference_luminance`: Double, _ `window_id`: Int64 = 0) {
-        shared.`window_set_hdr_output_reference_luminance`(`reference_luminance`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_hdr_output_reference_luminance`(_ `window_id`: Int64 = 0) -> Double {
-        return shared.`window_get_hdr_output_reference_luminance`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_hdr_output_current_reference_luminance`(_ `window_id`: Int64 = 0) -> Double {
-        return shared.`window_get_hdr_output_current_reference_luminance`(`window_id`)
-    }
-    @inline(__always) public static func `window_set_hdr_output_max_luminance`(_ `max_luminance`: Double, _ `window_id`: Int64 = 0) {
-        shared.`window_set_hdr_output_max_luminance`(`max_luminance`, `window_id`)
-    }
-    @inline(__always) public static func `window_get_hdr_output_max_luminance`(_ `window_id`: Int64 = 0) -> Double {
-        return shared.`window_get_hdr_output_max_luminance`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_hdr_output_current_max_luminance`(_ `window_id`: Int64 = 0) -> Double {
-        return shared.`window_get_hdr_output_current_max_luminance`(`window_id`)
-    }
-    @inline(__always) public static func `window_get_output_max_linear_value`(_ `window_id`: Int64 = 0) -> Double {
-        return shared.`window_get_output_max_linear_value`(`window_id`)
-    }
-    @inline(__always) public static func `window_is_maximize_allowed`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`window_is_maximize_allowed`(`window_id`)
-    }
-    @inline(__always) public static func `window_maximize_on_title_dbl_click`() -> Bool {
-        return shared.`window_maximize_on_title_dbl_click`()
-    }
-    @inline(__always) public static func `window_minimize_on_title_dbl_click`() -> Bool {
-        return shared.`window_minimize_on_title_dbl_click`()
-    }
-    @inline(__always) public static func `window_start_drag`(_ `window_id`: Int64 = 0) {
-        shared.`window_start_drag`(`window_id`)
-    }
-    @inline(__always) public static func `window_start_resize`(_ `edge`: DisplayServer.WindowResizeEdge, _ `window_id`: Int64 = 0) {
-        shared.`window_start_resize`(`edge`, `window_id`)
-    }
-    @inline(__always) public static func `window_set_color`(_ `color`: Color) {
-        shared.`window_set_color`(`color`)
-    }
-    @inline(__always) public static func `accessibility_should_increase_contrast`() -> Int64 {
-        return shared.`accessibility_should_increase_contrast`()
-    }
-    @inline(__always) public static func `accessibility_should_reduce_animation`() -> Int64 {
-        return shared.`accessibility_should_reduce_animation`()
-    }
-    @inline(__always) public static func `accessibility_should_reduce_transparency`() -> Int64 {
-        return shared.`accessibility_should_reduce_transparency`()
-    }
-    @inline(__always) public static func `accessibility_screen_reader_active`() -> Int64 {
-        return shared.`accessibility_screen_reader_active`()
-    }
-    @inline(__always) public static func `accessibility_create_element`(_ `window_id`: Int64, _ `role`: DisplayServer.AccessibilityRole) -> GodotRID {
-        return shared.`accessibility_create_element`(`window_id`, `role`)
-    }
-    @inline(__always) public static func `accessibility_create_sub_element`(_ `parent_rid`: GodotRID, _ `role`: DisplayServer.AccessibilityRole, _ `insert_pos`: Int64 = -1) -> GodotRID {
-        return shared.`accessibility_create_sub_element`(`parent_rid`, `role`, `insert_pos`)
-    }
-    @inline(__always) public static func `accessibility_create_sub_text_edit_elements`(_ `parent_rid`: GodotRID, _ `shaped_text`: GodotRID, _ `min_height`: Double, _ `insert_pos`: Int64 = -1, _ `is_last_line`: Bool = false) -> GodotRID {
-        return shared.`accessibility_create_sub_text_edit_elements`(`parent_rid`, `shaped_text`, `min_height`, `insert_pos`, `is_last_line`)
-    }
-    @inline(__always) public static func `accessibility_has_element`(_ `id`: GodotRID) -> Bool {
-        return shared.`accessibility_has_element`(`id`)
-    }
-    @inline(__always) public static func `accessibility_free_element`(_ `id`: GodotRID) {
-        shared.`accessibility_free_element`(`id`)
-    }
-    @inline(__always) public static func `accessibility_element_set_meta`(_ `id`: GodotRID, _ `meta`: borrowing GodotVariant) {
-        shared.`accessibility_element_set_meta`(`id`, `meta`)
-    }
-    @inline(__always) public static func `accessibility_element_get_meta`(_ `id`: GodotRID) -> GodotVariant {
-        return shared.`accessibility_element_get_meta`(`id`)
-    }
-    @inline(__always) public static func `accessibility_set_window_rect`(_ `window_id`: Int64, _ `rect_out`: Rect2, _ `rect_in`: Rect2) {
-        shared.`accessibility_set_window_rect`(`window_id`, `rect_out`, `rect_in`)
-    }
-    @inline(__always) public static func `accessibility_set_window_focused`(_ `window_id`: Int64, _ `focused`: Bool) {
-        shared.`accessibility_set_window_focused`(`window_id`, `focused`)
-    }
-    @inline(__always) public static func `accessibility_update_set_focus`(_ `id`: GodotRID) {
-        shared.`accessibility_update_set_focus`(`id`)
-    }
-    @inline(__always) public static func `accessibility_get_window_root`(_ `window_id`: Int64) -> GodotRID {
-        return shared.`accessibility_get_window_root`(`window_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_role`(_ `id`: GodotRID, _ `role`: DisplayServer.AccessibilityRole) {
-        shared.`accessibility_update_set_role`(`id`, `role`)
-    }
-    @inline(__always) public static func `accessibility_update_set_name`(_ `id`: GodotRID, _ `name`: borrowing GodotString) {
-        shared.`accessibility_update_set_name`(`id`, `name`)
-    }
-    @inline(__always) public static func `accessibility_update_set_extra_info`(_ `id`: GodotRID, _ `name`: borrowing GodotString) {
-        shared.`accessibility_update_set_extra_info`(`id`, `name`)
-    }
-    @inline(__always) public static func `accessibility_update_set_description`(_ `id`: GodotRID, _ `description`: borrowing GodotString) {
-        shared.`accessibility_update_set_description`(`id`, `description`)
-    }
-    @inline(__always) public static func `accessibility_update_set_value`(_ `id`: GodotRID, _ `value`: borrowing GodotString) {
-        shared.`accessibility_update_set_value`(`id`, `value`)
-    }
-    @inline(__always) public static func `accessibility_update_set_tooltip`(_ `id`: GodotRID, _ `tooltip`: borrowing GodotString) {
-        shared.`accessibility_update_set_tooltip`(`id`, `tooltip`)
-    }
-    @inline(__always) public static func `accessibility_update_set_bounds`(_ `id`: GodotRID, _ `rect`: Rect2) {
-        shared.`accessibility_update_set_bounds`(`id`, `rect`)
-    }
-    @inline(__always) public static func `accessibility_update_set_transform`(_ `id`: GodotRID, _ `transform`: Transform2D) {
-        shared.`accessibility_update_set_transform`(`id`, `transform`)
-    }
-    @inline(__always) public static func `accessibility_update_add_child`(_ `id`: GodotRID, _ `child_id`: GodotRID) {
-        shared.`accessibility_update_add_child`(`id`, `child_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_controls`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_controls`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_details`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_details`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_described_by`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_described_by`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_flow_to`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_flow_to`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_labeled_by`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_labeled_by`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_add_related_radio_group`(_ `id`: GodotRID, _ `related_id`: GodotRID) {
-        shared.`accessibility_update_add_related_radio_group`(`id`, `related_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_active_descendant`(_ `id`: GodotRID, _ `other_id`: GodotRID) {
-        shared.`accessibility_update_set_active_descendant`(`id`, `other_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_next_on_line`(_ `id`: GodotRID, _ `other_id`: GodotRID) {
-        shared.`accessibility_update_set_next_on_line`(`id`, `other_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_previous_on_line`(_ `id`: GodotRID, _ `other_id`: GodotRID) {
-        shared.`accessibility_update_set_previous_on_line`(`id`, `other_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_member_of`(_ `id`: GodotRID, _ `group_id`: GodotRID) {
-        shared.`accessibility_update_set_member_of`(`id`, `group_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_in_page_link_target`(_ `id`: GodotRID, _ `other_id`: GodotRID) {
-        shared.`accessibility_update_set_in_page_link_target`(`id`, `other_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_error_message`(_ `id`: GodotRID, _ `other_id`: GodotRID) {
-        shared.`accessibility_update_set_error_message`(`id`, `other_id`)
-    }
-    @inline(__always) public static func `accessibility_update_set_live`(_ `id`: GodotRID, _ `live`: DisplayServer.AccessibilityLiveMode) {
-        shared.`accessibility_update_set_live`(`id`, `live`)
-    }
-    @inline(__always) public static func `accessibility_update_add_action`(_ `id`: GodotRID, _ `action`: DisplayServer.AccessibilityAction, _ `callable`: borrowing GodotCallable) {
-        shared.`accessibility_update_add_action`(`id`, `action`, `callable`)
-    }
-    @inline(__always) public static func `accessibility_update_add_custom_action`(_ `id`: GodotRID, _ `action_id`: Int64, _ `action_description`: borrowing GodotString) {
-        shared.`accessibility_update_add_custom_action`(`id`, `action_id`, `action_description`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_row_count`(_ `id`: GodotRID, _ `count`: Int64) {
-        shared.`accessibility_update_set_table_row_count`(`id`, `count`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_column_count`(_ `id`: GodotRID, _ `count`: Int64) {
-        shared.`accessibility_update_set_table_column_count`(`id`, `count`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_row_index`(_ `id`: GodotRID, _ `index`: Int64) {
-        shared.`accessibility_update_set_table_row_index`(`id`, `index`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_column_index`(_ `id`: GodotRID, _ `index`: Int64) {
-        shared.`accessibility_update_set_table_column_index`(`id`, `index`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_cell_position`(_ `id`: GodotRID, _ `row_index`: Int64, _ `column_index`: Int64) {
-        shared.`accessibility_update_set_table_cell_position`(`id`, `row_index`, `column_index`)
-    }
-    @inline(__always) public static func `accessibility_update_set_table_cell_span`(_ `id`: GodotRID, _ `row_span`: Int64, _ `column_span`: Int64) {
-        shared.`accessibility_update_set_table_cell_span`(`id`, `row_span`, `column_span`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_item_count`(_ `id`: GodotRID, _ `size`: Int64) {
-        shared.`accessibility_update_set_list_item_count`(`id`, `size`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_item_index`(_ `id`: GodotRID, _ `index`: Int64) {
-        shared.`accessibility_update_set_list_item_index`(`id`, `index`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_item_level`(_ `id`: GodotRID, _ `level`: Int64) {
-        shared.`accessibility_update_set_list_item_level`(`id`, `level`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_item_selected`(_ `id`: GodotRID, _ `selected`: Bool) {
-        shared.`accessibility_update_set_list_item_selected`(`id`, `selected`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_item_expanded`(_ `id`: GodotRID, _ `expanded`: Bool) {
-        shared.`accessibility_update_set_list_item_expanded`(`id`, `expanded`)
-    }
-    @inline(__always) public static func `accessibility_update_set_popup_type`(_ `id`: GodotRID, _ `popup`: DisplayServer.AccessibilityPopupType) {
-        shared.`accessibility_update_set_popup_type`(`id`, `popup`)
-    }
-    @inline(__always) public static func `accessibility_update_set_checked`(_ `id`: GodotRID, _ `checekd`: Bool) {
-        shared.`accessibility_update_set_checked`(`id`, `checekd`)
-    }
-    @inline(__always) public static func `accessibility_update_set_num_value`(_ `id`: GodotRID, _ `position`: Double) {
-        shared.`accessibility_update_set_num_value`(`id`, `position`)
-    }
-    @inline(__always) public static func `accessibility_update_set_num_range`(_ `id`: GodotRID, _ `min`: Double, _ `max`: Double) {
-        shared.`accessibility_update_set_num_range`(`id`, `min`, `max`)
-    }
-    @inline(__always) public static func `accessibility_update_set_num_step`(_ `id`: GodotRID, _ `step`: Double) {
-        shared.`accessibility_update_set_num_step`(`id`, `step`)
-    }
-    @inline(__always) public static func `accessibility_update_set_num_jump`(_ `id`: GodotRID, _ `jump`: Double) {
-        shared.`accessibility_update_set_num_jump`(`id`, `jump`)
-    }
-    @inline(__always) public static func `accessibility_update_set_scroll_x`(_ `id`: GodotRID, _ `position`: Double) {
-        shared.`accessibility_update_set_scroll_x`(`id`, `position`)
-    }
-    @inline(__always) public static func `accessibility_update_set_scroll_x_range`(_ `id`: GodotRID, _ `min`: Double, _ `max`: Double) {
-        shared.`accessibility_update_set_scroll_x_range`(`id`, `min`, `max`)
-    }
-    @inline(__always) public static func `accessibility_update_set_scroll_y`(_ `id`: GodotRID, _ `position`: Double) {
-        shared.`accessibility_update_set_scroll_y`(`id`, `position`)
-    }
-    @inline(__always) public static func `accessibility_update_set_scroll_y_range`(_ `id`: GodotRID, _ `min`: Double, _ `max`: Double) {
-        shared.`accessibility_update_set_scroll_y_range`(`id`, `min`, `max`)
-    }
-    @inline(__always) public static func `accessibility_update_set_text_decorations`(_ `id`: GodotRID, _ `underline`: Bool, _ `strikethrough`: Bool, _ `overline`: Bool) {
-        shared.`accessibility_update_set_text_decorations`(`id`, `underline`, `strikethrough`, `overline`)
-    }
-    @inline(__always) public static func `accessibility_update_set_text_align`(_ `id`: GodotRID, _ `align`: Godot.HorizontalAlignment) {
-        shared.`accessibility_update_set_text_align`(`id`, `align`)
-    }
-    @inline(__always) public static func `accessibility_update_set_text_selection`(_ `id`: GodotRID, _ `text_start_id`: GodotRID, _ `start_char`: Int64, _ `text_end_id`: GodotRID, _ `end_char`: Int64) {
-        shared.`accessibility_update_set_text_selection`(`id`, `text_start_id`, `start_char`, `text_end_id`, `end_char`)
-    }
-    @inline(__always) public static func `accessibility_update_set_flag`(_ `id`: GodotRID, _ `flag`: DisplayServer.AccessibilityFlags, _ `value`: Bool) {
-        shared.`accessibility_update_set_flag`(`id`, `flag`, `value`)
-    }
-    @inline(__always) public static func `accessibility_update_set_classname`(_ `id`: GodotRID, _ `classname`: borrowing GodotString) {
-        shared.`accessibility_update_set_classname`(`id`, `classname`)
-    }
-    @inline(__always) public static func `accessibility_update_set_placeholder`(_ `id`: GodotRID, _ `placeholder`: borrowing GodotString) {
-        shared.`accessibility_update_set_placeholder`(`id`, `placeholder`)
-    }
-    @inline(__always) public static func `accessibility_update_set_language`(_ `id`: GodotRID, _ `language`: borrowing GodotString) {
-        shared.`accessibility_update_set_language`(`id`, `language`)
-    }
-    @inline(__always) public static func `accessibility_update_set_text_orientation`(_ `id`: GodotRID, _ `vertical`: Bool) {
-        shared.`accessibility_update_set_text_orientation`(`id`, `vertical`)
-    }
-    @inline(__always) public static func `accessibility_update_set_list_orientation`(_ `id`: GodotRID, _ `vertical`: Bool) {
-        shared.`accessibility_update_set_list_orientation`(`id`, `vertical`)
-    }
-    @inline(__always) public static func `accessibility_update_set_shortcut`(_ `id`: GodotRID, _ `shortcut`: borrowing GodotString) {
-        shared.`accessibility_update_set_shortcut`(`id`, `shortcut`)
-    }
-    @inline(__always) public static func `accessibility_update_set_url`(_ `id`: GodotRID, _ `url`: borrowing GodotString) {
-        shared.`accessibility_update_set_url`(`id`, `url`)
-    }
-    @inline(__always) public static func `accessibility_update_set_role_description`(_ `id`: GodotRID, _ `description`: borrowing GodotString) {
-        shared.`accessibility_update_set_role_description`(`id`, `description`)
-    }
-    @inline(__always) public static func `accessibility_update_set_state_description`(_ `id`: GodotRID, _ `description`: borrowing GodotString) {
-        shared.`accessibility_update_set_state_description`(`id`, `description`)
-    }
-    @inline(__always) public static func `accessibility_update_set_color_value`(_ `id`: GodotRID, _ `color`: Color) {
-        shared.`accessibility_update_set_color_value`(`id`, `color`)
-    }
-    @inline(__always) public static func `accessibility_update_set_background_color`(_ `id`: GodotRID, _ `color`: Color) {
-        shared.`accessibility_update_set_background_color`(`id`, `color`)
-    }
-    @inline(__always) public static func `accessibility_update_set_foreground_color`(_ `id`: GodotRID, _ `color`: Color) {
-        shared.`accessibility_update_set_foreground_color`(`id`, `color`)
-    }
-    @inline(__always) public static func `ime_get_selection`() -> Vector2i {
-        return shared.`ime_get_selection`()
-    }
-    @inline(__always) public static func `ime_get_text`() -> GodotString {
-        return shared.`ime_get_text`()
-    }
-    @inline(__always) public static func `virtual_keyboard_show`(_ `existing_text`: borrowing GodotString, _ `position`: Rect2 = Rect2(0, 0, 0, 0), _ `type`: DisplayServer.VirtualKeyboardType = DisplayServer.VirtualKeyboardType(rawValue: 0), _ `max_length`: Int64 = -1, _ `cursor_start`: Int64 = -1, _ `cursor_end`: Int64 = -1) {
-        shared.`virtual_keyboard_show`(`existing_text`, `position`, `type`, `max_length`, `cursor_start`, `cursor_end`)
-    }
-    @inline(__always) public static func `virtual_keyboard_hide`() {
-        shared.`virtual_keyboard_hide`()
-    }
-    @inline(__always) public static func `virtual_keyboard_get_height`() -> Int64 {
-        return shared.`virtual_keyboard_get_height`()
-    }
-    @inline(__always) public static func `has_hardware_keyboard`() -> Bool {
-        return shared.`has_hardware_keyboard`()
-    }
-    @inline(__always) public static func `set_hardware_keyboard_connection_change_callback`(_ `callable`: borrowing GodotCallable) {
-        shared.`set_hardware_keyboard_connection_change_callback`(`callable`)
-    }
-    @inline(__always) public static func `cursor_set_shape`(_ `shape`: DisplayServer.CursorShape) {
-        shared.`cursor_set_shape`(`shape`)
-    }
-    @inline(__always) public static func `cursor_get_shape`() -> DisplayServer.CursorShape {
-        return shared.`cursor_get_shape`()
-    }
-    @inline(__always) public static func `cursor_set_custom_image`(_ `cursor`: Resource?, _ `shape`: DisplayServer.CursorShape = DisplayServer.CursorShape(rawValue: 0), _ `hotspot`: Vector2 = Vector2(0, 0)) {
-        shared.`cursor_set_custom_image`(`cursor`, `shape`, `hotspot`)
-    }
-    @inline(__always) public static func `send_toast_notification`(_ `title`: borrowing GodotString, _ `text`: borrowing GodotString, _ `image`: Texture2D?, _ `callback`: borrowing GodotCallable) -> Int64 {
-        return shared.`send_toast_notification`(`title`, `text`, `image`, `callback`)
-    }
-    @inline(__always) public static func `hide_toast_notification`(_ `id`: Int64) {
-        shared.`hide_toast_notification`(`id`)
-    }
-    @inline(__always) public static func `get_swap_cancel_ok`() -> Bool {
-        return shared.`get_swap_cancel_ok`()
-    }
-    @inline(__always) public static func `enable_for_stealing_focus`(_ `process_id`: Int64) {
-        shared.`enable_for_stealing_focus`(`process_id`)
-    }
-    @inline(__always) public static func `dialog_show`(_ `title`: borrowing GodotString, _ `description`: borrowing GodotString, _ `buttons`: borrowing GodotPackedStringArray, _ `callback`: borrowing GodotCallable) -> Godot.Error {
-        return shared.`dialog_show`(`title`, `description`, `buttons`, `callback`)
-    }
-    @inline(__always) public static func `dialog_input_text`(_ `title`: borrowing GodotString, _ `description`: borrowing GodotString, _ `existing_text`: borrowing GodotString, _ `callback`: borrowing GodotCallable) -> Godot.Error {
-        return shared.`dialog_input_text`(`title`, `description`, `existing_text`, `callback`)
-    }
-    @inline(__always) public static func `file_dialog_show`(_ `title`: borrowing GodotString, _ `current_directory`: borrowing GodotString, _ `filename`: borrowing GodotString, _ `show_hidden`: Bool, _ `mode`: DisplayServer.FileDialogMode, _ `filters`: borrowing GodotPackedStringArray, _ `callback`: borrowing GodotCallable, _ `parent_window_id`: Int64 = 0) -> Godot.Error {
-        return shared.`file_dialog_show`(`title`, `current_directory`, `filename`, `show_hidden`, `mode`, `filters`, `callback`, `parent_window_id`)
-    }
-    @inline(__always) public static func `file_dialog_with_options_show`(_ `title`: borrowing GodotString, _ `current_directory`: borrowing GodotString, _ `root`: borrowing GodotString, _ `filename`: borrowing GodotString, _ `show_hidden`: Bool, _ `mode`: DisplayServer.FileDialogMode, _ `filters`: borrowing GodotPackedStringArray, _ `options`: borrowing GodotArrayOf<GodotDictionary>, _ `callback`: borrowing GodotCallable, _ `parent_window_id`: Int64 = 0) -> Godot.Error {
-        return shared.`file_dialog_with_options_show`(`title`, `current_directory`, `root`, `filename`, `show_hidden`, `mode`, `filters`, `options`, `callback`, `parent_window_id`)
-    }
-    @inline(__always) public static func `beep`() {
-        shared.`beep`()
-    }
-    @inline(__always) public static func `keyboard_get_layout_count`() -> Int64 {
-        return shared.`keyboard_get_layout_count`()
-    }
-    @inline(__always) public static func `keyboard_get_current_layout`() -> Int64 {
-        return shared.`keyboard_get_current_layout`()
-    }
-    @inline(__always) public static func `keyboard_set_current_layout`(_ `index`: Int64) {
-        shared.`keyboard_set_current_layout`(`index`)
-    }
-    @inline(__always) public static func `keyboard_get_layout_language`(_ `index`: Int64) -> GodotString {
-        return shared.`keyboard_get_layout_language`(`index`)
-    }
-    @inline(__always) public static func `keyboard_get_layout_name`(_ `index`: Int64) -> GodotString {
-        return shared.`keyboard_get_layout_name`(`index`)
-    }
-    @inline(__always) public static func `keyboard_get_keycode_from_physical`(_ `keycode`: Godot.Key) -> Godot.Key {
-        return shared.`keyboard_get_keycode_from_physical`(`keycode`)
-    }
-    @inline(__always) public static func `keyboard_get_label_from_physical`(_ `keycode`: Godot.Key) -> Godot.Key {
-        return shared.`keyboard_get_label_from_physical`(`keycode`)
-    }
-    @inline(__always) public static func `show_emoji_and_symbol_picker`() {
-        shared.`show_emoji_and_symbol_picker`()
-    }
-    @inline(__always) public static func `color_picker`(_ `callback`: borrowing GodotCallable) -> Bool {
-        return shared.`color_picker`(`callback`)
-    }
-    @inline(__always) public static func `process_events`() {
-        shared.`process_events`()
-    }
-    @inline(__always) public static func `force_process_and_drop_events`() {
-        shared.`force_process_and_drop_events`()
-    }
-    @inline(__always) public static func `set_native_icon`(_ `filename`: borrowing GodotString) {
-        shared.`set_native_icon`(`filename`)
-    }
-    @inline(__always) public static func `set_icon`(_ `image`: Image?) {
-        shared.`set_icon`(`image`)
-    }
-    @inline(__always) public static func `create_status_indicator`(_ `icon`: Texture2D?, _ `tooltip`: borrowing GodotString, _ `callback`: borrowing GodotCallable) -> Int64 {
-        return shared.`create_status_indicator`(`icon`, `tooltip`, `callback`)
-    }
-    @inline(__always) public static func `status_indicator_set_icon`(_ `id`: Int64, _ `icon`: Texture2D?) {
-        shared.`status_indicator_set_icon`(`id`, `icon`)
-    }
-    @inline(__always) public static func `status_indicator_set_tooltip`(_ `id`: Int64, _ `tooltip`: borrowing GodotString) {
-        shared.`status_indicator_set_tooltip`(`id`, `tooltip`)
-    }
-    @inline(__always) public static func `status_indicator_set_menu`(_ `id`: Int64, _ `menu_rid`: GodotRID) {
-        shared.`status_indicator_set_menu`(`id`, `menu_rid`)
-    }
-    @inline(__always) public static func `status_indicator_set_callback`(_ `id`: Int64, _ `callback`: borrowing GodotCallable) {
-        shared.`status_indicator_set_callback`(`id`, `callback`)
-    }
-    @inline(__always) public static func `status_indicator_get_rect`(_ `id`: Int64) -> Rect2 {
-        return shared.`status_indicator_get_rect`(`id`)
-    }
-    @inline(__always) public static func `delete_status_indicator`(_ `id`: Int64) {
-        shared.`delete_status_indicator`(`id`)
-    }
-    @inline(__always) public static func `tablet_get_driver_count`() -> Int64 {
-        return shared.`tablet_get_driver_count`()
-    }
-    @inline(__always) public static func `tablet_get_driver_name`(_ `idx`: Int64) -> GodotString {
-        return shared.`tablet_get_driver_name`(`idx`)
-    }
-    @inline(__always) public static func `tablet_get_current_driver`() -> GodotString {
-        return shared.`tablet_get_current_driver`()
-    }
-    @inline(__always) public static func `tablet_set_current_driver`(_ `name`: borrowing GodotString) {
-        shared.`tablet_set_current_driver`(`name`)
-    }
-    @inline(__always) public static func `is_window_transparency_available`() -> Bool {
-        return shared.`is_window_transparency_available`()
-    }
-    @inline(__always) public static func `register_additional_output`(_ `object_value`: Object?) {
-        shared.`register_additional_output`(`object_value`)
-    }
-    @inline(__always) public static func `unregister_additional_output`(_ `object_value`: Object?) {
-        shared.`unregister_additional_output`(`object_value`)
-    }
-    @inline(__always) public static func `has_additional_outputs`() -> Bool {
-        return shared.`has_additional_outputs`()
-    }
-    @inline(__always) public static func `is_in_pip_mode`(_ `window_id`: Int64 = 0) -> Bool {
-        return shared.`is_in_pip_mode`(`window_id`)
-    }
-    @inline(__always) public static func `pip_mode_enter`(_ `window_id`: Int64 = 0) {
-        shared.`pip_mode_enter`(`window_id`)
-    }
-    @inline(__always) public static func `pip_mode_set_aspect_ratio`(_ `numerator`: Int64, _ `denominator`: Int64, _ `window_id`: Int64 = 0) {
-        shared.`pip_mode_set_aspect_ratio`(`numerator`, `denominator`, `window_id`)
-    }
-    @inline(__always) public static func `pip_mode_set_auto_enter_on_background`(_ `auto_enter_on_background`: Bool, _ `window_id`: Int64 = 0) {
-        shared.`pip_mode_set_auto_enter_on_background`(`auto_enter_on_background`, `window_id`)
-    }
+        __ptrcall(requireHandle())
 }
-extension NativeMenu {
-    public static var shared: NativeMenu {
-        guard let singleton = Object.resolve(api.global_get_singleton!(makeName("NativeMenu"))) as? NativeMenu else {
-            fatalError("Godot singleton 'NativeMenu' is unavailable. Check engine initialization and runtime support.")
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_flip_h = lookupMethod("TileData", "get_flip_h", 36873697)
+    @inlinable @inline(__always) public func `get_flip_h`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_flip_h, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_v = lookupMethod("TileData", "set_flip_v", 2586408642)
+    @inlinable @inline(__always) public func `set_flip_v`(_ `flip_v`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `flip_v` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_flip_v, __receiver, &arguments, nil)
+            }
         }
-        return singleton
-    }
-    @inline(__always) public static func `has_feature`(_ `feature`: NativeMenu.Feature) -> Bool {
-        return shared.`has_feature`(`feature`)
-    }
-    @inline(__always) public static func `has_system_menu`(_ `menu_id`: NativeMenu.SystemMenus) -> Bool {
-        return shared.`has_system_menu`(`menu_id`)
-    }
-    @inline(__always) public static func `get_system_menu`(_ `menu_id`: NativeMenu.SystemMenus) -> GodotRID {
-        return shared.`get_system_menu`(`menu_id`)
-    }
-    @inline(__always) public static func `get_system_menu_name`(_ `menu_id`: NativeMenu.SystemMenus) -> GodotString {
-        return shared.`get_system_menu_name`(`menu_id`)
-    }
-    @inline(__always) public static func `get_system_menu_text`(_ `menu_id`: NativeMenu.SystemMenus) -> GodotString {
-        return shared.`get_system_menu_text`(`menu_id`)
-    }
-    @inline(__always) public static func `set_system_menu_text`(_ `menu_id`: NativeMenu.SystemMenus, _ `name`: borrowing GodotString) {
-        shared.`set_system_menu_text`(`menu_id`, `name`)
-    }
-    @inline(__always) public static func `create_menu`() -> GodotRID {
-        return shared.`create_menu`()
-    }
-    @inline(__always) public static func `has_menu`(_ `rid`: GodotRID) -> Bool {
-        return shared.`has_menu`(`rid`)
-    }
-    @inline(__always) public static func `free_menu`(_ `rid`: GodotRID) {
-        shared.`free_menu`(`rid`)
-    }
-    @inline(__always) public static func `get_size`(_ `rid`: GodotRID) -> Vector2 {
-        return shared.`get_size`(`rid`)
-    }
-    @inline(__always) public static func `popup`(_ `rid`: GodotRID, _ `position`: Vector2i) {
-        shared.`popup`(`rid`, `position`)
-    }
-    @inline(__always) public static func `set_interface_direction`(_ `rid`: GodotRID, _ `is_rtl`: Bool) {
-        shared.`set_interface_direction`(`rid`, `is_rtl`)
-    }
-    @inline(__always) public static func `set_popup_open_callback`(_ `rid`: GodotRID, _ `callback`: borrowing GodotCallable) {
-        shared.`set_popup_open_callback`(`rid`, `callback`)
-    }
-    @inline(__always) public static func `get_popup_open_callback`(_ `rid`: GodotRID) -> GodotCallable {
-        return shared.`get_popup_open_callback`(`rid`)
-    }
-    @inline(__always) public static func `set_popup_close_callback`(_ `rid`: GodotRID, _ `callback`: borrowing GodotCallable) {
-        shared.`set_popup_close_callback`(`rid`, `callback`)
-    }
-    @inline(__always) public static func `get_popup_close_callback`(_ `rid`: GodotRID) -> GodotCallable {
-        return shared.`get_popup_close_callback`(`rid`)
-    }
-    @inline(__always) public static func `set_minimum_width`(_ `rid`: GodotRID, _ `width`: Double) {
-        shared.`set_minimum_width`(`rid`, `width`)
-    }
-    @inline(__always) public static func `get_minimum_width`(_ `rid`: GodotRID) -> Double {
-        return shared.`get_minimum_width`(`rid`)
-    }
-    @inline(__always) public static func `is_opened`(_ `rid`: GodotRID) -> Bool {
-        return shared.`is_opened`(`rid`)
-    }
-    @inline(__always) public static func `add_submenu_item`(_ `rid`: GodotRID, _ `label`: borrowing GodotString, _ `submenu_rid`: GodotRID, _ `tag`: borrowing GodotVariant = GodotVariant(), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_submenu_item`(`rid`, `label`, `submenu_rid`, `tag`, `index`)
-    }
-    @inline(__always) public static func `add_item`(_ `rid`: GodotRID, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_item`(`rid`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_check_item`(_ `rid`: GodotRID, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_check_item`(`rid`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_icon_item`(_ `rid`: GodotRID, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_icon_item`(`rid`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_icon_check_item`(_ `rid`: GodotRID, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_icon_check_item`(`rid`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_radio_check_item`(_ `rid`: GodotRID, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_radio_check_item`(`rid`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_icon_radio_check_item`(_ `rid`: GodotRID, _ `icon`: Texture2D?, _ `label`: borrowing GodotString, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_icon_radio_check_item`(`rid`, `icon`, `label`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_multistate_item`(_ `rid`: GodotRID, _ `label`: borrowing GodotString, _ `max_states`: Int64, _ `default_state`: Int64, _ `callback`: borrowing GodotCallable = GodotCallable(), _ `key_callback`: borrowing GodotCallable = GodotCallable(), _ `tag`: borrowing GodotVariant = GodotVariant(), _ `accelerator`: Godot.Key = Godot.Key(rawValue: 0), _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_multistate_item`(`rid`, `label`, `max_states`, `default_state`, `callback`, `key_callback`, `tag`, `accelerator`, `index`)
-    }
-    @inline(__always) public static func `add_separator`(_ `rid`: GodotRID, _ `index`: Int64 = -1) -> Int64 {
-        return shared.`add_separator`(`rid`, `index`)
-    }
-    @inline(__always) public static func `find_item_index_with_text`(_ `rid`: GodotRID, _ `text`: borrowing GodotString) -> Int64 {
-        return shared.`find_item_index_with_text`(`rid`, `text`)
-    }
-    @inline(__always) public static func `find_item_index_with_tag`(_ `rid`: GodotRID, _ `tag`: borrowing GodotVariant) -> Int64 {
-        return shared.`find_item_index_with_tag`(`rid`, `tag`)
-    }
-    @inline(__always) public static func `find_item_index_with_submenu`(_ `rid`: GodotRID, _ `submenu_rid`: GodotRID) -> Int64 {
-        return shared.`find_item_index_with_submenu`(`rid`, `submenu_rid`)
-    }
-    @inline(__always) public static func `is_item_checked`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_checked`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `is_item_indeterminate`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_indeterminate`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `is_item_checkable`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_checkable`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `is_item_radio_checkable`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_radio_checkable`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_callback`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotCallable {
-        return shared.`get_item_callback`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_key_callback`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotCallable {
-        return shared.`get_item_key_callback`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_tag`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotVariant {
-        return shared.`get_item_tag`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_text`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotString {
-        return shared.`get_item_text`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_submenu`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotRID {
-        return shared.`get_item_submenu`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_accelerator`(_ `rid`: GodotRID, _ `idx`: Int64) -> Godot.Key {
-        return shared.`get_item_accelerator`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `is_item_disabled`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_disabled`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `is_item_hidden`(_ `rid`: GodotRID, _ `idx`: Int64) -> Bool {
-        return shared.`is_item_hidden`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_tooltip`(_ `rid`: GodotRID, _ `idx`: Int64) -> GodotString {
-        return shared.`get_item_tooltip`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_state`(_ `rid`: GodotRID, _ `idx`: Int64) -> Int64 {
-        return shared.`get_item_state`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_max_states`(_ `rid`: GodotRID, _ `idx`: Int64) -> Int64 {
-        return shared.`get_item_max_states`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_icon`(_ `rid`: GodotRID, _ `idx`: Int64) -> Texture2D? {
-        return shared.`get_item_icon`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `get_item_indentation_level`(_ `rid`: GodotRID, _ `idx`: Int64) -> Int64 {
-        return shared.`get_item_indentation_level`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `set_item_checked`(_ `rid`: GodotRID, _ `idx`: Int64, _ `checked`: Bool) {
-        shared.`set_item_checked`(`rid`, `idx`, `checked`)
-    }
-    @inline(__always) public static func `set_item_indeterminate`(_ `rid`: GodotRID, _ `idx`: Int64, _ `indeterminate`: Bool) {
-        shared.`set_item_indeterminate`(`rid`, `idx`, `indeterminate`)
-    }
-    @inline(__always) public static func `set_item_checkable`(_ `rid`: GodotRID, _ `idx`: Int64, _ `checkable`: Bool) {
-        shared.`set_item_checkable`(`rid`, `idx`, `checkable`)
-    }
-    @inline(__always) public static func `set_item_radio_checkable`(_ `rid`: GodotRID, _ `idx`: Int64, _ `checkable`: Bool) {
-        shared.`set_item_radio_checkable`(`rid`, `idx`, `checkable`)
-    }
-    @inline(__always) public static func `set_item_callback`(_ `rid`: GodotRID, _ `idx`: Int64, _ `callback`: borrowing GodotCallable) {
-        shared.`set_item_callback`(`rid`, `idx`, `callback`)
-    }
-    @inline(__always) public static func `set_item_hover_callbacks`(_ `rid`: GodotRID, _ `idx`: Int64, _ `callback`: borrowing GodotCallable) {
-        shared.`set_item_hover_callbacks`(`rid`, `idx`, `callback`)
-    }
-    @inline(__always) public static func `set_item_key_callback`(_ `rid`: GodotRID, _ `idx`: Int64, _ `key_callback`: borrowing GodotCallable) {
-        shared.`set_item_key_callback`(`rid`, `idx`, `key_callback`)
-    }
-    @inline(__always) public static func `set_item_tag`(_ `rid`: GodotRID, _ `idx`: Int64, _ `tag`: borrowing GodotVariant) {
-        shared.`set_item_tag`(`rid`, `idx`, `tag`)
-    }
-    @inline(__always) public static func `set_item_text`(_ `rid`: GodotRID, _ `idx`: Int64, _ `text`: borrowing GodotString) {
-        shared.`set_item_text`(`rid`, `idx`, `text`)
-    }
-    @inline(__always) public static func `set_item_submenu`(_ `rid`: GodotRID, _ `idx`: Int64, _ `submenu_rid`: GodotRID) {
-        shared.`set_item_submenu`(`rid`, `idx`, `submenu_rid`)
-    }
-    @inline(__always) public static func `set_item_accelerator`(_ `rid`: GodotRID, _ `idx`: Int64, _ `keycode`: Godot.Key) {
-        shared.`set_item_accelerator`(`rid`, `idx`, `keycode`)
-    }
-    @inline(__always) public static func `set_item_disabled`(_ `rid`: GodotRID, _ `idx`: Int64, _ `disabled`: Bool) {
-        shared.`set_item_disabled`(`rid`, `idx`, `disabled`)
-    }
-    @inline(__always) public static func `set_item_hidden`(_ `rid`: GodotRID, _ `idx`: Int64, _ `hidden`: Bool) {
-        shared.`set_item_hidden`(`rid`, `idx`, `hidden`)
-    }
-    @inline(__always) public static func `set_item_tooltip`(_ `rid`: GodotRID, _ `idx`: Int64, _ `tooltip`: borrowing GodotString) {
-        shared.`set_item_tooltip`(`rid`, `idx`, `tooltip`)
-    }
-    @inline(__always) public static func `set_item_state`(_ `rid`: GodotRID, _ `idx`: Int64, _ `state`: Int64) {
-        shared.`set_item_state`(`rid`, `idx`, `state`)
-    }
-    @inline(__always) public static func `set_item_max_states`(_ `rid`: GodotRID, _ `idx`: Int64, _ `max_states`: Int64) {
-        shared.`set_item_max_states`(`rid`, `idx`, `max_states`)
-    }
-    @inline(__always) public static func `set_item_icon`(_ `rid`: GodotRID, _ `idx`: Int64, _ `icon`: Texture2D?) {
-        shared.`set_item_icon`(`rid`, `idx`, `icon`)
-    }
-    @inline(__always) public static func `set_item_indentation_level`(_ `rid`: GodotRID, _ `idx`: Int64, _ `level`: Int64) {
-        shared.`set_item_indentation_level`(`rid`, `idx`, `level`)
-    }
-    @inline(__always) public static func `set_item_index`(_ `rid`: GodotRID, _ `idx`: Int64, _ `target_idx`: Int64) -> Int64 {
-        return shared.`set_item_index`(`rid`, `idx`, `target_idx`)
-    }
-    @inline(__always) public static func `get_item_count`(_ `rid`: GodotRID) -> Int64 {
-        return shared.`get_item_count`(`rid`)
-    }
-    @inline(__always) public static func `is_system_menu`(_ `rid`: GodotRID) -> Bool {
-        return shared.`is_system_menu`(`rid`)
-    }
-    @inline(__always) public static func `remove_item`(_ `rid`: GodotRID, _ `idx`: Int64) {
-        shared.`remove_item`(`rid`, `idx`)
-    }
-    @inline(__always) public static func `clear`(_ `rid`: GodotRID) {
-        shared.`clear`(`rid`)
-    }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_flip_v = lookupMethod("TileData", "get_flip_v", 36873697)
+    @inlinable @inline(__always) public func `get_flip_v`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_flip_v, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_transpose = lookupMethod("TileData", "set_transpose", 2586408642)
+    @inlinable @inline(__always) public func `set_transpose`(_ `transpose`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `transpose` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_transpose, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_transpose = lookupMethod("TileData", "get_transpose", 36873697)
+    @inlinable @inline(__always) public func `get_transpose`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_transpose, requireHandle(), nil, &result)
+        return result != 0
+}
+    nonisolated(unsafe) private static let mb_set_material = lookupMethod("TileData", "set_material", 2757459619)
+    public func `set_material`(_ `material`: Material?) {
+        defer { withExtendedLifetime((self, `material`)) { @Sendable in } }
+        let __handle0 = `material`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_material, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_material = lookupMethod("TileData", "get_material", 5934680)
+    public func `get_material`() -> Material? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_material, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? Material
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_texture_origin = lookupMethod("TileData", "set_texture_origin", 1130785943)
+    @inlinable @inline(__always) public func `set_texture_origin`(_ `texture_origin`: Vector2i) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `texture_origin`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_texture_origin, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_texture_origin = lookupMethod("TileData", "get_texture_origin", 3690982128)
+    @inlinable @inline(__always) public func `get_texture_origin`() -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_texture_origin, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_modulate = lookupMethod("TileData", "set_modulate", 2920490490)
+    @inlinable @inline(__always) public func `set_modulate`(_ `modulate`: Color) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `modulate`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_modulate, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_modulate = lookupMethod("TileData", "get_modulate", 3444240500)
+    @inlinable @inline(__always) public func `get_modulate`() -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_modulate, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_z_index = lookupMethod("TileData", "set_z_index", 1286410249)
+    @inlinable @inline(__always) public func `set_z_index`(_ `z_index`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `z_index`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_z_index, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_z_index = lookupMethod("TileData", "get_z_index", 3905245786)
+    @inlinable @inline(__always) public func `get_z_index`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_z_index, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_y_sort_origin = lookupMethod("TileData", "set_y_sort_origin", 1286410249)
+    @inlinable @inline(__always) public func `set_y_sort_origin`(_ `y_sort_origin`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `y_sort_origin`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_y_sort_origin, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_y_sort_origin = lookupMethod("TileData", "get_y_sort_origin", 3905245786)
+    @inlinable @inline(__always) public func `get_y_sort_origin`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_y_sort_origin, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_occluder_polygons_count = lookupMethod("TileData", "set_occluder_polygons_count", 3937882851)
+    @inlinable @inline(__always) public func `set_occluder_polygons_count`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygons_count`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_occluder_polygons_count, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_occluder_polygons_count = lookupMethod("TileData", "get_occluder_polygons_count", 923996154)
+    @inlinable @inline(__always) public func `get_occluder_polygons_count`(_ `layer_id`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer_id`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_occluder_polygons_count, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_add_occluder_polygon = lookupMethod("TileData", "add_occluder_polygon", 1286410249)
+    @inlinable @inline(__always) public func `add_occluder_polygon`(_ `layer_id`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_add_occluder_polygon, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_remove_occluder_polygon = lookupMethod("TileData", "remove_occluder_polygon", 3937882851)
+    @inlinable @inline(__always) public func `remove_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_remove_occluder_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_occluder_polygon = lookupMethod("TileData", "set_occluder_polygon", 164249167)
+    public func `set_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: OccluderPolygon2D?) {
+        defer { withExtendedLifetime((self, `polygon`)) { @Sendable in } }
+        let __handle2 = `polygon`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var a2 = __handle2
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_occluder_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_occluder_polygon = lookupMethod("TileData", "get_occluder_polygon", 971166743)
+    public func `get_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var a2 = `flip_h` ? UInt8(1) : UInt8(0)
+            var a3 = `flip_v` ? UInt8(1) : UInt8(0)
+            var a4 = `transpose` ? UInt8(1) : UInt8(0)
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            withUnsafePointer(to: &a4) { p4 in
+                                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p4)))
+                                withUnsafePointer(to: &arguments) { arguments in
+                                    api.object_method_bind_ptrcall!(Self.mb_get_occluder_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &nativeResult)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? OccluderPolygon2D
+}
+    nonisolated(unsafe) private static let mb_set_occluder = lookupMethod("TileData", "set_occluder", 914399637)
+    public func `set_occluder`(_ `layer_id`: Int64, _ `occluder_polygon`: OccluderPolygon2D?) {
+        defer { withExtendedLifetime((self, `occluder_polygon`)) { @Sendable in } }
+        let __handle1 = `occluder_polygon`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = __handle1
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_occluder, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_occluder = lookupMethod("TileData", "get_occluder", 2377324099)
+    public func `get_occluder`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `layer_id`
+            var a1 = `flip_h` ? UInt8(1) : UInt8(0)
+            var a2 = `flip_v` ? UInt8(1) : UInt8(0)
+            var a3 = `transpose` ? UInt8(1) : UInt8(0)
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_get_occluder, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &nativeResult)
+                            }
+                        }
+                    }
+                }
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? OccluderPolygon2D
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_linear_velocity = lookupMethod("TileData", "set_constant_linear_velocity", 163021252)
+    @inlinable @inline(__always) public func `set_constant_linear_velocity`(_ `layer_id`: Int64, _ `velocity`: Vector2) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            withUnsafePointer(to: &a0) { p0 in
+                `velocity`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_constant_linear_velocity, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_linear_velocity = lookupMethod("TileData", "get_constant_linear_velocity", 2299179447)
+    @inlinable @inline(__always) public func `get_constant_linear_velocity`(_ `layer_id`: Int64) -> Vector2 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
+            var a0 = `layer_id`
+            return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_constant_linear_velocity, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_angular_velocity = lookupMethod("TileData", "set_constant_angular_velocity", 1602489585)
+    @inlinable @inline(__always) public func `set_constant_angular_velocity`(_ `layer_id`: Int64, _ `velocity`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `velocity`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_constant_angular_velocity, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_angular_velocity = lookupMethod("TileData", "get_constant_angular_velocity", 2339986948)
+    @inlinable @inline(__always) public func `get_constant_angular_velocity`(_ `layer_id`: Int64) -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
+            var a0 = `layer_id`
+            var result: Double = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_constant_angular_velocity, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygons_count = lookupMethod("TileData", "set_collision_polygons_count", 3937882851)
+    @inlinable @inline(__always) public func `set_collision_polygons_count`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygons_count`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_collision_polygons_count, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_polygons_count = lookupMethod("TileData", "get_collision_polygons_count", 923996154)
+    @inlinable @inline(__always) public func `get_collision_polygons_count`(_ `layer_id`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer_id`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_collision_polygons_count, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_add_collision_polygon = lookupMethod("TileData", "add_collision_polygon", 1286410249)
+    @inlinable @inline(__always) public func `add_collision_polygon`(_ `layer_id`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_add_collision_polygon, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_remove_collision_polygon = lookupMethod("TileData", "remove_collision_polygon", 3937882851)
+    @inlinable @inline(__always) public func `remove_collision_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_remove_collision_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_collision_polygon_points = lookupMethod("TileData", "set_collision_polygon_points", 3230546541)
+    public func `set_collision_polygon_points`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: borrowing GodotPackedVector2Array) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    `polygon`.withStorage { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_collision_polygon_points, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_collision_polygon_points = lookupMethod("TileData", "get_collision_polygon_points", 103942801)
+    public func `get_collision_polygon_points`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> GodotPackedVector2Array {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector2Array {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            return GodotPackedVector2Array(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_collision_polygon_points, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygon_one_way = lookupMethod("TileData", "set_collision_polygon_one_way", 1383440665)
+    @inlinable @inline(__always) public func `set_collision_polygon_one_way`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var a2 = `one_way` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_collision_polygon_one_way, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_polygon_one_way = lookupMethod("TileData", "is_collision_polygon_one_way", 2522259332)
+    @inlinable @inline(__always) public func `is_collision_polygon_one_way`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_is_collision_polygon_one_way, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                    }
+                }
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygon_one_way_margin = lookupMethod("TileData", "set_collision_polygon_one_way_margin", 3506521499)
+    @inlinable @inline(__always) public func `set_collision_polygon_one_way_margin`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way_margin`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var a2 = `one_way_margin`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_collision_polygon_one_way_margin, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_polygon_one_way_margin = lookupMethod("TileData", "get_collision_polygon_one_way_margin", 3085491603)
+    @inlinable @inline(__always) public func `get_collision_polygon_one_way_margin`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
+            var a0 = `layer_id`
+            var a1 = `polygon_index`
+            var result: Double = 0
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_get_collision_polygon_one_way_margin, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                    }
+                }
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain_set = lookupMethod("TileData", "set_terrain_set", 1286410249)
+    @inlinable @inline(__always) public func `set_terrain_set`(_ `terrain_set`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `terrain_set`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_terrain_set, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain_set = lookupMethod("TileData", "get_terrain_set", 3905245786)
+    @inlinable @inline(__always) public func `get_terrain_set`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_terrain_set, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain = lookupMethod("TileData", "set_terrain", 1286410249)
+    @inlinable @inline(__always) public func `set_terrain`(_ `terrain`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `terrain`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_terrain, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain = lookupMethod("TileData", "get_terrain", 3905245786)
+    @inlinable @inline(__always) public func `get_terrain`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_terrain, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain_peering_bit = lookupMethod("TileData", "set_terrain_peering_bit", 1084452308)
+    @inlinable @inline(__always) public func `set_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor, _ `terrain`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `peering_bit`.rawValue
+            var a1 = `terrain`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_terrain_peering_bit, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain_peering_bit = lookupMethod("TileData", "get_terrain_peering_bit", 3831796792)
+    @inlinable @inline(__always) public func `get_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `peering_bit`.rawValue
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_terrain_peering_bit, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_valid_terrain_peering_bit = lookupMethod("TileData", "is_valid_terrain_peering_bit", 845723972)
+    @inlinable @inline(__always) public func `is_valid_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `peering_bit`.rawValue
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_valid_terrain_peering_bit, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_navigation_polygon = lookupMethod("TileData", "set_navigation_polygon", 2224691167)
+    public func `set_navigation_polygon`(_ `layer_id`: Int64, _ `navigation_polygon`: NavigationPolygon?) {
+        defer { withExtendedLifetime((self, `navigation_polygon`)) { @Sendable in } }
+        let __handle1 = `navigation_polygon`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            var a1 = __handle1
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_navigation_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_navigation_polygon = lookupMethod("TileData", "get_navigation_polygon", 2907127272)
+    public func `get_navigation_polygon`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> NavigationPolygon? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `layer_id`
+            var a1 = `flip_h` ? UInt8(1) : UInt8(0)
+            var a2 = `flip_v` ? UInt8(1) : UInt8(0)
+            var a3 = `transpose` ? UInt8(1) : UInt8(0)
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_get_navigation_polygon, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &nativeResult)
+                            }
+                        }
+                    }
+                }
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? NavigationPolygon
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_probability = lookupMethod("TileData", "set_probability", 373806689)
+    @inlinable @inline(__always) public func `set_probability`(_ `probability`: Double) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `probability`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_probability, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_probability = lookupMethod("TileData", "get_probability", 1740695150)
+    @inlinable @inline(__always) public func `get_probability`() -> Double {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Double = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_probability, requireHandle(), nil, &result)
+        return result
+}
+    nonisolated(unsafe) private static let mb_set_custom_data = lookupMethod("TileData", "set_custom_data", 402577236)
+    public func `set_custom_data`(_ `layer_name`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `layer_name`.withStorage { p0 in
+                `value`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_custom_data, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_custom_data = lookupMethod("TileData", "get_custom_data", 1868160156)
+    public func `get_custom_data`(_ `layer_name`: borrowing GodotString) -> GodotVariant {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
+            return GodotVariant(initializing: { result in
+                `layer_name`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_custom_data, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_has_custom_data = lookupMethod("TileData", "has_custom_data", 3927539163)
+    public func `has_custom_data`(_ `layer_name`: borrowing GodotString) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `layer_name`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_has_custom_data, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_custom_data_by_layer_id = lookupMethod("TileData", "set_custom_data_by_layer_id", 2152698145)
+    public func `set_custom_data_by_layer_id`(_ `layer_id`: Int64, _ `value`: borrowing GodotVariant) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer_id`
+            withUnsafePointer(to: &a0) { p0 in
+                `value`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_custom_data_by_layer_id, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_custom_data_by_layer_id = lookupMethod("TileData", "get_custom_data_by_layer_id", 4227898402)
+    public func `get_custom_data_by_layer_id`(_ `layer_id`: Int64) -> GodotVariant {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
+            var a0 = `layer_id`
+            return GodotVariant(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_custom_data_by_layer_id, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension TileMap {
+    nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("TileMap", "set_navigation_map", 4040184819)
+    public func `set_navigation_map`(_ `layer`: Int64, _ `map`: GodotRID) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                `map`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_navigation_map, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("TileMap", "get_navigation_map", 495598643)
+    public func `get_navigation_map`(_ `layer`: Int64) -> GodotRID {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
+            var a0 = `layer`
+            return GodotRID(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_navigation_map, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_force_update = lookupMethod("TileMap", "force_update", 1025054187)
+    @inlinable @inline(__always) public func `force_update`(_ `layer`: Int64 = -1) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_force_update, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_tileset = lookupMethod("TileMap", "set_tileset", 774531446)
+    public func `set_tileset`(_ `tileset`: TileSet?) {
+        defer { withExtendedLifetime((self, `tileset`)) { @Sendable in } }
+        let __handle0 = `tileset`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_tileset, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_tileset = lookupMethod("TileMap", "get_tileset", 2678226422)
+    public func `get_tileset`() -> TileSet? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_tileset, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? TileSet
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_rendering_quadrant_size = lookupMethod("TileMap", "set_rendering_quadrant_size", 1286410249)
+    @inlinable @inline(__always) public func `set_rendering_quadrant_size`(_ `size`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `size`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_rendering_quadrant_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_rendering_quadrant_size = lookupMethod("TileMap", "get_rendering_quadrant_size", 3905245786)
+    @inlinable @inline(__always) public func `get_rendering_quadrant_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_rendering_quadrant_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_layers_count = lookupMethod("TileMap", "get_layers_count", 3905245786)
+    @inlinable @inline(__always) public func `get_layers_count`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_layers_count, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_add_layer = lookupMethod("TileMap", "add_layer", 1286410249)
+    @inlinable @inline(__always) public func `add_layer`(_ `to_position`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `to_position`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_add_layer, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_move_layer = lookupMethod("TileMap", "move_layer", 3937882851)
+    @inlinable @inline(__always) public func `move_layer`(_ `layer`: Int64, _ `to_position`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `to_position`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_move_layer, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_remove_layer = lookupMethod("TileMap", "remove_layer", 1286410249)
+    @inlinable @inline(__always) public func `remove_layer`(_ `layer`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_remove_layer, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_layer_name = lookupMethod("TileMap", "set_layer_name", 501894301)
+    public func `set_layer_name`(_ `layer`: Int64, _ `name`: borrowing GodotString) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                `name`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_name, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_layer_name = lookupMethod("TileMap", "get_layer_name", 844755477)
+    public func `get_layer_name`(_ `layer`: Int64) -> GodotString {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
+            var a0 = `layer`
+            return GodotString(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_layer_name, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_enabled = lookupMethod("TileMap", "set_layer_enabled", 300928843)
+    @inlinable @inline(__always) public func `set_layer_enabled`(_ `layer`: Int64, _ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_enabled, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_enabled = lookupMethod("TileMap", "is_layer_enabled", 1116898809)
+    @inlinable @inline(__always) public func `is_layer_enabled`(_ `layer`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_layer_enabled, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_modulate = lookupMethod("TileMap", "set_layer_modulate", 2878471219)
+    @inlinable @inline(__always) public func `set_layer_modulate`(_ `layer`: Int64, _ `modulate`: Color) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                `modulate`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_modulate, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_modulate = lookupMethod("TileMap", "get_layer_modulate", 3457211756)
+    @inlinable @inline(__always) public func `get_layer_modulate`(_ `layer`: Int64) -> Color {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
+            var a0 = `layer`
+            return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_layer_modulate, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_y_sort_enabled = lookupMethod("TileMap", "set_layer_y_sort_enabled", 300928843)
+    @inlinable @inline(__always) public func `set_layer_y_sort_enabled`(_ `layer`: Int64, _ `y_sort_enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `y_sort_enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_y_sort_enabled, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_y_sort_enabled = lookupMethod("TileMap", "is_layer_y_sort_enabled", 1116898809)
+    @inlinable @inline(__always) public func `is_layer_y_sort_enabled`(_ `layer`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_layer_y_sort_enabled, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_y_sort_origin = lookupMethod("TileMap", "set_layer_y_sort_origin", 3937882851)
+    @inlinable @inline(__always) public func `set_layer_y_sort_origin`(_ `layer`: Int64, _ `y_sort_origin`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `y_sort_origin`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_y_sort_origin, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_y_sort_origin = lookupMethod("TileMap", "get_layer_y_sort_origin", 923996154)
+    @inlinable @inline(__always) public func `get_layer_y_sort_origin`(_ `layer`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_layer_y_sort_origin, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_z_index = lookupMethod("TileMap", "set_layer_z_index", 3937882851)
+    @inlinable @inline(__always) public func `set_layer_z_index`(_ `layer`: Int64, _ `z_index`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `z_index`
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_z_index, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_z_index = lookupMethod("TileMap", "get_layer_z_index", 923996154)
+    @inlinable @inline(__always) public func `get_layer_z_index`(_ `layer`: Int64) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer`
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_layer_z_index, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_navigation_enabled = lookupMethod("TileMap", "set_layer_navigation_enabled", 300928843)
+    @inlinable @inline(__always) public func `set_layer_navigation_enabled`(_ `layer`: Int64, _ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a1 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_navigation_enabled, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_navigation_enabled = lookupMethod("TileMap", "is_layer_navigation_enabled", 1116898809)
+    @inlinable @inline(__always) public func `is_layer_navigation_enabled`(_ `layer`: Int64) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_layer_navigation_enabled, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_layer_navigation_map = lookupMethod("TileMap", "set_layer_navigation_map", 4040184819)
+    public func `set_layer_navigation_map`(_ `layer`: Int64, _ `map`: GodotRID) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                `map`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_layer_navigation_map, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_layer_navigation_map = lookupMethod("TileMap", "get_layer_navigation_map", 495598643)
+    public func `get_layer_navigation_map`(_ `layer`: Int64) -> GodotRID {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
+            var a0 = `layer`
+            return GodotRID(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_layer_navigation_map, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_animatable = lookupMethod("TileMap", "set_collision_animatable", 2586408642)
+    @inlinable @inline(__always) public func `set_collision_animatable`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_animatable, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_animatable = lookupMethod("TileMap", "is_collision_animatable", 36873697)
+    @inlinable @inline(__always) public func `is_collision_animatable`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_collision_animatable, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_visibility_mode = lookupMethod("TileMap", "set_collision_visibility_mode", 3193440636)
+    @inlinable @inline(__always) public func `set_collision_visibility_mode`(_ `collision_visibility_mode`: TileMap.VisibilityMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `collision_visibility_mode`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_visibility_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_visibility_mode = lookupMethod("TileMap", "get_collision_visibility_mode", 1697018252)
+    @inlinable @inline(__always) public func `get_collision_visibility_mode`() -> TileMap.VisibilityMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_visibility_mode, requireHandle(), nil, &result)
+        return TileMap.VisibilityMode(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_visibility_mode = lookupMethod("TileMap", "set_navigation_visibility_mode", 3193440636)
+    @inlinable @inline(__always) public func `set_navigation_visibility_mode`(_ `navigation_visibility_mode`: TileMap.VisibilityMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `navigation_visibility_mode`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_navigation_visibility_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_visibility_mode = lookupMethod("TileMap", "get_navigation_visibility_mode", 1697018252)
+    @inlinable @inline(__always) public func `get_navigation_visibility_mode`() -> TileMap.VisibilityMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_navigation_visibility_mode, requireHandle(), nil, &result)
+        return TileMap.VisibilityMode(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMap", "set_cell", 966713560)
+    @inlinable @inline(__always) public func `set_cell`(_ `layer`: Int64, _ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a2 = `source_id`
+            var a4 = `alternative_tile`
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        `atlas_coords`.withStorage { p3 in
+                            withUnsafePointer(to: &a4) { p4 in
+                                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p4)))
+                                withUnsafePointer(to: &arguments) { arguments in
+                                    api.object_method_bind_ptrcall!(Self.mb_set_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_erase_cell = lookupMethod("TileMap", "erase_cell", 2311374912)
+    @inlinable @inline(__always) public func `erase_cell`(_ `layer`: Int64, _ `coords`: Vector2i) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_erase_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMap", "get_cell_source_id", 551761942)
+    @inlinable @inline(__always) public func `get_cell_source_id`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_cell_source_id, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMap", "get_cell_atlas_coords", 1869815066)
+    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    `coords`.withStorage { p1 in
+                        withUnsafePointer(to: &a2) { p2 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_get_cell_atlas_coords, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!))
+                            }
+                        }
+                    }
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMap", "get_cell_alternative_tile", 551761942)
+    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var result: Int64 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_cell_alternative_tile, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_cell_tile_data = lookupMethod("TileMap", "get_cell_tile_data", 2849631287)
+    public func `get_cell_tile_data`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> TileData? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_cell_tile_data, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &nativeResult)
+                        }
+                    }
+                }
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        return object as? TileData
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_h = lookupMethod("TileMap", "is_cell_flipped_h", 2908343862)
+    @inlinable @inline(__always) public func `is_cell_flipped_h`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_is_cell_flipped_h, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_v = lookupMethod("TileMap", "is_cell_flipped_v", 2908343862)
+    @inlinable @inline(__always) public func `is_cell_flipped_v`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_is_cell_flipped_v, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_transposed = lookupMethod("TileMap", "is_cell_transposed", 2908343862)
+    @inlinable @inline(__always) public func `is_cell_transposed`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var a0 = `layer`
+            var a2 = `use_proxies` ? UInt8(1) : UInt8(0)
+            var result: UInt8 = 0
+            withUnsafePointer(to: &a0) { p0 in
+                `coords`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_is_cell_transposed, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &result)
+                        }
+                    }
+                }
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_coords_for_body_rid = lookupMethod("TileMap", "get_coords_for_body_rid", 291584212)
+    public func `get_coords_for_body_rid`(_ `body`: GodotRID) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `body`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_coords_for_body_rid, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_layer_for_body_rid = lookupMethod("TileMap", "get_layer_for_body_rid", 3917799429)
+    public func `get_layer_for_body_rid`(_ `body`: GodotRID) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `body`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_layer_for_body_rid, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_pattern = lookupMethod("TileMap", "get_pattern", 2833570986)
+    public func `get_pattern`(_ `layer`: Int64, _ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var a0 = `layer`
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            withUnsafePointer(to: &a0) { p0 in
+                `coords_array`.withStorage { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_get_pattern, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), &nativeResult)
+                    }
+                }
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? TileMapPattern
+}
+    nonisolated(unsafe) private static let mb_map_pattern = lookupMethod("TileMap", "map_pattern", 1864516957)
+    public func `map_pattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
+        defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
+        let __handle2 = `pattern`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            var a2 = __handle2
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `position_in_tilemap`.withStorage { p0 in
+                    `coords_in_pattern`.withStorage { p1 in
+                        withUnsafePointer(to: &a2) { p2 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_map_pattern, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!))
+                            }
+                        }
+                    }
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_pattern = lookupMethod("TileMap", "set_pattern", 1195853946)
+    public func `set_pattern`(_ `layer`: Int64, _ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
+        defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
+        let __handle2 = `pattern`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a2 = __handle2
+            withUnsafePointer(to: &a0) { p0 in
+                `position`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_set_pattern, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_cells_terrain_connect = lookupMethod("TileMap", "set_cells_terrain_connect", 3578627656)
+    public func `set_cells_terrain_connect`(_ `layer`: Int64, _ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a2 = `terrain_set`
+            var a3 = `terrain`
+            var a4 = `ignore_empty_terrains` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                `cells`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            withUnsafePointer(to: &a4) { p4 in
+                                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p4)))
+                                withUnsafePointer(to: &arguments) { arguments in
+                                    api.object_method_bind_ptrcall!(Self.mb_set_cells_terrain_connect, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_cells_terrain_path = lookupMethod("TileMap", "set_cells_terrain_path", 3578627656)
+    public func `set_cells_terrain_path`(_ `layer`: Int64, _ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            var a2 = `terrain_set`
+            var a3 = `terrain`
+            var a4 = `ignore_empty_terrains` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                `path`.withStorage { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            withUnsafePointer(to: &a4) { p4 in
+                                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p4)))
+                                withUnsafePointer(to: &arguments) { arguments in
+                                    api.object_method_bind_ptrcall!(Self.mb_set_cells_terrain_path, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_fix_invalid_tiles = lookupMethod("TileMap", "fix_invalid_tiles", 3218959716)
+    @inlinable @inline(__always) public func `fix_invalid_tiles`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_fix_invalid_tiles, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear_layer = lookupMethod("TileMap", "clear_layer", 1286410249)
+    @inlinable @inline(__always) public func `clear_layer`(_ `layer`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_clear_layer, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear = lookupMethod("TileMap", "clear", 3218959716)
+    @inlinable @inline(__always) public func `clear`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_update_internals = lookupMethod("TileMap", "update_internals", 3218959716)
+    @inlinable @inline(__always) public func `update_internals`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_update_internals, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_notify_runtime_tile_data_update = lookupMethod("TileMap", "notify_runtime_tile_data_update", 1025054187)
+    @inlinable @inline(__always) public func `notify_runtime_tile_data_update`(_ `layer`: Int64 = -1) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `layer`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_notify_runtime_tile_data_update, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_surrounding_cells = lookupMethod("TileMap", "get_surrounding_cells", 2673526557)
+    public func `get_surrounding_cells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                `coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_surrounding_cells, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMap", "get_used_cells", 663333327)
+    public func `get_used_cells`(_ `layer`: Int64) -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            var a0 = `layer`
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_used_cells, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells_by_id = lookupMethod("TileMap", "get_used_cells_by_id", 2931012785)
+    public func `get_used_cells_by_id`(_ `layer`: Int64, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            var a0 = `layer`
+            var a1 = `source_id`
+            var a3 = `alternative_tile`
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        `atlas_coords`.withStorage { p2 in
+                            withUnsafePointer(to: &a3) { p3 in
+                                var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                                withUnsafePointer(to: &arguments) { arguments in
+                                    api.object_method_bind_ptrcall!(Self.mb_get_used_cells_by_id, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                                }
+                            }
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_used_rect = lookupMethod("TileMap", "get_used_rect", 410525958)
+    @inlinable @inline(__always) public func `get_used_rect`() -> Rect2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
+            return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_rect, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_map_to_local = lookupMethod("TileMap", "map_to_local", 108438297)
+    @inlinable @inline(__always) public func `map_to_local`(_ `map_position`: Vector2i) -> Vector2 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
+            return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
+                `map_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_map_to_local, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_local_to_map = lookupMethod("TileMap", "local_to_map", 837806996)
+    @inlinable @inline(__always) public func `local_to_map`(_ `local_position`: Vector2) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `local_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_local_to_map, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_neighbor_cell = lookupMethod("TileMap", "get_neighbor_cell", 986575103)
+    @inlinable @inline(__always) public func `get_neighbor_cell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            var a1 = `neighbor`.rawValue
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `coords`.withStorage { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_neighbor_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!))
+                        }
+                    }
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+}
+extension TileMapLayer {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMapLayer", "set_cell", 2428518503)
+    @inlinable @inline(__always) public func `set_cell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `source_id`
+            var a3 = `alternative_tile`
+            `coords`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    `atlas_coords`.withStorage { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_set_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_erase_cell = lookupMethod("TileMapLayer", "erase_cell", 1130785943)
+    @inlinable @inline(__always) public func `erase_cell`(_ `coords`: Vector2i) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_erase_cell, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_fix_invalid_tiles = lookupMethod("TileMapLayer", "fix_invalid_tiles", 3218959716)
+    @inlinable @inline(__always) public func `fix_invalid_tiles`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_fix_invalid_tiles, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_clear = lookupMethod("TileMapLayer", "clear", 3218959716)
+    @inlinable @inline(__always) public func `clear`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMapLayer", "get_cell_source_id", 2485466453)
+    @inlinable @inline(__always) public func `get_cell_source_id`(_ `coords`: Vector2i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_source_id, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMapLayer", "get_cell_atlas_coords", 3050897911)
+    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `coords`: Vector2i) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_cell_atlas_coords, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMapLayer", "get_cell_alternative_tile", 2485466453)
+    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `coords`: Vector2i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_alternative_tile, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_cell_tile_data = lookupMethod("TileMapLayer", "get_cell_tile_data", 205084707)
+    public func `get_cell_tile_data`(_ `coords`: Vector2i) -> TileData? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_tile_data, __receiver, &arguments, &nativeResult)
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        return object as? TileData
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_h = lookupMethod("TileMapLayer", "is_cell_flipped_h", 3900751641)
+    @inlinable @inline(__always) public func `is_cell_flipped_h`(_ `coords`: Vector2i) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_cell_flipped_h, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_v = lookupMethod("TileMapLayer", "is_cell_flipped_v", 3900751641)
+    @inlinable @inline(__always) public func `is_cell_flipped_v`(_ `coords`: Vector2i) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_cell_flipped_v, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_transposed = lookupMethod("TileMapLayer", "is_cell_transposed", 3900751641)
+    @inlinable @inline(__always) public func `is_cell_transposed`(_ `coords`: Vector2i) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_is_cell_transposed, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMapLayer", "get_used_cells", 3995934104)
+    public func `get_used_cells`() -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_cells, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells_by_id = lookupMethod("TileMapLayer", "get_used_cells_by_id", 4175304538)
+    public func `get_used_cells_by_id`(_ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            var a0 = `source_id`
+            var a2 = `alternative_tile`
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                withUnsafePointer(to: &a0) { p0 in
+                    `atlas_coords`.withStorage { p1 in
+                        withUnsafePointer(to: &a2) { p2 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_get_used_cells_by_id, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), result)
+                            }
+                        }
+                    }
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_used_rect = lookupMethod("TileMapLayer", "get_used_rect", 410525958)
+    @inlinable @inline(__always) public func `get_used_rect`() -> Rect2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
+            return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_rect, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_pattern = lookupMethod("TileMapLayer", "get_pattern", 3820813253)
+    public func `get_pattern`(_ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
+            var nativeResult: UnsafeMutableRawPointer? = nil
+            `coords_array`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_pattern, __receiver, &arguments, &nativeResult)
+            }
+            return nativeResult
+        }
+        let nativeResult = __ptrcall(requireHandle())
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? TileMapPattern
+}
+    nonisolated(unsafe) private static let mb_set_pattern = lookupMethod("TileMapLayer", "set_pattern", 1491151770)
+    public func `set_pattern`(_ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
+        defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
+        let __handle1 = `pattern`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = __handle1
+            `position`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_set_pattern, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_cells_terrain_connect = lookupMethod("TileMapLayer", "set_cells_terrain_connect", 748968311)
+    public func `set_cells_terrain_connect`(_ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `terrain_set`
+            var a2 = `terrain`
+            var a3 = `ignore_empty_terrains` ? UInt8(1) : UInt8(0)
+            `cells`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_set_cells_terrain_connect, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_cells_terrain_path = lookupMethod("TileMapLayer", "set_cells_terrain_path", 748968311)
+    public func `set_cells_terrain_path`(_ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `terrain_set`
+            var a2 = `terrain`
+            var a3 = `ignore_empty_terrains` ? UInt8(1) : UInt8(0)
+            `path`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    withUnsafePointer(to: &a2) { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_set_cells_terrain_path, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_has_body_rid = lookupMethod("TileMapLayer", "has_body_rid", 4155700596)
+    public func `has_body_rid`(_ `body`: GodotRID) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `body`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_has_body_rid, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_coords_for_body_rid = lookupMethod("TileMapLayer", "get_coords_for_body_rid", 733700038)
+    public func `get_coords_for_body_rid`(_ `body`: GodotRID) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `body`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_coords_for_body_rid, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_update_internals = lookupMethod("TileMapLayer", "update_internals", 3218959716)
+    @inlinable @inline(__always) public func `update_internals`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_update_internals, requireHandle(), nil, nil)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_notify_runtime_tile_data_update = lookupMethod("TileMapLayer", "notify_runtime_tile_data_update", 3218959716)
+    @inlinable @inline(__always) public func `notify_runtime_tile_data_update`() {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        api.object_method_bind_ptrcall!(Self.mb_notify_runtime_tile_data_update, requireHandle(), nil, nil)
+}
+    nonisolated(unsafe) private static let mb_map_pattern = lookupMethod("TileMapLayer", "map_pattern", 1864516957)
+    public func `map_pattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
+        defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
+        let __handle2 = `pattern`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            var a2 = __handle2
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `position_in_tilemap`.withStorage { p0 in
+                    `coords_in_pattern`.withStorage { p1 in
+                        withUnsafePointer(to: &a2) { p2 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_map_pattern, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!))
+                            }
+                        }
+                    }
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_surrounding_cells = lookupMethod("TileMapLayer", "get_surrounding_cells", 2673526557)
+    public func `get_surrounding_cells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                `coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_surrounding_cells, __receiver, &arguments, result)
+                }
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_neighbor_cell = lookupMethod("TileMapLayer", "get_neighbor_cell", 986575103)
+    @inlinable @inline(__always) public func `get_neighbor_cell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            var a1 = `neighbor`.rawValue
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `coords`.withStorage { p0 in
+                    withUnsafePointer(to: &a1) { p1 in
+                        var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                        withUnsafePointer(to: &arguments) { arguments in
+                            api.object_method_bind_ptrcall!(Self.mb_get_neighbor_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!))
+                        }
+                    }
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_map_to_local = lookupMethod("TileMapLayer", "map_to_local", 108438297)
+    @inlinable @inline(__always) public func `map_to_local`(_ `map_position`: Vector2i) -> Vector2 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
+            return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
+                `map_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_map_to_local, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_local_to_map = lookupMethod("TileMapLayer", "local_to_map", 837806996)
+    @inlinable @inline(__always) public func `local_to_map`(_ `local_position`: Vector2) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `local_position`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_local_to_map, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_set_tile_map_data_from_array = lookupMethod("TileMapLayer", "set_tile_map_data_from_array", 2971499966)
+    public func `set_tile_map_data_from_array`(_ `tile_map_layer_data`: borrowing GodotPackedByteArray) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `tile_map_layer_data`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_tile_map_data_from_array, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_tile_map_data_as_array = lookupMethod("TileMapLayer", "get_tile_map_data_as_array", 2362200018)
+    public func `get_tile_map_data_as_array`() -> GodotPackedByteArray {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
+            return GodotPackedByteArray(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_tile_map_data_as_array, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_enabled = lookupMethod("TileMapLayer", "set_enabled", 2586408642)
+    @inlinable @inline(__always) public func `set_enabled`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_enabled, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_enabled = lookupMethod("TileMapLayer", "is_enabled", 36873697)
+    @inlinable @inline(__always) public func `is_enabled`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_enabled, requireHandle(), nil, &result)
+        return result != 0
+}
+    nonisolated(unsafe) private static let mb_set_tile_set = lookupMethod("TileMapLayer", "set_tile_set", 774531446)
+    public func `set_tile_set`(_ `tile_set`: TileSet?) {
+        defer { withExtendedLifetime((self, `tile_set`)) { @Sendable in } }
+        let __handle0 = `tile_set`?.requireHandle()
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = __handle0
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_tile_set, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_tile_set = lookupMethod("TileMapLayer", "get_tile_set", 2678226422)
+    public func `get_tile_set`() -> TileSet? {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var nativeResult: UnsafeMutableRawPointer? = nil
+        api.object_method_bind_ptrcall!(Self.mb_get_tile_set, requireHandle(), nil, &nativeResult)
+        guard let nativeResult else { return nil }
+        let object = Object.resolve(nativeResult)
+        releaseNativeReference(nativeResult) // Consume the engine-owned return reference.
+        return object as? TileSet
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_y_sort_origin = lookupMethod("TileMapLayer", "set_y_sort_origin", 1286410249)
+    @inlinable @inline(__always) public func `set_y_sort_origin`(_ `y_sort_origin`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `y_sort_origin`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_y_sort_origin, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_y_sort_origin = lookupMethod("TileMapLayer", "get_y_sort_origin", 3905245786)
+    @inlinable @inline(__always) public func `get_y_sort_origin`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_y_sort_origin, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_x_draw_order_reversed = lookupMethod("TileMapLayer", "set_x_draw_order_reversed", 2586408642)
+    @inlinable @inline(__always) public func `set_x_draw_order_reversed`(_ `x_draw_order_reversed`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `x_draw_order_reversed` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_x_draw_order_reversed, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_x_draw_order_reversed = lookupMethod("TileMapLayer", "is_x_draw_order_reversed", 36873697)
+    @inlinable @inline(__always) public func `is_x_draw_order_reversed`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_x_draw_order_reversed, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_rendering_quadrant_size = lookupMethod("TileMapLayer", "set_rendering_quadrant_size", 1286410249)
+    @inlinable @inline(__always) public func `set_rendering_quadrant_size`(_ `size`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `size`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_rendering_quadrant_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_rendering_quadrant_size = lookupMethod("TileMapLayer", "get_rendering_quadrant_size", 3905245786)
+    @inlinable @inline(__always) public func `get_rendering_quadrant_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_rendering_quadrant_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_enabled = lookupMethod("TileMapLayer", "set_collision_enabled", 2586408642)
+    @inlinable @inline(__always) public func `set_collision_enabled`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_enabled, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_enabled = lookupMethod("TileMapLayer", "is_collision_enabled", 36873697)
+    @inlinable @inline(__always) public func `is_collision_enabled`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_collision_enabled, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_use_kinematic_bodies = lookupMethod("TileMapLayer", "set_use_kinematic_bodies", 2586408642)
+    @inlinable @inline(__always) public func `set_use_kinematic_bodies`(_ `use_kinematic_bodies`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `use_kinematic_bodies` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_use_kinematic_bodies, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_using_kinematic_bodies = lookupMethod("TileMapLayer", "is_using_kinematic_bodies", 36873697)
+    @inlinable @inline(__always) public func `is_using_kinematic_bodies`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_using_kinematic_bodies, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_visibility_mode = lookupMethod("TileMapLayer", "set_collision_visibility_mode", 3508099847)
+    @inlinable @inline(__always) public func `set_collision_visibility_mode`(_ `visibility_mode`: TileMapLayer.DebugVisibilityMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `visibility_mode`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_collision_visibility_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_visibility_mode = lookupMethod("TileMapLayer", "get_collision_visibility_mode", 338220793)
+    @inlinable @inline(__always) public func `get_collision_visibility_mode`() -> TileMapLayer.DebugVisibilityMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_collision_visibility_mode, requireHandle(), nil, &result)
+        return TileMapLayer.DebugVisibilityMode(rawValue: result)
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_physics_quadrant_size = lookupMethod("TileMapLayer", "set_physics_quadrant_size", 1286410249)
+    @inlinable @inline(__always) public func `set_physics_quadrant_size`(_ `size`: Int64) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `size`
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_physics_quadrant_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_physics_quadrant_size = lookupMethod("TileMapLayer", "get_physics_quadrant_size", 3905245786)
+    @inlinable @inline(__always) public func `get_physics_quadrant_size`() -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_physics_quadrant_size, requireHandle(), nil, &result)
+        return result
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_occlusion_enabled = lookupMethod("TileMapLayer", "set_occlusion_enabled", 2586408642)
+    @inlinable @inline(__always) public func `set_occlusion_enabled`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_occlusion_enabled, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_occlusion_enabled = lookupMethod("TileMapLayer", "is_occlusion_enabled", 36873697)
+    @inlinable @inline(__always) public func `is_occlusion_enabled`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_occlusion_enabled, requireHandle(), nil, &result)
+        return result != 0
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_enabled = lookupMethod("TileMapLayer", "set_navigation_enabled", 2586408642)
+    @inlinable @inline(__always) public func `set_navigation_enabled`(_ `enabled`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `enabled` ? UInt8(1) : UInt8(0)
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_navigation_enabled, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_navigation_enabled = lookupMethod("TileMapLayer", "is_navigation_enabled", 36873697)
+    @inlinable @inline(__always) public func `is_navigation_enabled`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_navigation_enabled, requireHandle(), nil, &result)
+        return result != 0
+}
+    nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("TileMapLayer", "set_navigation_map", 2722037293)
+    public func `set_navigation_map`(_ `map`: GodotRID) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `map`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_navigation_map, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("TileMapLayer", "get_navigation_map", 2944877500)
+    public func `get_navigation_map`() -> GodotRID {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
+            return GodotRID(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_navigation_map, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_visibility_mode = lookupMethod("TileMapLayer", "set_navigation_visibility_mode", 3508099847)
+    @inlinable @inline(__always) public func `set_navigation_visibility_mode`(_ `show_navigation`: TileMapLayer.DebugVisibilityMode) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a0 = `show_navigation`.rawValue
+            withUnsafePointer(to: &a0) { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_navigation_visibility_mode, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_visibility_mode = lookupMethod("TileMapLayer", "get_navigation_visibility_mode", 338220793)
+    @inlinable @inline(__always) public func `get_navigation_visibility_mode`() -> TileMapLayer.DebugVisibilityMode {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: Int64 = 0
+        api.object_method_bind_ptrcall!(Self.mb_get_navigation_visibility_mode, requireHandle(), nil, &result)
+        return TileMapLayer.DebugVisibilityMode(rawValue: result)
+}
+}
+extension TileMapPattern {
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMapPattern", "set_cell", 2224802556)
+    @inlinable @inline(__always) public func `set_cell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `source_id`
+            var a3 = `alternative_tile`
+            `coords`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    `atlas_coords`.withStorage { p2 in
+                        withUnsafePointer(to: &a3) { p3 in
+                            var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p2)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p3)))
+                            withUnsafePointer(to: &arguments) { arguments in
+                                api.object_method_bind_ptrcall!(Self.mb_set_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_has_cell = lookupMethod("TileMapPattern", "has_cell", 3900751641)
+    @inlinable @inline(__always) public func `has_cell`(_ `coords`: Vector2i) -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
+            var result: UInt8 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_has_cell, __receiver, &arguments, &result)
+            }
+            return result != 0
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_remove_cell = lookupMethod("TileMapPattern", "remove_cell", 4153096796)
+    @inlinable @inline(__always) public func `remove_cell`(_ `coords`: Vector2i, _ `update_size`: Bool) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            var a1 = `update_size` ? UInt8(1) : UInt8(0)
+            `coords`.withStorage { p0 in
+                withUnsafePointer(to: &a1) { p1 in
+                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
+                    withUnsafePointer(to: &arguments) { arguments in
+                        api.object_method_bind_ptrcall!(Self.mb_remove_cell, __receiver, UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), nil)
+                    }
+                }
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMapPattern", "get_cell_source_id", 2485466453)
+    @inlinable @inline(__always) public func `get_cell_source_id`(_ `coords`: Vector2i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_source_id, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMapPattern", "get_cell_atlas_coords", 3050897911)
+    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `coords`: Vector2i) -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                `coords`.withStorage { p0 in
+                    var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                    api.object_method_bind_ptrcall!(Self.mb_get_cell_atlas_coords, __receiver, &arguments, UnsafeMutableRawPointer(result.baseAddress!))
+                }
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMapPattern", "get_cell_alternative_tile", 2485466453)
+    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `coords`: Vector2i) -> Int64 {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
+            var result: Int64 = 0
+            `coords`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_get_cell_alternative_tile, __receiver, &arguments, &result)
+            }
+            return result
+        }
+        return __ptrcall(requireHandle())
+}
+    nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMapPattern", "get_used_cells", 3995934104)
+    public func `get_used_cells`() -> GodotArrayOf<Vector2i> {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
+            return GodotArrayOf<Vector2i>(initializing: { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_used_cells, __receiver, nil, result)
+            })
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_get_size = lookupMethod("TileMapPattern", "get_size", 3690982128)
+    @inlinable @inline(__always) public func `get_size`() -> Vector2i {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
+            return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
+                api.object_method_bind_ptrcall!(Self.mb_get_size, __receiver, nil, UnsafeMutableRawPointer(result.baseAddress!))
+                return result.baseAddress!.move()
+            }
+        }
+        return __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_set_size = lookupMethod("TileMapPattern", "set_size", 1130785943)
+    @inlinable @inline(__always) public func `set_size`(_ `size`: Vector2i) {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
+            `size`.withStorage { p0 in
+                var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
+                api.object_method_bind_ptrcall!(Self.mb_set_size, __receiver, &arguments, nil)
+            }
+        }
+        __ptrcall(requireHandle())
+}
+    @usableFromInline nonisolated(unsafe) internal static let mb_is_empty = lookupMethod("TileMapPattern", "is_empty", 36873697)
+    @inlinable @inline(__always) public func `is_empty`() -> Bool {
+        defer { withExtendedLifetime((self)) { @Sendable in } }
+        var result: UInt8 = 0
+        api.object_method_bind_ptrcall!(Self.mb_is_empty, requireHandle(), nil, &result)
+        return result != 0
+}
 }

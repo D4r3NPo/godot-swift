@@ -18,7 +18,12 @@ p.add_argument("--rounds", type=int, default=11)
 p.add_argument("--loops", type=int, default=20000)
 p.add_argument("--cases", nargs="+", default=["lookup_native", "variant_roundtrip", "callback",
                                               "export_read_write", "signal_emit"])
+p.add_argument("--no-idle", action="store_true", help="Report whole-process counters for the selected cases.")
+p.add_argument("--max-fps", type=int)
+p.add_argument("--pace", action="store_true", help="Yield a frame between synchronous batches.")
 a = p.parse_args()
+fps = ["--max-fps", str(a.max_fps)] if a.max_fps is not None else []
+pace = ["paced"] if a.pace else []
 a.output.mkdir(parents=True, exist_ok=True)
 library = a.output.resolve() / "libCounters.dylib"
 sdk = subprocess.check_output(["xcrun", "--show-sdk-path"], text=True).strip()
@@ -33,10 +38,10 @@ with (a.output / "counters.csv").open("w") as stream:
                      "requested_bytes", "swift_retains", "swift_releases", "managed_bytes_measured_batches"])
     for run in range(a.runs):
         for backend in a.backends:
-            for case in ["idle"] + a.cases:
+            for case in ([] if a.no_idle else ["idle"]) + a.cases:
                 result = subprocess.run(
-                    [str(a.godot.resolve()), "--headless", "--path", str(out / backend / "project"),
-                     "--script", "res://run.gd", "--", case, str(a.rounds), str(a.loops)],
+                    [str(a.godot.resolve()), "--headless", *fps, "--path", str(out / backend / "project"),
+                     "--script", "res://run.gd", "--", case, str(a.rounds), str(a.loops), *pace],
                     env=env, text=True, capture_output=True,
                 )
                 (a.output / f"{backend}-{case}-{run}.log").write_text(result.stdout + result.stderr)

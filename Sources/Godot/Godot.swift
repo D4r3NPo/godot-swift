@@ -1,4 +1,5 @@
 @_exported import GodotSwiftMacros
+@_exported import GodotConcurrency
 
 public typealias Variant = GodotVariant
 public typealias Array<Element: GodotValue & ~Copyable> = GodotArrayOf<Element>

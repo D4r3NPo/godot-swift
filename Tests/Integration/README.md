@@ -34,3 +34,15 @@ Godot user argument after `--`.
 The invalid variant expects Godot to report an excluded parent with a
 retained child, and verifies that registration stopped before adding any
 extension class.
+
+## Concurrency
+
+After building the extension, run these from the repository root:
+
+```sh
+godot --headless --path Tests/Integration --fixed-fps 60 --script res://lazy.gd
+godot --headless --path Tests/Integration --fixed-fps 60 --script res://concurrency.gd -- --stress
+```
+
+The first fixture uses only the Godot product. The second keeps the explicit
+host and exercises shutdown 1,000 times.

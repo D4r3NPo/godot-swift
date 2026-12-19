@@ -1,5 +1,6 @@
 import CGodot
 
+@GodotMainActor
 open class Object {
     open class var nativeConstructionName: String { nativeConstructionClassName(nativeClassName) }
     open class func registerGodotClass() {}
@@ -40,7 +41,7 @@ open class Object {
         self.handle = handle
         referenceManaged = self is RefCounted
     }
-    @inlinable @inline(__always) public final func requireHandle() -> UnsafeMutableRawPointer {
+    @inline(__always) public final func requireHandle() -> UnsafeMutableRawPointer {
         assertBindingThread()
         guard let handle else { preconditionFailure("Godot object has been destroyed") }
         return handle
@@ -54,17 +55,23 @@ open class Object {
     public static func resolve(_ native: UnsafeMutableRawPointer?) -> Object? {
         assertBindingThread()
         guard let native else { return nil }
-        return withUnsafePointer(to: &bindingCallbacks) { callbacks in
-            let binding = api.object_get_instance_binding!(native, library, callbacks)!
-            guard let object = boundObjectIfAlive(binding) else { return nil }
-            if object.referenceManaged && object.needsOwnershipHandoff {
-                object.acquireNativeReferenceIfNeeded()
-                object.synchronizeRetention()
-                object.needsOwnershipHandoff = false
-            }
-            return object
+        guard let object = boundObjectIfAlive(instanceBinding(native)) else { return nil }
+        if object.referenceManaged && object.needsOwnershipHandoff {
+            object.acquireNativeReferenceIfNeeded()
+            object.synchronizeRetention()
+            object.needsOwnershipHandoff = false
+        }
+        return object
+    }
+
+    // Only borrow the C callback table here. Wrapper state stays on GodotMainActor.
+    @inline(__always)
+    private nonisolated static func instanceBinding(_ native: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer {
+        withUnsafePointer(to: &bindingCallbacks) { callbacks in
+            api.object_get_instance_binding!(native, library, callbacks)!
         }
     }
+
     private func synchronizeRetention() {
         guard ownsNativeReference, let native = handle else { return }
         let shouldRetain = nativeReferenceCount(native) > 1
@@ -107,6 +114,11 @@ open class Object {
         }
     }
     deinit {
+        // Native detachment must finish synchronously before the binding cell is reused.
+        GodotMainActor.assumeIsolated { detachNativeBinding() }
+    }
+
+    private func detachNativeBinding() {
         if tracksUserInstance || ownsNativeReference { assertBindingThread() }
         if tracksUserInstance { liveInstances -= 1; trackRegisteredUserInstance(extensionClassName, delta: -1) }
         guard ownsNativeReference, let native = handle else { return }
@@ -164,7 +176,7 @@ private final class InstanceCell {
         strongObject = object
         if object is RefCounted { weakObject = object }
     }
-    func invalidate() {
+    @GodotMainActor func invalidate() {
         let object = self.object
         object?.nativeDestroyed()
         strongObject = nil
@@ -174,30 +186,32 @@ private final class InstanceCell {
 nonisolated(unsafe) private var bindingCallbacks = GDExtensionInstanceBindingCallbacks(
     create_callback: { _, native in
         assertBindingThread()
-        let type: Object.Type
-        if let exact = NativeClassFactories.types[nativeClassName(native!)] { type = exact }
-        else if isNativeType(native!, "Resource") { type = Resource.self }
-        else if isNativeType(native!, "RefCounted") { type = RefCounted.self }
-        else if isNativeType(native!, "Node3D") { type = Node3D.self }
-        else if isNativeType(native!, "Node2D") { type = Node2D.self }
-        else if isNativeType(native!, "Node") { type = Node.self }
-        else { type = Object.self }
-        let object = type.init(borrowing: native!)
-        return object.attach(userInstance: false, className: nil, acquireReference: false)
+        return GodotMainActor.withCallbackArguments(native) { native in
+            let type: Object.Type
+            if let exact = NativeClassFactories.types[nativeClassName(native!)] { type = exact }
+            else if isNativeType(native!, "Resource") { type = Resource.self }
+            else if isNativeType(native!, "RefCounted") { type = RefCounted.self }
+            else if isNativeType(native!, "Node3D") { type = Node3D.self }
+            else if isNativeType(native!, "Node2D") { type = Node2D.self }
+            else if isNativeType(native!, "Node") { type = Node.self }
+            else { type = Object.self }
+            let object = type.init(borrowing: native!)
+            return object.attach(userInstance: false, className: nil, acquireReference: false)
+        }
     },
     free_callback: { _, _, binding in
         assertBindingThread()
         guard let binding else { return }
         let cell = Unmanaged<InstanceCell>.fromOpaque(binding).takeRetainedValue()
-        cell.invalidate()
+        GodotMainActor.withCallbackArguments(cell) { $0.invalidate() }
     },
     reference_callback: { _, binding, _ in
         guard let binding else { return 1 }
-        boundObjectIfAlive(binding)?.referenceChanged()
+        GodotMainActor.withCallbackArguments(binding) { boundObjectIfAlive($0)?.referenceChanged() }
         return 1
     }
 )
-public func bindObject(_ object: Object, userInstance: Bool = false, extensionClassName: UnsafeMutableRawPointer? = nil) -> UnsafeMutableRawPointer {
+@GodotMainActor public func bindObject(_ object: Object, userInstance: Bool = false, extensionClassName: UnsafeMutableRawPointer? = nil) -> UnsafeMutableRawPointer {
     let storage = object.attach(userInstance: userInstance, className: extensionClassName)
     withUnsafePointer(to: &bindingCallbacks) {
         api.object_set_instance_binding!(object.requireHandle(), library, storage, $0)

@@ -14,6 +14,8 @@ func run() -> void:
     var case_filter := config[0] if config.size() > 0 else ""
     var rounds := int(config[1]) if config.size() > 1 else 21
     var loops := int(config[2]) if config.size() > 2 else 20000
+    var paced := config.size() > 3 and config[3] == "paced"
+    var requested := case_filter.split(",", false)
     var script = load("res://BenchNode.cs") if FileAccess.file_exists("res://BenchNode.cs") else null
     var subject: Node = script.new() if script else ClassDB.instantiate("BenchNode")
     if subject == null:
@@ -31,11 +33,25 @@ func run() -> void:
                 push_error("Class registration fixture incomplete")
                 quit(1)
                 return
+    var concurrency: Node
+    if FileAccess.file_exists("res://concurrency-active.txt"):
+        concurrency = ClassDB.instantiate("BenchConcurrency")
+        root.add_child(concurrency)
+        concurrency.activate()
     print("READY")
+    if case_filter.begins_with("async_"):
+        if concurrency == null or loops != 1:
+            fail_async("Async measurements require an active host and one operation per sample")
+            return
+        concurrency.async_samples(case_filter, rounds)
+        while not concurrency.finished:
+            await process_frame
+        await finish(subject, concurrency)
+        return
     var cases: Array[String] = [
         "lookup_native", "lookup_missing", "variant_roundtrip", "callback", "export_read_write", "signal_emit"
     ]
-    if subject.has_method("ray_2d_dictionary") and (case_filter.is_empty() or case_filter.begins_with("ray_")):
+    if subject.has_method("ray_2d_dictionary") and (case_filter.is_empty() or case_filter.contains("ray_")):
         var body := StaticBody2D.new()
         var shape_node := CollisionShape2D.new()
         var box := RectangleShape2D.new()
@@ -60,10 +76,12 @@ func run() -> void:
             cases.append(name)
     if case_filter == "load_diagnostic" and subject.has_method("load_diagnostic"):
         cases.append("load_diagnostic")
+    if case_filter == "frame_interval":
+        cases.append("frame_interval")
     if case_filter == "idle":
         cases.append("idle")
     for name in cases:
-        if not case_filter.is_empty() and name != case_filter:
+        if not requested.is_empty() and name not in requested:
             continue
         for series in range(-5, rounds):
             var managed_before: int = -1
@@ -71,6 +89,9 @@ func run() -> void:
                 managed_before = subject.call(&"managed_allocated_bytes")
             var start := Time.get_ticks_usec()
             match name:
+                "frame_interval":
+                    await process_frame
+                    sink = loops
                 "idle":
                     sink = loops
                 "callback":
@@ -103,7 +124,25 @@ func run() -> void:
                     var managed_after: int = subject.call(&"managed_allocated_bytes")
                     print("MANAGED,%s,%d,%d" % [name, series, managed_after - managed_before])
                 print("BENCH,%s,%d,%d,%d,%d" % [name, series, loops, elapsed, sink])
+            if name != "frame_interval" and paced:
+                await process_frame
+    await finish(subject, concurrency)
+
+func fail_async(reason: String) -> void:
+    push_error(reason)
+    quit(1)
+
+func finish(subject: Node, concurrency: Node) -> void:
     subject.free()
+    if concurrency != null:
+        if concurrency.idleTicks == 0 or concurrency.physicsTicks == 0 or concurrency.signalsSeen == 0:
+            fail_async("Active workload did not run")
+            return
+        print("ACTIVE,%d,%d,%d" % [concurrency.idleTicks, concurrency.physicsTicks, concurrency.signalsSeen])
+        concurrency.get_node("Scope").free()
+        await process_frame
+        await process_frame
+        concurrency.free()
     await process_frame
     await process_frame
     print("DONE")

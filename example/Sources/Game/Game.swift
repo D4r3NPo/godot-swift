@@ -14,7 +14,7 @@ import Godot
 	@Export var speed: Double = 120
 	@Export var stats: PlayerStats? = nil
 	/// Emitted when health reaches zero.
-	@Signal var died: Signal<>
+	@Signal var died: Signal< >
 
 	convenience init(_ name: String, _ position: Vector2) {
 		self.init()

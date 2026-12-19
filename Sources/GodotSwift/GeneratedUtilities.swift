@@ -1294,7 +1294,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_instance_from_id = api.variant_get_ptr_utility_function!(makeName("instance_from_id"), 1156694636)!
-    public static func `instance_from_id`(_ `instance_id`: Int64) -> Object? {
+    @GodotMainActor public static func `instance_from_id`(_ `instance_id`: Int64) -> Object? {
         var a0 = `instance_id`
         var nativeResult: UnsafeMutableRawPointer? = nil
         withUnsafePointer(to: &a0) { p0 in

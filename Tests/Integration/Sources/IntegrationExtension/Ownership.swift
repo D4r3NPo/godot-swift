@@ -3,7 +3,7 @@ import GodotSwift
 
 private func dropVariant(_ value: consuming GodotVariant) {}
 
-private func makeNativeOwnedCounter() -> GodotVariant {
+@GodotMainActor private func makeNativeOwnedCounter() -> GodotVariant {
     let counter = OwnershipResource()
     let value = counter.add(41)
     precondition(value == 41)
@@ -15,7 +15,7 @@ private func makeNativeOwnedCounter() -> GodotVariant {
 }
 
 // Runs inside the real engine, with assertions enabled in Debug and Release.
-func ownershipChecks() {
+@GodotMainActor func ownershipChecks() {
     var nativeID: UInt64 = 0
     weak var weakResource: Resource?
     do {
@@ -153,10 +153,10 @@ import Godot
     private var storedValue: Int64 = 0
     @Callable func add(_ amount: Int64) -> Int64 { storedValue += amount; return storedValue }
     @Callable func getValue() -> Int64 { storedValue }
-    deinit { cleanup?() }
+    deinit { GodotMainActor.assumeIsolated { cleanup?() } }
 }
 
-func slowVariantChecks() {
+@GodotMainActor func slowVariantChecks() {
     let fast = GodotVariant(Int64(42))
     let copied = SlowVariant(copying: fast)
     let alias = copied

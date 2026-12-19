@@ -31,7 +31,7 @@ extension EngineGenerator {
         }
         if name == "init" {
             stringOverloads += [
-                "    public init(\(fixed)) {",
+                "    \(resultAttribute)public init(\(fixed)) {",
                 "        self.init(\(values.joined(separator: ", ")))",
                 "    }",
             ]

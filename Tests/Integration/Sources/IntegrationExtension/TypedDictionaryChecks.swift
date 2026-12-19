@@ -1,6 +1,6 @@
 import Godot
 
-func typedDictionaryChecks() {
+@GodotMainActor func typedDictionaryChecks() {
     var values = Godot.Dictionary<StringName, Variant>()
     let key = StringName("score")
     precondition(values.set(key, Variant(42)))

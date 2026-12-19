@@ -183,7 +183,7 @@ public func registerGeneratedExport<Value: ~Copyable, Native: GodotValue & ~Copy
 }
 
 /// Registers the classes found by the SwiftPM discovery plugin.
-public func registerDiscoveredGodotClasses(_ classes: [Object.Type], excluding exclusions: [Object.Type]) {
+@GodotMainActor public func registerDiscoveredGodotClasses(_ classes: [Object.Type], excluding exclusions: [Object.Type]) {
     let discovered = Set(classes.map(ObjectIdentifier.init))
     let excluded = Set(exclusions.map(ObjectIdentifier.init))
     for type in exclusions where !discovered.contains(ObjectIdentifier(type)) {

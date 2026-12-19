@@ -124,3 +124,20 @@ C++ additionally uses a new checkout of the pinned binding. C# uses the
 distributed SDK assemblies because those are the normal inputs of a C#
 build. Counters and datasets are described in the
 [phase 1 report](REPORT-phase1.md).
+
+## Swift Concurrency
+
+```sh
+python3 Benchmarks/concurrency.py --output .build/benchmarks/results/phase2
+```
+
+The base extension uses the default Godot product. The other modes use the
+same binary with an idle probe or an active scene driver maintaining idle,
+physics and signal waiters. Use `--profile-godot` with the profiling copy
+above to collect allocation and ARC counters. The [default integration
+report](REPORT-default.md) compares the synchronous path with the pinned
+`before-default` revision. The [original phase 2 report](REPORT-phase2.md)
+covers the earlier optional module.
+
+The [Object isolation prototype](REPORT-object-actor.md) compares the pinned
+phase 2 backend with the same synchronous game built against this branch.

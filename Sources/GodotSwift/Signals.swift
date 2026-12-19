@@ -54,8 +54,8 @@ private enum SignalMethods {
 public struct Signal<each T: GodotValue>: Copyable {
     private let owner: Object
     private let name: Swift.String?
-    private let emitter: ((Object, repeat each T) -> Void)?
-    public init(owner: Object, name: Swift.String? = nil, emitter: @escaping (Object, repeat each T) -> Void) {
+    private let emitter: (@GodotMainActor (Object, repeat each T) -> Void)?
+    public init(owner: Object, name: Swift.String? = nil, emitter: @escaping @GodotMainActor (Object, repeat each T) -> Void) {
         self.owner = owner
         self.name = name
         self.emitter = emitter
@@ -66,12 +66,17 @@ public struct Signal<each T: GodotValue>: Copyable {
         self.emitter = nil
     }
 
+    @_spi(GodotConcurrency)
+    public var connectionSource: (Object, Swift.String)? {
+        name.map { (owner, $0) }
+    }
+
     @discardableResult
-    public func connect(flags: Object.ConnectFlags = [], _ callback: @escaping (repeat each T) -> Void) -> Godot.Error {
+    @GodotMainActor public func connect(flags: Object.ConnectFlags = [], _ callback: @escaping (repeat each T) -> Void) -> Godot.Error {
         guard let name else { return .ERR_INVALID_PARAMETER }
         return owner.connect(name, flags: flags, callback)
     }
-    public func emit(_ values: repeat each T) {
+    @GodotMainActor public func emit(_ values: repeat each T) {
         if let emitter {
             emitter(owner, repeat each values)
         } else if let name {

@@ -199,7 +199,7 @@ enum Difficulty: Int, CaseIterable {
     }
 }
 #if CHECK_EXPLICIT_REGISTRATION
-#initGodotExtension("godot_swift_tests_init", types: TestActor.self, TestStats.self, TestChild.self, TestPlayer.self, OwnershipResource.self, ReadyBase.self, ReadyChild.self, ReadyWithoutOverride.self, RpcBase.self, RpcChild.self)
+#initGodotExtension("godot_swift_tests_init", types: TestActor.self, TestStats.self, TestChild.self, TestPlayer.self, OwnershipResource.self, ReadyBase.self, ReadyChild.self, ReadyWithoutOverride.self, RpcBase.self, RpcChild.self, ConcurrencyProbe.self)
 #elseif CHECK_INVALID_DISCOVERY_EXCLUSION
 #initGodotExtension("godot_swift_tests_init", exclude: [TestActor.self])
 #elseif CHECK_DISCOVERY_WITHOUT_EXCLUSIONS

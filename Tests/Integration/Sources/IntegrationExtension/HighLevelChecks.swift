@@ -1,6 +1,6 @@
 import Godot
 
-func highLevelChecks(_ tree: SceneTree, path: String) -> Bool {
+@GodotMainActor func highLevelChecks(_ tree: SceneTree, path: String) -> Bool {
     do {
         let scene = try PackedScene.load(path)
         let uid = ResourceUID.create_id()
@@ -75,7 +75,7 @@ func highLevelChecks(_ tree: SceneTree, path: String) -> Bool {
     }
 }
 
-func rayChecks(_ viewport: Viewport, body2D: StaticBody2D, body3D: StaticBody3D) -> Bool {
+@GodotMainActor func rayChecks(_ viewport: Viewport, body2D: StaticBody2D, body3D: StaticBody3D) -> Bool {
     let result2D = PhysicsIntersectRayResult2D()
     let result3D = PhysicsIntersectRayResult3D()
     guard let space2D = viewport.find_world_2d()?.get_direct_space_state(),

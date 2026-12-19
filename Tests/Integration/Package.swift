@@ -10,7 +10,9 @@ let package = Package(
     dependencies: [.package(path: "../..")],
     targets: [.target(
         name: "IntegrationExtension",
-        dependencies: [.product(name: "Godot", package: "godot-swift")],
+        dependencies: [
+            .product(name: "Godot", package: "godot-swift"),
+        ],
         linkerSettings: [
             .unsafeFlags(["-Xlinker", "-exported_symbol", "-Xlinker", "_godot_swift_tests_init"], .when(platforms: [.macOS])),
             .unsafeFlags(["-Xlinker", "--version-script=" + exports], .when(platforms: [.linux])),

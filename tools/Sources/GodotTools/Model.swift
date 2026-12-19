@@ -158,14 +158,20 @@ final class APIModel {
     func bridge(_ args:[Item],_ ret:String?,_ call:String,instance:Bool=false,initializing:Bool=false,requiredResult:Bool=false)throws->[String] {
         var output:[String]=[],locals:[(Int,String)]=[]
         let lifetimes=(instance ? ["self"]:[])+args.enumerated().filter{classes[normalized(string($0.element,"type"))] != nil}.map{parameterName($0.offset,args)}
-        if !lifetimes.isEmpty { output.append("defer { withExtendedLifetime(("+lifetimes.joined(separator:", ")+")) {} }") }
+        // The lifetime fence captures nothing. Avoid inheriting the caller's
+        // global actor and dynamically checking it again at the end of every ptrcall.
+        if !lifetimes.isEmpty { output.append("defer { withExtendedLifetime(("+lifetimes.joined(separator:", ")+")) { @Sendable in } }") }
+        var handles: [String] = []
+        let localStart = output.count
         for (i,arg) in args.enumerated() {
             let type=string(arg,"type"),t=normalized(type),name=parameterName(i,args)
             if try primitives[t] != nil || raw(t) != nil || isEnum(type) {
                 output.append("var a\(i) = "+(t=="bool" ? name+" ? UInt8(1) : UInt8(0)":isEnum(type) ? name+".rawValue":name));locals.append((i,"withUnsafePointer(to: &a\(i))"))
             } else if classes[t] != nil {
                 let unwrap = requiresObject(arg) ? "" : "?"
-                output.append("var a\(i) = \(name)\(unwrap).requireHandle()")
+                let handle = "\(name)\(unwrap).requireHandle()"
+                if instance { handles.append("let __handle\(i) = " + handle) }
+                output.append("var a\(i) = " + (instance ? "__handle\(i)" : handle))
                 locals.append((i,"withUnsafePointer(to: &a\(i))"))
             }
             else { locals.append((i,name+".withStorage")) }
@@ -190,6 +196,7 @@ final class APIModel {
         output.append(indent+call.replacingOccurrences(of:"ARGS",with:argptr).replacingOccurrences(of:"RESULT",with:ptr))
         if args.count>1 && call.contains("ARGS") { indent=String(indent.dropLast(4));output.append(indent+"}") }
         for _ in locals { indent=String(indent.dropLast(4));output.append(indent+"}") }
+        let callEnd = output.count
         if let ret {
             let rt=normalized(ret)
             if classes[rt] != nil {
@@ -208,6 +215,20 @@ final class APIModel {
             } else if (pod.contains(rt) && !initializing) { output += ["    return result.baseAddress!.move()", "}"] }
             else if try primitives[rt] != nil || raw(rt) != nil { output.append("return "+(isEnum(ret) ? (try swiftType(ret))+"(rawValue: result)":rt=="bool" ? "result != 0":"result")) }
             else { output.append("})") }
+        }
+        // A synchronous closure in an isolated method can emit an executor
+        // check at every pointer nesting level. Keep the public method isolated,
+        // resolving handles before the call. Keep mutable ABI buffers inside
+        // the helper so Swift can prove exclusive access without runtime checks.
+        if instance && (indirect || !locals.isEmpty) {
+            let objectResult = ret.map { classes[normalized($0)] != nil } ?? false
+            let end = objectResult ? callEnd : output.count
+            let resultType = try objectResult ? " -> UnsafeMutableRawPointer?" : ret.map { " -> " + (try swiftType($0)) } ?? ""
+            let signature = "@inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer)" + resultType + " {"
+            var body = output[localStart..<end].map { "    " + $0.replacingOccurrences(of: "requireHandle()", with: "__receiver") }
+            if objectResult { body.append("    return nativeResult") }
+            let prefix = objectResult ? "let nativeResult = " : (ret == nil ? "" : "return ")
+            output.replaceSubrange(localStart..<end, with: handles + [signature] + body + ["}", prefix + "__ptrcall(requireHandle())"])
         }
         return output
     }

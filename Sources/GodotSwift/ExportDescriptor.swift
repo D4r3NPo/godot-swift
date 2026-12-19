@@ -43,10 +43,10 @@ extension ExportDescriptor where Value == Color {
 }
 
 extension ExportDescriptor {
-    public static func resource<T: Resource>(_ type: T.Type) -> Self where Value == T? {
+    @GodotMainActor public static func resource<T: Resource>(_ type: T.Type) -> Self where Value == T? {
         Self(.PROPERTY_HINT_RESOURCE_TYPE, type.nativeClassName)
     }
-    public static func node<T: Node>(_ type: T.Type) -> Self where Value == T? {
+    @GodotMainActor public static func node<T: Node>(_ type: T.Type) -> Self where Value == T? {
         Self(.PROPERTY_HINT_NODE_TYPE, type.nativeClassName)
     }
 }

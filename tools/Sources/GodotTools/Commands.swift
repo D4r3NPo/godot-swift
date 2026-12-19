@@ -89,7 +89,7 @@ func validate(root:URL,options:Options)throws {
 
         guard configuration=="debug" else { throw Failure("Thread diagnostics require Debug") }
         let result=try command([godot,"--headless","--path",project.path,"--script","res://thread_violation.gd"],at:root,timeout:20,environment:["SWIFT_BACKTRACE":"enable=no"],check:false)
-        guard result.status != 0,result.log.contains("GodotSwift objects require the initialization thread") else { throw Failure("Expected the Debug thread diagnostic\n"+result.log) }
+        guard result.status != 0,result.log.contains("Godot callbacks require the main thread") else { throw Failure("Expected the Debug thread diagnostic\n"+result.log) }
         print("Thread contract verified")
     }
 }

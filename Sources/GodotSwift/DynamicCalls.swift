@@ -52,8 +52,8 @@ extension GodotVariant {
         let native = GodotString(text)
         self.init(native)
     }
-    public init(_ object: Object?) { self.init(object: object?.requireHandle()) }
-    public borrowing func asObject() -> Object? {
+    @GodotMainActor public init(_ object: Object?) { self.init(object: object?.requireHandle()) }
+    @GodotMainActor public borrowing func asObject() -> Object? {
         if withStorage({ api.variant_get_type!($0) }) == GDEXTENSION_VARIANT_TYPE_NIL { return nil }
         return Object.resolve(objectHandle())
     }

@@ -19,6 +19,11 @@ final class EngineGenerator {
         "Dictionary.set",
     ]
 
+    private func isolation(_ arguments: [Item], _ result: String? = nil) -> String {
+        let types = arguments.map { string($0, "type") } + [result].compactMap { $0 }
+        return types.contains { model.classes[normalized($0)] != nil } ? "@GodotMainActor " : ""
+    }
+
     private func resultAttribute(owner: String, method: String, returnType: String?) -> String {
         guard returnType != nil, Self.discardableResults.contains("\(owner).\(method)") else { return "" }
         return "@discardableResult "
@@ -87,7 +92,7 @@ final class EngineGenerator {
                     varargOverloads += try ergonomicVarargs(owner:n,name:name,args:args,ret:ret,modifier:flag(method,"is_static") ? "static " : "",throwing:true,requiredResult:requiredResult,resultAttribute:attribute)
                     output += [bind,declaration+"("+(try model.varargParameters(args))+") throws"+returns+" {"]
                     let call="try invokeVariantMethod(Self.mb_\(name), "+(flag(method,"is_static") ? "nil":"requireHandle()")+", arguments: all)"
-                    if !flag(method,"is_static") { output.append("        defer { withExtendedLifetime(self) {} }") }
+                    if !flag(method,"is_static") { output.append("        defer { withExtendedLifetime(self) { @Sendable in } }") }
                     output += try model.variableBody(args,ret,call,requiredResult:requiredResult).map{"        "+$0};output.append("    }");methods.append(n+"."+name);continue
                 }
                 if model.ancestors(n).dropFirst().contains(where:{methodNames[$0]!.contains(name)}) { continue }
@@ -111,7 +116,7 @@ final class EngineGenerator {
                 if args.isEmpty { continue }
                 // These types already have a Swift String initializer or an equivalent below.
                 if !["String", "StringName", "NodePath"].contains(n) {
-                    try addStringOverload(owner: sn, name: "init", args: args, modifier: "", returns: "")
+                    try addStringOverload(owner: sn, name: "init", args: args, modifier: "", returns: "", resultAttribute: isolation(args))
                 }
                 if ["Vector2","Vector3"].contains(n) && args.count==Int(String(n.last!))! && args.allSatisfy({string($0,"type")=="float"}) { continue }
                 if model.pod.contains(n) {
@@ -134,13 +139,13 @@ final class EngineGenerator {
                         continue
                     }
                 }
-                builtin += ["    nonisolated(unsafe) private static let constructor\(idx) = api.variant_get_ptr_constructor!(\(model.kind(n)), \(idx))!","    public init("+(try model.parameters(args))+") {"]
+                builtin += ["    nonisolated(unsafe) private static let constructor\(idx) = api.variant_get_ptr_constructor!(\(model.kind(n)), \(idx))!","    "+isolation(args)+"public init("+(try model.parameters(args))+") {"]
                 builtin += try model.bridge(args,n,"Self.constructor\(idx)(RESULT, ARGS)",initializing:true).map{"        "+$0.replacingOccurrences(of:"return "+sn+"(",with:"self.init(")};builtin.append("    }")
             }
             for method in items(cls["methods"]) {
                 let name=string(method,"name"),args=items(method["arguments"]),ret=optional(method["return_type"])
                 if n=="Array" && ["append","get"].contains(name) { continue }
-                let attribute = resultAttribute(owner: n, method: name, returnType: ret)
+                let attribute = isolation(args, ret) + resultAttribute(owner: n, method: name, returnType: ret)
                 let returns=try ret.map{" -> "+(try model.swiftType($0))} ?? ""
                 if flag(method,"is_vararg") {
                     try addStringOverload(owner: sn, name: name, args: args, modifier: "borrowing ", returns: returns, vararg: true, resultAttribute: attribute)
@@ -234,7 +239,7 @@ final class EngineGenerator {
                 else { utility.append("        arguments.withPointers { pointers, count in utility_\(name)(nil, pointers, Int32(count)) }") }
             } else {
                 try addStringOverload(owner: "Godot", name: name, args: args, modifier: "static ", returns: returns)
-                utility.append("    public static func `\(name)`("+(try model.parameters(args))+")"+returns+" {")
+                utility.append("    "+isolation(args, ret)+"public static func `\(name)`("+(try model.parameters(args))+")"+returns+" {")
                 utility += try model.bridge(args,ret,"utility_\(name)(RESULT, ARGS, \(args.count))").map{"        "+$0}
             }
             utility.append("    }");utilities.append("Godot."+name)

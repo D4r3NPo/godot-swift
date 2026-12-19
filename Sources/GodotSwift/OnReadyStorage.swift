@@ -11,7 +11,7 @@ public struct OnReadyStorage<Value: Node> {
         guard initialized else { fatalError("@OnReady '\(property)' assigned before _ready") }
         cached = value
     }
-    public mutating func resolve(on owner: Node, path: String, property: String, required: Bool) {
+    @GodotMainActor public mutating func resolve(on owner: Node, path: String, property: String, required: Bool) {
         let node = owner.get_node_or_null(GodotNodePath(GodotString(path)))
         let value = node as? Value
         if required && value == nil {

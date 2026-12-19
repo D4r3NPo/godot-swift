@@ -15,7 +15,7 @@ public enum NodeLookupError: Error, Equatable {
     case typeMismatch(path: String, expected: String, actual: String)
 }
 
-public func load<T: Resource>(_ path: String) throws(ResourceLoadError) -> T {
+@GodotMainActor public func load<T: Resource>(_ path: String) throws(ResourceLoadError) -> T {
     try T.load(path)
 }
 

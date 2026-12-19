@@ -6,6 +6,32 @@ import SwiftSyntaxMacroExpansion
 
 final class DocumentationTests {
     @Test
+    func testAsyncMemberIsolation() throws {
+        let file = Parser.parse(source: """
+        @Godot class ActorProbe: Node {
+            func attack() async throws {}
+            func sync() {}
+            override func inherited() async {}
+            static func shared() async {}
+            nonisolated func independent() async {}
+            @MainActor func annotated() async {}
+            func other(on actor: isolated Other) async {}
+        }
+        """)
+        let cls = try #require(file.statements.first?.item.as(ClassDeclSyntax.self))
+        let attr = try #require(cls.attributes.first?.as(AttributeSyntax.self))
+        for member in cls.memberBlock.members {
+            let method = try #require(member.decl.as(FunctionDeclSyntax.self))
+            let attributes = try GodotMacro.expansion(
+                of: attr, attachedTo: cls, providingAttributesFor: method,
+                in: BasicMacroExpansionContext()
+            )
+            let expected = method.name.text == "attack" ? ["@GodotMainActor"] : []
+            #expect(attributes.map(\.trimmedDescription) == expected)
+        }
+    }
+
+    @Test
     func testExtractionAndMarkdown() throws {
         let file = Parser.parse(source: """
         /// Résumé **fort** & <sûr>.

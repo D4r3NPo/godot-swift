@@ -1,10 +1,22 @@
 import CGodot
 
+@_spi(GodotConcurrency)
+public protocol SignalCallableLifetime: AnyObject {
+    var signalWaitID: UInt64 { get }
+}
+
+private final class SignalCallbackToken: Sendable {
+    static let shared = SignalCallbackToken()
+    static var pointer: UnsafeMutableRawPointer { Unmanaged.passUnretained(shared).toOpaque() }
+}
+
 private final class SignalCallback {
+    let lifetime: (any SignalCallableLifetime)?
     let argumentCount: Int64
     let invoke: (UnsafePointer<UnsafeRawPointer?>?) throws(GodotCallError) -> Void
 
-    init<each Argument: GodotValue>(_ callback: @escaping (repeat each Argument) -> Void) {
+    init<each Argument: GodotValue>(lifetime: (any SignalCallableLifetime)?, _ callback: @escaping (repeat each Argument) -> Void) {
+        self.lifetime = lifetime
         var count: Int64 = 0
         for _ in repeat (each Argument).self { count += 1 }
         argumentCount = count
@@ -28,10 +40,15 @@ private final class SignalCallback {
 extension GodotCallable {
     /// Wraps a Swift signal handler. Keep this callable to disconnect the same connection later.
     public init<each Argument: GodotValue>(_ callback: @escaping (repeat each Argument) -> Void) {
-        let context = SignalCallback(callback)
+        self.init(signalLifetime: nil, callback)
+    }
+
+    @_spi(GodotConcurrency)
+    public init<each Argument: GodotValue>(signalLifetime: (any SignalCallableLifetime)?, _ callback: @escaping (repeat each Argument) -> Void) {
+        let context = SignalCallback(lifetime: signalLifetime, callback)
         self.init(initializing: { storage in
             var info = GDExtensionCallableCustomInfo2()
-            info.token = library
+            info.token = signalLifetime == nil ? library : SignalCallbackToken.pointer
             info.callable_userdata = Unmanaged.passRetained(context).toOpaque()
             info.free_func = { Unmanaged<SignalCallback>.fromOpaque($0!).release() }
             info.get_argument_count_func = { userdata, valid in
@@ -57,6 +74,15 @@ extension GodotCallable {
             }
             api.callable_custom_create2!(storage, &info)
         })
+    }
+
+    @_spi(GodotConcurrency)
+    public borrowing func hasSignalLifetime(_ id: UInt64) -> Bool {
+        guard let data = withStorage({ api.callable_custom_get_userdata!($0, SignalCallbackToken.pointer) }),
+              let lifetime = Unmanaged<SignalCallback>.fromOpaque(data).takeUnretainedValue().lifetime else {
+            return false
+        }
+        return lifetime.signalWaitID == id
     }
 }
 
