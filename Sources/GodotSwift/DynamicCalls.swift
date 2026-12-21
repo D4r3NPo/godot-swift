@@ -121,7 +121,7 @@ extension GodotVariant {
         var result = GodotVariant()
         var valid: UInt8 = 0
         withStorage { lhs in other.withStorage { rhs in result.withMutableStorage { output in
-            api.variant_evaluate!(GDExtensionVariantOperator(rawValue: UInt32(operation.rawValue)), lhs, rhs, output, &valid)
+            api.variant_evaluate!(GDExtensionVariantOperator(rawValue: .init(operation.rawValue)), lhs, rhs, output, &valid)
         } } }
         guard valid != 0 else { throw GodotCallError(code: GDEXTENSION_CALL_ERROR_INVALID_ARGUMENT, argument: -1, expected: 0) }
         return result

@@ -1,6 +1,21 @@
+#if canImport(Darwin)
 import Darwin
+#else
+import CGodot
+#endif
 import Dispatch
 import Synchronization
+
+// Outside Darwin the engine thread is identified when the extension starts.
+// Swift's main dispatch queue need not coincide with that thread.
+@usableFromInline @inline(__always)
+internal func onGodotThread() -> Bool {
+    #if canImport(Darwin)
+    return pthread_main_np() != 0
+    #else
+    return library != nil && gs_is_binding_thread() != 0
+    #endif
+}
 
 package final class EngineExecutor: SerialExecutor, TaskExecutor {
     private struct Queue: Sendable {
@@ -22,7 +37,7 @@ package final class EngineExecutor: SerialExecutor, TaskExecutor {
     }
 
     package func checkIsolated() {
-        precondition(pthread_main_np() != 0, "GodotMainActor requires the macOS main thread")
+        precondition(onGodotThread(), "GodotMainActor requires the Godot main thread")
     }
 
     package func start() {
@@ -105,13 +120,13 @@ public actor GodotMainActor {
     public static func withCallbackArguments<Arguments, Result>(
         _ arguments: Arguments, _ body: @GodotMainActor (Arguments) -> Result
     ) -> Result {
-        precondition(pthread_main_np() != 0, "Godot callbacks require the main thread")
+        precondition(onGodotThread(), "Godot callbacks require the main thread")
         return withoutActuallyEscaping(body) { operation in
             unsafeBitCast(operation, to: ((Arguments) -> Result).self)(arguments)
         }
     }
 
-    /// Enters isolation from a synchronous Godot callback on macOS.
+    /// Enters isolation from a synchronous Godot callback.
     public static func assumeIsolated<T: Sendable>(_ operation: @GodotMainActor () throws -> T) rethrows -> T {
         Self.executor.checkIsolated()
         return try withoutActuallyEscaping(operation) { operation in

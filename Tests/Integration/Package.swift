@@ -14,8 +14,11 @@ let package = Package(
             .product(name: "Godot", package: "godot-swift"),
         ],
         linkerSettings: [
+            .unsafeFlags(["-Xlinker", "/EXPORT:godot_swift_tests_init"], .when(platforms: [.windows])),
             .unsafeFlags(["-Xlinker", "-exported_symbol", "-Xlinker", "_godot_swift_tests_init"], .when(platforms: [.macOS])),
-            .unsafeFlags(["-Xlinker", "--version-script=" + exports], .when(platforms: [.linux])),
+            // Swift runtime metadata can still be referenced at process exit
+            // after Godot closes this non-reloadable extension.
+            .unsafeFlags(["-Xlinker", "-z", "-Xlinker", "nodelete", "-Xlinker", "--version-script=" + exports], .when(platforms: [.linux])),
         ],
         plugins: [.plugin(name: "GodotDiscovery", package: "godot-swift")]
     )]
