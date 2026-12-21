@@ -20,8 +20,22 @@ enum Difficulty: Int, CaseIterable {
     @Callable func increment(_ amount: Int) -> Int { health += amount; return health }
     @Callable static func applyTransform(_ t: Transform3D, _ v: Vector3) -> Vector3 { t * v }
     @Callable static func applyBasis(_ t: Transform3D, _ v: Vector3) -> Vector3 { t.basis * v }
+    @Callable static func integrateMotion(_ start: Vector3, _ velocity: Vector3, _ delta: Double) -> Vector3 {
+        var next = start
+        next += velocity * delta
+        return start.lerp(next, 0.375)
+    }
+    @Callable static func motionMetrics(_ a: Vector3, _ b: Vector3) -> Vector3 {
+        Vector3(a.dot(b), a.length(), a.distance_squared_to(b))
+    }
     @Callable static func ownership() -> Bool { ownershipChecks(); return true }
+    @Callable static func rotate(_ a: Quaternion, _ b: Quaternion) -> Quaternion { a * b }
+    @Callable static func transformPoint(_ t: Transform2D, _ v: Vector2) -> Vector2 { t * v }
     @Callable static func constructorsAndDefaults() -> Bool {
+        precondition(packedBufferChecks())
+        precondition(Int64.min.toVariant().asInt() == .min)
+        precondition(Int64.max.toVariant().asInt() == .max)
+        precondition(Int(-42).toVariant().asInt() == -42)
         precondition(Input.is_action_pressed(StringName("ui_right")) == Input.shared.is_action_pressed(StringName("ui_right")))
         precondition(Engine.get_frames_drawn() == Engine.shared.get_frames_drawn())
         slowVariantChecks()

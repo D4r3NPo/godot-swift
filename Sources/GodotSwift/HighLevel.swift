@@ -1,3 +1,5 @@
+import CGodot
+
 public enum ResourceLoadError: Error, Equatable {
     case invalidPath(String)
     case notFound(String)
@@ -63,6 +65,22 @@ extension Node {
         return typed
     }
 
+    /// Borrows a pre-parsed path. Only format it when reporting a failure.
+    public func getNode<T: Node>(_ path: borrowing GodotNodePath) throws(NodeLookupError) -> T {
+        guard let node = get_node_or_null(path) else {
+            throw .notFound(GodotString(path).asSwiftString())
+        }
+        guard let typed = node as? T else {
+            throw .typeMismatch(path: GodotString(path).asSwiftString(),
+                                expected: T.nativeClassName, actual: node.get_class().asSwiftString())
+        }
+        return typed
+    }
+
+    public func getNodeOrNil<T: Node>(_ path: borrowing GodotNodePath) -> T? {
+        get_node_or_null(path) as? T
+    }
+
     public func getNodeOrNil<T: Node>(_ path: String) -> T? {
         get_node_or_null(path) as? T
     }
@@ -71,15 +89,34 @@ extension Node {
 extension SceneTree {
     /// Returns members assignable to T in scene hierarchy order.
     public func getNodesInGroup<T: Node>(_ group: String) -> [T] {
+        getNodesInGroup(GodotStringName(group))
+    }
+
+    public func getNodesInGroup<T: Node>(_ group: borrowing GodotStringName) -> [T] {
         let nodes = get_nodes_in_group(group)
         let count = nodes.count
         var result: [T] = []
+        if T.self == Node.self { result.reserveCapacity(Int(count)) }
         for index in 0..<count {
-            if let node = nodes.storage.get(index).asObject() as? T {
+            if let node = Object.resolve(Self.memberHandle(nodes, at: index)) as? T {
                 result.append(node)
             }
         }
         return result
+    }
+
+    // The local snapshot is never mutated. Borrow only while extracting the
+    // handle, before resolving a Swift wrapper (which may reenter Godot).
+    private nonisolated static func memberHandle(
+        _ nodes: borrowing GodotArrayOf<Node>, at index: Int64
+    ) -> UnsafeMutableRawPointer? {
+        nodes.withStorage { array in
+            guard let slot = api.array_operator_index_const!(array, index),
+                  api.variant_get_type!(slot) == GDEXTENSION_VARIANT_TYPE_OBJECT else { return nil }
+            var handle: UnsafeMutableRawPointer?
+            objectFromVariant(&handle, slot)
+            return handle
+        }
     }
 }
 
@@ -92,7 +129,7 @@ extension PhysicsDirectSpaceState2D {
 
     /// Fills caller-owned storage on a hit. Read the result only when this returns true.
     /// Use a separate result object for each concurrent query.
-    public func intersectRay(_ query: PhysicsRayQueryParameters2D,
+    @inlinable public func intersectRay(_ query: PhysicsRayQueryParameters2D,
                              reusing result: PhysicsIntersectRayResult2D) -> Bool {
         intersect_ray_into(query, result)
     }
@@ -107,7 +144,7 @@ extension PhysicsDirectSpaceState3D {
 
     /// Fills caller-owned storage on a hit. Read the result only when this returns true.
     /// Use a separate result object for each concurrent query.
-    public func intersectRay(_ query: PhysicsRayQueryParameters3D,
+    @inlinable public func intersectRay(_ query: PhysicsRayQueryParameters3D,
                              reusing result: PhysicsIntersectRayResult3D) -> Bool {
         intersect_ray_into(query, result)
     }

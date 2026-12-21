@@ -1118,35 +1118,17 @@ extension Vector2 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("distance_to"), 3819070308)!
-    public func `distance_to`(_ `to`: Vector2) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_to`(_ `to`: Vector2) -> Double {
+        return (self - `to`).length()
     }
-    nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("distance_squared_to"), 3819070308)!
-    public func `distance_squared_to`(_ `to`: Vector2) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_squared_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_squared_to`(_ `to`: Vector2) -> Double {
+        return (self - `to`).length_squared()
     }
-    nonisolated(unsafe) private static let builtin_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("length"), 466405837)!
-    public func `length`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length`() -> Double {
+        return Double(Float(length_squared()).squareRoot())
     }
-    nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("length_squared"), 466405837)!
-    public func `length_squared`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length_squared`() -> Double {
+        return dot(self)
     }
     nonisolated(unsafe) private static let builtin_limit_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("limit_length"), 2544004089)!
     public func `limit_length`(_ `length`: Double = 1.0) -> Vector2 {
@@ -1231,20 +1213,8 @@ extension Vector2 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_lerp = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("lerp"), 4250033116)!
-    public func `lerp`(_ `to`: Vector2, _ `weight`: Double) -> Vector2 {
-        var a1 = `weight`
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            `to`.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                    withUnsafePointer(to: &arguments) { arguments in
-                        withStorage { base in Self.builtin_lerp(UnsafeMutableRawPointer(mutating: base), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!), 2) }
-                    }
-                }
-            }
-            return result.baseAddress!.move()
-        }
+    @inlinable public func `lerp`(_ `to`: Vector2, _ `weight`: Double) -> Vector2 {
+        return self + (`to` - self) * `weight`
     }
     nonisolated(unsafe) private static let builtin_slerp = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("slerp"), 4250033116)!
     public func `slerp`(_ `to`: Vector2, _ `weight`: Double) -> Vector2 {
@@ -1418,14 +1388,8 @@ extension Vector2 {
         withStorage { base in Self.builtin_aspect(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
-    nonisolated(unsafe) private static let builtin_dot = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("dot"), 3819070308)!
-    public func `dot`(_ `with`: Vector2) -> Double {
-        var result: Double = 0
-        `with`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_dot(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `dot`(_ `with`: Vector2) -> Double {
+        return Double(x * `with`.x + y * `with`.y)
     }
     nonisolated(unsafe) private static let builtin_slide = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("slide"), 2026743667)!
     public func `slide`(_ `n`: Vector2) -> Vector2 {
@@ -2187,35 +2151,17 @@ extension Vector3 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("distance_to"), 1047977935)!
-    public func `distance_to`(_ `to`: Vector3) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_to`(_ `to`: Vector3) -> Double {
+        return (self - `to`).length()
     }
-    nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("distance_squared_to"), 1047977935)!
-    public func `distance_squared_to`(_ `to`: Vector3) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_squared_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_squared_to`(_ `to`: Vector3) -> Double {
+        return (self - `to`).length_squared()
     }
-    nonisolated(unsafe) private static let builtin_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("length"), 466405837)!
-    public func `length`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length`() -> Double {
+        return Double(Float(length_squared()).squareRoot())
     }
-    nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("length_squared"), 466405837)!
-    public func `length_squared`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length_squared`() -> Double {
+        return dot(self)
     }
     nonisolated(unsafe) private static let builtin_limit_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("limit_length"), 514930144)!
     public func `limit_length`(_ `length`: Double = 1.0) -> Vector3 {
@@ -2335,20 +2281,8 @@ extension Vector3 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_lerp = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("lerp"), 1682608829)!
-    public func `lerp`(_ `to`: Vector3, _ `weight`: Double) -> Vector3 {
-        var a1 = `weight`
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            `to`.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                    withUnsafePointer(to: &arguments) { arguments in
-                        withStorage { base in Self.builtin_lerp(UnsafeMutableRawPointer(mutating: base), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!), 2) }
-                    }
-                }
-            }
-            return result.baseAddress!.move()
-        }
+    @inlinable public func `lerp`(_ `to`: Vector3, _ `weight`: Double) -> Vector3 {
+        return self + (`to` - self) * `weight`
     }
     nonisolated(unsafe) private static let builtin_slerp = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("slerp"), 1682608829)!
     public func `slerp`(_ `to`: Vector3, _ `weight`: Double) -> Vector3 {
@@ -2465,14 +2399,8 @@ extension Vector3 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_dot = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("dot"), 1047977935)!
-    public func `dot`(_ `with`: Vector3) -> Double {
-        var result: Double = 0
-        `with`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_dot(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `dot`(_ `with`: Vector3) -> Double {
+        return Double(x * `with`.x + y * `with`.y + z * `with`.z)
     }
     nonisolated(unsafe) private static let builtin_cross = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("cross"), 2923479887)!
     public func `cross`(_ `with`: Vector3) -> Vector3 {
@@ -3083,17 +3011,11 @@ extension Vector4 {
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
-    nonisolated(unsafe) private static let builtin_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("length"), 466405837)!
-    public func `length`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length`() -> Double {
+        return Double(Float(length_squared()).squareRoot())
     }
-    nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("length_squared"), 466405837)!
-    public func `length_squared`() -> Double {
-        var result: Double = 0
-        withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
-        return result
+    @inlinable public func `length_squared`() -> Double {
+        return dot(self)
     }
     nonisolated(unsafe) private static let builtin_abs = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("abs"), 80860099)!
     public func `abs`() -> Vector4 {
@@ -3130,20 +3052,8 @@ extension Vector4 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_lerp = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("lerp"), 2329757942)!
-    public func `lerp`(_ `to`: Vector4, _ `weight`: Double) -> Vector4 {
-        var a1 = `weight`
-        return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
-            `to`.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    var arguments = (Optional<UnsafeRawPointer>(UnsafeRawPointer(p0)), Optional<UnsafeRawPointer>(UnsafeRawPointer(p1)))
-                    withUnsafePointer(to: &arguments) { arguments in
-                        withStorage { base in Self.builtin_lerp(UnsafeMutableRawPointer(mutating: base), UnsafeRawPointer(arguments).assumingMemoryBound(to: UnsafeRawPointer?.self), UnsafeMutableRawPointer(result.baseAddress!), 2) }
-                    }
-                }
-            }
-            return result.baseAddress!.move()
-        }
+    @inlinable public func `lerp`(_ `to`: Vector4, _ `weight`: Double) -> Vector4 {
+        return self + (`to` - self) * `weight`
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("cubic_interpolate"), 726768410)!
     public func `cubic_interpolate`(_ `b`: Vector4, _ `pre_a`: Vector4, _ `post_b`: Vector4, _ `weight`: Double) -> Vector4 {
@@ -3287,32 +3197,14 @@ extension Vector4 {
             return result.baseAddress!.move()
         }
     }
-    nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("distance_to"), 3770801042)!
-    public func `distance_to`(_ `to`: Vector4) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_to`(_ `to`: Vector4) -> Double {
+        return (self - `to`).length()
     }
-    nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("distance_squared_to"), 3770801042)!
-    public func `distance_squared_to`(_ `to`: Vector4) -> Double {
-        var result: Double = 0
-        `to`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_distance_squared_to(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `distance_squared_to`(_ `to`: Vector4) -> Double {
+        return (self - `to`).length_squared()
     }
-    nonisolated(unsafe) private static let builtin_dot = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("dot"), 3770801042)!
-    public func `dot`(_ `with`: Vector4) -> Double {
-        var result: Double = 0
-        `with`.withStorage { p0 in
-            var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
-            withStorage { base in Self.builtin_dot(UnsafeMutableRawPointer(mutating: base), &arguments, &result, 1) }
-        }
-        return result
+    @inlinable public func `dot`(_ `with`: Vector4) -> Double {
+        return Double(x * `with`.x + y * `with`.y + z * `with`.z + w * `with`.w)
     }
     nonisolated(unsafe) private static let builtin_inverse = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("inverse"), 80860099)!
     public func `inverse`() -> Vector4 {

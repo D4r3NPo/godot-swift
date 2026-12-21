@@ -192,6 +192,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedByteArray_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<UInt8>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_byte_array_operator_index_const!(array, 0)
+            return try body(.init(start: start, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<UInt8>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_byte_array_operator_index!(array, 0)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedByteArray_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedInt32Array: ~Copyable {
@@ -199,6 +222,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedInt32Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Int32>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_int32_array_operator_index_const!(array, 0)
+            return try body(.init(start: start, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Int32>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_int32_array_operator_index!(array, 0)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedInt32Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedInt64Array: ~Copyable {
@@ -206,6 +252,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedInt64Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Int64>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_int64_array_operator_index_const!(array, 0)
+            return try body(.init(start: start, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Int64>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_int64_array_operator_index!(array, 0)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedInt64Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedFloat32Array: ~Copyable {
@@ -213,6 +282,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedFloat32Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Float>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_float32_array_operator_index_const!(array, 0)
+            return try body(.init(start: start, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Float>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_float32_array_operator_index!(array, 0)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedFloat32Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedFloat64Array: ~Copyable {
@@ -220,6 +312,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedFloat64Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Double>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_float64_array_operator_index_const!(array, 0)
+            return try body(.init(start: start, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Double>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_float64_array_operator_index!(array, 0)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedFloat64Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedStringArray: ~Copyable {
@@ -234,6 +349,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedVector2Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Vector2>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_vector2_array_operator_index_const!(array, 0)?.assumingMemoryBound(to: Vector2.self)
+            return try body(.init(start: start.map { UnsafePointer($0) }, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Vector2>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_vector2_array_operator_index!(array, 0)?.assumingMemoryBound(to: Vector2.self)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedVector2Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedVector3Array: ~Copyable {
@@ -241,6 +379,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedVector3Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Vector3>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_vector3_array_operator_index_const!(array, 0)?.assumingMemoryBound(to: Vector3.self)
+            return try body(.init(start: start.map { UnsafePointer($0) }, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Vector3>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_vector3_array_operator_index!(array, 0)?.assumingMemoryBound(to: Vector3.self)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedVector3Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedColorArray: ~Copyable {
@@ -248,6 +409,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedColorArray_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Color>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_color_array_operator_index_const!(array, 0)?.assumingMemoryBound(to: Color.self)
+            return try body(.init(start: start.map { UnsafePointer($0) }, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Color>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_color_array_operator_index!(array, 0)?.assumingMemoryBound(to: Color.self)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedColorArray_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 @frozen public struct GodotPackedVector4Array: ~Copyable {
@@ -255,6 +439,29 @@ import CGodot
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
     public init() { self.init(initializing: { ValueConstructors.PackedVector4Array_default($0, nil) }) }
+    /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+    public borrowing func withUnsafeBufferPointer<R>(
+        _ body: (UnsafeBufferPointer<Vector4>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+        return try withUnsafePointer(to: storage) { array in
+            let start = api.packed_vector4_array_operator_index_const!(array, 0)?.assumingMemoryBound(to: Vector4.self)
+            return try body(.init(start: start.map { UnsafePointer($0) }, count: count))
+        }
+    }
+    /// Mutate in place. Shared storage detaches before the closure runs.
+    /// Do not retain the pointer or resize the array during the borrow.
+    public mutating func withUnsafeMutableBufferPointer<R>(
+        _ body: (inout UnsafeMutableBufferPointer<Vector4>) throws -> R
+    ) rethrows -> R {
+        let count = Int(size())
+        return try withUnsafeMutablePointer(to: &storage) { array in
+            let start = count == 0 ? nil : api.packed_vector4_array_operator_index!(array, 0)?.assumingMemoryBound(to: Vector4.self)
+            var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+            return try body(&buffer)
+        }
+    }
     deinit { withUnsafePointer(to: storage) { ValueConstructors.PackedVector4Array_destroy(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 extension Vector2i { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) } } }

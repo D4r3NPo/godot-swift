@@ -95,6 +95,25 @@
         return total
     }
 
+    @Callable func group_64(_ count: Int) -> Int {
+        guard let tree = get_tree() else { return 0 }
+        let group = GodotStringName("bench_many")
+        let container = Node()
+        add_child(container)
+        defer { container.free() }
+        for _ in 0..<64 {
+            let member = Node()
+            container.add_child(member)
+            member.add_to_group(group)
+        }
+        var total = 0
+        for _ in 0..<count {
+            let members: [Node] = tree.getNodesInGroup("bench_many")
+            if members.count == 64 { total += 1 }
+        }
+        return total
+    }
+
     @Callable func ray_2d_reuse(_ count: Int) -> Int {
         guard let space = get_viewport()?.find_world_2d()?.get_direct_space_state(),
               let query = PhysicsRayQueryParameters2D.create(Vector2(-4, 0), Vector2(4, 0)) else { return 0 }

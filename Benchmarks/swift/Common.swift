@@ -114,5 +114,22 @@ import Godot
         return total
     }
 
+    // Integrate a moving target, smooth the camera and test its range.
+    // The dependency on the previous frame keeps the work inside the loop.
+    @Callable func motion_3d(_ count: Int) -> Int {
+        var target = Vector3()
+        var camera = Vector3()
+        var total = 0
+        for frame in 0..<count {
+            let velocity = Vector3(Float(frame % 9) - 4, 2, -3)
+            target = target + velocity * (1.0 / 64.0)
+            camera = camera.lerp(target, 0.25)
+            if camera.distance_squared_to(target) < 1 && velocity.dot(velocity) >= 13 {
+                total += 1
+            }
+        }
+        return total
+    }
+
     // PHASE1_METHODS
 }

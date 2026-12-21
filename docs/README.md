@@ -1,5 +1,7 @@
 # Reference
 
+[Borrow packed array storage](PackedBuffers.md) for bulk processing of numeric values, vectors and colors.
+
 Start with [getting started](GettingStarted.md) for installation and a complete
 class. See [macros](Macros.md) for declarations and [development](Development.md)
 for building and tests.

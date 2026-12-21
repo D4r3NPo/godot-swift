@@ -22,7 +22,7 @@ extension GodotValue where Self: ~Copyable {
         GodotVariant(initializing: { encodeVariant($0) })
     }
 }
-public func checkVariantType(_ source: UnsafeRawPointer, _ expected: GDExtensionVariantType) throws {
+@inlinable public func checkVariantType(_ source: UnsafeRawPointer, _ expected: GDExtensionVariantType) throws {
     let actual = api.variant_get_type!(source)
     guard actual == expected || api.variant_can_convert_strict!(actual, expected) != 0 else {
         throw GodotCallError(code: GDEXTENSION_CALL_ERROR_INVALID_ARGUMENT, argument: 0, expected: Int32(expected.rawValue))
@@ -88,12 +88,18 @@ extension GodotVariant: GodotValue {
     public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) { withStorage { api.variant_new_copy!(destination, $0) } }
     public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) { copyToNative(destination) }
 }
+// Concrete integer conversions already have a direct native constructor.
+// Avoid initializing a nil Variant before immediately overwriting it.
+extension Int64 {
+    @inlinable public func toVariant() -> GodotVariant { GodotVariant(self) }
+}
 extension Int: GodotValue {
+    @inlinable public func toVariant() -> GodotVariant { GodotVariant(Int64(self)) }
     public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_INT }
-    public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Int { Int(try Int64.decodeVariant(source)) }
-    public static func decodePointer(_ source: UnsafeRawPointer) -> Int { Int(Int64.decodePointer(source)) }
-    public func encodeVariant(_ destination: UnsafeMutableRawPointer) { Int64(self).encodeVariant(destination) }
-    public func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) { Int64(self).encodePointer(destination, referenceSlot: false) }
+    @inlinable public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Int { Int(try Int64.decodeVariant(source)) }
+    @inlinable public static func decodePointer(_ source: UnsafeRawPointer) -> Int { Int(Int64.decodePointer(source)) }
+    @inlinable public func encodeVariant(_ destination: UnsafeMutableRawPointer) { Int64(self).encodeVariant(destination) }
+    @inlinable public func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) { Int64(self).encodePointer(destination, referenceSlot: false) }
 }
 extension Float: GodotValue {
     public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_FLOAT }

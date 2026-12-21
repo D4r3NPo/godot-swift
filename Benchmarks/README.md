@@ -1,5 +1,10 @@
 # Godot binding benchmarks
 
+[Gameplay results and reproduction commands](REPORT-optimisation.md)
+cover vector math, repeated lookups and group snapshots.
+[Runtime measurements](REPORT-performance.md) cover callbacks, signals,
+physics, packed arrays, transforms and asynchronous work.
+
 The harness runs on macOS ARM64 with Godot 4.8 Mono from `PATH`, Swift 6.4,
 Xcode command-line tools, SCons, Rust and the .NET 10 SDK. All adapters use
 Release builds. The baseline is the commit immediately before the first

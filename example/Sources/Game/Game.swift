@@ -12,6 +12,7 @@ import Godot
 @Godot final class Player: Node2D {
 	/// Movement speed in **pixels per second**.
 	@Export var speed: Double = 120
+	private let moveRight = StringName("ui_right")
 	@Export var stats: PlayerStats? = nil
 	/// Emitted when health reaches zero.
 	@Signal var died: Signal< >
@@ -32,8 +33,8 @@ import Godot
 	}
 
 	override func _physics_process(_ delta: Double) {
-		if Input.is_action_pressed(StringName("ui_right")) {
-			position = position + Vector2(Float(speed * delta), 0)
+		if Input.is_action_pressed(moveRight) {
+			position += Vector2(speed * delta, 0)
 		}
 	}
 

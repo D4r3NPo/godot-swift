@@ -34,8 +34,8 @@ import CGodot
     private static func matches(_ dictionary: borrowing GodotDictionary) -> Bool {
         dictionary.get_typed_key_builtin() == Int64(Key.godotVariantType.rawValue) &&
         dictionary.get_typed_value_builtin() == Int64(Value.godotVariantType.rawValue) &&
-        dictionary.get_typed_key_class_name().asSwiftString() == (Key.godotTypeName ?? "") &&
-        dictionary.get_typed_value_class_name().asSwiftString() == (Value.godotTypeName ?? "") &&
+        dictionary.get_typed_key_class_name().matchesClassName(Key.godotTypeName) &&
+        dictionary.get_typed_value_class_name().matchesClassName(Value.godotTypeName) &&
         noScript(dictionary.get_typed_key_script()) && noScript(dictionary.get_typed_value_script())
     }
     public var count: Int64 { storage.size() }

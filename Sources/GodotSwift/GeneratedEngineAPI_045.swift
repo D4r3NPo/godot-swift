@@ -1514,8 +1514,8 @@ extension PhysicsDirectSpaceState2D {
         }
         return __ptrcall(requireHandle())
 }
-    nonisolated(unsafe) private static let mb_intersect_ray_into = lookupMethod("PhysicsDirectSpaceState2D", "intersect_ray_into", 2480877099)
-    public func `intersect_ray_into`(_ `parameters`: PhysicsRayQueryParameters2D, _ `result_value`: PhysicsIntersectRayResult2D) -> Bool {
+    @usableFromInline nonisolated(unsafe) internal static let mb_intersect_ray_into = lookupMethod("PhysicsDirectSpaceState2D", "intersect_ray_into", 2480877099)
+    @inlinable @inline(__always) public func `intersect_ray_into`(_ `parameters`: PhysicsRayQueryParameters2D, _ `result_value`: PhysicsIntersectRayResult2D) -> Bool {
         defer { withExtendedLifetime((self, `parameters`, `result_value`)) { @Sendable in } }
         let __handle0 = `parameters`.requireHandle()
         let __handle1 = `result_value`.requireHandle()
@@ -1762,8 +1762,8 @@ extension PhysicsDirectSpaceState3D {
         }
         return __ptrcall(requireHandle())
 }
-    nonisolated(unsafe) private static let mb_intersect_ray_into = lookupMethod("PhysicsDirectSpaceState3D", "intersect_ray_into", 1101524092)
-    public func `intersect_ray_into`(_ `parameters`: PhysicsRayQueryParameters3D, _ `result_value`: PhysicsIntersectRayResult3D) -> Bool {
+    @usableFromInline nonisolated(unsafe) internal static let mb_intersect_ray_into = lookupMethod("PhysicsDirectSpaceState3D", "intersect_ray_into", 1101524092)
+    @inlinable @inline(__always) public func `intersect_ray_into`(_ `parameters`: PhysicsRayQueryParameters3D, _ `result_value`: PhysicsIntersectRayResult3D) -> Bool {
         defer { withExtendedLifetime((self, `parameters`, `result_value`)) { @Sendable in } }
         let __handle0 = `parameters`.requireHandle()
         let __handle1 = `result_value`.requireHandle()

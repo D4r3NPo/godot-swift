@@ -1,5 +1,55 @@
 import Foundation
 
+// These nine packed arrays contain contiguous, trivial elements. Godot strings
+// own native storage and must not be reinterpreted as Swift buffer elements.
+private func packedBufferMethods(_ name: String) -> String? {
+    let element: String
+    switch name {
+    case "PackedByteArray": element = "UInt8"
+    case "PackedInt32Array": element = "Int32"
+    case "PackedInt64Array": element = "Int64"
+    case "PackedFloat32Array": element = "Float"
+    case "PackedFloat64Array": element = "Double"
+    case "PackedVector2Array": element = "Vector2"
+    case "PackedVector3Array": element = "Vector3"
+    case "PackedVector4Array": element = "Vector4"
+    case "PackedColorArray": element = "Color"
+    default: return nil
+    }
+    let kind = name.dropFirst("Packed".count).dropLast("Array".count).lowercased()
+    let accessor = "api.packed_\(kind)_array_operator_index"
+    // The C interface uses void* for math values. Only use the frozen POD
+    // representations whose stride and member offsets are checked by ABI tests.
+    let raw = ["Vector2", "Vector3", "Vector4", "Color"].contains(element)
+    let bind = raw ? "?.assumingMemoryBound(to: \(element).self)" : ""
+    let read = raw ? "start.map { UnsafePointer($0) }" : "start"
+    return """
+        /// Borrow contiguous elements. Do not retain the pointer or resize the array.
+        public borrowing func withUnsafeBufferPointer<R>(
+            _ body: (UnsafeBufferPointer<\(element)>) throws -> R
+        ) rethrows -> R {
+            let count = Int(size())
+            guard count > 0 else { return try body(.init(start: nil, count: 0)) }
+            return try withUnsafePointer(to: storage) { array in
+                let start = \(accessor)_const!(array, 0)\(bind)
+                return try body(.init(start: \(read), count: count))
+            }
+        }
+        /// Mutate in place. Shared storage detaches before the closure runs.
+        /// Do not retain the pointer or resize the array during the borrow.
+        public mutating func withUnsafeMutableBufferPointer<R>(
+            _ body: (inout UnsafeMutableBufferPointer<\(element)>) throws -> R
+        ) rethrows -> R {
+            let count = Int(size())
+            return try withUnsafeMutablePointer(to: &storage) { array in
+                let start = count == 0 ? nil : \(accessor)!(array, 0)\(bind)
+                var buffer = UnsafeMutableBufferPointer(start: start, count: count)
+                return try body(&buffer)
+            }
+        }
+    """
+}
+
 func generateValues(_ model:APIModel)throws->[String:String] {
     let existing:Set<String>=["String","StringName","Array","Variant","Vector2","Vector3"]
     let classes=model.builtinList.filter{ !["int","float","bool","Nil","Object"].contains(string($0,"name")) && !existing.contains(string($0,"name")) }
@@ -34,6 +84,7 @@ func generateValues(_ model:APIModel)throws->[String:String] {
         } else {
             values.append("    public init() { self.init(initializing: { ValueConstructors.\(n)_default($0, nil) }) }")
         }
+        if let methods = packedBufferMethods(n) { values.append(methods) }
         if destructor { values.append("    deinit { withUnsafePointer(to: storage) { ValueConstructors.\(n)_destroy(UnsafeMutableRawPointer(mutating: $0)) } }") }
         values.append("}")
     }
@@ -80,9 +131,54 @@ func generateMacroSupport(_ api:Item)->[String:String] {
     let table="// Generated native value-only defaults. No user Resource instances.\nlet knownDefaultValueTypes: Set<String> = [\n"+names.sorted().map{"    "+quote($0)+",\n"}.joined()+"]\n"
     return ["Sources/GodotSwiftPlugin/DefaultValueTypes.swift":table]
 }
+private let vectorAxes = [
+    "Vector2": ["x", "y"],
+    "Vector3": ["x", "y", "z"],
+    "Vector4": ["x", "y", "z", "w"]
+]
+
+// The supported float_64 ABI stores components as Float, even when the
+// method accepts or returns a Godot float (Double at the ABI boundary).
+func inlineVectorMethod(_ owner: String, _ method: String, _ args: [Item], _ result: String?) -> [String]? {
+    guard let axes = vectorAxes[owner] else { return nil }
+    let types = args.map { string($0, "type") }
+    switch (method, types, result) {
+    case ("dot", [owner], "float"):
+        let sum = axes.map { "\($0) * `with`.\($0)" }.joined(separator: " + ")
+        return ["return Double(\(sum))"]
+    case ("length_squared", [], "float"):
+        return ["return dot(self)"]
+    case ("length", [], "float"):
+        return ["return Double(Float(length_squared()).squareRoot())"]
+    case ("distance_squared_to", [owner], "float"):
+        return ["return (self - `to`).length_squared()"]
+    case ("distance_to", [owner], "float"):
+        return ["return (self - `to`).length()"]
+    case ("lerp", [owner, "float"], owner):
+        return ["return self + (`to` - self) * `weight`"]
+    default:
+        return nil
+    }
+}
+
 // Only specialize operations whose component semantics match the engine.
-// Keep scalar promotion, division of integers and all other cases in Godot.
+// Keep integer division and mixed vector types in Godot.
 private func inlineMath(_ lhs: String, _ symbol: String, _ rhs: String?, _ result: String) -> [String]? {
+    if symbol == "*", lhs == "Transform2D", rhs == "Vector2", result == "Vector2" {
+        // Transform2D stores columns, unlike Basis.
+        return ["return value0.x * value1.x + value0.y * value1.y + value0.origin"]
+    }
+    if symbol == "*", lhs == "Quaternion", rhs == "Quaternion", result == "Quaternion" {
+        return [
+            "let a = value0, b = value1",
+            "var result = a",
+            "result.x = a.w * b.x + a.x * b.w + a.y * b.z - a.z * b.y",
+            "result.y = a.w * b.y + a.y * b.w + a.z * b.x - a.x * b.z",
+            "result.z = a.w * b.z + a.z * b.w + a.x * b.y - a.y * b.x",
+            "result.w = a.w * b.w - a.x * b.x - a.y * b.y - a.z * b.z",
+            "return result"
+        ]
+    }
     // Basis storage in the extension ABI is row-major, even though
     // GDScript exposes basis axes as columns.
     if symbol == "*", rhs == "Vector3", result == "Vector3",
@@ -94,6 +190,17 @@ private func inlineMath(_ lhs: String, _ symbol: String, _ rhs: String?, _ resul
             return lhs == "Basis" ? dot : dot + " + value0.origin." + axis
         }
         return ["return Vector3(" + rows.joined(separator: ",\n            ") + ")"]
+    }
+    if symbol == "*", let axes = vectorAxes[result], let rhs,
+       (lhs == result && ["float", "int"].contains(rhs)) ||
+       (rhs == result && ["float", "int"].contains(lhs)) {
+        let (vector, scalar) = lhs == result ? ("value0", "value1") : ("value1", "value0")
+        return ["var value = " + vector, "let scale = Float(" + scalar + ")"] +
+            axes.map { "value.\($0) *= scale" } + ["return value"]
+    }
+    if lhs == "Vector4", rhs == lhs, result == "bool", symbol == "==" || symbol == "!=" {
+        let join = symbol == "==" ? " && " : " || "
+        return ["return " + ["x", "y", "z", "w"].map { "value0.\($0) \(symbol) value1.\($0)" }.joined(separator: join)]
     }
     guard lhs == rhs, lhs == result else { return nil }
     let axes: [String]

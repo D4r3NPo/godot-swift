@@ -75,7 +75,7 @@ public struct GodotString: ~Copyable {
             }
         }
     }
-    deinit { withUnsafePointer(to: storage) { api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING)!(UnsafeMutableRawPointer(mutating: $0)) } }
+    deinit { withUnsafePointer(to: storage) { BuiltinDestructors.string(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
 public struct GodotStringName: ~Copyable {
@@ -89,7 +89,13 @@ public struct GodotStringName: ~Copyable {
         let text = withUnsafePointer(to: storage) { GodotString(fromName: UnsafeRawPointer($0)) }
         return text.asSwiftString()
     }
-    deinit { withUnsafePointer(to: storage) { api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING_NAME)!(UnsafeMutableRawPointer(mutating: $0)) } }
+    // Builtin element types have no class name. Check that natively rather
+    // than creating an empty String and round-tripping it through UTF-8.
+    internal borrowing func matchesClassName(_ expected: String?) -> Bool {
+        guard let expected, !expected.isEmpty else { return is_empty() }
+        return asSwiftString() == expected
+    }
+    deinit { withUnsafePointer(to: storage) { BuiltinDestructors.string_name(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
 public struct GodotArray: ~Copyable {
@@ -114,7 +120,7 @@ public struct GodotArray: ~Copyable {
         }
         return result
     }
-    deinit { withUnsafePointer(to: storage) { api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_ARRAY)!(UnsafeMutableRawPointer(mutating: $0)) } }
+    deinit { withUnsafePointer(to: storage) { BuiltinDestructors.array(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
 extension GodotString {
@@ -166,4 +172,11 @@ extension GodotVariant {
     public borrowing func copyToNative(_ destination: UnsafeMutableRawPointer) {
         withStorage { source in api.variant_destroy!(destination); api.variant_new_copy!(destination, source) }
     }
+}
+
+// Cache only ABI function pointers, never caller-provided strings or names.
+private enum BuiltinDestructors {
+    nonisolated(unsafe) static let string = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING)!
+    nonisolated(unsafe) static let string_name = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING_NAME)!
+    nonisolated(unsafe) static let array = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_ARRAY)!
 }

@@ -34,7 +34,7 @@ func run() -> void:
                 quit(1)
                 return
     var concurrency: Node
-    if FileAccess.file_exists("res://concurrency-active.txt"):
+    if FileAccess.file_exists("res://concurrency-active.txt") or (case_filter.begins_with("async_") and ClassDB.class_exists("BenchConcurrency")):
         concurrency = ClassDB.instantiate("BenchConcurrency")
         root.add_child(concurrency)
         concurrency.activate()
@@ -68,10 +68,11 @@ func run() -> void:
         subject.add_child(body_3d)
         await physics_frame
         await physics_frame
-    for name in ["lookup_native_string", "lookup_missing_string", "ray_2d_dictionary", "ray_2d_reuse", "ray_3d_dictionary", "ray_3d_reuse",
-                 "lookup_generic", "lookup_optional_missing", "lookup_throw_missing", "lookup_throw_mismatch",
+    for name in ["rotation_3d", "transform_2d", "packed_get", "packed_buffer", "ray_3d_hit",
+                 "motion_3d", "lookup_native_string", "lookup_missing_string", "ray_2d_dictionary", "ray_2d_reuse", "ray_3d_dictionary", "ray_3d_reuse",
+                 "lookup_generic", "lookup_cached", "lookup_optional_missing", "lookup_throw_missing", "lookup_throw_mismatch",
                  "instantiate_native", "instantiate_generic", "instantiate_throw_mismatch",
-                 "load_native", "load_generic", "load_throw_invalid", "group_native", "group_generic"]:
+                 "load_native", "load_generic", "load_throw_invalid", "group_native", "group_generic", "group_64"]:
         if subject.has_method(name):
             cases.append(name)
     if case_filter == "load_diagnostic" and subject.has_method("load_diagnostic"):

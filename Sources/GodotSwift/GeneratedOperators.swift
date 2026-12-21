@@ -123,16 +123,13 @@ extension Int64 {
         }
         return result != 0
     }
+    @inlinable
     public static func *(_ value0: Int64, _ value1: Vector2) -> Vector2 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op12(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        return value
     }
     public static func *(_ value0: Int64, _ value1: Vector2i) -> Vector2i {
         var a0 = value0
@@ -145,16 +142,14 @@ extension Int64 {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Int64, _ value1: Vector3) -> Vector3 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op14(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        return value
     }
     public static func *(_ value0: Int64, _ value1: Vector3i) -> Vector3i {
         var a0 = value0
@@ -167,16 +162,15 @@ extension Int64 {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Int64, _ value1: Vector4) -> Vector4 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op16(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        value.w *= scale
+        return value
     }
     public static func *(_ value0: Int64, _ value1: Vector4i) -> Vector4i {
         var a0 = value0
@@ -333,16 +327,13 @@ extension Double {
         }
         return result != 0
     }
+    @inlinable
     public static func *(_ value0: Double, _ value1: Vector2) -> Vector2 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op32(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        return value
     }
     public static func *(_ value0: Double, _ value1: Vector2i) -> Vector2 {
         var a0 = value0
@@ -355,16 +346,14 @@ extension Double {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Double, _ value1: Vector3) -> Vector3 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op34(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        return value
     }
     public static func *(_ value0: Double, _ value1: Vector3i) -> Vector3 {
         var a0 = value0
@@ -377,16 +366,15 @@ extension Double {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Double, _ value1: Vector4) -> Vector4 {
-        var a0 = value0
-        return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
-            withUnsafePointer(to: &a0) { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op36(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value1
+        let scale = Float(value0)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        value.w *= scale
+        return value
     }
     public static func *(_ value0: Double, _ value1: Vector4i) -> Vector4 {
         var a0 = value0
@@ -1041,16 +1029,13 @@ extension Vector2 {
         }
         return result != 0
     }
+    @inlinable
     public static func *(_ value0: Vector2, _ value1: Int64) -> Vector2 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op108(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        return value
     }
     public static func /(_ value0: Vector2, _ value1: Int64) -> Vector2 {
         var a1 = value1
@@ -1063,16 +1048,13 @@ extension Vector2 {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Vector2, _ value1: Double) -> Vector2 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op110(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        return value
     }
     public static func /(_ value0: Vector2, _ value1: Double) -> Vector2 {
         var a1 = value1
@@ -1576,16 +1558,14 @@ extension Vector3 {
         }
         return result != 0
     }
+    @inlinable
     public static func *(_ value0: Vector3, _ value1: Int64) -> Vector3 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op167(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        return value
     }
     public static func /(_ value0: Vector3, _ value1: Int64) -> Vector3 {
         var a1 = value1
@@ -1598,16 +1578,14 @@ extension Vector3 {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Vector3, _ value1: Double) -> Vector3 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op169(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        return value
     }
     public static func /(_ value0: Vector3, _ value1: Double) -> Vector3 {
         var a1 = value1
@@ -2030,15 +2008,9 @@ extension Transform2D: Equatable {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Transform2D, _ value1: Vector2) -> Vector2 {
-        return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op215(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        return value0.x * value1.x + value0.y * value1.y + value0.origin
     }
     public static func *(_ value0: Transform2D, _ value1: Rect2) -> Rect2 {
         return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -2148,16 +2120,15 @@ extension Vector4: Equatable {
         }
         return result != 0
     }
+    @inlinable
     public static func *(_ value0: Vector4, _ value1: Int64) -> Vector4 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op228(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        value.w *= scale
+        return value
     }
     public static func /(_ value0: Vector4, _ value1: Int64) -> Vector4 {
         var a1 = value1
@@ -2170,16 +2141,15 @@ extension Vector4: Equatable {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Vector4, _ value1: Double) -> Vector4 {
-        var a1 = value1
-        return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                withUnsafePointer(to: &a1) { p1 in
-                    NativeOperators.op230(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        var value = value0
+        let scale = Float(value1)
+        value.x *= scale
+        value.y *= scale
+        value.z *= scale
+        value.w *= scale
+        return value
     }
     public static func /(_ value0: Vector4, _ value1: Double) -> Vector4 {
         var a1 = value1
@@ -2192,23 +2162,13 @@ extension Vector4: Equatable {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func ==(_ value0: Vector4, _ value1: Vector4) -> Bool {
-        var result: UInt8 = 0
-        value0.withStorage { p0 in
-            value1.withStorage { p1 in
-                NativeOperators.op232(p0, p1, &result)
-            }
-        }
-        return result != 0
+        return value0.x == value1.x && value0.y == value1.y && value0.z == value1.z && value0.w == value1.w
     }
+    @inlinable
     public static func !=(_ value0: Vector4, _ value1: Vector4) -> Bool {
-        var result: UInt8 = 0
-        value0.withStorage { p0 in
-            value1.withStorage { p1 in
-                NativeOperators.op233(p0, p1, &result)
-            }
-        }
-        return result != 0
+        return value0.x != value1.x || value0.y != value1.y || value0.z != value1.z || value0.w != value1.w
     }
     public static func <(_ value0: Vector4, _ value1: Vector4) -> Bool {
         var result: UInt8 = 0
@@ -2760,15 +2720,15 @@ extension Quaternion: Equatable {
             return result.baseAddress!.move()
         }
     }
+    @inlinable
     public static func *(_ value0: Quaternion, _ value1: Quaternion) -> Quaternion {
-        return withUnsafeTemporaryAllocation(of: Quaternion.self, capacity: 1) { result in
-            value0.withStorage { p0 in
-                value1.withStorage { p1 in
-                    NativeOperators.op293(p0, p1, UnsafeMutableRawPointer(result.baseAddress!))
-                }
-            }
-            return result.baseAddress!.move()
-        }
+        let a = value0, b = value1
+        var result = a
+        result.x = a.w * b.x + a.x * b.w + a.y * b.z - a.z * b.y
+        result.y = a.w * b.y + a.y * b.w + a.z * b.x - a.x * b.z
+        result.z = a.w * b.z + a.z * b.w + a.x * b.y - a.y * b.x
+        result.w = a.w * b.w - a.x * b.x - a.y * b.y - a.z * b.z
+        return result
     }
     public static func isContained(_ value0: Quaternion, _ value1: borrowing GodotDictionary) -> Bool {
         var result: UInt8 = 0
@@ -5109,11 +5069,8 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op9 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_AND, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op10 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_OR, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op11 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_XOR, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_NIL)!
-    nonisolated(unsafe) static let op12 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR2)!
     nonisolated(unsafe) static let op13 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR2I)!
-    nonisolated(unsafe) static let op14 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR3)!
     nonisolated(unsafe) static let op15 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR3I)!
-    nonisolated(unsafe) static let op16 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
     nonisolated(unsafe) static let op17 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_VECTOR4I)!
     nonisolated(unsafe) static let op18 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
     nonisolated(unsafe) static let op19 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_INT, GDEXTENSION_VARIANT_TYPE_COLOR)!
@@ -5129,11 +5086,8 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op29 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_AND, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op30 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_OR, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op31 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_XOR, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_NIL)!
-    nonisolated(unsafe) static let op32 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR2)!
     nonisolated(unsafe) static let op33 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR2I)!
-    nonisolated(unsafe) static let op34 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR3)!
     nonisolated(unsafe) static let op35 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR3I)!
-    nonisolated(unsafe) static let op36 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
     nonisolated(unsafe) static let op37 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_VECTOR4I)!
     nonisolated(unsafe) static let op38 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
     nonisolated(unsafe) static let op39 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_FLOAT, GDEXTENSION_VARIANT_TYPE_COLOR)!
@@ -5205,9 +5159,7 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op105 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NEGATE, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op106 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_POSITIVE, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op107 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_NIL)!
-    nonisolated(unsafe) static let op108 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_INT)!
     nonisolated(unsafe) static let op109 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_INT)!
-    nonisolated(unsafe) static let op110 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op111 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op112 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_VECTOR2)!
     nonisolated(unsafe) static let op113 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS_EQUAL, GDEXTENSION_VARIANT_TYPE_VECTOR2, GDEXTENSION_VARIANT_TYPE_VECTOR2)!
@@ -5257,9 +5209,7 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op164 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NEGATE, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op165 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_POSITIVE, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op166 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_NIL)!
-    nonisolated(unsafe) static let op167 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_INT)!
     nonisolated(unsafe) static let op168 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_INT)!
-    nonisolated(unsafe) static let op169 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op170 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op171 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_VECTOR3)!
     nonisolated(unsafe) static let op172 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS_EQUAL, GDEXTENSION_VARIANT_TYPE_VECTOR3, GDEXTENSION_VARIANT_TYPE_VECTOR3)!
@@ -5298,7 +5248,6 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op212 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_INT)!
     nonisolated(unsafe) static let op213 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op214 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_FLOAT)!
-    nonisolated(unsafe) static let op215 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_VECTOR2)!
     nonisolated(unsafe) static let op216 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_RECT2)!
     nonisolated(unsafe) static let op217 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_EQUAL, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D)!
     nonisolated(unsafe) static let op218 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT_EQUAL, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, GDEXTENSION_VARIANT_TYPE_TRANSFORM2D)!
@@ -5311,12 +5260,8 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op225 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NEGATE, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op226 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_POSITIVE, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_NIL)!
     nonisolated(unsafe) static let op227 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_NIL)!
-    nonisolated(unsafe) static let op228 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_INT)!
     nonisolated(unsafe) static let op229 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_INT)!
-    nonisolated(unsafe) static let op230 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let op231 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_DIVIDE, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_FLOAT)!
-    nonisolated(unsafe) static let op232 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_EQUAL, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
-    nonisolated(unsafe) static let op233 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT_EQUAL, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
     nonisolated(unsafe) static let op234 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
     nonisolated(unsafe) static let op235 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_LESS_EQUAL, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
     nonisolated(unsafe) static let op236 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_GREATER, GDEXTENSION_VARIANT_TYPE_VECTOR4, GDEXTENSION_VARIANT_TYPE_VECTOR4)!
@@ -5369,7 +5314,6 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op290 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_NOT_EQUAL, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
     nonisolated(unsafe) static let op291 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_ADD, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
     nonisolated(unsafe) static let op292 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_SUBTRACT, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
-    nonisolated(unsafe) static let op293 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_MULTIPLY, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_QUATERNION)!
     nonisolated(unsafe) static let op294 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_IN, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_DICTIONARY)!
     nonisolated(unsafe) static let op295 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_IN, GDEXTENSION_VARIANT_TYPE_QUATERNION, GDEXTENSION_VARIANT_TYPE_ARRAY)!
     nonisolated(unsafe) static let op296 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_EQUAL, GDEXTENSION_VARIANT_TYPE_AABB, GDEXTENSION_VARIANT_TYPE_NIL)!

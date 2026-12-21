@@ -36,9 +36,20 @@ public struct VariantArguments: ~Copyable {
         return GodotVariant(copyingNative: UnsafeRawPointer(values!+index))
     }
     public borrowing func withPointers<R: ~Copyable>(_ body: (UnsafePointer<UnsafeRawPointer?>?, Int64) throws -> R) rethrows -> R {
-        try withUnsafeTemporaryAllocation(of: UnsafeRawPointer?.self, capacity: count) { pointers in
-            for i in 0..<count { pointers[i] = UnsafeRawPointer(values!+i) }
-            return try body(UnsafePointer(pointers.baseAddress), Int64(count))
+        try withPointers(prepending: nil, body)
+    }
+
+    // Only the pointer list is temporary. All Variants remain owned by their
+    // callers for the full duration of the synchronous call, including reentry.
+    internal borrowing func withPointers<R: ~Copyable>(
+        prepending first: UnsafeRawPointer?,
+        _ body: (UnsafePointer<UnsafeRawPointer?>?, Int64) throws -> R
+    ) rethrows -> R {
+        let offset = first == nil ? 0 : 1
+        return try withUnsafeTemporaryAllocation(of: UnsafeRawPointer?.self, capacity: count + offset) { pointers in
+            if let first { pointers[0] = first }
+            for i in 0..<count { pointers[i + offset] = UnsafeRawPointer(values! + i) }
+            return try body(UnsafePointer(pointers.baseAddress), Int64(pointers.count))
         }
     }
     deinit {

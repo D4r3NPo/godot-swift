@@ -3,6 +3,7 @@
 
 public typealias Variant = GodotVariant
 public typealias Array<Element: GodotValue & ~Copyable> = GodotArrayOf<Element>
+public typealias NodePath = GodotNodePath
 public typealias StringName = GodotStringName
 public typealias PackedByteArray = GodotPackedByteArray
 public typealias PackedInt32Array = GodotPackedInt32Array

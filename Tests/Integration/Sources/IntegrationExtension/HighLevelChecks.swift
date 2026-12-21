@@ -19,6 +19,23 @@ import Godot
         defer { root.free() }
         precondition(inferred.can_instantiate())
         let child: Camera3D = try root.getNode("Camera")
+        let cameraPath = NodePath("Camera")
+        let cached: Camera3D = try root.getNode(cameraPath)
+        let again: Camera3D? = root.getNodeOrNil(cameraPath)
+        let mismatched: Node2D? = root.getNodeOrNil(cameraPath)
+        precondition(cached === child && again === child && mismatched == nil)
+        do {
+            let _: Node2D = try root.getNode(cameraPath)
+            return false
+        } catch {
+            precondition(error == .typeMismatch(path: "Camera", expected: "Node2D", actual: "Camera3D"))
+        }
+        do {
+            let _: Node = try root.getNode(NodePath("Parent/Absent"))
+            return false
+        } catch {
+            precondition(error == .notFound("Parent/Absent"))
+        }
         let missing: Camera3D? = root.getNodeOrNil("Absent")
         let wrong: Node2D? = root.getNodeOrNil("Camera")
         precondition(missing == nil && wrong == nil)
@@ -66,8 +83,15 @@ import Godot
         root.add_to_group(group)
         tree.get_root().add_child(root)
         let cameras: [Camera3D] = tree.getNodesInGroup("high_level_checks")
+        let cachedCameras: [Camera3D] = tree.getNodesInGroup(group)
+        precondition(cachedCameras.elementsEqual(cameras, by: { $0 === $1 }))
         let all: [Node] = tree.getNodesInGroup("high_level_checks")
         let absent: [Node] = tree.getNodesInGroup("high_level_absent")
+        second.remove_from_group(group)
+        let remaining: [Camera3D] = tree.getNodesInGroup(group)
+        precondition(remaining.count == 1 && remaining[0] === child)
+        let incompatible: [Node2D] = tree.getNodesInGroup(group)
+        precondition(incompatible.isEmpty)
         return cameras.count == 2 && cameras[0] === child && cameras[1] === second
             && all.count == 3 && all[0] === root && absent.isEmpty
     } catch {

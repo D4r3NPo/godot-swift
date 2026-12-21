@@ -18,6 +18,19 @@ struct VectorMathTests {
         #expect((v + v).w == -8)
     }
 
+    @Test func rotationProductsWithoutEngine() {
+        let i = Quaternion(1, 0, 0, 0), j = Quaternion(0, 1, 0, 0)
+        let k = i * j
+        #expect(k.x == 0 && k.y == 0 && k.z == 1 && k.w == 0)
+        #expect((j * i).z == -1)
+        #expect((i * i).w == -1)
+        var t = Transform2D()
+        t.x = Vector2(2, 1)
+        t.y = Vector2(3, -4)
+        t.origin = Vector2(5, 6)
+        #expect(t * Vector2(-1, 7) == Vector2(24, -23))
+    }
+
     @Test func fixedWidthComponents() {
         var a = Vector2i(), b = Vector2i()
         a.x = .max

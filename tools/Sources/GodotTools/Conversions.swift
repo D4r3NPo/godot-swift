@@ -47,7 +47,8 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
     var bridge:[String]=[]
     for n in order where n != "Variant" {
         let sn=target(n)
-        bridge += ["extension \(sn): GodotValue {","    public static var godotVariantType: GDExtensionVariantType { \(model.kind(n)) }","    public static func decodeVariant(_ source: UnsafeRawPointer) throws -> \(sn) {","        try checkVariantType(source, \(model.kind(n)))"]
+        let variantInline = n == "int" ? "@inlinable " : ""
+        bridge += ["extension \(sn): GodotValue {","    public static var godotVariantType: GDExtensionVariantType { \(model.kind(n)) }","    \(variantInline)public static func decodeVariant(_ source: UnsafeRawPointer) throws -> \(sn) {","        try checkVariantType(source, \(model.kind(n)))"]
         if model.primitives[n] != nil {
             let native=n=="bool" ? "UInt8":sn,converter=n=="int" ? "intFromVariant!":"VariantConversions.\(n)_to"
             bridge += ["        var raw: \(native) = 0","        \(converter)(&raw, UnsafeMutableRawPointer(mutating: source))","        return "+(n=="bool" ? "raw != 0":"raw")]
@@ -56,7 +57,7 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
         bridge += ["    }","    \(inline)public static func decodePointer(_ source: UnsafeRawPointer) -> \(sn) {"]
         if model.primitives[n] != nil { bridge.append("        source.load(as: "+(n=="bool" ? "UInt8":sn)+".self)"+(n=="bool" ? " != 0":"")) }
         else { bridge.append("        \(sn)(copyingNative: source)") }
-        bridge += ["    }","    public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {"]
+        bridge += ["    }","    \(variantInline)public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {"]
         if model.primitives[n] != nil {
             let converter=n=="int" ? "intToVariant!":"VariantConversions.\(n)_from"
             bridge += ["        let value = copy self","        var raw = "+(n=="bool" ? "value ? UInt8(1) : UInt8(0)":"value"),"        \(converter)(destination, &raw)"]

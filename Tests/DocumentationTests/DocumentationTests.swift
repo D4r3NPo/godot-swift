@@ -191,6 +191,9 @@ final class DocumentationTests {
         #expect(plain.joined().contains(#"MethodArgument("value0", Int.godotVariantType"#))
         let emitter = try #require(named.first { $0.contains("func __godot_emit_damaged") })
         #expect(plain.contains(emitter))
+        let single = try expand("@Signal", types: "Int").joined()
+        #expect(single.contains("emitIntSignal("))
+        #expect(!single.contains("VariantArguments(capacity: 1)"))
 
         for invalid in [
             #"@Signal("amount")"#, #"@Signal("amount", "source", "extra")"#,
@@ -211,7 +214,8 @@ final class DocumentationTests {
         let attr = try #require(cls.attributes.first?.as(AttributeSyntax.self))
         let expansion = try GodotMacro.expansion(of: attr, providingMembersOf: cls, conformingTo: [], in: BasicMacroExpansionContext()).map(\.description).joined()
         #expect(expansion.contains("VariantArguments(capacity: 17)"))
-        #expect(expansion.contains("value16.toVariant()"))
+        #expect(expansion.contains("arguments.append(value16)"))
+        #expect(!expansion.contains("value16.toVariant()"))
     }
 
 }

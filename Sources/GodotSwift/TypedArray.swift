@@ -20,7 +20,7 @@ import CGodot
     private static func matches(_ array: borrowing GodotArray) -> Bool {
         if Element.self == GodotVariant.self { return true }
         guard array.is_typed(), array.get_typed_builtin() == Int64(Element.godotVariantType.rawValue),
-              array.get_typed_class_name().asSwiftString() == (Element.godotTypeName ?? "") else { return false }
+              array.get_typed_class_name().matchesClassName(Element.godotTypeName) else { return false }
         let script = array.get_typed_script()
         return script.withStorage { source in
             let kind = api.variant_get_type!(source)

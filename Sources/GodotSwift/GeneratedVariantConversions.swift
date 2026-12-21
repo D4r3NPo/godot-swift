@@ -1043,7 +1043,7 @@ private enum VariantConversions {
 
 extension Int64: GodotValue {
     public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_INT }
-    public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Int64 {
+    @inlinable public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Int64 {
         try checkVariantType(source, GDEXTENSION_VARIANT_TYPE_INT)
         var raw: Int64 = 0
         intFromVariant!(&raw, UnsafeMutableRawPointer(mutating: source))
@@ -1052,7 +1052,7 @@ extension Int64: GodotValue {
     @inlinable public static func decodePointer(_ source: UnsafeRawPointer) -> Int64 {
         source.load(as: Int64.self)
     }
-    public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
+    @inlinable public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
         let value = copy self
         var raw = value
         intToVariant!(destination, &raw)

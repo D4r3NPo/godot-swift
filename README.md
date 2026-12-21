@@ -35,6 +35,7 @@ Requires **Swift 6.4**, **macOS 15+** and a standard single-precision Godot buil
 
 - [Getting started](docs/GettingStarted.md)
 - [Example project](example/README.md)
+- [Scalar math](docs/ScalarMath.md) · [Movement and vector math](docs/VectorScaling.md)
 - [High-level Swift API](docs/HighLevel.md) · [Swift Concurrency](docs/Concurrency.md)
 - [API guide](docs/README.md) · [Macros](docs/Macros.md)
 - [Contributing and development](docs/Development.md)

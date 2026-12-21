@@ -79,7 +79,8 @@ final class EngineGenerator {
                 let name=string(method,"name"),args=items(method["arguments"]),ret=optional((method["return_value"] as? Item)?["type"])
                 if flag(method,"is_virtual") { continue }
                 for arg in args { _=try model.swiftType(string(arg,"type")) };if let ret { _=try model.swiftType(ret) }
-                let inline = !flag(method,"is_vararg") && model.inlineBridge(args,ret)
+                let reusableRay = name == "intersect_ray_into" && ["PhysicsDirectSpaceState2D", "PhysicsDirectSpaceState3D"].contains(n)
+                let inline = !flag(method,"is_vararg") && (model.inlineBridge(args,ret) || reusableRay)
                 let cacheAccess = inline ? "@usableFromInline nonisolated(unsafe) internal" : "nonisolated(unsafe) private"
                 let bind="    \(cacheAccess) static let mb_\(name) = lookupMethod(\"\(n)\", \"\(name)\", \(string(method,"hash")))"
                 let attribute = resultAttribute(owner: n, method: name, returnType: ret)
@@ -155,6 +156,13 @@ final class EngineGenerator {
                 }
                 let isStatic=flag(method,"is_static"),isConst=flag(method,"is_const"),modifier=isStatic ? "static ":(isConst && destructor ? "borrowing ":(isConst ? "":"mutating "))
                 try addStringOverload(owner: sn, name: name, args: args, modifier: modifier, returns: returns, resultAttribute: attribute)
+                if isConst, !isStatic, let body = inlineVectorMethod(n, name, args, ret) {
+                    builtin.append("    @inlinable public func `\(name)`(" + (try model.parameters(args)) + ")" + returns + " {")
+                    builtin += body.map { "        " + $0 }
+                    builtin.append("    }")
+                    builtinMethods.append(n + "." + name)
+                    continue
+                }
                 builtin += ["    nonisolated(unsafe) private static let builtin_\(name) = api.variant_get_ptr_builtin_method!(\(model.kind(n)), makeName(\"\(name)\"), \(string(method,"hash")))!","    \(attribute)public \(modifier)func `\(name)`("+(try model.parameters(args))+")"+returns+" {"]
                 var call="Self.builtin_\(name)("+(isStatic ? "nil":(isConst ? "UnsafeMutableRawPointer(mutating: base)":"base"))+", ARGS, RESULT, \(args.count))"
                 if !isStatic { call=(isConst ? "withStorage":"withMutableStorage")+" { base in "+call+" }" }

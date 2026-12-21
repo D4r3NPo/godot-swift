@@ -17,9 +17,9 @@ pins = {
     "godot-cpp": ("https://github.com/godotengine/godot-cpp.git", "7d69bf214ce5f4bd2a75ce9047f606bdd536e679"),
     "gdext": ("https://github.com/godot-rust/gdext.git", "a800399f6ae5017544a17bbb67e37c71168f404c"),
 }
-backends = ("baseline", "before-default", "phase2", "current", "discovery", "swiftgodot", "cpp", "rust", "csharp",
+backends = ("baseline", "before-default", "pre-optimisation", "pre-performance", "phase2", "current", "discovery", "swiftgodot", "cpp", "rust", "csharp",
             "registration-explicit", "registration-discovery", "concurrency-loaded", "concurrency-active", "concurrency-sleep")
-swift_backends = {"phase2", "before-default", "baseline", "current", "discovery", "swiftgodot",
+swift_backends = {"pre-optimisation", "pre-performance", "phase2", "before-default", "baseline", "current", "discovery", "swiftgodot",
                   "registration-explicit", "registration-discovery", "concurrency-loaded", "concurrency-active", "concurrency-sleep"}
 discovery_backends = {"discovery", "registration-discovery"}
 registration_count = 32
@@ -56,10 +56,12 @@ def stage(name):
     if name in swift_backends:
         sources = target / "Sources/BindingBench"
         sources.mkdir(parents=True, exist_ok=True)
-        if name in {"before-default", "phase2"}:
+        if name in {"before-default", "pre-optimisation", "pre-performance", "phase2"}:
             # Compile the current workload against a pinned API revision.
             revision = {
                 "before-default": "26e2feeaae636abe413d68921a440a628fead464",
+                "pre-optimisation": "c5f58879457704a20429acc787873f6c4e023559",
+                "pre-performance": "5e5d2437307b6f051dd2a58d095479ac4cc5edea",
                 "phase2": "d7044851a241fe0c908fa9d4e4887dd7f6215fcf",
             }[name]
             dependency = deps / revision / "godot-swift"
@@ -86,6 +88,11 @@ def stage(name):
                 return match[2] if name == "baseline" else match[1]
             common = re.sub(r"#if PHASE1\n(.*?)#else\n(.*?)#endif", select, common, flags=re.S)
             phase1 = "" if name == "baseline" else (suite / "swift/Phase1.swift").read_text()
+            if name in {"current", "pre-performance"}:
+                phase1 += (suite / "swift/Performance.swift").read_text()
+                phase1 += (suite / "swift/CachedLookup.swift").read_text()
+            if name == "current":
+                phase1 += (suite / "swift/PackedBuffer.swift").read_text()
             (sources / "Bench.swift").write_text(common.replace("    // PHASE1_METHODS", phase1))
             entry = (suite / "swift/Entry.swift").read_text()
             if name.startswith("registration-"):
@@ -97,7 +104,7 @@ def stage(name):
                 entry = entry.replace("types: BenchNode.self", "types: BenchNode.self, " +
                                       ", ".join(f"{n}.self" for n in reversed(class_names)))
                 (project / "registration-count.txt").write_text(str(registration_count))
-            if name in concurrency_backends:
+            if name in concurrency_backends or name in {"current", "pre-performance"}:
                 shutil.copyfile(suite / "swift/Concurrency.swift", sources / "Concurrency.swift")
                 entry = entry.replace("types: BenchNode.self", "types: BenchNode.self, BenchConcurrency.self")
             if name == "concurrency-sleep":

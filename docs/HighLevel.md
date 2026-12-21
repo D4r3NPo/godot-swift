@@ -4,7 +4,7 @@ These methods supplement the generated Godot APIs. Use the generated methods
 when you need engine-specific parameters or the original return types.
 
 ```swift
-let scene = try implémenete implPackedScene.load("res://actors/player.tscn")
+let scene = try PackedScene.load("res://actors/player.tscn")
 let sameScene: PackedScene = try load("res://actors/player.tscn")
 let player: Player = try scene.instantiate()
 let camera: Camera3D = try player.getNode("Camera3D")
@@ -26,6 +26,23 @@ type mismatch. A successful root follows Godot's normal ownership rules.
 `getNodeOrNil` returns nil in either case. Group queries keep Godot's scene
 hierarchy order and skip members that cannot be cast to the requested type.
 An absent group yields an empty array.
+
+For repeated lookups, store a parsed path or group name on the node. These
+overloads borrow the native value. They still resolve the current scene on
+every call, so replacing a child does not leave a cached object reference.
+
+```swift
+private let cameraPath = NodePath("Rig/Camera")
+private let enemies = StringName("enemies")
+
+func updateTargets(_ tree: SceneTree) {
+    let camera: Camera3D? = getNodeOrNil(cameraPath)
+    let targets: [Enemy] = tree.getNodesInGroup(enemies)
+    // Use the current camera and targets.
+}
+```
+
+Keep these engine-owned values within the engine lifetime.
 
 ```swift
 if let hit = space.intersectRay(query), let enemy = hit.get_collider() as? Enemy {
@@ -52,3 +69,11 @@ for query in queries {
 The next successful query can overwrite the object. Keep each result object
 exclusive to one query at a time and follow Godot's physics callback and
 threading constraints. Use `PhysicsIntersectRayResult2D` for 2D queries.
+
+## Group snapshots
+
+`getNodesInGroup` returns a new Swift array. It borrows each native slot
+only while reading its object handle, then resolves the wrapper after the
+borrow ends. For an unfiltered `[Node]` result it reserves the known count.
+Filtered results grow with the number of matches. Membership changes appear
+in the next query. A previously returned array does not keep native nodes alive.

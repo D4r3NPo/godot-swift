@@ -311,7 +311,15 @@ public struct GodotMacro: MemberMacro, MemberAttributeMacro, PeerMacro {
         for (name,args) in signals {
             registration += ["registerGeneratedSignal(__godot_name, \(quoted(name)), arguments: [\(args.map(argumentMetadata).joined(separator:", "))])"]
             let params = args.enumerated().map { "_ value\($0.offset): borrowing \($0.element.type)" }.joined(separator:", ")
-            members += ["private static func __godot_emit_\(name)(_ owner: Object\(params.isEmpty ? "" : ", "+params)) { var arguments = VariantArguments(capacity: \(args.count)); \(args.indices.map { "arguments.append(value\($0).toVariant())" }.joined(separator:"; "))\(args.isEmpty ? "" : "; ")emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments) }"]
+            let emit: String
+            if args.count == 1, ["Int", "Int64", "Swift.Int", "Swift.Int64"].contains(args[0].type) {
+                emit = "emitIntSignal(owner.requireHandle(), makeName(\(quoted(name))), Swift.Int64(copy value0))"
+            } else {
+                let append = args.indices.map { "arguments.append(value\($0))" }
+                emit = (["var arguments = VariantArguments(capacity: \(args.count))"] + append +
+                    ["emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments)"]).joined(separator: "; ")
+            }
+            members += ["private static func __godot_emit_\(name)(_ owner: Object\(params.isEmpty ? "" : ", "+params)) { \(emit) }"]
         }
         let classDoc = markdownHelp(documentation(cls)).components(separatedBy: "\n\n")
         var xml = "<class name=\"\(docXML(owner))\" inherits=\"__DOC_PARENT__\">"

@@ -51,6 +51,13 @@ func check_exports() -> void:
 
 func run() -> void:
     check_exports()
+    var qa := Quaternion(Vector3.UP, 0.75)
+    var qb := Quaternion(Vector3.RIGHT, -1.2)
+    var rotation: Quaternion = ClassDB.class_call_static("TestStats", "rotate", qa, qb)
+    check(rotation.is_equal_approx(qa * qb), "quaternion order")
+    var pose := Transform2D(Vector2(2, 1), Vector2(3, -4), Vector2(5, 6))
+    var local := Vector2(-1, 7)
+    check(ClassDB.class_call_static("TestStats", "transform_point", pose, local) == pose * local, "2D basis columns")
     check(not ClassDB.class_exists("ExcludedDebugNode"), "discovery exclusions")
     check(ClassDB.class_exists("DiscoveredPrivateNode"), "cross-file private discovery")
     check(ClassDB.class_exists("NestedDiscoveryNode"), "nested class discovery")
@@ -59,6 +66,14 @@ func run() -> void:
     var point = Vector3(4, 2, -3)
     check(ClassDB.class_call_static("TestStats", "apply_transform", transform, point) == transform * point, "transform row order and translation")
     check(ClassDB.class_call_static("TestStats", "apply_basis", transform, point) == basis * point, "basis row order")
+    for delta in [0.0, -0.5, 1.0 / 60.0, 1.75]:
+        var v := Vector3(-3.25, 0.75, 6.125)
+        var next := Vector3(point).lerp(point + v * delta, 0.375)
+        var swift_next: Vector3 = ClassDB.class_call_static("TestStats", "integrate_motion", point, v, delta)
+        check(swift_next.is_equal_approx(next), "Swift motion matches Godot")
+        var metrics := Vector3(next.dot(v), next.length(), next.distance_squared_to(v))
+        var swift_metrics: Vector3 = ClassDB.class_call_static("TestStats", "motion_metrics", next, v)
+        check(swift_metrics.is_equal_approx(metrics), "Swift vector metrics match Godot")
     check(ClassDB.class_call_static("TestStats", "ownership"), "ownership and reentrant destruction")
     check(ClassDB.class_call_static("TestStats", "constructors_and_defaults"), "Swift constructors, lifetime, and engine defaults")
     var ready_parent: Node = ClassDB.instantiate("ReadyChild")

@@ -6,6 +6,7 @@ package final class EngineExecutor: SerialExecutor, TaskExecutor {
     private struct Queue: Sendable {
         var active = false
         var jobs: [UnownedJob] = []
+        var spare: [UnownedJob] = []
     }
 
     private let queue = Synchronization.Mutex(Queue())
@@ -34,7 +35,17 @@ package final class EngineExecutor: SerialExecutor, TaskExecutor {
 
     package func drain() {
         checkIsolated()
-        run(takeJobs(stopping: false))
+        var batch = takeJobs(stopping: false)
+        guard !batch.isEmpty else { return }
+        run(batch)
+        // Do not retain a burst-sized allocation indefinitely. A nested drain
+        // may already have returned another buffer while this batch was running.
+        if batch.capacity <= 4096 {
+            batch.removeAll(keepingCapacity: true)
+            queue.withLock {
+                if $0.active && $0.spare.capacity < batch.capacity { swap(&$0.spare, &batch) }
+            }
+        }
     }
 
     package func stop() {
@@ -46,9 +57,15 @@ package final class EngineExecutor: SerialExecutor, TaskExecutor {
 
     private func takeJobs(stopping: Bool) -> [UnownedJob] {
         queue.withLock {
-            if stopping { $0.active = false }
+            if stopping {
+                $0.active = false
+                $0.spare = []
+            }
+            // An empty active queue may still own the previous batch's storage.
+            guard stopping || !$0.jobs.isEmpty else { return [] }
             let jobs = $0.jobs
-            $0.jobs = []
+            $0.jobs = $0.spare
+            $0.spare = []
             return jobs
         }
     }
