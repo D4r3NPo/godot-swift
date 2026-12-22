@@ -4305,7 +4305,7 @@ extension GodotDictionary {
     }
 }
 extension GodotArray {
-    public init(_ `base_value`: borrowing GodotArray, _ `type`: Int64, _ `class_name`: Swift.String, _ `script`: borrowing GodotVariant) {
+    public convenience init(_ `base_value`: borrowing GodotArray, _ `type`: Int64, _ `class_name`: Swift.String, _ `script`: borrowing GodotVariant) {
         self.init(`base_value`, `type`, GodotStringName(`class_name`), `script`)
     }
 }

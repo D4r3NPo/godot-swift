@@ -314,20 +314,6 @@ extension GodotArray {
     internal static func fromVariantUnchecked(_ source: UnsafeRawPointer) -> GodotArray {
         return GodotArray(initializing: { VariantConversions.Array_to($0, UnsafeMutableRawPointer(mutating: source)) })
     }
-    public init(copyingNative source: UnsafeRawPointer) {
-        self.init(initializing: { destination in var argument: UnsafeRawPointer? = source; NativeCopies.Array_copy(destination, &argument) })
-    }
-    /// Replaces an initialized native value of the same type.
-    public borrowing func copyToNative(_ destination: UnsafeMutableRawPointer) {
-        withStorage { source in
-            NativeCopies.Array_destroy(destination)
-            var argument: UnsafeRawPointer? = source; NativeCopies.Array_copy(destination, &argument)
-        }
-    }
-    /// Initializes uninitialized native storage. The destination must not contain a live value.
-    public borrowing func initializeNative(_ destination: UnsafeMutableRawPointer) {
-        withStorage { source in var argument: UnsafeRawPointer? = source; NativeCopies.Array_copy(destination, &argument) }
-    }
 }
 extension Vector2 {
     public static func fromVariant(_ source: UnsafeRawPointer) -> Vector2 {
@@ -929,7 +915,7 @@ extension GodotPackedVector4Array {
         withStorage { source in var argument: UnsafeRawPointer? = source; NativeCopies.PackedVector4Array_copy(destination, &argument) }
     }
 }
-private enum NativeCopies {
+enum NativeCopies {
     nonisolated(unsafe) static let String_copy = api.variant_get_ptr_constructor!(GDEXTENSION_VARIANT_TYPE_STRING, 1)!
     nonisolated(unsafe) static let String_destroy = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING)!
     nonisolated(unsafe) static let StringName_copy = api.variant_get_ptr_constructor!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, 1)!
@@ -966,7 +952,7 @@ private enum NativeCopies {
     nonisolated(unsafe) static let PackedVector4Array_copy = api.variant_get_ptr_constructor!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, 1)!
     nonisolated(unsafe) static let PackedVector4Array_destroy = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY)!
 }
-private enum VariantConversions {
+enum VariantConversions {
     nonisolated(unsafe) static let float_from = api.get_variant_from_type_constructor!(GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let float_to = api.get_variant_to_type_constructor!(GDEXTENSION_VARIANT_TYPE_FLOAT)!
     nonisolated(unsafe) static let bool_from = api.get_variant_from_type_constructor!(GDEXTENSION_VARIANT_TYPE_BOOL)!
@@ -1131,22 +1117,6 @@ extension GodotStringName: GodotValue {
     }
     public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
         withStorage { VariantConversions.StringName_from(destination, UnsafeMutableRawPointer(mutating: $0)) }
-    }
-    public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
-        copyToNative(destination)
-    }
-}
-extension GodotArray: GodotValue {
-    public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_ARRAY }
-    public static func decodeVariant(_ source: UnsafeRawPointer) throws -> GodotArray {
-        try checkVariantType(source, GDEXTENSION_VARIANT_TYPE_ARRAY)
-        return fromVariantUnchecked(source)
-    }
-    public static func decodePointer(_ source: UnsafeRawPointer) -> GodotArray {
-        GodotArray(copyingNative: source)
-    }
-    public borrowing func encodeVariant(_ destination: UnsafeMutableRawPointer) {
-        withStorage { VariantConversions.Array_from(destination, UnsafeMutableRawPointer(mutating: $0)) }
     }
     public borrowing func encodePointer(_ destination: UnsafeMutableRawPointer, referenceSlot: Bool) {
         copyToNative(destination)

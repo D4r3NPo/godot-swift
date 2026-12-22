@@ -18,6 +18,10 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
     for n in model.nameOrder where n != "Variant" {
         let sn=target(n)
         output += ["extension \(sn) {","    public static func fromVariant(_ source: UnsafeRawPointer) -> \(sn) {","        precondition(api.variant_get_type!(source) == \(model.kind(n)), \"Unexpected Variant type\")","        return fromVariantUnchecked(source)","    }","    internal static func fromVariantUnchecked(_ source: UnsafeRawPointer) -> \(sn) {","        return \(sn)(initializing: { VariantConversions.\(n)_to($0, UnsafeMutableRawPointer(mutating: source)) })","    }"]
+        if n == "Array" {
+            output.append("}")
+            continue
+        }
         if model.pod.contains(n) {
             output += ["    public init(copyingNative source: UnsafeRawPointer) { self = source.load(as: Self.self) }","    /// Replaces an initialized native value of the same type.","    public borrowing func copyToNative(_ destination: UnsafeMutableRawPointer) { withStorage { destination.copyMemory(from: $0, byteCount: \(model.sizes[n]!)) } }"]
         } else {
@@ -34,18 +38,18 @@ func generateConversions(_ model:APIModel)throws->[String:String] {
         output += ["    }"]
         output.append("}")
     }
-    output.append("private enum NativeCopies {")
+    output.append("enum NativeCopies {")
     for n in model.nameOrder where n != "Variant" && !model.pod.contains(n) {
         output.append("    nonisolated(unsafe) static let \(n)_copy = api.variant_get_ptr_constructor!(\(model.kind(n)), 1)!")
         if flag(model.builtins[n]!,"has_destructor") { output.append("    nonisolated(unsafe) static let \(n)_destroy = api.variant_get_ptr_destructor!(\(model.kind(n)))!") }
     }
-    output += ["}","private enum VariantConversions {"]
+    output += ["}","enum VariantConversions {"]
     for n in order where !["Variant","int"].contains(n) {
         output += ["    nonisolated(unsafe) static let \(n)_from = api.get_variant_from_type_constructor!(\(model.kind(n)))!","    nonisolated(unsafe) static let \(n)_to = api.get_variant_to_type_constructor!(\(model.kind(n)))!"]
     }
     output.append("}")
     var bridge:[String]=[]
-    for n in order where n != "Variant" {
+    for n in order where n != "Variant" && n != "Array" {
         let sn=target(n)
         let variantInline = n == "int" ? "@inlinable " : ""
         bridge += ["extension \(sn): GodotValue {","    public static var godotVariantType: GDExtensionVariantType { \(model.kind(n)) }","    \(variantInline)public static func decodeVariant(_ source: UnsafeRawPointer) throws -> \(sn) {","        try checkVariantType(source, \(model.kind(n)))"]

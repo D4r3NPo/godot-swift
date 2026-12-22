@@ -78,6 +78,16 @@ public struct GodotString: ~Copyable {
     deinit { withUnsafePointer(to: storage) { BuiltinDestructors.string(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
+extension Color {
+    public init(_ code: Swift.String) {
+        self.init(GodotString(code))
+    }
+
+    public init(_ code: Swift.String, _ alpha: Double) {
+        self.init(GodotString(code), alpha)
+    }
+}
+
 public struct GodotStringName: ~Copyable {
     private var storage = GSStringNameStorage()
     public init(_ text: String) {
@@ -98,31 +108,6 @@ public struct GodotStringName: ~Copyable {
     deinit { withUnsafePointer(to: storage) { BuiltinDestructors.string_name(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
-public struct GodotArray: ~Copyable {
-    private var storage = GSArrayStorage()
-    public init() { withUnsafeMutablePointer(to: &storage) { BuiltinMethods.arrayDefault($0, nil) } }
-    public mutating func append(_ value: borrowing GodotVariant) {
-        value.withStorage { valuePointer in
-            var argument: UnsafeRawPointer? = valuePointer
-            withUnsafeMutablePointer(to: &storage) { BuiltinMethods.array_append($0, &argument, nil, 1) }
-        }
-    }
-    public var count: Int64 {
-        var count: Int64 = 0
-        withUnsafePointer(to: storage) { BuiltinMethods.array_size(UnsafeMutableRawPointer(mutating: $0), nil, &count, 0) }
-        return count
-    }
-    public borrowing func get(_ index: Int64) -> GodotVariant {
-        precondition(index >= 0 && index < count)
-        var result = GodotVariant()
-        result.withMutableStorage { destination in
-            withUnsafePointer(to: storage) { api.variant_get_ptr_indexed_getter!(GDEXTENSION_VARIANT_TYPE_ARRAY)!(UnsafeRawPointer($0), index, destination) }
-        }
-        return result
-    }
-    deinit { withUnsafePointer(to: storage) { BuiltinDestructors.array(UnsafeMutableRawPointer(mutating: $0)) } }
-}
-
 extension GodotString {
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) {
         withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) }
@@ -135,12 +120,7 @@ extension GodotStringName {
     }
     public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
 }
-extension GodotArray {
-    internal init(initializing body: (UnsafeMutableRawPointer) -> Void) {
-        withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) }
-    }
-    public borrowing func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: storage) { body(UnsafeRawPointer($0)) } }
-}
+
 extension GodotVariant {
     internal init(initializing body: (UnsafeMutableRawPointer) -> Void) {
         withUnsafeMutablePointer(to: &storage) { api.variant_new_nil!($0) }
@@ -158,7 +138,6 @@ extension Vector3 {
 
 extension GodotString { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } } }
 extension GodotStringName { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } } }
-extension GodotArray { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &storage) { body(UnsafeMutableRawPointer($0)) } } }
 extension Vector2 { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) } } }
 extension Vector3 { public mutating func withMutableStorage<R: ~Copyable>(_ body: (UnsafeMutableRawPointer) -> R) -> R { withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) } } }
 
@@ -178,5 +157,4 @@ extension GodotVariant {
 private enum BuiltinDestructors {
     nonisolated(unsafe) static let string = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING)!
     nonisolated(unsafe) static let string_name = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_STRING_NAME)!
-    nonisolated(unsafe) static let array = api.variant_get_ptr_destructor!(GDEXTENSION_VARIANT_TYPE_ARRAY)!
 }

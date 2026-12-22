@@ -96,9 +96,9 @@ extension SceneTree {
         let nodes = get_nodes_in_group(group)
         let count = nodes.count
         var result: [T] = []
-        if T.self == Node.self { result.reserveCapacity(Int(count)) }
+        if T.self == Node.self { result.reserveCapacity(count) }
         for index in 0..<count {
-            if let node = Object.resolve(Self.memberHandle(nodes, at: index)) as? T {
+            if let node = Object.resolve(Self.memberHandle(nodes, at: Int64(index))) as? T {
                 result.append(node)
             }
         }

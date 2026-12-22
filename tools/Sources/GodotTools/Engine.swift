@@ -140,7 +140,8 @@ final class EngineGenerator {
                         continue
                     }
                 }
-                builtin += ["    nonisolated(unsafe) private static let constructor\(idx) = api.variant_get_ptr_constructor!(\(model.kind(n)), \(idx))!","    "+isolation(args)+"public init("+(try model.parameters(args))+") {"]
+                let initializer = n == "Array" ? "public convenience init(" : "public init("
+                builtin += ["    nonisolated(unsafe) private static let constructor\(idx) = api.variant_get_ptr_constructor!(\(model.kind(n)), \(idx))!","    "+isolation(args)+initializer+(try model.parameters(args))+") {"]
                 builtin += try model.bridge(args,n,"Self.constructor\(idx)(RESULT, ARGS)",initializing:true).map{"        "+$0.replacingOccurrences(of:"return "+sn+"(",with:"self.init(")};builtin.append("    }")
             }
             for method in items(cls["methods"]) {
@@ -154,7 +155,7 @@ final class EngineGenerator {
                     builtin += ["    \(attribute)public borrowing func `\(name)`("+(try model.varargParameters(args))+") throws"+returns+" {","        var receiver = GodotVariant(self)"]
                     builtin += try model.variableBody(args,ret,"try receiver.call(\"\(name)\", arguments: all)").map{"        "+$0};builtin.append("    }");builtinMethods.append(n+"."+name);continue
                 }
-                let isStatic=flag(method,"is_static"),isConst=flag(method,"is_const"),modifier=isStatic ? "static ":(isConst && destructor ? "borrowing ":(isConst ? "":"mutating "))
+                let isStatic=flag(method,"is_static"),isConst=flag(method,"is_const"),modifier=isStatic ? "static ":(isConst && destructor ? "borrowing ":(isConst || n == "Array" ? "":"mutating "))
                 try addStringOverload(owner: sn, name: name, args: args, modifier: modifier, returns: returns, resultAttribute: attribute)
                 if isConst, !isStatic, let body = inlineVectorMethod(n, name, args, ret) {
                     builtin.append("    @inlinable public func `\(name)`(" + (try model.parameters(args)) + ")" + returns + " {")
@@ -163,10 +164,17 @@ final class EngineGenerator {
                     builtinMethods.append(n + "." + name)
                     continue
                 }
-                builtin += ["    nonisolated(unsafe) private static let builtin_\(name) = api.variant_get_ptr_builtin_method!(\(model.kind(n)), makeName(\"\(name)\"), \(string(method,"hash")))!","    \(attribute)public \(modifier)func `\(name)`("+(try model.parameters(args))+")"+returns+" {"]
-                var call="Self.builtin_\(name)("+(isStatic ? "nil":(isConst ? "UnsafeMutableRawPointer(mutating: base)":"base"))+", ARGS, RESULT, \(args.count))"
+                // Typed arrays inspect the same native metadata as untyped arrays.
+                let arrayMetadata = n == "Array" && (name == "is_typed" || name.hasPrefix("get_typed_"))
+                let access = arrayMetadata ? "fileprivate" : "private"
+                let receiver = arrayMetadata ? "GodotArray" : "Self"
+                builtin += ["    nonisolated(unsafe) \(access) static let builtin_\(name) = api.variant_get_ptr_builtin_method!(\(model.kind(n)), makeName(\"\(name)\"), \(string(method,"hash")))!"]
+                if arrayMetadata { builtin += ["}", "extension GodotArrayOf where Element: ~Copyable {"] }
+                builtin += ["    \(attribute)public \(modifier)func `\(name)`("+(try model.parameters(args))+")"+returns+" {"]
+                var call="\(receiver).builtin_\(name)("+(isStatic ? "nil":(isConst ? "UnsafeMutableRawPointer(mutating: base)":"base"))+", ARGS, RESULT, \(args.count))"
                 if !isStatic { call=(isConst ? "withStorage":"withMutableStorage")+" { base in "+call+" }" }
                 builtin += try model.bridge(args,ret,call).map{"        "+$0};builtin.append("    }");builtinMethods.append(n+"."+name)
+                if arrayMetadata { builtin += ["}", "extension GodotArray {"] }
             }
             builtin.append("}")
         }

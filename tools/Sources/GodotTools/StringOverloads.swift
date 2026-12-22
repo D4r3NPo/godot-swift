@@ -30,8 +30,9 @@ extension EngineGenerator {
                 : "GodotNodePath(GodotString(\(value)))"
         }
         if name == "init" {
+            let modifier = owner == "GodotArray" ? "convenience " : ""
             stringOverloads += [
-                "    \(resultAttribute)public init(\(fixed)) {",
+                "    \(resultAttribute)public \(modifier)init(\(fixed)) {",
                 "        self.init(\(values.joined(separator: ", ")))",
                 "    }",
             ]
