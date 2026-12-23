@@ -15,14 +15,14 @@ import GodotSwiftMacros
     /// Pauses cooperatively until the owner can process again.
     @GodotMainActor
     public func checkpoint() async throws(GodotFrameError) {
-        guard let owner = get_parent() else { throw .hostUnavailable }
-        let id = owner.get_instance_id()
+        guard let owner = getParent() else { throw .hostUnavailable }
+        let id = owner.getInstanceId()
         if Task.isCancelled { throw .cancelled }
-        if owner.can_process() { return }
+        if owner.canProcess() { return }
         try await GodotFrames.until(whilePaused: true) {
-            guard let current = Godot.instance_from_id(id) as? Node else { return true }
-            return !current.is_inside_tree() || current.can_process()
+            guard let current = Godot.instanceFromId(id) as? Node else { return true }
+            return !current.isInsideTree() || current.canProcess()
         }
-        guard let current = Godot.instance_from_id(id) as? Node, current.is_inside_tree() else { throw .hostUnavailable }
+        guard let current = Godot.instanceFromId(id) as? Node, current.isInsideTree() else { throw .hostUnavailable }
     }
 }

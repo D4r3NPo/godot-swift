@@ -2,7 +2,7 @@
 import CGodot
 extension Window {
     nonisolated(unsafe) private static let mb_set_title = lookupMethod("Window", "set_title", 83702148)
-    public func `set_title`(_ `title`: borrowing GodotString) {
+    public func `setTitle`(_ `title`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `title`.withStorage { p0 in
@@ -13,7 +13,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_title = lookupMethod("Window", "get_title", 201670096)
-    public func `get_title`() -> GodotString {
+    public func `getTitle`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -23,7 +23,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_initial_position = lookupMethod("Window", "set_initial_position", 4084468099)
-    @inlinable @inline(__always) public func `set_initial_position`(_ `initial_position`: Window.WindowInitialPosition) {
+    @inlinable @inline(__always) public func `setInitialPosition`(_ `initial_position`: Window.WindowInitialPosition) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `initial_position`.rawValue
@@ -35,14 +35,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_initial_position = lookupMethod("Window", "get_initial_position", 4294066647)
-    @inlinable @inline(__always) public func `get_initial_position`() -> Window.WindowInitialPosition {
+    @inlinable @inline(__always) public func `getInitialPosition`() -> Window.WindowInitialPosition {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_initial_position, requireHandle(), nil, &result)
         return Window.WindowInitialPosition(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_current_screen = lookupMethod("Window", "set_current_screen", 1286410249)
-    @inlinable @inline(__always) public func `set_current_screen`(_ `index`: Int64) {
+    @inlinable @inline(__always) public func `setCurrentScreen`(_ `index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -54,14 +54,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_current_screen = lookupMethod("Window", "get_current_screen", 3905245786)
-    @inlinable @inline(__always) public func `get_current_screen`() -> Int64 {
+    @inlinable @inline(__always) public func `getCurrentScreen`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_current_screen, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_position = lookupMethod("Window", "set_position", 1130785943)
-    @inlinable @inline(__always) public func `set_position`(_ `position`: Vector2i) {
+    @inlinable @inline(__always) public func `setPosition`(_ `position`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -72,7 +72,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_position = lookupMethod("Window", "get_position", 3690982128)
-    @inlinable @inline(__always) public func `get_position`() -> Vector2i {
+    @inlinable @inline(__always) public func `getPosition`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -83,12 +83,12 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_move_to_center = lookupMethod("Window", "move_to_center", 3218959716)
-    @inlinable @inline(__always) public func `move_to_center`() {
+    @inlinable @inline(__always) public func `moveToCenter`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_move_to_center, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_size = lookupMethod("Window", "set_size", 1130785943)
-    @inlinable @inline(__always) public func `set_size`(_ `size`: Vector2i) {
+    @inlinable @inline(__always) public func `setSize`(_ `size`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `size`.withStorage { p0 in
@@ -99,7 +99,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_size = lookupMethod("Window", "get_size", 3690982128)
-    @inlinable @inline(__always) public func `get_size`() -> Vector2i {
+    @inlinable @inline(__always) public func `getSize`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -110,12 +110,12 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_reset_size = lookupMethod("Window", "reset_size", 3218959716)
-    @inlinable @inline(__always) public func `reset_size`() {
+    @inlinable @inline(__always) public func `resetSize`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_reset_size, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_position_with_decorations = lookupMethod("Window", "get_position_with_decorations", 3690982128)
-    @inlinable @inline(__always) public func `get_position_with_decorations`() -> Vector2i {
+    @inlinable @inline(__always) public func `getPositionWithDecorations`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -126,7 +126,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_size_with_decorations = lookupMethod("Window", "get_size_with_decorations", 3690982128)
-    @inlinable @inline(__always) public func `get_size_with_decorations`() -> Vector2i {
+    @inlinable @inline(__always) public func `getSizeWithDecorations`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -137,7 +137,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_max_size = lookupMethod("Window", "set_max_size", 1130785943)
-    @inlinable @inline(__always) public func `set_max_size`(_ `max_size`: Vector2i) {
+    @inlinable @inline(__always) public func `setMaxSize`(_ `max_size`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `max_size`.withStorage { p0 in
@@ -148,7 +148,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_max_size = lookupMethod("Window", "get_max_size", 3690982128)
-    @inlinable @inline(__always) public func `get_max_size`() -> Vector2i {
+    @inlinable @inline(__always) public func `getMaxSize`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -159,7 +159,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_min_size = lookupMethod("Window", "set_min_size", 1130785943)
-    @inlinable @inline(__always) public func `set_min_size`(_ `min_size`: Vector2i) {
+    @inlinable @inline(__always) public func `setMinSize`(_ `min_size`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `min_size`.withStorage { p0 in
@@ -170,7 +170,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_min_size = lookupMethod("Window", "get_min_size", 3690982128)
-    @inlinable @inline(__always) public func `get_min_size`() -> Vector2i {
+    @inlinable @inline(__always) public func `getMinSize`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -181,7 +181,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_mode = lookupMethod("Window", "set_mode", 3095236531)
-    @inlinable @inline(__always) public func `set_mode`(_ `mode`: Window.Mode) {
+    @inlinable @inline(__always) public func `setMode`(_ `mode`: Window.Mode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -193,14 +193,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_mode = lookupMethod("Window", "get_mode", 2566346114)
-    @inlinable @inline(__always) public func `get_mode`() -> Window.Mode {
+    @inlinable @inline(__always) public func `getMode`() -> Window.Mode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_mode, requireHandle(), nil, &result)
         return Window.Mode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flag = lookupMethod("Window", "set_flag", 3426449779)
-    @inlinable @inline(__always) public func `set_flag`(_ `flag`: Window.Flags, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setFlag`(_ `flag`: Window.Flags, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flag`.rawValue
@@ -217,7 +217,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_flag = lookupMethod("Window", "get_flag", 3062752289)
-    @inlinable @inline(__always) public func `get_flag`(_ `flag`: Window.Flags) -> Bool {
+    @inlinable @inline(__always) public func `getFlag`(_ `flag`: Window.Flags) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `flag`.rawValue
@@ -231,7 +231,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hdr_output_requested = lookupMethod("Window", "set_hdr_output_requested", 2586408642)
-    @inlinable @inline(__always) public func `set_hdr_output_requested`(_ `requested`: Bool) {
+    @inlinable @inline(__always) public func `setHdrOutputRequested`(_ `requested`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `requested` ? UInt8(1) : UInt8(0)
@@ -243,21 +243,21 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_hdr_output_requested = lookupMethod("Window", "is_hdr_output_requested", 36873697)
-    @inlinable @inline(__always) public func `is_hdr_output_requested`() -> Bool {
+    @inlinable @inline(__always) public func `isHdrOutputRequested`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_hdr_output_requested, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_output_max_linear_value = lookupMethod("Window", "get_output_max_linear_value", 1740695150)
-    @inlinable @inline(__always) public func `get_output_max_linear_value`() -> Double {
+    @inlinable @inline(__always) public func `getOutputMaxLinearValue`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_output_max_linear_value, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fullscreen_shortcut_enabled = lookupMethod("Window", "set_fullscreen_shortcut_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_fullscreen_shortcut_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setFullscreenShortcutEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -269,26 +269,26 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_fullscreen_shortcut_enabled = lookupMethod("Window", "is_fullscreen_shortcut_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_fullscreen_shortcut_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isFullscreenShortcutEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_fullscreen_shortcut_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_maximize_allowed = lookupMethod("Window", "is_maximize_allowed", 36873697)
-    @inlinable @inline(__always) public func `is_maximize_allowed`() -> Bool {
+    @inlinable @inline(__always) public func `isMaximizeAllowed`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_maximize_allowed, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_request_attention = lookupMethod("Window", "request_attention", 3218959716)
-    @inlinable @inline(__always) public func `request_attention`() {
+    @inlinable @inline(__always) public func `requestAttention`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_request_attention, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_taskbar_progress_value = lookupMethod("Window", "set_taskbar_progress_value", 373806689)
-    @inlinable @inline(__always) public func `set_taskbar_progress_value`(_ `value`: Double) {
+    @inlinable @inline(__always) public func `setTaskbarProgressValue`(_ `value`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `value`
@@ -300,7 +300,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_taskbar_progress_state = lookupMethod("Window", "set_taskbar_progress_state", 824071031)
-    @inlinable @inline(__always) public func `set_taskbar_progress_state`(_ `state`: DisplayServer.ProgressState) {
+    @inlinable @inline(__always) public func `setTaskbarProgressState`(_ `state`: DisplayServer.ProgressState) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `state`.rawValue
@@ -312,12 +312,12 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_move_to_foreground = lookupMethod("Window", "move_to_foreground", 3218959716)
-    @inlinable @inline(__always) public func `move_to_foreground`() {
+    @inlinable @inline(__always) public func `moveToForeground`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_move_to_foreground, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_visible = lookupMethod("Window", "set_visible", 2586408642)
-    @inlinable @inline(__always) public func `set_visible`(_ `visible`: Bool) {
+    @inlinable @inline(__always) public func `setVisible`(_ `visible`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `visible` ? UInt8(1) : UInt8(0)
@@ -329,7 +329,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_visible = lookupMethod("Window", "is_visible", 36873697)
-    @inlinable @inline(__always) public func `is_visible`() -> Bool {
+    @inlinable @inline(__always) public func `isVisible`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_visible, requireHandle(), nil, &result)
@@ -346,7 +346,7 @@ extension Window {
         api.object_method_bind_ptrcall!(Self.mb_show, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_transient = lookupMethod("Window", "set_transient", 2586408642)
-    @inlinable @inline(__always) public func `set_transient`(_ `transient`: Bool) {
+    @inlinable @inline(__always) public func `setTransient`(_ `transient`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `transient` ? UInt8(1) : UInt8(0)
@@ -358,14 +358,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_transient = lookupMethod("Window", "is_transient", 36873697)
-    @inlinable @inline(__always) public func `is_transient`() -> Bool {
+    @inlinable @inline(__always) public func `isTransient`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_transient, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_transient_to_focused = lookupMethod("Window", "set_transient_to_focused", 2586408642)
-    @inlinable @inline(__always) public func `set_transient_to_focused`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setTransientToFocused`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -377,14 +377,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_transient_to_focused = lookupMethod("Window", "is_transient_to_focused", 36873697)
-    @inlinable @inline(__always) public func `is_transient_to_focused`() -> Bool {
+    @inlinable @inline(__always) public func `isTransientToFocused`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_transient_to_focused, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_exclusive = lookupMethod("Window", "set_exclusive", 2586408642)
-    @inlinable @inline(__always) public func `set_exclusive`(_ `exclusive`: Bool) {
+    @inlinable @inline(__always) public func `setExclusive`(_ `exclusive`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `exclusive` ? UInt8(1) : UInt8(0)
@@ -396,14 +396,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_exclusive = lookupMethod("Window", "is_exclusive", 36873697)
-    @inlinable @inline(__always) public func `is_exclusive`() -> Bool {
+    @inlinable @inline(__always) public func `isExclusive`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_exclusive, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_unparent_when_invisible = lookupMethod("Window", "set_unparent_when_invisible", 2586408642)
-    @inlinable @inline(__always) public func `set_unparent_when_invisible`(_ `unparent`: Bool) {
+    @inlinable @inline(__always) public func `setUnparentWhenInvisible`(_ `unparent`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `unparent` ? UInt8(1) : UInt8(0)
@@ -415,31 +415,31 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_can_draw = lookupMethod("Window", "can_draw", 36873697)
-    @inlinable @inline(__always) public func `can_draw`() -> Bool {
+    @inlinable @inline(__always) public func `canDraw`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_can_draw, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_focus = lookupMethod("Window", "has_focus", 36873697)
-    @inlinable @inline(__always) public func `has_focus`() -> Bool {
+    @inlinable @inline(__always) public func `hasFocus`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_has_focus, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_grab_focus = lookupMethod("Window", "grab_focus", 3218959716)
-    @inlinable @inline(__always) public func `grab_focus`() {
+    @inlinable @inline(__always) public func `grabFocus`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_grab_focus, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_start_drag = lookupMethod("Window", "start_drag", 3218959716)
-    @inlinable @inline(__always) public func `start_drag`() {
+    @inlinable @inline(__always) public func `startDrag`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_start_drag, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_start_resize = lookupMethod("Window", "start_resize", 122288853)
-    @inlinable @inline(__always) public func `start_resize`(_ `edge`: DisplayServer.WindowResizeEdge) {
+    @inlinable @inline(__always) public func `startResize`(_ `edge`: DisplayServer.WindowResizeEdge) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `edge`.rawValue
@@ -451,7 +451,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ime_active = lookupMethod("Window", "set_ime_active", 2586408642)
-    @inlinable @inline(__always) public func `set_ime_active`(_ `active`: Bool) {
+    @inlinable @inline(__always) public func `setImeActive`(_ `active`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `active` ? UInt8(1) : UInt8(0)
@@ -463,7 +463,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ime_position = lookupMethod("Window", "set_ime_position", 1130785943)
-    @inlinable @inline(__always) public func `set_ime_position`(_ `position`: Vector2i) {
+    @inlinable @inline(__always) public func `setImePosition`(_ `position`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -474,14 +474,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_embedded = lookupMethod("Window", "is_embedded", 36873697)
-    @inlinable @inline(__always) public func `is_embedded`() -> Bool {
+    @inlinable @inline(__always) public func `isEmbedded`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_embedded, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_contents_minimum_size = lookupMethod("Window", "get_contents_minimum_size", 3341600327)
-    @inlinable @inline(__always) public func `get_contents_minimum_size`() -> Vector2 {
+    @inlinable @inline(__always) public func `getContentsMinimumSize`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -492,7 +492,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_force_native = lookupMethod("Window", "set_force_native", 2586408642)
-    @inlinable @inline(__always) public func `set_force_native`(_ `force_native`: Bool) {
+    @inlinable @inline(__always) public func `setForceNative`(_ `force_native`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `force_native` ? UInt8(1) : UInt8(0)
@@ -504,14 +504,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_force_native = lookupMethod("Window", "get_force_native", 36873697)
-    @inlinable @inline(__always) public func `get_force_native`() -> Bool {
+    @inlinable @inline(__always) public func `getForceNative`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_force_native, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_content_scale_size = lookupMethod("Window", "set_content_scale_size", 1130785943)
-    @inlinable @inline(__always) public func `set_content_scale_size`(_ `size`: Vector2i) {
+    @inlinable @inline(__always) public func `setContentScaleSize`(_ `size`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `size`.withStorage { p0 in
@@ -522,7 +522,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_content_scale_size = lookupMethod("Window", "get_content_scale_size", 3690982128)
-    @inlinable @inline(__always) public func `get_content_scale_size`() -> Vector2i {
+    @inlinable @inline(__always) public func `getContentScaleSize`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -533,7 +533,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_content_scale_mode = lookupMethod("Window", "set_content_scale_mode", 2937716473)
-    @inlinable @inline(__always) public func `set_content_scale_mode`(_ `mode`: Window.ContentScaleMode) {
+    @inlinable @inline(__always) public func `setContentScaleMode`(_ `mode`: Window.ContentScaleMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -545,14 +545,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_content_scale_mode = lookupMethod("Window", "get_content_scale_mode", 161585230)
-    @inlinable @inline(__always) public func `get_content_scale_mode`() -> Window.ContentScaleMode {
+    @inlinable @inline(__always) public func `getContentScaleMode`() -> Window.ContentScaleMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_content_scale_mode, requireHandle(), nil, &result)
         return Window.ContentScaleMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_content_scale_aspect = lookupMethod("Window", "set_content_scale_aspect", 2370399418)
-    @inlinable @inline(__always) public func `set_content_scale_aspect`(_ `aspect`: Window.ContentScaleAspect) {
+    @inlinable @inline(__always) public func `setContentScaleAspect`(_ `aspect`: Window.ContentScaleAspect) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `aspect`.rawValue
@@ -564,14 +564,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_content_scale_aspect = lookupMethod("Window", "get_content_scale_aspect", 4158790715)
-    @inlinable @inline(__always) public func `get_content_scale_aspect`() -> Window.ContentScaleAspect {
+    @inlinable @inline(__always) public func `getContentScaleAspect`() -> Window.ContentScaleAspect {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_content_scale_aspect, requireHandle(), nil, &result)
         return Window.ContentScaleAspect(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_content_scale_stretch = lookupMethod("Window", "set_content_scale_stretch", 349355940)
-    @inlinable @inline(__always) public func `set_content_scale_stretch`(_ `stretch`: Window.ContentScaleStretch) {
+    @inlinable @inline(__always) public func `setContentScaleStretch`(_ `stretch`: Window.ContentScaleStretch) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `stretch`.rawValue
@@ -583,14 +583,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_content_scale_stretch = lookupMethod("Window", "get_content_scale_stretch", 536857316)
-    @inlinable @inline(__always) public func `get_content_scale_stretch`() -> Window.ContentScaleStretch {
+    @inlinable @inline(__always) public func `getContentScaleStretch`() -> Window.ContentScaleStretch {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_content_scale_stretch, requireHandle(), nil, &result)
         return Window.ContentScaleStretch(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_nonclient_area = lookupMethod("Window", "set_nonclient_area", 1763793166)
-    @inlinable @inline(__always) public func `set_nonclient_area`(_ `area`: Rect2i) {
+    @inlinable @inline(__always) public func `setNonclientArea`(_ `area`: Rect2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `area`.withStorage { p0 in
@@ -601,7 +601,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_nonclient_area = lookupMethod("Window", "get_nonclient_area", 410525958)
-    @inlinable @inline(__always) public func `get_nonclient_area`() -> Rect2i {
+    @inlinable @inline(__always) public func `getNonclientArea`() -> Rect2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
             return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
@@ -612,7 +612,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_keep_title_visible = lookupMethod("Window", "set_keep_title_visible", 2586408642)
-    @inlinable @inline(__always) public func `set_keep_title_visible`(_ `title_visible`: Bool) {
+    @inlinable @inline(__always) public func `setKeepTitleVisible`(_ `title_visible`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `title_visible` ? UInt8(1) : UInt8(0)
@@ -624,14 +624,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_keep_title_visible = lookupMethod("Window", "get_keep_title_visible", 36873697)
-    @inlinable @inline(__always) public func `get_keep_title_visible`() -> Bool {
+    @inlinable @inline(__always) public func `getKeepTitleVisible`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_keep_title_visible, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_content_scale_factor = lookupMethod("Window", "set_content_scale_factor", 373806689)
-    @inlinable @inline(__always) public func `set_content_scale_factor`(_ `factor`: Double) {
+    @inlinable @inline(__always) public func `setContentScaleFactor`(_ `factor`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `factor`
@@ -643,14 +643,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_content_scale_factor = lookupMethod("Window", "get_content_scale_factor", 1740695150)
-    @inlinable @inline(__always) public func `get_content_scale_factor`() -> Double {
+    @inlinable @inline(__always) public func `getContentScaleFactor`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_content_scale_factor, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_mouse_passthrough_polygon = lookupMethod("Window", "set_mouse_passthrough_polygon", 1509147220)
-    public func `set_mouse_passthrough_polygon`(_ `polygon`: borrowing GodotPackedVector2Array) {
+    public func `setMousePassthroughPolygon`(_ `polygon`: borrowing GodotPackedVector2Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `polygon`.withStorage { p0 in
@@ -661,7 +661,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_mouse_passthrough_polygon = lookupMethod("Window", "get_mouse_passthrough_polygon", 2961356807)
-    public func `get_mouse_passthrough_polygon`() -> GodotPackedVector2Array {
+    public func `getMousePassthroughPolygon`() -> GodotPackedVector2Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector2Array {
             return GodotPackedVector2Array(initializing: { result in
@@ -671,7 +671,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_wrap_controls = lookupMethod("Window", "set_wrap_controls", 2586408642)
-    @inlinable @inline(__always) public func `set_wrap_controls`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setWrapControls`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -683,19 +683,19 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_wrapping_controls = lookupMethod("Window", "is_wrapping_controls", 36873697)
-    @inlinable @inline(__always) public func `is_wrapping_controls`() -> Bool {
+    @inlinable @inline(__always) public func `isWrappingControls`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_wrapping_controls, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_child_controls_changed = lookupMethod("Window", "child_controls_changed", 3218959716)
-    @inlinable @inline(__always) public func `child_controls_changed`() {
+    @inlinable @inline(__always) public func `childControlsChanged`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_child_controls_changed, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_set_theme = lookupMethod("Window", "set_theme", 2326690814)
-    public func `set_theme`(_ `theme`: Theme?) {
+    public func `setTheme`(_ `theme`: Theme?) {
         defer { withExtendedLifetime((self, `theme`)) { @Sendable in } }
         let __handle0 = `theme`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -708,7 +708,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme = lookupMethod("Window", "get_theme", 3846893731)
-    public func `get_theme`() -> Theme? {
+    public func `getTheme`() -> Theme? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_theme, requireHandle(), nil, &nativeResult)
@@ -718,7 +718,7 @@ extension Window {
         return object as? Theme
 }
     nonisolated(unsafe) private static let mb_set_theme_type_variation = lookupMethod("Window", "set_theme_type_variation", 3304788590)
-    public func `set_theme_type_variation`(_ `theme_type`: borrowing GodotStringName) {
+    public func `setThemeTypeVariation`(_ `theme_type`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `theme_type`.withStorage { p0 in
@@ -729,7 +729,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme_type_variation = lookupMethod("Window", "get_theme_type_variation", 2002593661)
-    public func `get_theme_type_variation`() -> GodotStringName {
+    public func `getThemeTypeVariation`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -739,17 +739,17 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_begin_bulk_theme_override = lookupMethod("Window", "begin_bulk_theme_override", 3218959716)
-    @inlinable @inline(__always) public func `begin_bulk_theme_override`() {
+    @inlinable @inline(__always) public func `beginBulkThemeOverride`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_begin_bulk_theme_override, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_end_bulk_theme_override = lookupMethod("Window", "end_bulk_theme_override", 3218959716)
-    @inlinable @inline(__always) public func `end_bulk_theme_override`() {
+    @inlinable @inline(__always) public func `endBulkThemeOverride`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_end_bulk_theme_override, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_add_theme_icon_override = lookupMethod("Window", "add_theme_icon_override", 1373065600)
-    public func `add_theme_icon_override`(_ `name`: borrowing GodotStringName, _ `texture`: Texture2D?) {
+    public func `addThemeIconOverride`(_ `name`: borrowing GodotStringName, _ `texture`: Texture2D?) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle1 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -766,7 +766,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_stylebox_override = lookupMethod("Window", "add_theme_stylebox_override", 4188838905)
-    public func `add_theme_stylebox_override`(_ `name`: borrowing GodotStringName, _ `stylebox`: StyleBox?) {
+    public func `addThemeStyleboxOverride`(_ `name`: borrowing GodotStringName, _ `stylebox`: StyleBox?) {
         defer { withExtendedLifetime((self, `stylebox`)) { @Sendable in } }
         let __handle1 = `stylebox`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -783,7 +783,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_font_override = lookupMethod("Window", "add_theme_font_override", 3518018674)
-    public func `add_theme_font_override`(_ `name`: borrowing GodotStringName, _ `font`: Font?) {
+    public func `addThemeFontOverride`(_ `name`: borrowing GodotStringName, _ `font`: Font?) {
         defer { withExtendedLifetime((self, `font`)) { @Sendable in } }
         let __handle1 = `font`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -800,7 +800,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_font_size_override = lookupMethod("Window", "add_theme_font_size_override", 2415702435)
-    public func `add_theme_font_size_override`(_ `name`: borrowing GodotStringName, _ `font_size`: Int64) {
+    public func `addThemeFontSizeOverride`(_ `name`: borrowing GodotStringName, _ `font_size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `font_size`
@@ -816,7 +816,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_color_override = lookupMethod("Window", "add_theme_color_override", 4260178595)
-    public func `add_theme_color_override`(_ `name`: borrowing GodotStringName, _ `color`: Color) {
+    public func `addThemeColorOverride`(_ `name`: borrowing GodotStringName, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -831,7 +831,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_constant_override = lookupMethod("Window", "add_theme_constant_override", 2415702435)
-    public func `add_theme_constant_override`(_ `name`: borrowing GodotStringName, _ `constant`: Int64) {
+    public func `addThemeConstantOverride`(_ `name`: borrowing GodotStringName, _ `constant`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `constant`
@@ -847,7 +847,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_theme_sound_override = lookupMethod("Window", "add_theme_sound_override", 3407455952)
-    public func `add_theme_sound_override`(_ `name`: borrowing GodotStringName, _ `sound`: AudioStream?) {
+    public func `addThemeSoundOverride`(_ `name`: borrowing GodotStringName, _ `sound`: AudioStream?) {
         defer { withExtendedLifetime((self, `sound`)) { @Sendable in } }
         let __handle1 = `sound`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -864,7 +864,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_icon_override = lookupMethod("Window", "remove_theme_icon_override", 3304788590)
-    public func `remove_theme_icon_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeIconOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -875,7 +875,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_stylebox_override = lookupMethod("Window", "remove_theme_stylebox_override", 3304788590)
-    public func `remove_theme_stylebox_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeStyleboxOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -886,7 +886,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_font_override = lookupMethod("Window", "remove_theme_font_override", 3304788590)
-    public func `remove_theme_font_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeFontOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -897,7 +897,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_font_size_override = lookupMethod("Window", "remove_theme_font_size_override", 3304788590)
-    public func `remove_theme_font_size_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeFontSizeOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -908,7 +908,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_color_override = lookupMethod("Window", "remove_theme_color_override", 3304788590)
-    public func `remove_theme_color_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeColorOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -919,7 +919,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_constant_override = lookupMethod("Window", "remove_theme_constant_override", 3304788590)
-    public func `remove_theme_constant_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeConstantOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -930,7 +930,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_theme_sound_override = lookupMethod("Window", "remove_theme_sound_override", 3304788590)
-    public func `remove_theme_sound_override`(_ `name`: borrowing GodotStringName) {
+    public func `removeThemeSoundOverride`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -941,7 +941,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme_icon = lookupMethod("Window", "get_theme_icon", 3163973443)
-    public func `get_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
+    public func `getThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -962,7 +962,7 @@ extension Window {
         return object as? Texture2D
 }
     nonisolated(unsafe) private static let mb_get_theme_stylebox = lookupMethod("Window", "get_theme_stylebox", 604739069)
-    public func `get_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
+    public func `getThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -983,7 +983,7 @@ extension Window {
         return object as? StyleBox
 }
     nonisolated(unsafe) private static let mb_get_theme_font = lookupMethod("Window", "get_theme_font", 2826986490)
-    public func `get_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
+    public func `getThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1004,7 +1004,7 @@ extension Window {
         return object as? Font
 }
     nonisolated(unsafe) private static let mb_get_theme_font_size = lookupMethod("Window", "get_theme_font_size", 1327056374)
-    public func `get_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+    public func `getThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1021,7 +1021,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme_color = lookupMethod("Window", "get_theme_color", 2798751242)
-    public func `get_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
+    public func `getThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -1039,7 +1039,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme_constant = lookupMethod("Window", "get_theme_constant", 1327056374)
-    public func `get_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+    public func `getThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1056,7 +1056,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_theme_sound = lookupMethod("Window", "get_theme_sound", 1579966710)
-    public func `get_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
+    public func `getThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1077,7 +1077,7 @@ extension Window {
         return object as? AudioStream
 }
     nonisolated(unsafe) private static let mb_has_theme_icon_override = lookupMethod("Window", "has_theme_icon_override", 2619796661)
-    public func `has_theme_icon_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeIconOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1090,7 +1090,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_stylebox_override = lookupMethod("Window", "has_theme_stylebox_override", 2619796661)
-    public func `has_theme_stylebox_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeStyleboxOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1103,7 +1103,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_font_override = lookupMethod("Window", "has_theme_font_override", 2619796661)
-    public func `has_theme_font_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeFontOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1116,7 +1116,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_font_size_override = lookupMethod("Window", "has_theme_font_size_override", 2619796661)
-    public func `has_theme_font_size_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeFontSizeOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1129,7 +1129,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_color_override = lookupMethod("Window", "has_theme_color_override", 2619796661)
-    public func `has_theme_color_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeColorOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1142,7 +1142,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_constant_override = lookupMethod("Window", "has_theme_constant_override", 2619796661)
-    public func `has_theme_constant_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeConstantOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1155,7 +1155,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_sound_override = lookupMethod("Window", "has_theme_sound_override", 2619796661)
-    public func `has_theme_sound_override`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasThemeSoundOverride`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1168,7 +1168,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_icon = lookupMethod("Window", "has_theme_icon", 866386512)
-    public func `has_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1185,7 +1185,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_stylebox = lookupMethod("Window", "has_theme_stylebox", 866386512)
-    public func `has_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1202,7 +1202,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_font = lookupMethod("Window", "has_theme_font", 866386512)
-    public func `has_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1219,7 +1219,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_font_size = lookupMethod("Window", "has_theme_font_size", 866386512)
-    public func `has_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1236,7 +1236,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_color = lookupMethod("Window", "has_theme_color", 866386512)
-    public func `has_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1253,7 +1253,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_constant = lookupMethod("Window", "has_theme_constant", 866386512)
-    public func `has_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1270,7 +1270,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_theme_sound = lookupMethod("Window", "has_theme_sound", 866386512)
-    public func `has_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+    public func `hasThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1287,14 +1287,14 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_theme_default_base_scale = lookupMethod("Window", "get_theme_default_base_scale", 1740695150)
-    @inlinable @inline(__always) public func `get_theme_default_base_scale`() -> Double {
+    @inlinable @inline(__always) public func `getThemeDefaultBaseScale`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_theme_default_base_scale, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_get_theme_default_font = lookupMethod("Window", "get_theme_default_font", 3229501585)
-    public func `get_theme_default_font`() -> Font? {
+    public func `getThemeDefaultFont`() -> Font? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_theme_default_font, requireHandle(), nil, &nativeResult)
@@ -1304,21 +1304,21 @@ extension Window {
         return object as? Font
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_theme_default_font_size = lookupMethod("Window", "get_theme_default_font_size", 3905245786)
-    @inlinable @inline(__always) public func `get_theme_default_font_size`() -> Int64 {
+    @inlinable @inline(__always) public func `getThemeDefaultFontSize`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_theme_default_font_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_window_id = lookupMethod("Window", "get_window_id", 3905245786)
-    @inlinable @inline(__always) public func `get_window_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getWindowId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_window_id, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_accessibility_name = lookupMethod("Window", "set_accessibility_name", 83702148)
-    public func `set_accessibility_name`(_ `name`: borrowing GodotString) {
+    public func `setAccessibilityName`(_ `name`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -1329,7 +1329,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_accessibility_name = lookupMethod("Window", "get_accessibility_name", 201670096)
-    public func `get_accessibility_name`() -> GodotString {
+    public func `getAccessibilityName`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -1339,7 +1339,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_accessibility_description = lookupMethod("Window", "set_accessibility_description", 83702148)
-    public func `set_accessibility_description`(_ `description`: borrowing GodotString) {
+    public func `setAccessibilityDescription`(_ `description`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `description`.withStorage { p0 in
@@ -1350,7 +1350,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_accessibility_description = lookupMethod("Window", "get_accessibility_description", 201670096)
-    public func `get_accessibility_description`() -> GodotString {
+    public func `getAccessibilityDescription`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -1360,7 +1360,7 @@ extension Window {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_focused_window = lookupMethod("Window", "get_focused_window", 1835468782)
-    public static func `get_focused_window`() -> Window? {
+    public static func `getFocusedWindow`() -> Window? {
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_focused_window, nil, nil, &nativeResult)
         guard let nativeResult else { return nil }
@@ -1368,7 +1368,7 @@ extension Window {
         return object as? Window
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layout_direction = lookupMethod("Window", "set_layout_direction", 3094704184)
-    @inlinable @inline(__always) public func `set_layout_direction`(_ `direction`: Window.LayoutDirection) {
+    @inlinable @inline(__always) public func `setLayoutDirection`(_ `direction`: Window.LayoutDirection) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `direction`.rawValue
@@ -1380,21 +1380,21 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_layout_direction = lookupMethod("Window", "get_layout_direction", 3909617982)
-    @inlinable @inline(__always) public func `get_layout_direction`() -> Window.LayoutDirection {
+    @inlinable @inline(__always) public func `getLayoutDirection`() -> Window.LayoutDirection {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_layout_direction, requireHandle(), nil, &result)
         return Window.LayoutDirection(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_layout_rtl = lookupMethod("Window", "is_layout_rtl", 36873697)
-    @inlinable @inline(__always) public func `is_layout_rtl`() -> Bool {
+    @inlinable @inline(__always) public func `isLayoutRtl`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_layout_rtl, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_auto_translate = lookupMethod("Window", "set_auto_translate", 2586408642)
-    @inlinable @inline(__always) public func `set_auto_translate`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setAutoTranslate`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -1406,14 +1406,14 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_auto_translating = lookupMethod("Window", "is_auto_translating", 36873697)
-    @inlinable @inline(__always) public func `is_auto_translating`() -> Bool {
+    @inlinable @inline(__always) public func `isAutoTranslating`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_auto_translating, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_use_font_oversampling = lookupMethod("Window", "set_use_font_oversampling", 2586408642)
-    @inlinable @inline(__always) public func `set_use_font_oversampling`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setUseFontOversampling`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -1425,7 +1425,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_using_font_oversampling = lookupMethod("Window", "is_using_font_oversampling", 36873697)
-    @inlinable @inline(__always) public func `is_using_font_oversampling`() -> Bool {
+    @inlinable @inline(__always) public func `isUsingFontOversampling`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_using_font_oversampling, requireHandle(), nil, &result)
@@ -1443,7 +1443,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_popup_on_parent = lookupMethod("Window", "popup_on_parent", 1763793166)
-    @inlinable @inline(__always) public func `popup_on_parent`(_ `parent_rect`: Rect2i) {
+    @inlinable @inline(__always) public func `popupOnParent`(_ `parent_rect`: Rect2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `parent_rect`.withStorage { p0 in
@@ -1454,7 +1454,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_popup_centered = lookupMethod("Window", "popup_centered", 3447975422)
-    @inlinable @inline(__always) public func `popup_centered`(_ `minsize`: Vector2i = Vector2i(0, 0)) {
+    @inlinable @inline(__always) public func `popupCentered`(_ `minsize`: Vector2i = Vector2i(0, 0)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `minsize`.withStorage { p0 in
@@ -1465,7 +1465,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_popup_centered_ratio = lookupMethod("Window", "popup_centered_ratio", 1014814997)
-    @inlinable @inline(__always) public func `popup_centered_ratio`(_ `ratio`: Double = 0.8) {
+    @inlinable @inline(__always) public func `popupCenteredRatio`(_ `ratio`: Double = 0.8) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `ratio`
@@ -1477,7 +1477,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_popup_centered_clamped = lookupMethod("Window", "popup_centered_clamped", 2613752477)
-    @inlinable @inline(__always) public func `popup_centered_clamped`(_ `minsize`: Vector2i = Vector2i(0, 0), _ `fallback_ratio`: Double = 0.75) {
+    @inlinable @inline(__always) public func `popupCenteredClamped`(_ `minsize`: Vector2i = Vector2i(0, 0), _ `fallback_ratio`: Double = 0.75) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `fallback_ratio`
@@ -1493,7 +1493,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_popup_exclusive = lookupMethod("Window", "popup_exclusive", 2134721627)
-    public func `popup_exclusive`(_ `from_node`: Node?, _ `rect`: Rect2i = Rect2i(0, 0, 0, 0)) {
+    public func `popupExclusive`(_ `from_node`: Node?, _ `rect`: Rect2i = Rect2i(0, 0, 0, 0)) {
         defer { withExtendedLifetime((self, `from_node`)) { @Sendable in } }
         let __handle0 = `from_node`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1510,7 +1510,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_popup_exclusive_on_parent = lookupMethod("Window", "popup_exclusive_on_parent", 2344671043)
-    public func `popup_exclusive_on_parent`(_ `from_node`: Node?, _ `parent_rect`: Rect2i) {
+    public func `popupExclusiveOnParent`(_ `from_node`: Node?, _ `parent_rect`: Rect2i) {
         defer { withExtendedLifetime((self, `from_node`)) { @Sendable in } }
         let __handle0 = `from_node`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1527,7 +1527,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_popup_exclusive_centered = lookupMethod("Window", "popup_exclusive_centered", 3357594017)
-    public func `popup_exclusive_centered`(_ `from_node`: Node?, _ `minsize`: Vector2i = Vector2i(0, 0)) {
+    public func `popupExclusiveCentered`(_ `from_node`: Node?, _ `minsize`: Vector2i = Vector2i(0, 0)) {
         defer { withExtendedLifetime((self, `from_node`)) { @Sendable in } }
         let __handle0 = `from_node`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1544,7 +1544,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_popup_exclusive_centered_ratio = lookupMethod("Window", "popup_exclusive_centered_ratio", 2284776287)
-    public func `popup_exclusive_centered_ratio`(_ `from_node`: Node?, _ `ratio`: Double = 0.8) {
+    public func `popupExclusiveCenteredRatio`(_ `from_node`: Node?, _ `ratio`: Double = 0.8) {
         defer { withExtendedLifetime((self, `from_node`)) { @Sendable in } }
         let __handle0 = `from_node`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1562,7 +1562,7 @@ extension Window {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_popup_exclusive_centered_clamped = lookupMethod("Window", "popup_exclusive_centered_clamped", 2612708785)
-    public func `popup_exclusive_centered_clamped`(_ `from_node`: Node?, _ `minsize`: Vector2i = Vector2i(0, 0), _ `fallback_ratio`: Double = 0.75) {
+    public func `popupExclusiveCenteredClamped`(_ `from_node`: Node?, _ `minsize`: Vector2i = Vector2i(0, 0), _ `fallback_ratio`: Double = 0.75) {
         defer { withExtendedLifetime((self, `from_node`)) { @Sendable in } }
         let __handle0 = `from_node`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1584,7 +1584,7 @@ extension Window {
 }
 extension WorkerThreadPool {
     nonisolated(unsafe) private static let mb_add_task = lookupMethod("WorkerThreadPool", "add_task", 3745067146)
-    public func `add_task`(_ `action`: borrowing GodotCallable, _ `high_priority`: Bool = false, _ `description`: borrowing GodotString = GodotString("")) -> Int64 {
+    public func `addTask`(_ `action`: borrowing GodotCallable, _ `high_priority`: Bool = false, _ `description`: borrowing GodotString = GodotString("")) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a1 = `high_priority` ? UInt8(1) : UInt8(0)
@@ -1604,7 +1604,7 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_task_completed = lookupMethod("WorkerThreadPool", "is_task_completed", 1116898809)
-    @inlinable @inline(__always) public func `is_task_completed`(_ `task_id`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isTaskCompleted`(_ `task_id`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `task_id`
@@ -1618,7 +1618,7 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_wait_for_task_completion = lookupMethod("WorkerThreadPool", "wait_for_task_completion", 844576869)
-    @inlinable @inline(__always) public func `wait_for_task_completion`(_ `task_id`: Int64) -> Godot.Error {
+    @inlinable @inline(__always) public func `waitForTaskCompletion`(_ `task_id`: Int64) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var a0 = `task_id`
@@ -1632,14 +1632,14 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_caller_task_id = lookupMethod("WorkerThreadPool", "get_caller_task_id", 3905245786)
-    @inlinable @inline(__always) public func `get_caller_task_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getCallerTaskId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_caller_task_id, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_add_group_task = lookupMethod("WorkerThreadPool", "add_group_task", 1801953219)
-    public func `add_group_task`(_ `action`: borrowing GodotCallable, _ `elements`: Int64, _ `tasks_needed`: Int64 = -1, _ `high_priority`: Bool = false, _ `description`: borrowing GodotString = GodotString("")) -> Int64 {
+    public func `addGroupTask`(_ `action`: borrowing GodotCallable, _ `elements`: Int64, _ `tasks_needed`: Int64 = -1, _ `high_priority`: Bool = false, _ `description`: borrowing GodotString = GodotString("")) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a1 = `elements`
@@ -1665,7 +1665,7 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_group_task_completed = lookupMethod("WorkerThreadPool", "is_group_task_completed", 1116898809)
-    @inlinable @inline(__always) public func `is_group_task_completed`(_ `group_id`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isGroupTaskCompleted`(_ `group_id`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `group_id`
@@ -1679,7 +1679,7 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_group_processed_element_count = lookupMethod("WorkerThreadPool", "get_group_processed_element_count", 923996154)
-    @inlinable @inline(__always) public func `get_group_processed_element_count`(_ `group_id`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getGroupProcessedElementCount`(_ `group_id`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `group_id`
@@ -1693,7 +1693,7 @@ extension WorkerThreadPool {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_wait_for_group_task_completion = lookupMethod("WorkerThreadPool", "wait_for_group_task_completion", 1286410249)
-    @inlinable @inline(__always) public func `wait_for_group_task_completion`(_ `group_id`: Int64) {
+    @inlinable @inline(__always) public func `waitForGroupTaskCompletion`(_ `group_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `group_id`
@@ -1705,7 +1705,7 @@ extension WorkerThreadPool {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_caller_group_id = lookupMethod("WorkerThreadPool", "get_caller_group_id", 3905245786)
-    @inlinable @inline(__always) public func `get_caller_group_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getCallerGroupId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_caller_group_id, requireHandle(), nil, &result)
@@ -1714,7 +1714,7 @@ extension WorkerThreadPool {
 }
 extension World2D {
     nonisolated(unsafe) private static let mb_get_canvas = lookupMethod("World2D", "get_canvas", 2944877500)
-    public func `get_canvas`() -> GodotRID {
+    public func `getCanvas`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1724,7 +1724,7 @@ extension World2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("World2D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1734,7 +1734,7 @@ extension World2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_space = lookupMethod("World2D", "get_space", 2944877500)
-    public func `get_space`() -> GodotRID {
+    public func `getSpace`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1744,7 +1744,7 @@ extension World2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_direct_space_state = lookupMethod("World2D", "get_direct_space_state", 2506717822)
-    public func `get_direct_space_state`() -> PhysicsDirectSpaceState2D? {
+    public func `getDirectSpaceState`() -> PhysicsDirectSpaceState2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_direct_space_state, requireHandle(), nil, &nativeResult)
@@ -1755,7 +1755,7 @@ extension World2D {
 }
 extension World3D {
     nonisolated(unsafe) private static let mb_get_space = lookupMethod("World3D", "get_space", 2944877500)
-    public func `get_space`() -> GodotRID {
+    public func `getSpace`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1765,7 +1765,7 @@ extension World3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("World3D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1775,7 +1775,7 @@ extension World3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_scenario = lookupMethod("World3D", "get_scenario", 2944877500)
-    public func `get_scenario`() -> GodotRID {
+    public func `getScenario`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1785,7 +1785,7 @@ extension World3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_environment = lookupMethod("World3D", "set_environment", 4143518816)
-    public func `set_environment`(_ `env`: Environment?) {
+    public func `setEnvironment`(_ `env`: Environment?) {
         defer { withExtendedLifetime((self, `env`)) { @Sendable in } }
         let __handle0 = `env`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1798,7 +1798,7 @@ extension World3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_environment = lookupMethod("World3D", "get_environment", 3082064660)
-    public func `get_environment`() -> Environment? {
+    public func `getEnvironment`() -> Environment? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_environment, requireHandle(), nil, &nativeResult)
@@ -1808,7 +1808,7 @@ extension World3D {
         return object as? Environment
 }
     nonisolated(unsafe) private static let mb_set_fallback_environment = lookupMethod("World3D", "set_fallback_environment", 4143518816)
-    public func `set_fallback_environment`(_ `env`: Environment?) {
+    public func `setFallbackEnvironment`(_ `env`: Environment?) {
         defer { withExtendedLifetime((self, `env`)) { @Sendable in } }
         let __handle0 = `env`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1821,7 +1821,7 @@ extension World3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_fallback_environment = lookupMethod("World3D", "get_fallback_environment", 3082064660)
-    public func `get_fallback_environment`() -> Environment? {
+    public func `getFallbackEnvironment`() -> Environment? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_fallback_environment, requireHandle(), nil, &nativeResult)
@@ -1831,7 +1831,7 @@ extension World3D {
         return object as? Environment
 }
     nonisolated(unsafe) private static let mb_set_camera_attributes = lookupMethod("World3D", "set_camera_attributes", 2817810567)
-    public func `set_camera_attributes`(_ `attributes`: CameraAttributes?) {
+    public func `setCameraAttributes`(_ `attributes`: CameraAttributes?) {
         defer { withExtendedLifetime((self, `attributes`)) { @Sendable in } }
         let __handle0 = `attributes`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1844,7 +1844,7 @@ extension World3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_camera_attributes = lookupMethod("World3D", "get_camera_attributes", 3921283215)
-    public func `get_camera_attributes`() -> CameraAttributes? {
+    public func `getCameraAttributes`() -> CameraAttributes? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_camera_attributes, requireHandle(), nil, &nativeResult)
@@ -1854,7 +1854,7 @@ extension World3D {
         return object as? CameraAttributes
 }
     nonisolated(unsafe) private static let mb_get_direct_space_state = lookupMethod("World3D", "get_direct_space_state", 2069328350)
-    public func `get_direct_space_state`() -> PhysicsDirectSpaceState3D? {
+    public func `getDirectSpaceState`() -> PhysicsDirectSpaceState3D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_direct_space_state, requireHandle(), nil, &nativeResult)
@@ -1865,7 +1865,7 @@ extension World3D {
 }
 extension WorldBoundaryShape2D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_normal = lookupMethod("WorldBoundaryShape2D", "set_normal", 743155724)
-    @inlinable @inline(__always) public func `set_normal`(_ `normal`: Vector2) {
+    @inlinable @inline(__always) public func `setNormal`(_ `normal`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `normal`.withStorage { p0 in
@@ -1876,7 +1876,7 @@ extension WorldBoundaryShape2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_normal = lookupMethod("WorldBoundaryShape2D", "get_normal", 3341600327)
-    @inlinable @inline(__always) public func `get_normal`() -> Vector2 {
+    @inlinable @inline(__always) public func `getNormal`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1887,7 +1887,7 @@ extension WorldBoundaryShape2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_distance = lookupMethod("WorldBoundaryShape2D", "set_distance", 373806689)
-    @inlinable @inline(__always) public func `set_distance`(_ `distance`: Double) {
+    @inlinable @inline(__always) public func `setDistance`(_ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `distance`
@@ -1899,7 +1899,7 @@ extension WorldBoundaryShape2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_distance = lookupMethod("WorldBoundaryShape2D", "get_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_distance`() -> Double {
+    @inlinable @inline(__always) public func `getDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_distance, requireHandle(), nil, &result)
@@ -1908,7 +1908,7 @@ extension WorldBoundaryShape2D {
 }
 extension WorldBoundaryShape3D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_plane = lookupMethod("WorldBoundaryShape3D", "set_plane", 3505987427)
-    @inlinable @inline(__always) public func `set_plane`(_ `plane`: Plane) {
+    @inlinable @inline(__always) public func `setPlane`(_ `plane`: Plane) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `plane`.withStorage { p0 in
@@ -1919,7 +1919,7 @@ extension WorldBoundaryShape3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_plane = lookupMethod("WorldBoundaryShape3D", "get_plane", 2753500971)
-    @inlinable @inline(__always) public func `get_plane`() -> Plane {
+    @inlinable @inline(__always) public func `getPlane`() -> Plane {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Plane {
             return withUnsafeTemporaryAllocation(of: Plane.self, capacity: 1) { result in
@@ -1932,7 +1932,7 @@ extension WorldBoundaryShape3D {
 }
 extension WorldEnvironment {
     nonisolated(unsafe) private static let mb_set_environment = lookupMethod("WorldEnvironment", "set_environment", 4143518816)
-    public func `set_environment`(_ `env`: Environment?) {
+    public func `setEnvironment`(_ `env`: Environment?) {
         defer { withExtendedLifetime((self, `env`)) { @Sendable in } }
         let __handle0 = `env`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1945,7 +1945,7 @@ extension WorldEnvironment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_environment = lookupMethod("WorldEnvironment", "get_environment", 3082064660)
-    public func `get_environment`() -> Environment? {
+    public func `getEnvironment`() -> Environment? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_environment, requireHandle(), nil, &nativeResult)
@@ -1955,7 +1955,7 @@ extension WorldEnvironment {
         return object as? Environment
 }
     nonisolated(unsafe) private static let mb_set_camera_attributes = lookupMethod("WorldEnvironment", "set_camera_attributes", 2817810567)
-    public func `set_camera_attributes`(_ `camera_attributes`: CameraAttributes?) {
+    public func `setCameraAttributes`(_ `camera_attributes`: CameraAttributes?) {
         defer { withExtendedLifetime((self, `camera_attributes`)) { @Sendable in } }
         let __handle0 = `camera_attributes`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1968,7 +1968,7 @@ extension WorldEnvironment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_camera_attributes = lookupMethod("WorldEnvironment", "get_camera_attributes", 3921283215)
-    public func `get_camera_attributes`() -> CameraAttributes? {
+    public func `getCameraAttributes`() -> CameraAttributes? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_camera_attributes, requireHandle(), nil, &nativeResult)
@@ -1978,7 +1978,7 @@ extension WorldEnvironment {
         return object as? CameraAttributes
 }
     nonisolated(unsafe) private static let mb_set_compositor = lookupMethod("WorldEnvironment", "set_compositor", 1586754307)
-    public func `set_compositor`(_ `compositor`: Compositor?) {
+    public func `setCompositor`(_ `compositor`: Compositor?) {
         defer { withExtendedLifetime((self, `compositor`)) { @Sendable in } }
         let __handle0 = `compositor`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1991,7 +1991,7 @@ extension WorldEnvironment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_compositor = lookupMethod("WorldEnvironment", "get_compositor", 3647707413)
-    public func `get_compositor`() -> Compositor? {
+    public func `getCompositor`() -> Compositor? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_compositor, requireHandle(), nil, &nativeResult)
@@ -2029,7 +2029,7 @@ extension X509Certificate {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_save_to_string = lookupMethod("X509Certificate", "save_to_string", 2841200299)
-    public func `save_to_string`() -> GodotString {
+    public func `saveToString`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2039,7 +2039,7 @@ extension X509Certificate {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_load_from_string = lookupMethod("X509Certificate", "load_from_string", 166001499)
-    public func `load_from_string`(_ `string`: borrowing GodotString) -> Godot.Error {
+    public func `loadFromString`(_ `string`: borrowing GodotString) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var result: Int64 = 0
@@ -2061,14 +2061,14 @@ extension XMLParser {
         return Godot.Error(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_node_type = lookupMethod("XMLParser", "get_node_type", 2984359541)
-    @inlinable @inline(__always) public func `get_node_type`() -> XMLParser.NodeType {
+    @inlinable @inline(__always) public func `getNodeType`() -> XMLParser.NodeType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_node_type, requireHandle(), nil, &result)
         return XMLParser.NodeType(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_get_node_name = lookupMethod("XMLParser", "get_node_name", 201670096)
-    public func `get_node_name`() -> GodotString {
+    public func `getNodeName`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2078,7 +2078,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_node_data = lookupMethod("XMLParser", "get_node_data", 201670096)
-    public func `get_node_data`() -> GodotString {
+    public func `getNodeData`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2088,21 +2088,21 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_node_offset = lookupMethod("XMLParser", "get_node_offset", 3905245786)
-    @inlinable @inline(__always) public func `get_node_offset`() -> Int64 {
+    @inlinable @inline(__always) public func `getNodeOffset`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_node_offset, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_attribute_count = lookupMethod("XMLParser", "get_attribute_count", 3905245786)
-    @inlinable @inline(__always) public func `get_attribute_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getAttributeCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_attribute_count, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_get_attribute_name = lookupMethod("XMLParser", "get_attribute_name", 844755477)
-    public func `get_attribute_name`(_ `idx`: Int64) -> GodotString {
+    public func `getAttributeName`(_ `idx`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `idx`
@@ -2116,7 +2116,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_attribute_value = lookupMethod("XMLParser", "get_attribute_value", 844755477)
-    public func `get_attribute_value`(_ `idx`: Int64) -> GodotString {
+    public func `getAttributeValue`(_ `idx`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `idx`
@@ -2130,7 +2130,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_attribute = lookupMethod("XMLParser", "has_attribute", 3927539163)
-    public func `has_attribute`(_ `name`: borrowing GodotString) -> Bool {
+    public func `hasAttribute`(_ `name`: borrowing GodotString) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -2143,7 +2143,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_named_attribute_value = lookupMethod("XMLParser", "get_named_attribute_value", 3135753539)
-    public func `get_named_attribute_value`(_ `name`: borrowing GodotString) -> GodotString {
+    public func `getNamedAttributeValue`(_ `name`: borrowing GodotString) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2156,7 +2156,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_named_attribute_value_safe = lookupMethod("XMLParser", "get_named_attribute_value_safe", 3135753539)
-    public func `get_named_attribute_value_safe`(_ `name`: borrowing GodotString) -> GodotString {
+    public func `getNamedAttributeValueSafe`(_ `name`: borrowing GodotString) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2169,21 +2169,21 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_empty = lookupMethod("XMLParser", "is_empty", 36873697)
-    @inlinable @inline(__always) public func `is_empty`() -> Bool {
+    @inlinable @inline(__always) public func `isEmpty`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_empty, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_current_line = lookupMethod("XMLParser", "get_current_line", 3905245786)
-    @inlinable @inline(__always) public func `get_current_line`() -> Int64 {
+    @inlinable @inline(__always) public func `getCurrentLine`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_current_line, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_skip_section = lookupMethod("XMLParser", "skip_section", 3218959716)
-    @inlinable @inline(__always) public func `skip_section`() {
+    @inlinable @inline(__always) public func `skipSection`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_skip_section, requireHandle(), nil, nil)
 }
@@ -2215,7 +2215,7 @@ extension XMLParser {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_open_buffer = lookupMethod("XMLParser", "open_buffer", 680677267)
-    public func `open_buffer`(_ `buffer`: borrowing GodotPackedByteArray) -> Godot.Error {
+    public func `openBuffer`(_ `buffer`: borrowing GodotPackedByteArray) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var result: Int64 = 0
@@ -2230,7 +2230,7 @@ extension XMLParser {
 }
 extension XRAnchor3D {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_size = lookupMethod("XRAnchor3D", "get_size", 3360562783)
-    @inlinable @inline(__always) public func `get_size`() -> Vector3 {
+    @inlinable @inline(__always) public func `getSize`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2241,7 +2241,7 @@ extension XRAnchor3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_plane = lookupMethod("XRAnchor3D", "get_plane", 2753500971)
-    @inlinable @inline(__always) public func `get_plane`() -> Plane {
+    @inlinable @inline(__always) public func `getPlane`() -> Plane {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Plane {
             return withUnsafeTemporaryAllocation(of: Plane.self, capacity: 1) { result in
@@ -2254,7 +2254,7 @@ extension XRAnchor3D {
 }
 extension XRBodyModifier3D {
     nonisolated(unsafe) private static let mb_set_body_tracker = lookupMethod("XRBodyModifier3D", "set_body_tracker", 3304788590)
-    public func `set_body_tracker`(_ `tracker_name`: borrowing GodotStringName) {
+    public func `setBodyTracker`(_ `tracker_name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tracker_name`.withStorage { p0 in
@@ -2265,7 +2265,7 @@ extension XRBodyModifier3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_body_tracker = lookupMethod("XRBodyModifier3D", "get_body_tracker", 2002593661)
-    public func `get_body_tracker`() -> GodotStringName {
+    public func `getBodyTracker`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -2275,7 +2275,7 @@ extension XRBodyModifier3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_body_update = lookupMethod("XRBodyModifier3D", "set_body_update", 2211199417)
-    @inlinable @inline(__always) public func `set_body_update`(_ `body_update`: XRBodyModifier3D.BodyUpdate) {
+    @inlinable @inline(__always) public func `setBodyUpdate`(_ `body_update`: XRBodyModifier3D.BodyUpdate) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `body_update`.rawValue
@@ -2287,14 +2287,14 @@ extension XRBodyModifier3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_body_update = lookupMethod("XRBodyModifier3D", "get_body_update", 2642335328)
-    @inlinable @inline(__always) public func `get_body_update`() -> XRBodyModifier3D.BodyUpdate {
+    @inlinable @inline(__always) public func `getBodyUpdate`() -> XRBodyModifier3D.BodyUpdate {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_body_update, requireHandle(), nil, &result)
         return XRBodyModifier3D.BodyUpdate(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bone_update = lookupMethod("XRBodyModifier3D", "set_bone_update", 3356796943)
-    @inlinable @inline(__always) public func `set_bone_update`(_ `bone_update`: XRBodyModifier3D.BoneUpdate) {
+    @inlinable @inline(__always) public func `setBoneUpdate`(_ `bone_update`: XRBodyModifier3D.BoneUpdate) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bone_update`.rawValue
@@ -2306,7 +2306,7 @@ extension XRBodyModifier3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bone_update = lookupMethod("XRBodyModifier3D", "get_bone_update", 1309305964)
-    @inlinable @inline(__always) public func `get_bone_update`() -> XRBodyModifier3D.BoneUpdate {
+    @inlinable @inline(__always) public func `getBoneUpdate`() -> XRBodyModifier3D.BoneUpdate {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_bone_update, requireHandle(), nil, &result)
@@ -2315,7 +2315,7 @@ extension XRBodyModifier3D {
 }
 extension XRBodyTracker {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_has_tracking_data = lookupMethod("XRBodyTracker", "set_has_tracking_data", 2586408642)
-    @inlinable @inline(__always) public func `set_has_tracking_data`(_ `has_data`: Bool) {
+    @inlinable @inline(__always) public func `setHasTrackingData`(_ `has_data`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `has_data` ? UInt8(1) : UInt8(0)
@@ -2327,14 +2327,14 @@ extension XRBodyTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_has_tracking_data = lookupMethod("XRBodyTracker", "get_has_tracking_data", 36873697)
-    @inlinable @inline(__always) public func `get_has_tracking_data`() -> Bool {
+    @inlinable @inline(__always) public func `getHasTrackingData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_has_tracking_data, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_body_flags = lookupMethod("XRBodyTracker", "set_body_flags", 2103235750)
-    @inlinable @inline(__always) public func `set_body_flags`(_ `flags`: XRBodyTracker.BodyFlags) {
+    @inlinable @inline(__always) public func `setBodyFlags`(_ `flags`: XRBodyTracker.BodyFlags) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flags`.rawValue
@@ -2346,14 +2346,14 @@ extension XRBodyTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_body_flags = lookupMethod("XRBodyTracker", "get_body_flags", 3543166366)
-    @inlinable @inline(__always) public func `get_body_flags`() -> XRBodyTracker.BodyFlags {
+    @inlinable @inline(__always) public func `getBodyFlags`() -> XRBodyTracker.BodyFlags {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_body_flags, requireHandle(), nil, &result)
         return XRBodyTracker.BodyFlags(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_flags = lookupMethod("XRBodyTracker", "set_joint_flags", 592144999)
-    @inlinable @inline(__always) public func `set_joint_flags`(_ `joint`: XRBodyTracker.Joint, _ `flags`: XRBodyTracker.JointFlags) {
+    @inlinable @inline(__always) public func `setJointFlags`(_ `joint`: XRBodyTracker.Joint, _ `flags`: XRBodyTracker.JointFlags) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2370,7 +2370,7 @@ extension XRBodyTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_flags = lookupMethod("XRBodyTracker", "get_joint_flags", 1030162609)
-    @inlinable @inline(__always) public func `get_joint_flags`(_ `joint`: XRBodyTracker.Joint) -> XRBodyTracker.JointFlags {
+    @inlinable @inline(__always) public func `getJointFlags`(_ `joint`: XRBodyTracker.Joint) -> XRBodyTracker.JointFlags {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> XRBodyTracker.JointFlags {
             var a0 = `joint`.rawValue
@@ -2384,7 +2384,7 @@ extension XRBodyTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_transform = lookupMethod("XRBodyTracker", "set_joint_transform", 2635424328)
-    @inlinable @inline(__always) public func `set_joint_transform`(_ `joint`: XRBodyTracker.Joint, _ `transform`: Transform3D) {
+    @inlinable @inline(__always) public func `setJointTransform`(_ `joint`: XRBodyTracker.Joint, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2400,7 +2400,7 @@ extension XRBodyTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_transform = lookupMethod("XRBodyTracker", "get_joint_transform", 3474811534)
-    @inlinable @inline(__always) public func `get_joint_transform`(_ `joint`: XRBodyTracker.Joint) -> Transform3D {
+    @inlinable @inline(__always) public func `getJointTransform`(_ `joint`: XRBodyTracker.Joint) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             var a0 = `joint`.rawValue
@@ -2417,7 +2417,7 @@ extension XRBodyTracker {
 }
 extension XRCamera3D {
     nonisolated(unsafe) private static let mb_set_tracker = lookupMethod("XRCamera3D", "set_tracker", 3304788590)
-    public func `set_tracker`(_ `tracker_name`: borrowing GodotStringName) {
+    public func `setTracker`(_ `tracker_name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tracker_name`.withStorage { p0 in
@@ -2428,7 +2428,7 @@ extension XRCamera3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tracker = lookupMethod("XRCamera3D", "get_tracker", 2002593661)
-    public func `get_tracker`() -> GodotStringName {
+    public func `getTracker`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -2440,7 +2440,7 @@ extension XRCamera3D {
 }
 extension XRController3D {
     nonisolated(unsafe) private static let mb_is_button_pressed = lookupMethod("XRController3D", "is_button_pressed", 2619796661)
-    public func `is_button_pressed`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `isButtonPressed`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -2453,7 +2453,7 @@ extension XRController3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_input = lookupMethod("XRController3D", "get_input", 2760726917)
-    public func `get_input`(_ `name`: borrowing GodotStringName) -> GodotVariant {
+    public func `getInput`(_ `name`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -2466,7 +2466,7 @@ extension XRController3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_float = lookupMethod("XRController3D", "get_float", 2349060816)
-    public func `get_float`(_ `name`: borrowing GodotStringName) -> Double {
+    public func `getFloat`(_ `name`: borrowing GodotStringName) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -2479,7 +2479,7 @@ extension XRController3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_vector2 = lookupMethod("XRController3D", "get_vector2", 3100822709)
-    public func `get_vector2`(_ `name`: borrowing GodotStringName) -> Vector2 {
+    public func `getVector2`(_ `name`: borrowing GodotStringName) -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -2493,7 +2493,7 @@ extension XRController3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tracker_hand = lookupMethod("XRController3D", "get_tracker_hand", 4181770860)
-    @inlinable @inline(__always) public func `get_tracker_hand`() -> XRPositionalTracker.TrackerHand {
+    @inlinable @inline(__always) public func `getTrackerHand`() -> XRPositionalTracker.TrackerHand {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tracker_hand, requireHandle(), nil, &result)
@@ -2504,7 +2504,7 @@ extension XRControllerTracker {
 }
 extension XRFaceModifier3D {
     nonisolated(unsafe) private static let mb_set_face_tracker = lookupMethod("XRFaceModifier3D", "set_face_tracker", 3304788590)
-    public func `set_face_tracker`(_ `tracker_name`: borrowing GodotStringName) {
+    public func `setFaceTracker`(_ `tracker_name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tracker_name`.withStorage { p0 in
@@ -2515,7 +2515,7 @@ extension XRFaceModifier3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_face_tracker = lookupMethod("XRFaceModifier3D", "get_face_tracker", 2002593661)
-    public func `get_face_tracker`() -> GodotStringName {
+    public func `getFaceTracker`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -2525,7 +2525,7 @@ extension XRFaceModifier3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_target = lookupMethod("XRFaceModifier3D", "set_target", 1348162250)
-    public func `set_target`(_ `target`: borrowing GodotNodePath) {
+    public func `setTarget`(_ `target`: borrowing GodotNodePath) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `target`.withStorage { p0 in
@@ -2536,7 +2536,7 @@ extension XRFaceModifier3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_target = lookupMethod("XRFaceModifier3D", "get_target", 4075236667)
-    public func `get_target`() -> GodotNodePath {
+    public func `getTarget`() -> GodotNodePath {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotNodePath {
             return GodotNodePath(initializing: { result in
@@ -2548,7 +2548,7 @@ extension XRFaceModifier3D {
 }
 extension XRFaceTracker {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_blend_shape = lookupMethod("XRFaceTracker", "get_blend_shape", 330010046)
-    @inlinable @inline(__always) public func `get_blend_shape`(_ `blend_shape`: XRFaceTracker.BlendShapeEntry) -> Double {
+    @inlinable @inline(__always) public func `getBlendShape`(_ `blend_shape`: XRFaceTracker.BlendShapeEntry) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `blend_shape`.rawValue
@@ -2562,7 +2562,7 @@ extension XRFaceTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_blend_shape = lookupMethod("XRFaceTracker", "set_blend_shape", 2352588791)
-    @inlinable @inline(__always) public func `set_blend_shape`(_ `blend_shape`: XRFaceTracker.BlendShapeEntry, _ `weight`: Double) {
+    @inlinable @inline(__always) public func `setBlendShape`(_ `blend_shape`: XRFaceTracker.BlendShapeEntry, _ `weight`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `blend_shape`.rawValue
@@ -2579,7 +2579,7 @@ extension XRFaceTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_blend_shapes = lookupMethod("XRFaceTracker", "get_blend_shapes", 675695659)
-    public func `get_blend_shapes`() -> GodotPackedFloat32Array {
+    public func `getBlendShapes`() -> GodotPackedFloat32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedFloat32Array {
             return GodotPackedFloat32Array(initializing: { result in
@@ -2589,7 +2589,7 @@ extension XRFaceTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_blend_shapes = lookupMethod("XRFaceTracker", "set_blend_shapes", 2899603908)
-    public func `set_blend_shapes`(_ `weights`: borrowing GodotPackedFloat32Array) {
+    public func `setBlendShapes`(_ `weights`: borrowing GodotPackedFloat32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `weights`.withStorage { p0 in
@@ -2602,7 +2602,7 @@ extension XRFaceTracker {
 }
 extension XRHandModifier3D {
     nonisolated(unsafe) private static let mb_set_hand_tracker = lookupMethod("XRHandModifier3D", "set_hand_tracker", 3304788590)
-    public func `set_hand_tracker`(_ `tracker_name`: borrowing GodotStringName) {
+    public func `setHandTracker`(_ `tracker_name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tracker_name`.withStorage { p0 in
@@ -2613,7 +2613,7 @@ extension XRHandModifier3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_hand_tracker = lookupMethod("XRHandModifier3D", "get_hand_tracker", 2002593661)
-    public func `get_hand_tracker`() -> GodotStringName {
+    public func `getHandTracker`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -2623,7 +2623,7 @@ extension XRHandModifier3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bone_update = lookupMethod("XRHandModifier3D", "set_bone_update", 3635701455)
-    @inlinable @inline(__always) public func `set_bone_update`(_ `bone_update`: XRHandModifier3D.BoneUpdate) {
+    @inlinable @inline(__always) public func `setBoneUpdate`(_ `bone_update`: XRHandModifier3D.BoneUpdate) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bone_update`.rawValue
@@ -2635,7 +2635,7 @@ extension XRHandModifier3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bone_update = lookupMethod("XRHandModifier3D", "get_bone_update", 2873665691)
-    @inlinable @inline(__always) public func `get_bone_update`() -> XRHandModifier3D.BoneUpdate {
+    @inlinable @inline(__always) public func `getBoneUpdate`() -> XRHandModifier3D.BoneUpdate {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_bone_update, requireHandle(), nil, &result)
@@ -2644,7 +2644,7 @@ extension XRHandModifier3D {
 }
 extension XRHandTracker {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_has_tracking_data = lookupMethod("XRHandTracker", "set_has_tracking_data", 2586408642)
-    @inlinable @inline(__always) public func `set_has_tracking_data`(_ `has_data`: Bool) {
+    @inlinable @inline(__always) public func `setHasTrackingData`(_ `has_data`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `has_data` ? UInt8(1) : UInt8(0)
@@ -2656,14 +2656,14 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_has_tracking_data = lookupMethod("XRHandTracker", "get_has_tracking_data", 36873697)
-    @inlinable @inline(__always) public func `get_has_tracking_data`() -> Bool {
+    @inlinable @inline(__always) public func `getHasTrackingData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_has_tracking_data, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_tracking_source = lookupMethod("XRHandTracker", "set_hand_tracking_source", 2958308861)
-    @inlinable @inline(__always) public func `set_hand_tracking_source`(_ `source`: XRHandTracker.HandTrackingSource) {
+    @inlinable @inline(__always) public func `setHandTrackingSource`(_ `source`: XRHandTracker.HandTrackingSource) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `source`.rawValue
@@ -2675,14 +2675,14 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_tracking_source = lookupMethod("XRHandTracker", "get_hand_tracking_source", 2475045250)
-    @inlinable @inline(__always) public func `get_hand_tracking_source`() -> XRHandTracker.HandTrackingSource {
+    @inlinable @inline(__always) public func `getHandTrackingSource`() -> XRHandTracker.HandTrackingSource {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_hand_tracking_source, requireHandle(), nil, &result)
         return XRHandTracker.HandTrackingSource(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_joint_flags = lookupMethod("XRHandTracker", "set_hand_joint_flags", 3028437365)
-    @inlinable @inline(__always) public func `set_hand_joint_flags`(_ `joint`: XRHandTracker.HandJoint, _ `flags`: XRHandTracker.HandJointFlags) {
+    @inlinable @inline(__always) public func `setHandJointFlags`(_ `joint`: XRHandTracker.HandJoint, _ `flags`: XRHandTracker.HandJointFlags) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2699,7 +2699,7 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_joint_flags = lookupMethod("XRHandTracker", "get_hand_joint_flags", 1730972401)
-    @inlinable @inline(__always) public func `get_hand_joint_flags`(_ `joint`: XRHandTracker.HandJoint) -> XRHandTracker.HandJointFlags {
+    @inlinable @inline(__always) public func `getHandJointFlags`(_ `joint`: XRHandTracker.HandJoint) -> XRHandTracker.HandJointFlags {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> XRHandTracker.HandJointFlags {
             var a0 = `joint`.rawValue
@@ -2713,7 +2713,7 @@ extension XRHandTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_joint_transform = lookupMethod("XRHandTracker", "set_hand_joint_transform", 2529959613)
-    @inlinable @inline(__always) public func `set_hand_joint_transform`(_ `joint`: XRHandTracker.HandJoint, _ `transform`: Transform3D) {
+    @inlinable @inline(__always) public func `setHandJointTransform`(_ `joint`: XRHandTracker.HandJoint, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2729,7 +2729,7 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_joint_transform = lookupMethod("XRHandTracker", "get_hand_joint_transform", 1090840196)
-    @inlinable @inline(__always) public func `get_hand_joint_transform`(_ `joint`: XRHandTracker.HandJoint) -> Transform3D {
+    @inlinable @inline(__always) public func `getHandJointTransform`(_ `joint`: XRHandTracker.HandJoint) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             var a0 = `joint`.rawValue
@@ -2744,7 +2744,7 @@ extension XRHandTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_joint_radius = lookupMethod("XRHandTracker", "set_hand_joint_radius", 2723659615)
-    @inlinable @inline(__always) public func `set_hand_joint_radius`(_ `joint`: XRHandTracker.HandJoint, _ `radius`: Double) {
+    @inlinable @inline(__always) public func `setHandJointRadius`(_ `joint`: XRHandTracker.HandJoint, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2761,7 +2761,7 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_joint_radius = lookupMethod("XRHandTracker", "get_hand_joint_radius", 3400025734)
-    @inlinable @inline(__always) public func `get_hand_joint_radius`(_ `joint`: XRHandTracker.HandJoint) -> Double {
+    @inlinable @inline(__always) public func `getHandJointRadius`(_ `joint`: XRHandTracker.HandJoint) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `joint`.rawValue
@@ -2775,7 +2775,7 @@ extension XRHandTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_joint_linear_velocity = lookupMethod("XRHandTracker", "set_hand_joint_linear_velocity", 1978646737)
-    @inlinable @inline(__always) public func `set_hand_joint_linear_velocity`(_ `joint`: XRHandTracker.HandJoint, _ `linear_velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setHandJointLinearVelocity`(_ `joint`: XRHandTracker.HandJoint, _ `linear_velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2791,7 +2791,7 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_joint_linear_velocity = lookupMethod("XRHandTracker", "get_hand_joint_linear_velocity", 547240792)
-    @inlinable @inline(__always) public func `get_hand_joint_linear_velocity`(_ `joint`: XRHandTracker.HandJoint) -> Vector3 {
+    @inlinable @inline(__always) public func `getHandJointLinearVelocity`(_ `joint`: XRHandTracker.HandJoint) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `joint`.rawValue
@@ -2806,7 +2806,7 @@ extension XRHandTracker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hand_joint_angular_velocity = lookupMethod("XRHandTracker", "set_hand_joint_angular_velocity", 1978646737)
-    @inlinable @inline(__always) public func `set_hand_joint_angular_velocity`(_ `joint`: XRHandTracker.HandJoint, _ `angular_velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setHandJointAngularVelocity`(_ `joint`: XRHandTracker.HandJoint, _ `angular_velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `joint`.rawValue
@@ -2822,7 +2822,7 @@ extension XRHandTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hand_joint_angular_velocity = lookupMethod("XRHandTracker", "get_hand_joint_angular_velocity", 547240792)
-    @inlinable @inline(__always) public func `get_hand_joint_angular_velocity`(_ `joint`: XRHandTracker.HandJoint) -> Vector3 {
+    @inlinable @inline(__always) public func `getHandJointAngularVelocity`(_ `joint`: XRHandTracker.HandJoint) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `joint`.rawValue

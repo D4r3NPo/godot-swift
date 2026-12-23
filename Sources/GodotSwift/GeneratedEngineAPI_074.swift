@@ -2,7 +2,7 @@
 import CGodot
 extension XRInterface {
     nonisolated(unsafe) private static let mb_get_name = lookupMethod("XRInterface", "get_name", 2002593661)
-    public func `get_name`() -> GodotStringName {
+    public func `getName`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -12,21 +12,21 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_capabilities = lookupMethod("XRInterface", "get_capabilities", 3905245786)
-    @inlinable @inline(__always) public func `get_capabilities`() -> Int64 {
+    @inlinable @inline(__always) public func `getCapabilities`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_capabilities, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_primary = lookupMethod("XRInterface", "is_primary", 2240911060)
-    @inlinable @inline(__always) public func `is_primary`() -> Bool {
+    @inlinable @inline(__always) public func `isPrimary`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_primary, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_primary = lookupMethod("XRInterface", "set_primary", 2586408642)
-    @inlinable @inline(__always) public func `set_primary`(_ `primary`: Bool) {
+    @inlinable @inline(__always) public func `setPrimary`(_ `primary`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `primary` ? UInt8(1) : UInt8(0)
@@ -38,7 +38,7 @@ extension XRInterface {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_initialized = lookupMethod("XRInterface", "is_initialized", 36873697)
-    @inlinable @inline(__always) public func `is_initialized`() -> Bool {
+    @inlinable @inline(__always) public func `isInitialized`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_initialized, requireHandle(), nil, &result)
@@ -57,7 +57,7 @@ extension XRInterface {
         api.object_method_bind_ptrcall!(Self.mb_uninitialize, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_get_system_info = lookupMethod("XRInterface", "get_system_info", 2382534195)
-    public func `get_system_info`() -> GodotDictionary {
+    public func `getSystemInfo`() -> GodotDictionary {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotDictionary {
             return GodotDictionary(initializing: { result in
@@ -67,14 +67,14 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tracking_status = lookupMethod("XRInterface", "get_tracking_status", 167423259)
-    @inlinable @inline(__always) public func `get_tracking_status`() -> XRInterface.TrackingStatus {
+    @inlinable @inline(__always) public func `getTrackingStatus`() -> XRInterface.TrackingStatus {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tracking_status, requireHandle(), nil, &result)
         return XRInterface.TrackingStatus(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_render_target_size = lookupMethod("XRInterface", "get_render_target_size", 1497962370)
-    @inlinable @inline(__always) public func `get_render_target_size`() -> Vector2 {
+    @inlinable @inline(__always) public func `getRenderTargetSize`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -85,14 +85,14 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_view_count = lookupMethod("XRInterface", "get_view_count", 2455072627)
-    @inlinable @inline(__always) public func `get_view_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getViewCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_view_count, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_trigger_haptic_pulse = lookupMethod("XRInterface", "trigger_haptic_pulse", 3752640163)
-    public func `trigger_haptic_pulse`(_ `action_name`: borrowing GodotString, _ `tracker_name`: borrowing GodotStringName, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
+    public func `triggerHapticPulse`(_ `action_name`: borrowing GodotString, _ `tracker_name`: borrowing GodotStringName, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `frequency`
@@ -119,7 +119,7 @@ extension XRInterface {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_supports_play_area_mode = lookupMethod("XRInterface", "supports_play_area_mode", 3429955281)
-    @inlinable @inline(__always) public func `supports_play_area_mode`(_ `mode`: XRInterface.PlayAreaMode) -> Bool {
+    @inlinable @inline(__always) public func `supportsPlayAreaMode`(_ `mode`: XRInterface.PlayAreaMode) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `mode`.rawValue
@@ -133,14 +133,14 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_play_area_mode = lookupMethod("XRInterface", "get_play_area_mode", 1615132885)
-    @inlinable @inline(__always) public func `get_play_area_mode`() -> XRInterface.PlayAreaMode {
+    @inlinable @inline(__always) public func `getPlayAreaMode`() -> XRInterface.PlayAreaMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_play_area_mode, requireHandle(), nil, &result)
         return XRInterface.PlayAreaMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_play_area_mode = lookupMethod("XRInterface", "set_play_area_mode", 3429955281)
-    @inlinable @inline(__always) public func `set_play_area_mode`(_ `mode`: XRInterface.PlayAreaMode) -> Bool {
+    @inlinable @inline(__always) public func `setPlayAreaMode`(_ `mode`: XRInterface.PlayAreaMode) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `mode`.rawValue
@@ -154,7 +154,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_play_area = lookupMethod("XRInterface", "get_play_area", 497664490)
-    public func `get_play_area`() -> GodotPackedVector3Array {
+    public func `getPlayArea`() -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -164,14 +164,14 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_anchor_detection_is_enabled = lookupMethod("XRInterface", "get_anchor_detection_is_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_anchor_detection_is_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getAnchorDetectionIsEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_anchor_detection_is_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_anchor_detection_is_enabled = lookupMethod("XRInterface", "set_anchor_detection_is_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_anchor_detection_is_enabled`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setAnchorDetectionIsEnabled`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -183,40 +183,40 @@ extension XRInterface {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_camera_feed_id = lookupMethod("XRInterface", "get_camera_feed_id", 2455072627)
-    @inlinable @inline(__always) public func `get_camera_feed_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getCameraFeedId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_camera_feed_id, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_passthrough_supported = lookupMethod("XRInterface", "is_passthrough_supported", 2240911060)
-    @inlinable @inline(__always) public func `is_passthrough_supported`() -> Bool {
+    @inlinable @inline(__always) public func `isPassthroughSupported`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_passthrough_supported, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_passthrough_enabled = lookupMethod("XRInterface", "is_passthrough_enabled", 2240911060)
-    @inlinable @inline(__always) public func `is_passthrough_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isPassthroughEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_passthrough_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_start_passthrough = lookupMethod("XRInterface", "start_passthrough", 2240911060)
-    @inlinable @inline(__always) public func `start_passthrough`() -> Bool {
+    @inlinable @inline(__always) public func `startPassthrough`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_start_passthrough, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_stop_passthrough = lookupMethod("XRInterface", "stop_passthrough", 3218959716)
-    @inlinable @inline(__always) public func `stop_passthrough`() {
+    @inlinable @inline(__always) public func `stopPassthrough`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_stop_passthrough, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_get_camera_projections = lookupMethod("XRInterface", "get_camera_projections", 2969235509)
-    public func `get_camera_projections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
+    public func `getCameraProjections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Projection> {
             var a1 = `aspect`
@@ -240,7 +240,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_camera_offsets = lookupMethod("XRInterface", "get_camera_offsets", 689397652)
-    public func `get_camera_offsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> {
+    public func `getCameraOffsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Transform3D> {
             return GodotArrayOf<Transform3D>(initializing: { result in
@@ -253,7 +253,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_transform_for_view = lookupMethod("XRInterface", "get_transform_for_view", 518934792)
-    @inlinable @inline(__always) public func `get_transform_for_view`(_ `view`: Int64, _ `cam_transform`: Transform3D) -> Transform3D {
+    @inlinable @inline(__always) public func `getTransformForView`(_ `view`: Int64, _ `cam_transform`: Transform3D) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             var a0 = `view`
@@ -272,7 +272,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_projection_for_view = lookupMethod("XRInterface", "get_projection_for_view", 3766090294)
-    @inlinable @inline(__always) public func `get_projection_for_view`(_ `view`: Int64, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> Projection {
+    @inlinable @inline(__always) public func `getProjectionForView`(_ `view`: Int64, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> Projection {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Projection {
             var a0 = `view`
@@ -298,7 +298,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_supported_environment_blend_modes = lookupMethod("XRInterface", "get_supported_environment_blend_modes", 2915620761)
-    public func `get_supported_environment_blend_modes`() -> GodotArray {
+    public func `getSupportedEnvironmentBlendModes`() -> GodotArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
             return GodotArray(initializing: { result in
@@ -308,7 +308,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_environment_blend_mode = lookupMethod("XRInterface", "set_environment_blend_mode", 551152418)
-    @inlinable @inline(__always) public func `set_environment_blend_mode`(_ `mode`: XRInterface.EnvironmentBlendMode) -> Bool {
+    @inlinable @inline(__always) public func `setEnvironmentBlendMode`(_ `mode`: XRInterface.EnvironmentBlendMode) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `mode`.rawValue
@@ -322,7 +322,7 @@ extension XRInterface {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_environment_blend_mode = lookupMethod("XRInterface", "get_environment_blend_mode", 1984334071)
-    @inlinable @inline(__always) public func `get_environment_blend_mode`() -> XRInterface.EnvironmentBlendMode {
+    @inlinable @inline(__always) public func `getEnvironmentBlendMode`() -> XRInterface.EnvironmentBlendMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_environment_blend_mode, requireHandle(), nil, &result)
@@ -331,7 +331,7 @@ extension XRInterface {
 }
 extension XRInterfaceExtension {
     nonisolated(unsafe) private static let mb_get_color_texture = lookupMethod("XRInterfaceExtension", "get_color_texture", 529393457)
-    public func `get_color_texture`() -> GodotRID {
+    public func `getColorTexture`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -341,7 +341,7 @@ extension XRInterfaceExtension {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_depth_texture = lookupMethod("XRInterfaceExtension", "get_depth_texture", 529393457)
-    public func `get_depth_texture`() -> GodotRID {
+    public func `getDepthTexture`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -351,7 +351,7 @@ extension XRInterfaceExtension {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_velocity_texture = lookupMethod("XRInterfaceExtension", "get_velocity_texture", 529393457)
-    public func `get_velocity_texture`() -> GodotRID {
+    public func `getVelocityTexture`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -361,7 +361,7 @@ extension XRInterfaceExtension {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_blit = lookupMethod("XRInterfaceExtension", "add_blit", 258596971)
-    public func `add_blit`(_ `render_target`: GodotRID, _ `src_rect`: Rect2, _ `dst_rect`: Rect2i, _ `use_layer`: Bool, _ `layer`: Int64, _ `apply_lens_distortion`: Bool, _ `eye_center`: Vector2, _ `k1`: Double, _ `k2`: Double, _ `upscale`: Double, _ `aspect_ratio`: Double) {
+    public func `addBlit`(_ `render_target`: GodotRID, _ `src_rect`: Rect2, _ `dst_rect`: Rect2i, _ `use_layer`: Bool, _ `layer`: Int64, _ `apply_lens_distortion`: Bool, _ `eye_center`: Vector2, _ `k1`: Double, _ `k2`: Double, _ `upscale`: Double, _ `aspect_ratio`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `use_layer` ? UInt8(1) : UInt8(0)
@@ -401,7 +401,7 @@ extension XRInterfaceExtension {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_render_target_texture = lookupMethod("XRInterfaceExtension", "get_render_target_texture", 41030802)
-    public func `get_render_target_texture`(_ `render_target`: GodotRID) -> GodotRID {
+    public func `getRenderTargetTexture`(_ `render_target`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -416,7 +416,7 @@ extension XRInterfaceExtension {
 }
 extension XRNode3D {
     nonisolated(unsafe) private static let mb_set_tracker = lookupMethod("XRNode3D", "set_tracker", 3304788590)
-    public func `set_tracker`(_ `tracker_name`: borrowing GodotStringName) {
+    public func `setTracker`(_ `tracker_name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tracker_name`.withStorage { p0 in
@@ -427,7 +427,7 @@ extension XRNode3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tracker = lookupMethod("XRNode3D", "get_tracker", 2002593661)
-    public func `get_tracker`() -> GodotStringName {
+    public func `getTracker`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -437,7 +437,7 @@ extension XRNode3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_pose_name = lookupMethod("XRNode3D", "set_pose_name", 3304788590)
-    public func `set_pose_name`(_ `pose`: borrowing GodotStringName) {
+    public func `setPoseName`(_ `pose`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `pose`.withStorage { p0 in
@@ -448,7 +448,7 @@ extension XRNode3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_pose_name = lookupMethod("XRNode3D", "get_pose_name", 2002593661)
-    public func `get_pose_name`() -> GodotStringName {
+    public func `getPoseName`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -458,7 +458,7 @@ extension XRNode3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_show_when_tracked = lookupMethod("XRNode3D", "set_show_when_tracked", 2586408642)
-    @inlinable @inline(__always) public func `set_show_when_tracked`(_ `show`: Bool) {
+    @inlinable @inline(__always) public func `setShowWhenTracked`(_ `show`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `show` ? UInt8(1) : UInt8(0)
@@ -470,28 +470,28 @@ extension XRNode3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_show_when_tracked = lookupMethod("XRNode3D", "get_show_when_tracked", 36873697)
-    @inlinable @inline(__always) public func `get_show_when_tracked`() -> Bool {
+    @inlinable @inline(__always) public func `getShowWhenTracked`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_show_when_tracked, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_is_active = lookupMethod("XRNode3D", "get_is_active", 36873697)
-    @inlinable @inline(__always) public func `get_is_active`() -> Bool {
+    @inlinable @inline(__always) public func `getIsActive`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_is_active, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_has_tracking_data = lookupMethod("XRNode3D", "get_has_tracking_data", 36873697)
-    @inlinable @inline(__always) public func `get_has_tracking_data`() -> Bool {
+    @inlinable @inline(__always) public func `getHasTrackingData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_has_tracking_data, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_get_pose = lookupMethod("XRNode3D", "get_pose", 2806551826)
-    public func `get_pose`() -> XRPose? {
+    public func `getPose`() -> XRPose? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_pose, requireHandle(), nil, &nativeResult)
@@ -501,7 +501,7 @@ extension XRNode3D {
         return object as? XRPose
 }
     nonisolated(unsafe) private static let mb_trigger_haptic_pulse = lookupMethod("XRNode3D", "trigger_haptic_pulse", 508576839)
-    public func `trigger_haptic_pulse`(_ `action_name`: borrowing GodotString, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
+    public func `triggerHapticPulse`(_ `action_name`: borrowing GodotString, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `frequency`
@@ -528,7 +528,7 @@ extension XRNode3D {
 }
 extension XROrigin3D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_world_scale = lookupMethod("XROrigin3D", "set_world_scale", 373806689)
-    @inlinable @inline(__always) public func `set_world_scale`(_ `world_scale`: Double) {
+    @inlinable @inline(__always) public func `setWorldScale`(_ `world_scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `world_scale`
@@ -540,14 +540,14 @@ extension XROrigin3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_world_scale = lookupMethod("XROrigin3D", "get_world_scale", 1740695150)
-    @inlinable @inline(__always) public func `get_world_scale`() -> Double {
+    @inlinable @inline(__always) public func `getWorldScale`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_world_scale, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_current = lookupMethod("XROrigin3D", "set_current", 2586408642)
-    @inlinable @inline(__always) public func `set_current`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCurrent`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -559,7 +559,7 @@ extension XROrigin3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_current = lookupMethod("XROrigin3D", "is_current", 36873697)
-    @inlinable @inline(__always) public func `is_current`() -> Bool {
+    @inlinable @inline(__always) public func `isCurrent`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_current, requireHandle(), nil, &result)
@@ -568,7 +568,7 @@ extension XROrigin3D {
 }
 extension XRPose {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_has_tracking_data = lookupMethod("XRPose", "set_has_tracking_data", 2586408642)
-    @inlinable @inline(__always) public func `set_has_tracking_data`(_ `has_tracking_data`: Bool) {
+    @inlinable @inline(__always) public func `setHasTrackingData`(_ `has_tracking_data`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `has_tracking_data` ? UInt8(1) : UInt8(0)
@@ -580,14 +580,14 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_has_tracking_data = lookupMethod("XRPose", "get_has_tracking_data", 36873697)
-    @inlinable @inline(__always) public func `get_has_tracking_data`() -> Bool {
+    @inlinable @inline(__always) public func `getHasTrackingData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_has_tracking_data, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_name = lookupMethod("XRPose", "set_name", 3304788590)
-    public func `set_name`(_ `name`: borrowing GodotStringName) {
+    public func `setName`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -598,7 +598,7 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_name = lookupMethod("XRPose", "get_name", 2002593661)
-    public func `get_name`() -> GodotStringName {
+    public func `getName`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -608,7 +608,7 @@ extension XRPose {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_transform = lookupMethod("XRPose", "set_transform", 2952846383)
-    @inlinable @inline(__always) public func `set_transform`(_ `transform`: Transform3D) {
+    @inlinable @inline(__always) public func `setTransform`(_ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `transform`.withStorage { p0 in
@@ -619,7 +619,7 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_transform = lookupMethod("XRPose", "get_transform", 3229777777)
-    @inlinable @inline(__always) public func `get_transform`() -> Transform3D {
+    @inlinable @inline(__always) public func `getTransform`() -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -630,7 +630,7 @@ extension XRPose {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_adjusted_transform = lookupMethod("XRPose", "get_adjusted_transform", 3229777777)
-    @inlinable @inline(__always) public func `get_adjusted_transform`() -> Transform3D {
+    @inlinable @inline(__always) public func `getAdjustedTransform`() -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -641,7 +641,7 @@ extension XRPose {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_linear_velocity = lookupMethod("XRPose", "set_linear_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_linear_velocity`(_ `velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setLinearVelocity`(_ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -652,7 +652,7 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_linear_velocity = lookupMethod("XRPose", "get_linear_velocity", 3360562783)
-    @inlinable @inline(__always) public func `get_linear_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getLinearVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -663,7 +663,7 @@ extension XRPose {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_angular_velocity = lookupMethod("XRPose", "set_angular_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_angular_velocity`(_ `velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setAngularVelocity`(_ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -674,7 +674,7 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_angular_velocity = lookupMethod("XRPose", "get_angular_velocity", 3360562783)
-    @inlinable @inline(__always) public func `get_angular_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getAngularVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -685,7 +685,7 @@ extension XRPose {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tracking_confidence = lookupMethod("XRPose", "set_tracking_confidence", 4171656666)
-    @inlinable @inline(__always) public func `set_tracking_confidence`(_ `tracking_confidence`: XRPose.TrackingConfidence) {
+    @inlinable @inline(__always) public func `setTrackingConfidence`(_ `tracking_confidence`: XRPose.TrackingConfidence) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `tracking_confidence`.rawValue
@@ -697,7 +697,7 @@ extension XRPose {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tracking_confidence = lookupMethod("XRPose", "get_tracking_confidence", 2064923680)
-    @inlinable @inline(__always) public func `get_tracking_confidence`() -> XRPose.TrackingConfidence {
+    @inlinable @inline(__always) public func `getTrackingConfidence`() -> XRPose.TrackingConfidence {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tracking_confidence, requireHandle(), nil, &result)
@@ -706,7 +706,7 @@ extension XRPose {
 }
 extension XRPositionalTracker {
     nonisolated(unsafe) private static let mb_get_tracker_profile = lookupMethod("XRPositionalTracker", "get_tracker_profile", 201670096)
-    public func `get_tracker_profile`() -> GodotString {
+    public func `getTrackerProfile`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -716,7 +716,7 @@ extension XRPositionalTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_tracker_profile = lookupMethod("XRPositionalTracker", "set_tracker_profile", 83702148)
-    public func `set_tracker_profile`(_ `profile`: borrowing GodotString) {
+    public func `setTrackerProfile`(_ `profile`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `profile`.withStorage { p0 in
@@ -727,14 +727,14 @@ extension XRPositionalTracker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tracker_hand = lookupMethod("XRPositionalTracker", "get_tracker_hand", 4181770860)
-    @inlinable @inline(__always) public func `get_tracker_hand`() -> XRPositionalTracker.TrackerHand {
+    @inlinable @inline(__always) public func `getTrackerHand`() -> XRPositionalTracker.TrackerHand {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tracker_hand, requireHandle(), nil, &result)
         return XRPositionalTracker.TrackerHand(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tracker_hand = lookupMethod("XRPositionalTracker", "set_tracker_hand", 3904108980)
-    @inlinable @inline(__always) public func `set_tracker_hand`(_ `hand`: XRPositionalTracker.TrackerHand) {
+    @inlinable @inline(__always) public func `setTrackerHand`(_ `hand`: XRPositionalTracker.TrackerHand) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `hand`.rawValue
@@ -746,7 +746,7 @@ extension XRPositionalTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_pose = lookupMethod("XRPositionalTracker", "has_pose", 2619796661)
-    public func `has_pose`(_ `name`: borrowing GodotStringName) -> Bool {
+    public func `hasPose`(_ `name`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -759,7 +759,7 @@ extension XRPositionalTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_pose = lookupMethod("XRPositionalTracker", "get_pose", 4099720006)
-    public func `get_pose`(_ `name`: borrowing GodotStringName) -> XRPose? {
+    public func `getPose`(_ `name`: borrowing GodotStringName) -> XRPose? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -776,7 +776,7 @@ extension XRPositionalTracker {
         return object as? XRPose
 }
     nonisolated(unsafe) private static let mb_invalidate_pose = lookupMethod("XRPositionalTracker", "invalidate_pose", 3304788590)
-    public func `invalidate_pose`(_ `name`: borrowing GodotStringName) {
+    public func `invalidatePose`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -787,7 +787,7 @@ extension XRPositionalTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_pose = lookupMethod("XRPositionalTracker", "set_pose", 3451230163)
-    public func `set_pose`(_ `name`: borrowing GodotStringName, _ `transform`: Transform3D, _ `linear_velocity`: Vector3, _ `angular_velocity`: Vector3, _ `tracking_confidence`: XRPose.TrackingConfidence) {
+    public func `setPose`(_ `name`: borrowing GodotStringName, _ `transform`: Transform3D, _ `linear_velocity`: Vector3, _ `angular_velocity`: Vector3, _ `tracking_confidence`: XRPose.TrackingConfidence) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a4 = `tracking_confidence`.rawValue
@@ -809,7 +809,7 @@ extension XRPositionalTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_input = lookupMethod("XRPositionalTracker", "get_input", 2760726917)
-    public func `get_input`(_ `name`: borrowing GodotStringName) -> GodotVariant {
+    public func `getInput`(_ `name`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -822,7 +822,7 @@ extension XRPositionalTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_input = lookupMethod("XRPositionalTracker", "set_input", 3776071444)
-    public func `set_input`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `setInput`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -839,14 +839,14 @@ extension XRPositionalTracker {
 }
 extension XRServer {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_world_scale = lookupMethod("XRServer", "get_world_scale", 1740695150)
-    @inlinable @inline(__always) public func `get_world_scale`() -> Double {
+    @inlinable @inline(__always) public func `getWorldScale`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_world_scale, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_world_scale = lookupMethod("XRServer", "set_world_scale", 373806689)
-    @inlinable @inline(__always) public func `set_world_scale`(_ `scale`: Double) {
+    @inlinable @inline(__always) public func `setWorldScale`(_ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `scale`
@@ -858,7 +858,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_world_origin = lookupMethod("XRServer", "get_world_origin", 3229777777)
-    @inlinable @inline(__always) public func `get_world_origin`() -> Transform3D {
+    @inlinable @inline(__always) public func `getWorldOrigin`() -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -869,7 +869,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_world_origin = lookupMethod("XRServer", "set_world_origin", 2952846383)
-    @inlinable @inline(__always) public func `set_world_origin`(_ `world_origin`: Transform3D) {
+    @inlinable @inline(__always) public func `setWorldOrigin`(_ `world_origin`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `world_origin`.withStorage { p0 in
@@ -880,7 +880,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_reference_frame = lookupMethod("XRServer", "get_reference_frame", 3229777777)
-    @inlinable @inline(__always) public func `get_reference_frame`() -> Transform3D {
+    @inlinable @inline(__always) public func `getReferenceFrame`() -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -891,12 +891,12 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_reference_frame = lookupMethod("XRServer", "clear_reference_frame", 3218959716)
-    @inlinable @inline(__always) public func `clear_reference_frame`() {
+    @inlinable @inline(__always) public func `clearReferenceFrame`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_reference_frame, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_center_on_hmd = lookupMethod("XRServer", "center_on_hmd", 1450904707)
-    @inlinable @inline(__always) public func `center_on_hmd`(_ `rotation_mode`: XRServer.RotationMode, _ `keep_height`: Bool) {
+    @inlinable @inline(__always) public func `centerOnHmd`(_ `rotation_mode`: XRServer.RotationMode, _ `keep_height`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `rotation_mode`.rawValue
@@ -913,7 +913,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hmd_transform = lookupMethod("XRServer", "get_hmd_transform", 4183770049)
-    @inlinable @inline(__always) public func `get_hmd_transform`() -> Transform3D {
+    @inlinable @inline(__always) public func `getHmdTransform`() -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -924,7 +924,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_camera_locked_to_origin = lookupMethod("XRServer", "set_camera_locked_to_origin", 2586408642)
-    @inlinable @inline(__always) public func `set_camera_locked_to_origin`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCameraLockedToOrigin`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -936,14 +936,14 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_camera_locked_to_origin = lookupMethod("XRServer", "is_camera_locked_to_origin", 36873697)
-    @inlinable @inline(__always) public func `is_camera_locked_to_origin`() -> Bool {
+    @inlinable @inline(__always) public func `isCameraLockedToOrigin`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_camera_locked_to_origin, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_add_interface = lookupMethod("XRServer", "add_interface", 1898711491)
-    public func `add_interface`(_ `interface`: XRInterface?) {
+    public func `addInterface`(_ `interface`: XRInterface?) {
         defer { withExtendedLifetime((self, `interface`)) { @Sendable in } }
         let __handle0 = `interface`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -956,14 +956,14 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_interface_count = lookupMethod("XRServer", "get_interface_count", 3905245786)
-    @inlinable @inline(__always) public func `get_interface_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getInterfaceCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_interface_count, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_remove_interface = lookupMethod("XRServer", "remove_interface", 1898711491)
-    public func `remove_interface`(_ `interface`: XRInterface?) {
+    public func `removeInterface`(_ `interface`: XRInterface?) {
         defer { withExtendedLifetime((self, `interface`)) { @Sendable in } }
         let __handle0 = `interface`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -976,7 +976,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_interface = lookupMethod("XRServer", "get_interface", 4237347919)
-    public func `get_interface`(_ `idx`: Int64) -> XRInterface? {
+    public func `getInterface`(_ `idx`: Int64) -> XRInterface? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `idx`
@@ -994,7 +994,7 @@ extension XRServer {
         return object as? XRInterface
 }
     nonisolated(unsafe) private static let mb_get_interfaces = lookupMethod("XRServer", "get_interfaces", 3995934104)
-    public func `get_interfaces`() -> GodotArrayOf<GodotDictionary> {
+    public func `getInterfaces`() -> GodotArrayOf<GodotDictionary> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotDictionary> {
             return GodotArrayOf<GodotDictionary>(initializing: { result in
@@ -1004,7 +1004,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_find_interface = lookupMethod("XRServer", "find_interface", 1395192955)
-    public func `find_interface`(_ `name`: borrowing GodotString) -> XRInterface? {
+    public func `findInterface`(_ `name`: borrowing GodotString) -> XRInterface? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1021,7 +1021,7 @@ extension XRServer {
         return object as? XRInterface
 }
     nonisolated(unsafe) private static let mb_add_tracker = lookupMethod("XRServer", "add_tracker", 684804553)
-    public func `add_tracker`(_ `tracker`: XRTracker?) {
+    public func `addTracker`(_ `tracker`: XRTracker?) {
         defer { withExtendedLifetime((self, `tracker`)) { @Sendable in } }
         let __handle0 = `tracker`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1034,7 +1034,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_tracker = lookupMethod("XRServer", "remove_tracker", 684804553)
-    public func `remove_tracker`(_ `tracker`: XRTracker?) {
+    public func `removeTracker`(_ `tracker`: XRTracker?) {
         defer { withExtendedLifetime((self, `tracker`)) { @Sendable in } }
         let __handle0 = `tracker`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1047,7 +1047,7 @@ extension XRServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_trackers = lookupMethod("XRServer", "get_trackers", 3554694381)
-    public func `get_trackers`(_ `tracker_types`: Int64) -> GodotDictionary {
+    public func `getTrackers`(_ `tracker_types`: Int64) -> GodotDictionary {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotDictionary {
             var a0 = `tracker_types`
@@ -1061,7 +1061,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tracker = lookupMethod("XRServer", "get_tracker", 147382240)
-    public func `get_tracker`(_ `tracker_name`: borrowing GodotStringName) -> XRTracker? {
+    public func `getTracker`(_ `tracker_name`: borrowing GodotStringName) -> XRTracker? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1078,7 +1078,7 @@ extension XRServer {
         return object as? XRTracker
 }
     nonisolated(unsafe) private static let mb_get_camera_projections = lookupMethod("XRServer", "get_camera_projections", 2969235509)
-    public func `get_camera_projections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
+    public func `getCameraProjections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Projection> {
             var a1 = `aspect`
@@ -1102,7 +1102,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_camera_offsets = lookupMethod("XRServer", "get_camera_offsets", 689397652)
-    public func `get_camera_offsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> {
+    public func `getCameraOffsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Transform3D> {
             return GodotArrayOf<Transform3D>(initializing: { result in
@@ -1115,7 +1115,7 @@ extension XRServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_primary_interface = lookupMethod("XRServer", "get_primary_interface", 2143545064)
-    public func `get_primary_interface`() -> XRInterface? {
+    public func `getPrimaryInterface`() -> XRInterface? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_primary_interface, requireHandle(), nil, &nativeResult)
@@ -1125,7 +1125,7 @@ extension XRServer {
         return object as? XRInterface
 }
     nonisolated(unsafe) private static let mb_set_primary_interface = lookupMethod("XRServer", "set_primary_interface", 1898711491)
-    public func `set_primary_interface`(_ `interface`: XRInterface?) {
+    public func `setPrimaryInterface`(_ `interface`: XRInterface?) {
         defer { withExtendedLifetime((self, `interface`)) { @Sendable in } }
         let __handle0 = `interface`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1140,14 +1140,14 @@ extension XRServer {
 }
 extension XRTracker {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tracker_type = lookupMethod("XRTracker", "get_tracker_type", 2784508102)
-    @inlinable @inline(__always) public func `get_tracker_type`() -> XRServer.TrackerType {
+    @inlinable @inline(__always) public func `getTrackerType`() -> XRServer.TrackerType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tracker_type, requireHandle(), nil, &result)
         return XRServer.TrackerType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tracker_type = lookupMethod("XRTracker", "set_tracker_type", 3055763575)
-    @inlinable @inline(__always) public func `set_tracker_type`(_ `type`: XRServer.TrackerType) {
+    @inlinable @inline(__always) public func `setTrackerType`(_ `type`: XRServer.TrackerType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `type`.rawValue
@@ -1159,7 +1159,7 @@ extension XRTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tracker_name = lookupMethod("XRTracker", "get_tracker_name", 2002593661)
-    public func `get_tracker_name`() -> GodotStringName {
+    public func `getTrackerName`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -1169,7 +1169,7 @@ extension XRTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_tracker_name = lookupMethod("XRTracker", "set_tracker_name", 3304788590)
-    public func `set_tracker_name`(_ `name`: borrowing GodotStringName) {
+    public func `setTrackerName`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -1180,7 +1180,7 @@ extension XRTracker {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tracker_desc = lookupMethod("XRTracker", "get_tracker_desc", 201670096)
-    public func `get_tracker_desc`() -> GodotString {
+    public func `getTrackerDesc`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -1190,7 +1190,7 @@ extension XRTracker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_tracker_desc = lookupMethod("XRTracker", "set_tracker_desc", 83702148)
-    public func `set_tracker_desc`(_ `description`: borrowing GodotString) {
+    public func `setTrackerDesc`(_ `description`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `description`.withStorage { p0 in
@@ -1203,14 +1203,14 @@ extension XRTracker {
 }
 extension XRVRS {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vrs_min_radius = lookupMethod("XRVRS", "get_vrs_min_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_vrs_min_radius`() -> Double {
+    @inlinable @inline(__always) public func `getVrsMinRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_vrs_min_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vrs_min_radius = lookupMethod("XRVRS", "set_vrs_min_radius", 373806689)
-    @inlinable @inline(__always) public func `set_vrs_min_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setVrsMinRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -1222,14 +1222,14 @@ extension XRVRS {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vrs_strength = lookupMethod("XRVRS", "get_vrs_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_vrs_strength`() -> Double {
+    @inlinable @inline(__always) public func `getVrsStrength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_vrs_strength, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vrs_strength = lookupMethod("XRVRS", "set_vrs_strength", 373806689)
-    @inlinable @inline(__always) public func `set_vrs_strength`(_ `strength`: Double) {
+    @inlinable @inline(__always) public func `setVrsStrength`(_ `strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `strength`
@@ -1241,7 +1241,7 @@ extension XRVRS {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vrs_render_region = lookupMethod("XRVRS", "get_vrs_render_region", 410525958)
-    @inlinable @inline(__always) public func `get_vrs_render_region`() -> Rect2i {
+    @inlinable @inline(__always) public func `getVrsRenderRegion`() -> Rect2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
             return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
@@ -1252,7 +1252,7 @@ extension XRVRS {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vrs_render_region = lookupMethod("XRVRS", "set_vrs_render_region", 1763793166)
-    @inlinable @inline(__always) public func `set_vrs_render_region`(_ `render_region`: Rect2i) {
+    @inlinable @inline(__always) public func `setVrsRenderRegion`(_ `render_region`: Rect2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `render_region`.withStorage { p0 in
@@ -1263,7 +1263,7 @@ extension XRVRS {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_make_vrs_texture = lookupMethod("XRVRS", "make_vrs_texture", 3647044786)
-    public func `make_vrs_texture`(_ `target_size`: Vector2, _ `eye_foci`: borrowing GodotPackedVector2Array) -> GodotRID {
+    public func `makeVrsTexture`(_ `target_size`: Vector2, _ `eye_foci`: borrowing GodotPackedVector2Array) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1300,7 +1300,7 @@ extension ZIPPacker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_compression_level = lookupMethod("ZIPPacker", "set_compression_level", 1286410249)
-    @inlinable @inline(__always) public func `set_compression_level`(_ `compression_level`: Int64) {
+    @inlinable @inline(__always) public func `setCompressionLevel`(_ `compression_level`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `compression_level`
@@ -1312,14 +1312,14 @@ extension ZIPPacker {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_compression_level = lookupMethod("ZIPPacker", "get_compression_level", 3905245786)
-    @inlinable @inline(__always) public func `get_compression_level`() -> Int64 {
+    @inlinable @inline(__always) public func `getCompressionLevel`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_compression_level, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_add_directory = lookupMethod("ZIPPacker", "add_directory", 934773537)
-    public func `add_directory`(_ `path`: borrowing GodotString, _ `permissions`: FileAccess.UnixPermissionFlags = FileAccess.UnixPermissionFlags(rawValue: 493), _ `modified_time`: Int64 = 0) -> Godot.Error {
+    public func `addDirectory`(_ `path`: borrowing GodotString, _ `permissions`: FileAccess.UnixPermissionFlags = FileAccess.UnixPermissionFlags(rawValue: 493), _ `modified_time`: Int64 = 0) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var a1 = `permissions`.rawValue
@@ -1340,7 +1340,7 @@ extension ZIPPacker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_start_file = lookupMethod("ZIPPacker", "start_file", 4260848715)
-    public func `start_file`(_ `path`: borrowing GodotString, _ `permissions`: FileAccess.UnixPermissionFlags = FileAccess.UnixPermissionFlags(rawValue: 420), _ `modified_time`: Int64 = 0) -> Godot.Error {
+    public func `startFile`(_ `path`: borrowing GodotString, _ `permissions`: FileAccess.UnixPermissionFlags = FileAccess.UnixPermissionFlags(rawValue: 420), _ `modified_time`: Int64 = 0) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var a1 = `permissions`.rawValue
@@ -1361,7 +1361,7 @@ extension ZIPPacker {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_write_file = lookupMethod("ZIPPacker", "write_file", 680677267)
-    public func `write_file`(_ `data`: borrowing GodotPackedByteArray) -> Godot.Error {
+    public func `writeFile`(_ `data`: borrowing GodotPackedByteArray) -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Godot.Error {
             var result: Int64 = 0
@@ -1374,7 +1374,7 @@ extension ZIPPacker {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_close_file = lookupMethod("ZIPPacker", "close_file", 166280745)
-    @inlinable @inline(__always) public func `close_file`() -> Godot.Error {
+    @inlinable @inline(__always) public func `closeFile`() -> Godot.Error {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_close_file, requireHandle(), nil, &result)
@@ -1410,7 +1410,7 @@ extension ZIPReader {
         return Godot.Error(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_get_files = lookupMethod("ZIPReader", "get_files", 2981934095)
-    public func `get_files`() -> GodotPackedStringArray {
+    public func `getFiles`() -> GodotPackedStringArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedStringArray {
             return GodotPackedStringArray(initializing: { result in
@@ -1420,7 +1420,7 @@ extension ZIPReader {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_read_file = lookupMethod("ZIPReader", "read_file", 740857591)
-    public func `read_file`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> GodotPackedByteArray {
+    public func `readFile`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> GodotPackedByteArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
             var a1 = `case_sensitive` ? UInt8(1) : UInt8(0)
@@ -1438,7 +1438,7 @@ extension ZIPReader {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_file_exists = lookupMethod("ZIPReader", "file_exists", 35364943)
-    public func `file_exists`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> Bool {
+    public func `fileExists`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a1 = `case_sensitive` ? UInt8(1) : UInt8(0)
@@ -1456,7 +1456,7 @@ extension ZIPReader {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_compression_level = lookupMethod("ZIPReader", "get_compression_level", 3694577386)
-    public func `get_compression_level`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> Int64 {
+    public func `getCompressionLevel`(_ `path`: borrowing GodotString, _ `case_sensitive`: Bool = true) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a1 = `case_sensitive` ? UInt8(1) : UInt8(0)
@@ -1475,2754 +1475,2754 @@ extension ZIPReader {
 }
 }
 extension AStar2D {
-    public var `neighbor_filter_enabled`: Bool {
-        get { `is_neighbor_filter_enabled`() }
-        set { `set_neighbor_filter_enabled`(newValue) }
+    public var `neighborFilterEnabled`: Bool {
+        get { `isNeighborFilterEnabled`() }
+        set { `setNeighborFilterEnabled`(newValue) }
     }
 }
 extension AStar3D {
-    public var `neighbor_filter_enabled`: Bool {
-        get { `is_neighbor_filter_enabled`() }
-        set { `set_neighbor_filter_enabled`(newValue) }
+    public var `neighborFilterEnabled`: Bool {
+        get { `isNeighborFilterEnabled`() }
+        set { `setNeighborFilterEnabled`(newValue) }
     }
 }
 extension AStarGrid2D {
     @inlinable
     public var `region`: Rect2i {
-        get { `get_region`() }
-        set { `set_region`(newValue) }
+        get { `getRegion`() }
+        set { `setRegion`(newValue) }
     }
     @inlinable
     public var `size`: Vector2i {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
     @inlinable
-    public var `cell_size`: Vector2 {
-        get { `get_cell_size`() }
-        set { `set_cell_size`(newValue) }
+    public var `cellSize`: Vector2 {
+        get { `getCellSize`() }
+        set { `setCellSize`(newValue) }
     }
-    public var `cell_shape`: AStarGrid2D.CellShape {
-        get { `get_cell_shape`() }
-        set { `set_cell_shape`(newValue) }
+    public var `cellShape`: AStarGrid2D.CellShape {
+        get { `getCellShape`() }
+        set { `setCellShape`(newValue) }
     }
-    public var `jumping_enabled`: Bool {
-        get { `is_jumping_enabled`() }
-        set { `set_jumping_enabled`(newValue) }
+    public var `jumpingEnabled`: Bool {
+        get { `isJumpingEnabled`() }
+        set { `setJumpingEnabled`(newValue) }
     }
-    public var `default_compute_heuristic`: AStarGrid2D.Heuristic {
-        get { `get_default_compute_heuristic`() }
-        set { `set_default_compute_heuristic`(newValue) }
+    public var `defaultComputeHeuristic`: AStarGrid2D.Heuristic {
+        get { `getDefaultComputeHeuristic`() }
+        set { `setDefaultComputeHeuristic`(newValue) }
     }
-    public var `default_estimate_heuristic`: AStarGrid2D.Heuristic {
-        get { `get_default_estimate_heuristic`() }
-        set { `set_default_estimate_heuristic`(newValue) }
+    public var `defaultEstimateHeuristic`: AStarGrid2D.Heuristic {
+        get { `getDefaultEstimateHeuristic`() }
+        set { `setDefaultEstimateHeuristic`(newValue) }
     }
-    public var `diagonal_mode`: AStarGrid2D.DiagonalMode {
-        get { `get_diagonal_mode`() }
-        set { `set_diagonal_mode`(newValue) }
+    public var `diagonalMode`: AStarGrid2D.DiagonalMode {
+        get { `getDiagonalMode`() }
+        set { `setDiagonalMode`(newValue) }
     }
 }
 extension AcceptDialog {
-    public var `ok_button_text`: GodotString {
-        get { `get_ok_button_text`() }
-        set { `set_ok_button_text`(newValue) }
+    public var `okButtonText`: GodotString {
+        get { `getOkButtonText`() }
+        set { `setOkButtonText`(newValue) }
     }
-    public var `dialog_text`: GodotString {
-        get { `get_text`() }
-        set { `set_text`(newValue) }
+    public var `dialogText`: GodotString {
+        get { `getText`() }
+        set { `setText`(newValue) }
     }
-    public var `dialog_hide_on_ok`: Bool {
-        get { `get_hide_on_ok`() }
-        set { `set_hide_on_ok`(newValue) }
+    public var `dialogHideOnOk`: Bool {
+        get { `getHideOnOk`() }
+        set { `setHideOnOk`(newValue) }
     }
-    public var `dialog_close_on_escape`: Bool {
-        get { `get_close_on_escape`() }
-        set { `set_close_on_escape`(newValue) }
+    public var `dialogCloseOnEscape`: Bool {
+        get { `getCloseOnEscape`() }
+        set { `setCloseOnEscape`(newValue) }
     }
-    public var `dialog_autowrap`: Bool {
-        get { `has_autowrap`() }
-        set { `set_autowrap`(newValue) }
+    public var `dialogAutowrap`: Bool {
+        get { `hasAutowrap`() }
+        set { `setAutowrap`(newValue) }
     }
 }
 extension AimModifier3D {
-    public var `setting_count`: Int64 {
-        get { `get_setting_count`() }
-        set { `set_setting_count`(newValue) }
+    public var `settingCount`: Int64 {
+        get { `getSettingCount`() }
+        set { `setSettingCount`(newValue) }
     }
 }
 extension AnimatableBody2D {
-    public var `sync_to_physics`: Bool {
-        get { `is_sync_to_physics_enabled`() }
-        set { `set_sync_to_physics`(newValue) }
+    public var `syncToPhysics`: Bool {
+        get { `isSyncToPhysicsEnabled`() }
+        set { `setSyncToPhysics`(newValue) }
     }
 }
 extension AnimatableBody3D {
-    public var `sync_to_physics`: Bool {
-        get { `is_sync_to_physics_enabled`() }
-        set { `set_sync_to_physics`(newValue) }
+    public var `syncToPhysics`: Bool {
+        get { `isSyncToPhysicsEnabled`() }
+        set { `setSyncToPhysics`(newValue) }
     }
 }
 extension AnimatedSprite2D {
-    public var `sprite_frames`: SpriteFrames? {
-        get { `get_sprite_frames`() }
-        set { `set_sprite_frames`(newValue) }
+    public var `spriteFrames`: SpriteFrames? {
+        get { `getSpriteFrames`() }
+        set { `setSpriteFrames`(newValue) }
     }
     public var `animation`: GodotStringName {
-        get { `get_animation`() }
-        set { `set_animation`(newValue) }
+        get { `getAnimation`() }
+        set { `setAnimation`(newValue) }
     }
     public var `frame`: Int64 {
-        get { `get_frame`() }
-        set { `set_frame`(newValue) }
+        get { `getFrame`() }
+        set { `setFrame`(newValue) }
     }
-    public var `frame_progress`: Double {
-        get { `get_frame_progress`() }
-        set { `set_frame_progress`(newValue) }
+    public var `frameProgress`: Double {
+        get { `getFrameProgress`() }
+        set { `setFrameProgress`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
     public var `centered`: Bool {
-        get { `is_centered`() }
-        set { `set_centered`(newValue) }
+        get { `isCentered`() }
+        set { `setCentered`(newValue) }
     }
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
-    public var `flip_h`: Bool {
-        get { `is_flipped_h`() }
-        set { `set_flip_h`(newValue) }
+    public var `flipH`: Bool {
+        get { `isFlippedH`() }
+        set { `setFlipH`(newValue) }
     }
-    public var `flip_v`: Bool {
-        get { `is_flipped_v`() }
-        set { `set_flip_v`(newValue) }
+    public var `flipV`: Bool {
+        get { `isFlippedV`() }
+        set { `setFlipV`(newValue) }
     }
 }
 extension AnimatedSprite3D {
-    public var `sprite_frames`: SpriteFrames? {
-        get { `get_sprite_frames`() }
-        set { `set_sprite_frames`(newValue) }
+    public var `spriteFrames`: SpriteFrames? {
+        get { `getSpriteFrames`() }
+        set { `setSpriteFrames`(newValue) }
     }
     public var `animation`: GodotStringName {
-        get { `get_animation`() }
-        set { `set_animation`(newValue) }
+        get { `getAnimation`() }
+        set { `setAnimation`(newValue) }
     }
     public var `frame`: Int64 {
-        get { `get_frame`() }
-        set { `set_frame`(newValue) }
+        get { `getFrame`() }
+        set { `setFrame`(newValue) }
     }
-    public var `frame_progress`: Double {
-        get { `get_frame_progress`() }
-        set { `set_frame_progress`(newValue) }
+    public var `frameProgress`: Double {
+        get { `getFrameProgress`() }
+        set { `setFrameProgress`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
 }
 extension AnimatedTexture {
     public var `frames`: Int64 {
-        get { `get_frames`() }
-        set { `set_frames`(newValue) }
+        get { `getFrames`() }
+        set { `setFrames`(newValue) }
     }
-    public var `current_frame`: Int64 {
-        get { `get_current_frame`() }
-        set { `set_current_frame`(newValue) }
+    public var `currentFrame`: Int64 {
+        get { `getCurrentFrame`() }
+        set { `setCurrentFrame`(newValue) }
     }
     public var `pause`: Bool {
-        get { `get_pause`() }
-        set { `set_pause`(newValue) }
+        get { `getPause`() }
+        set { `setPause`(newValue) }
     }
-    public var `one_shot`: Bool {
-        get { `get_one_shot`() }
-        set { `set_one_shot`(newValue) }
+    public var `oneShot`: Bool {
+        get { `getOneShot`() }
+        set { `setOneShot`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
 }
 extension Animation {
     public var `length`: Double {
-        get { `get_length`() }
-        set { `set_length`(newValue) }
+        get { `getLength`() }
+        set { `setLength`(newValue) }
     }
-    public var `loop_mode`: Animation.LoopMode {
-        get { `get_loop_mode`() }
-        set { `set_loop_mode`(newValue) }
+    public var `loopMode`: Animation.LoopMode {
+        get { `getLoopMode`() }
+        set { `setLoopMode`(newValue) }
     }
     public var `step`: Double {
-        get { `get_step`() }
-        set { `set_step`(newValue) }
+        get { `getStep`() }
+        set { `setStep`(newValue) }
     }
-    public var `capture_included`: Bool {
-        get { `is_capture_included`() }
+    public var `captureIncluded`: Bool {
+        get { `isCaptureIncluded`() }
     }
 }
 extension AnimationMixer {
     public var `active`: Bool {
-        get { `is_active`() }
-        set { `set_active`(newValue) }
+        get { `isActive`() }
+        set { `setActive`(newValue) }
     }
     public var `deterministic`: Bool {
-        get { `is_deterministic`() }
-        set { `set_deterministic`(newValue) }
+        get { `isDeterministic`() }
+        set { `setDeterministic`(newValue) }
     }
-    public var `reset_on_save`: Bool {
-        get { `is_reset_on_save_enabled`() }
-        set { `set_reset_on_save_enabled`(newValue) }
+    public var `resetOnSave`: Bool {
+        get { `isResetOnSaveEnabled`() }
+        set { `setResetOnSaveEnabled`(newValue) }
     }
-    public var `root_node`: GodotNodePath {
-        get { `get_root_node`() }
-        set { `set_root_node`(newValue) }
+    public var `rootNode`: GodotNodePath {
+        get { `getRootNode`() }
+        set { `setRootNode`(newValue) }
     }
-    public var `root_motion_track`: GodotNodePath {
-        get { `get_root_motion_track`() }
-        set { `set_root_motion_track`(newValue) }
+    public var `rootMotionTrack`: GodotNodePath {
+        get { `getRootMotionTrack`() }
+        set { `setRootMotionTrack`(newValue) }
     }
-    public var `root_motion_local`: Bool {
-        get { `is_root_motion_local`() }
-        set { `set_root_motion_local`(newValue) }
+    public var `rootMotionLocal`: Bool {
+        get { `isRootMotionLocal`() }
+        set { `setRootMotionLocal`(newValue) }
     }
-    public var `audio_max_polyphony`: Int64 {
-        get { `get_audio_max_polyphony`() }
-        set { `set_audio_max_polyphony`(newValue) }
+    public var `audioMaxPolyphony`: Int64 {
+        get { `getAudioMaxPolyphony`() }
+        set { `setAudioMaxPolyphony`(newValue) }
     }
-    public var `callback_mode_process`: AnimationMixer.AnimationCallbackModeProcess {
-        get { `get_callback_mode_process`() }
-        set { `set_callback_mode_process`(newValue) }
+    public var `callbackModeProcess`: AnimationMixer.AnimationCallbackModeProcess {
+        get { `getCallbackModeProcess`() }
+        set { `setCallbackModeProcess`(newValue) }
     }
-    public var `callback_mode_method`: AnimationMixer.AnimationCallbackModeMethod {
-        get { `get_callback_mode_method`() }
-        set { `set_callback_mode_method`(newValue) }
+    public var `callbackModeMethod`: AnimationMixer.AnimationCallbackModeMethod {
+        get { `getCallbackModeMethod`() }
+        set { `setCallbackModeMethod`(newValue) }
     }
-    public var `callback_mode_discrete`: AnimationMixer.AnimationCallbackModeDiscrete {
-        get { `get_callback_mode_discrete`() }
-        set { `set_callback_mode_discrete`(newValue) }
+    public var `callbackModeDiscrete`: AnimationMixer.AnimationCallbackModeDiscrete {
+        get { `getCallbackModeDiscrete`() }
+        set { `setCallbackModeDiscrete`(newValue) }
     }
 }
 extension AnimationNode {
-    public var `filter_enabled`: Bool {
-        get { `is_filter_enabled`() }
-        set { `set_filter_enabled`(newValue) }
+    public var `filterEnabled`: Bool {
+        get { `isFilterEnabled`() }
+        set { `setFilterEnabled`(newValue) }
     }
 }
 extension AnimationNodeAnimation {
     public var `animation`: GodotStringName {
-        get { `get_animation`() }
-        set { `set_animation`(newValue) }
+        get { `getAnimation`() }
+        set { `setAnimation`(newValue) }
     }
-    public var `play_mode`: AnimationNodeAnimation.PlayMode {
-        get { `get_play_mode`() }
-        set { `set_play_mode`(newValue) }
+    public var `playMode`: AnimationNodeAnimation.PlayMode {
+        get { `getPlayMode`() }
+        set { `setPlayMode`(newValue) }
     }
-    public var `advance_on_start`: Bool {
-        get { `is_advance_on_start`() }
-        set { `set_advance_on_start`(newValue) }
+    public var `advanceOnStart`: Bool {
+        get { `isAdvanceOnStart`() }
+        set { `setAdvanceOnStart`(newValue) }
     }
-    public var `use_custom_timeline`: Bool {
-        get { `is_using_custom_timeline`() }
-        set { `set_use_custom_timeline`(newValue) }
+    public var `useCustomTimeline`: Bool {
+        get { `isUsingCustomTimeline`() }
+        set { `setUseCustomTimeline`(newValue) }
     }
-    public var `timeline_length`: Double {
-        get { `get_timeline_length`() }
-        set { `set_timeline_length`(newValue) }
+    public var `timelineLength`: Double {
+        get { `getTimelineLength`() }
+        set { `setTimelineLength`(newValue) }
     }
-    public var `stretch_time_scale`: Bool {
-        get { `is_stretching_time_scale`() }
-        set { `set_stretch_time_scale`(newValue) }
+    public var `stretchTimeScale`: Bool {
+        get { `isStretchingTimeScale`() }
+        set { `setStretchTimeScale`(newValue) }
     }
-    public var `start_offset`: Double {
-        get { `get_start_offset`() }
-        set { `set_start_offset`(newValue) }
+    public var `startOffset`: Double {
+        get { `getStartOffset`() }
+        set { `setStartOffset`(newValue) }
     }
-    public var `loop_mode`: Animation.LoopMode {
-        get { `get_loop_mode`() }
-        set { `set_loop_mode`(newValue) }
+    public var `loopMode`: Animation.LoopMode {
+        get { `getLoopMode`() }
+        set { `setLoopMode`(newValue) }
     }
 }
 extension AnimationNodeBlendSpace1D {
-    public var `min_space`: Double {
-        get { `get_min_space`() }
-        set { `set_min_space`(newValue) }
+    public var `minSpace`: Double {
+        get { `getMinSpace`() }
+        set { `setMinSpace`(newValue) }
     }
-    public var `max_space`: Double {
-        get { `get_max_space`() }
-        set { `set_max_space`(newValue) }
+    public var `maxSpace`: Double {
+        get { `getMaxSpace`() }
+        set { `setMaxSpace`(newValue) }
     }
     public var `snap`: Double {
-        get { `get_snap`() }
-        set { `set_snap`(newValue) }
+        get { `getSnap`() }
+        set { `setSnap`(newValue) }
     }
-    public var `value_label`: GodotString {
-        get { `get_value_label`() }
-        set { `set_value_label`(newValue) }
+    public var `valueLabel`: GodotString {
+        get { `getValueLabel`() }
+        set { `setValueLabel`(newValue) }
     }
-    public var `blend_mode`: AnimationNodeBlendSpace1D.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: AnimationNodeBlendSpace1D.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
     public var `sync`: Bool {
-        get { `is_using_sync`() }
-        set { `set_use_sync`(newValue) }
+        get { `isUsingSync`() }
+        set { `setUseSync`(newValue) }
     }
-    public var `sync_mode`: AnimationNodeBlendSpace1D.SyncMode {
-        get { `get_sync_mode`() }
-        set { `set_sync_mode`(newValue) }
+    public var `syncMode`: AnimationNodeBlendSpace1D.SyncMode {
+        get { `getSyncMode`() }
+        set { `setSyncMode`(newValue) }
     }
-    public var `cyclic_length`: Double {
-        get { `get_cyclic_length`() }
-        set { `set_cyclic_length`(newValue) }
+    public var `cyclicLength`: Double {
+        get { `getCyclicLength`() }
+        set { `setCyclicLength`(newValue) }
     }
 }
 extension AnimationNodeBlendSpace2D {
-    public var `auto_triangles`: Bool {
-        get { `get_auto_triangles`() }
-        set { `set_auto_triangles`(newValue) }
+    public var `autoTriangles`: Bool {
+        get { `getAutoTriangles`() }
+        set { `setAutoTriangles`(newValue) }
     }
     @inlinable
-    public var `min_space`: Vector2 {
-        get { `get_min_space`() }
-        set { `set_min_space`(newValue) }
+    public var `minSpace`: Vector2 {
+        get { `getMinSpace`() }
+        set { `setMinSpace`(newValue) }
     }
     @inlinable
-    public var `max_space`: Vector2 {
-        get { `get_max_space`() }
-        set { `set_max_space`(newValue) }
+    public var `maxSpace`: Vector2 {
+        get { `getMaxSpace`() }
+        set { `setMaxSpace`(newValue) }
     }
     @inlinable
     public var `snap`: Vector2 {
-        get { `get_snap`() }
-        set { `set_snap`(newValue) }
+        get { `getSnap`() }
+        set { `setSnap`(newValue) }
     }
-    public var `x_label`: GodotString {
-        get { `get_x_label`() }
-        set { `set_x_label`(newValue) }
+    public var `xLabel`: GodotString {
+        get { `getXLabel`() }
+        set { `setXLabel`(newValue) }
     }
-    public var `y_label`: GodotString {
-        get { `get_y_label`() }
-        set { `set_y_label`(newValue) }
+    public var `yLabel`: GodotString {
+        get { `getYLabel`() }
+        set { `setYLabel`(newValue) }
     }
-    public var `blend_mode`: AnimationNodeBlendSpace2D.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: AnimationNodeBlendSpace2D.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
     public var `sync`: Bool {
-        get { `is_using_sync`() }
-        set { `set_use_sync`(newValue) }
+        get { `isUsingSync`() }
+        set { `setUseSync`(newValue) }
     }
-    public var `sync_mode`: AnimationNodeBlendSpace2D.SyncMode {
-        get { `get_sync_mode`() }
-        set { `set_sync_mode`(newValue) }
+    public var `syncMode`: AnimationNodeBlendSpace2D.SyncMode {
+        get { `getSyncMode`() }
+        set { `setSyncMode`(newValue) }
     }
-    public var `cyclic_length`: Double {
-        get { `get_cyclic_length`() }
-        set { `set_cyclic_length`(newValue) }
+    public var `cyclicLength`: Double {
+        get { `getCyclicLength`() }
+        set { `setCyclicLength`(newValue) }
     }
 }
 extension AnimationNodeBlendTree {
     @inlinable
-    public var `graph_offset`: Vector2 {
-        get { `get_graph_offset`() }
-        set { `set_graph_offset`(newValue) }
+    public var `graphOffset`: Vector2 {
+        get { `getGraphOffset`() }
+        set { `setGraphOffset`(newValue) }
     }
 }
 extension AnimationNodeOneShot {
-    public var `mix_mode`: AnimationNodeOneShot.MixMode {
-        get { `get_mix_mode`() }
-        set { `set_mix_mode`(newValue) }
+    public var `mixMode`: AnimationNodeOneShot.MixMode {
+        get { `getMixMode`() }
+        set { `setMixMode`(newValue) }
     }
-    public var `fadein_time`: Double {
-        get { `get_fadein_time`() }
-        set { `set_fadein_time`(newValue) }
+    public var `fadeinTime`: Double {
+        get { `getFadeinTime`() }
+        set { `setFadeinTime`(newValue) }
     }
-    public var `fadein_curve`: Curve? {
-        get { `get_fadein_curve`() }
-        set { `set_fadein_curve`(newValue) }
+    public var `fadeinCurve`: Curve? {
+        get { `getFadeinCurve`() }
+        set { `setFadeinCurve`(newValue) }
     }
-    public var `fadeout_time`: Double {
-        get { `get_fadeout_time`() }
-        set { `set_fadeout_time`(newValue) }
+    public var `fadeoutTime`: Double {
+        get { `getFadeoutTime`() }
+        set { `setFadeoutTime`(newValue) }
     }
-    public var `fadeout_curve`: Curve? {
-        get { `get_fadeout_curve`() }
-        set { `set_fadeout_curve`(newValue) }
+    public var `fadeoutCurve`: Curve? {
+        get { `getFadeoutCurve`() }
+        set { `setFadeoutCurve`(newValue) }
     }
-    public var `break_loop_at_end`: Bool {
-        get { `is_loop_broken_at_end`() }
-        set { `set_break_loop_at_end`(newValue) }
+    public var `breakLoopAtEnd`: Bool {
+        get { `isLoopBrokenAtEnd`() }
+        set { `setBreakLoopAtEnd`(newValue) }
     }
-    public var `abort_on_reset`: Bool {
-        get { `is_aborted_on_reset`() }
-        set { `set_abort_on_reset`(newValue) }
+    public var `abortOnReset`: Bool {
+        get { `isAbortedOnReset`() }
+        set { `setAbortOnReset`(newValue) }
     }
     public var `autorestart`: Bool {
-        get { `has_autorestart`() }
-        set { `set_autorestart`(newValue) }
+        get { `hasAutorestart`() }
+        set { `setAutorestart`(newValue) }
     }
-    public var `autorestart_delay`: Double {
-        get { `get_autorestart_delay`() }
-        set { `set_autorestart_delay`(newValue) }
+    public var `autorestartDelay`: Double {
+        get { `getAutorestartDelay`() }
+        set { `setAutorestartDelay`(newValue) }
     }
-    public var `autorestart_random_delay`: Double {
-        get { `get_autorestart_random_delay`() }
-        set { `set_autorestart_random_delay`(newValue) }
+    public var `autorestartRandomDelay`: Double {
+        get { `getAutorestartRandomDelay`() }
+        set { `setAutorestartRandomDelay`(newValue) }
     }
 }
 extension AnimationNodeStateMachine {
-    public var `state_machine_type`: AnimationNodeStateMachine.StateMachineType {
-        get { `get_state_machine_type`() }
-        set { `set_state_machine_type`(newValue) }
+    public var `stateMachineType`: AnimationNodeStateMachine.StateMachineType {
+        get { `getStateMachineType`() }
+        set { `setStateMachineType`(newValue) }
     }
-    public var `allow_transition_to_self`: Bool {
-        get { `is_allow_transition_to_self`() }
-        set { `set_allow_transition_to_self`(newValue) }
+    public var `allowTransitionToSelf`: Bool {
+        get { `isAllowTransitionToSelf`() }
+        set { `setAllowTransitionToSelf`(newValue) }
     }
-    public var `reset_ends`: Bool {
-        get { `are_ends_reset`() }
-        set { `set_reset_ends`(newValue) }
+    public var `resetEnds`: Bool {
+        get { `areEndsReset`() }
+        set { `setResetEnds`(newValue) }
     }
 }
 extension AnimationNodeStateMachineTransition {
-    public var `xfade_time`: Double {
-        get { `get_xfade_time`() }
-        set { `set_xfade_time`(newValue) }
+    public var `xfadeTime`: Double {
+        get { `getXfadeTime`() }
+        set { `setXfadeTime`(newValue) }
     }
-    public var `xfade_curve`: Curve? {
-        get { `get_xfade_curve`() }
-        set { `set_xfade_curve`(newValue) }
+    public var `xfadeCurve`: Curve? {
+        get { `getXfadeCurve`() }
+        set { `setXfadeCurve`(newValue) }
     }
-    public var `break_loop_at_end`: Bool {
-        get { `is_loop_broken_at_end`() }
-        set { `set_break_loop_at_end`(newValue) }
+    public var `breakLoopAtEnd`: Bool {
+        get { `isLoopBrokenAtEnd`() }
+        set { `setBreakLoopAtEnd`(newValue) }
     }
     public var `reset`: Bool {
-        get { `is_reset`() }
-        set { `set_reset`(newValue) }
+        get { `isReset`() }
+        set { `setReset`(newValue) }
     }
     public var `priority`: Int64 {
-        get { `get_priority`() }
-        set { `set_priority`(newValue) }
+        get { `getPriority`() }
+        set { `setPriority`(newValue) }
     }
-    public var `switch_mode`: AnimationNodeStateMachineTransition.SwitchMode {
-        get { `get_switch_mode`() }
-        set { `set_switch_mode`(newValue) }
+    public var `switchMode`: AnimationNodeStateMachineTransition.SwitchMode {
+        get { `getSwitchMode`() }
+        set { `setSwitchMode`(newValue) }
     }
-    public var `advance_mode`: AnimationNodeStateMachineTransition.AdvanceMode {
-        get { `get_advance_mode`() }
-        set { `set_advance_mode`(newValue) }
+    public var `advanceMode`: AnimationNodeStateMachineTransition.AdvanceMode {
+        get { `getAdvanceMode`() }
+        set { `setAdvanceMode`(newValue) }
     }
-    public var `advance_condition`: GodotStringName {
-        get { `get_advance_condition`() }
-        set { `set_advance_condition`(newValue) }
+    public var `advanceCondition`: GodotStringName {
+        get { `getAdvanceCondition`() }
+        set { `setAdvanceCondition`(newValue) }
     }
-    public var `advance_expression`: GodotString {
-        get { `get_advance_expression`() }
-        set { `set_advance_expression`(newValue) }
+    public var `advanceExpression`: GodotString {
+        get { `getAdvanceExpression`() }
+        set { `setAdvanceExpression`(newValue) }
     }
 }
 extension AnimationNodeSync {
     public var `sync`: Bool {
-        get { `is_using_sync`() }
-        set { `set_use_sync`(newValue) }
+        get { `isUsingSync`() }
+        set { `setUseSync`(newValue) }
     }
 }
 extension AnimationNodeTimeSeek {
-    public var `explicit_elapse`: Bool {
-        get { `is_explicit_elapse`() }
-        set { `set_explicit_elapse`(newValue) }
+    public var `explicitElapse`: Bool {
+        get { `isExplicitElapse`() }
+        set { `setExplicitElapse`(newValue) }
     }
 }
 extension AnimationNodeTransition {
-    public var `xfade_time`: Double {
-        get { `get_xfade_time`() }
-        set { `set_xfade_time`(newValue) }
+    public var `xfadeTime`: Double {
+        get { `getXfadeTime`() }
+        set { `setXfadeTime`(newValue) }
     }
-    public var `xfade_curve`: Curve? {
-        get { `get_xfade_curve`() }
-        set { `set_xfade_curve`(newValue) }
+    public var `xfadeCurve`: Curve? {
+        get { `getXfadeCurve`() }
+        set { `setXfadeCurve`(newValue) }
     }
-    public var `allow_transition_to_self`: Bool {
-        get { `is_allow_transition_to_self`() }
-        set { `set_allow_transition_to_self`(newValue) }
+    public var `allowTransitionToSelf`: Bool {
+        get { `isAllowTransitionToSelf`() }
+        set { `setAllowTransitionToSelf`(newValue) }
     }
-    public var `input_count`: Int64 {
-        get { `get_input_count`() }
-        set { `set_input_count`(newValue) }
+    public var `inputCount`: Int64 {
+        get { `getInputCount`() }
+        set { `setInputCount`(newValue) }
     }
 }
 extension AnimationPlayer {
-    public var `current_animation`: GodotStringName {
-        get { `get_current_animation`() }
-        set { `set_current_animation`(newValue) }
+    public var `currentAnimation`: GodotStringName {
+        get { `getCurrentAnimation`() }
+        set { `setCurrentAnimation`(newValue) }
     }
-    public var `assigned_animation`: GodotStringName {
-        get { `get_assigned_animation`() }
-        set { `set_assigned_animation`(newValue) }
+    public var `assignedAnimation`: GodotStringName {
+        get { `getAssignedAnimation`() }
+        set { `setAssignedAnimation`(newValue) }
     }
     public var `autoplay`: GodotStringName {
-        get { `get_autoplay`() }
-        set { `set_autoplay`(newValue) }
+        get { `getAutoplay`() }
+        set { `setAutoplay`(newValue) }
     }
-    public var `current_animation_length`: Double {
-        get { `get_current_animation_length`() }
+    public var `currentAnimationLength`: Double {
+        get { `getCurrentAnimationLength`() }
     }
-    public var `current_animation_position`: Double {
-        get { `get_current_animation_position`() }
+    public var `currentAnimationPosition`: Double {
+        get { `getCurrentAnimationPosition`() }
     }
-    public var `playback_auto_capture`: Bool {
-        get { `is_auto_capture`() }
-        set { `set_auto_capture`(newValue) }
+    public var `playbackAutoCapture`: Bool {
+        get { `isAutoCapture`() }
+        set { `setAutoCapture`(newValue) }
     }
-    public var `playback_auto_capture_duration`: Double {
-        get { `get_auto_capture_duration`() }
-        set { `set_auto_capture_duration`(newValue) }
+    public var `playbackAutoCaptureDuration`: Double {
+        get { `getAutoCaptureDuration`() }
+        set { `setAutoCaptureDuration`(newValue) }
     }
-    public var `playback_auto_capture_transition_type`: Tween.TransitionType {
-        get { `get_auto_capture_transition_type`() }
-        set { `set_auto_capture_transition_type`(newValue) }
+    public var `playbackAutoCaptureTransitionType`: Tween.TransitionType {
+        get { `getAutoCaptureTransitionType`() }
+        set { `setAutoCaptureTransitionType`(newValue) }
     }
-    public var `playback_auto_capture_ease_type`: Tween.EaseType {
-        get { `get_auto_capture_ease_type`() }
-        set { `set_auto_capture_ease_type`(newValue) }
+    public var `playbackAutoCaptureEaseType`: Tween.EaseType {
+        get { `getAutoCaptureEaseType`() }
+        set { `setAutoCaptureEaseType`(newValue) }
     }
-    public var `playback_default_blend_time`: Double {
-        get { `get_default_blend_time`() }
-        set { `set_default_blend_time`(newValue) }
+    public var `playbackDefaultBlendTime`: Double {
+        get { `getDefaultBlendTime`() }
+        set { `setDefaultBlendTime`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
-    public var `movie_quit_on_finish`: Bool {
-        get { `is_movie_quit_on_finish_enabled`() }
-        set { `set_movie_quit_on_finish_enabled`(newValue) }
+    public var `movieQuitOnFinish`: Bool {
+        get { `isMovieQuitOnFinishEnabled`() }
+        set { `setMovieQuitOnFinishEnabled`(newValue) }
     }
-    public var `clear_cache_on_stop`: Bool {
-        get { `is_clear_cache_on_stop_enabled`() }
-        set { `set_clear_cache_on_stop_enabled`(newValue) }
+    public var `clearCacheOnStop`: Bool {
+        get { `isClearCacheOnStopEnabled`() }
+        set { `setClearCacheOnStopEnabled`(newValue) }
     }
 }
 extension AnimationTree {
-    public var `tree_root`: AnimationRootNode? {
-        get { `get_tree_root`() }
-        set { `set_tree_root`(newValue) }
+    public var `treeRoot`: AnimationRootNode? {
+        get { `getTreeRoot`() }
+        set { `setTreeRoot`(newValue) }
     }
-    public var `advance_expression_base_node`: GodotNodePath {
-        get { `get_advance_expression_base_node`() }
-        set { `set_advance_expression_base_node`(newValue) }
+    public var `advanceExpressionBaseNode`: GodotNodePath {
+        get { `getAdvanceExpressionBaseNode`() }
+        set { `setAdvanceExpressionBaseNode`(newValue) }
     }
-    public var `anim_player`: GodotNodePath {
-        get { `get_animation_player`() }
-        set { `set_animation_player`(newValue) }
+    public var `animPlayer`: GodotNodePath {
+        get { `getAnimationPlayer`() }
+        set { `setAnimationPlayer`(newValue) }
     }
 }
 extension Area2D {
     public var `monitoring`: Bool {
-        get { `is_monitoring`() }
-        set { `set_monitoring`(newValue) }
+        get { `isMonitoring`() }
+        set { `setMonitoring`(newValue) }
     }
     public var `monitorable`: Bool {
-        get { `is_monitorable`() }
-        set { `set_monitorable`(newValue) }
+        get { `isMonitorable`() }
+        set { `setMonitorable`(newValue) }
     }
     public var `priority`: Int64 {
-        get { `get_priority`() }
-        set { `set_priority`(newValue) }
+        get { `getPriority`() }
+        set { `setPriority`(newValue) }
     }
-    public var `gravity_space_override`: Area2D.SpaceOverride {
-        get { `get_gravity_space_override_mode`() }
-        set { `set_gravity_space_override_mode`(newValue) }
+    public var `gravitySpaceOverride`: Area2D.SpaceOverride {
+        get { `getGravitySpaceOverrideMode`() }
+        set { `setGravitySpaceOverrideMode`(newValue) }
     }
-    public var `gravity_point`: Bool {
-        get { `is_gravity_a_point`() }
-        set { `set_gravity_is_point`(newValue) }
+    public var `gravityPoint`: Bool {
+        get { `isGravityAPoint`() }
+        set { `setGravityIsPoint`(newValue) }
     }
-    public var `gravity_point_unit_distance`: Double {
-        get { `get_gravity_point_unit_distance`() }
-        set { `set_gravity_point_unit_distance`(newValue) }
-    }
-    @inlinable
-    public var `gravity_point_center`: Vector2 {
-        get { `get_gravity_point_center`() }
-        set { `set_gravity_point_center`(newValue) }
+    public var `gravityPointUnitDistance`: Double {
+        get { `getGravityPointUnitDistance`() }
+        set { `setGravityPointUnitDistance`(newValue) }
     }
     @inlinable
-    public var `gravity_direction`: Vector2 {
-        get { `get_gravity_direction`() }
-        set { `set_gravity_direction`(newValue) }
+    public var `gravityPointCenter`: Vector2 {
+        get { `getGravityPointCenter`() }
+        set { `setGravityPointCenter`(newValue) }
+    }
+    @inlinable
+    public var `gravityDirection`: Vector2 {
+        get { `getGravityDirection`() }
+        set { `setGravityDirection`(newValue) }
     }
     public var `gravity`: Double {
-        get { `get_gravity`() }
-        set { `set_gravity`(newValue) }
+        get { `getGravity`() }
+        set { `setGravity`(newValue) }
     }
-    public var `linear_damp_space_override`: Area2D.SpaceOverride {
-        get { `get_linear_damp_space_override_mode`() }
-        set { `set_linear_damp_space_override_mode`(newValue) }
+    public var `linearDampSpaceOverride`: Area2D.SpaceOverride {
+        get { `getLinearDampSpaceOverrideMode`() }
+        set { `setLinearDampSpaceOverrideMode`(newValue) }
     }
-    public var `linear_damp`: Double {
-        get { `get_linear_damp`() }
-        set { `set_linear_damp`(newValue) }
+    public var `linearDamp`: Double {
+        get { `getLinearDamp`() }
+        set { `setLinearDamp`(newValue) }
     }
-    public var `angular_damp_space_override`: Area2D.SpaceOverride {
-        get { `get_angular_damp_space_override_mode`() }
-        set { `set_angular_damp_space_override_mode`(newValue) }
+    public var `angularDampSpaceOverride`: Area2D.SpaceOverride {
+        get { `getAngularDampSpaceOverrideMode`() }
+        set { `setAngularDampSpaceOverrideMode`(newValue) }
     }
-    public var `angular_damp`: Double {
-        get { `get_angular_damp`() }
-        set { `set_angular_damp`(newValue) }
+    public var `angularDamp`: Double {
+        get { `getAngularDamp`() }
+        set { `setAngularDamp`(newValue) }
     }
-    public var `audio_bus_override`: Bool {
-        get { `is_overriding_audio_bus`() }
-        set { `set_audio_bus_override`(newValue) }
+    public var `audioBusOverride`: Bool {
+        get { `isOverridingAudioBus`() }
+        set { `setAudioBusOverride`(newValue) }
     }
-    public var `audio_bus_name`: GodotStringName {
-        get { `get_audio_bus_name`() }
-        set { `set_audio_bus_name`(newValue) }
+    public var `audioBusName`: GodotStringName {
+        get { `getAudioBusName`() }
+        set { `setAudioBusName`(newValue) }
     }
 }
 extension Area3D {
     public var `monitoring`: Bool {
-        get { `is_monitoring`() }
-        set { `set_monitoring`(newValue) }
+        get { `isMonitoring`() }
+        set { `setMonitoring`(newValue) }
     }
     public var `monitorable`: Bool {
-        get { `is_monitorable`() }
-        set { `set_monitorable`(newValue) }
+        get { `isMonitorable`() }
+        set { `setMonitorable`(newValue) }
     }
     public var `priority`: Int64 {
-        get { `get_priority`() }
-        set { `set_priority`(newValue) }
+        get { `getPriority`() }
+        set { `setPriority`(newValue) }
     }
-    public var `gravity_space_override`: Area3D.SpaceOverride {
-        get { `get_gravity_space_override_mode`() }
-        set { `set_gravity_space_override_mode`(newValue) }
+    public var `gravitySpaceOverride`: Area3D.SpaceOverride {
+        get { `getGravitySpaceOverrideMode`() }
+        set { `setGravitySpaceOverrideMode`(newValue) }
     }
-    public var `gravity_point`: Bool {
-        get { `is_gravity_a_point`() }
-        set { `set_gravity_is_point`(newValue) }
+    public var `gravityPoint`: Bool {
+        get { `isGravityAPoint`() }
+        set { `setGravityIsPoint`(newValue) }
     }
-    public var `gravity_point_unit_distance`: Double {
-        get { `get_gravity_point_unit_distance`() }
-        set { `set_gravity_point_unit_distance`(newValue) }
-    }
-    @inlinable
-    public var `gravity_point_center`: Vector3 {
-        get { `get_gravity_point_center`() }
-        set { `set_gravity_point_center`(newValue) }
+    public var `gravityPointUnitDistance`: Double {
+        get { `getGravityPointUnitDistance`() }
+        set { `setGravityPointUnitDistance`(newValue) }
     }
     @inlinable
-    public var `gravity_direction`: Vector3 {
-        get { `get_gravity_direction`() }
-        set { `set_gravity_direction`(newValue) }
+    public var `gravityPointCenter`: Vector3 {
+        get { `getGravityPointCenter`() }
+        set { `setGravityPointCenter`(newValue) }
+    }
+    @inlinable
+    public var `gravityDirection`: Vector3 {
+        get { `getGravityDirection`() }
+        set { `setGravityDirection`(newValue) }
     }
     public var `gravity`: Double {
-        get { `get_gravity`() }
-        set { `set_gravity`(newValue) }
+        get { `getGravity`() }
+        set { `setGravity`(newValue) }
     }
-    public var `linear_damp_space_override`: Area3D.SpaceOverride {
-        get { `get_linear_damp_space_override_mode`() }
-        set { `set_linear_damp_space_override_mode`(newValue) }
+    public var `linearDampSpaceOverride`: Area3D.SpaceOverride {
+        get { `getLinearDampSpaceOverrideMode`() }
+        set { `setLinearDampSpaceOverrideMode`(newValue) }
     }
-    public var `linear_damp`: Double {
-        get { `get_linear_damp`() }
-        set { `set_linear_damp`(newValue) }
+    public var `linearDamp`: Double {
+        get { `getLinearDamp`() }
+        set { `setLinearDamp`(newValue) }
     }
-    public var `angular_damp_space_override`: Area3D.SpaceOverride {
-        get { `get_angular_damp_space_override_mode`() }
-        set { `set_angular_damp_space_override_mode`(newValue) }
+    public var `angularDampSpaceOverride`: Area3D.SpaceOverride {
+        get { `getAngularDampSpaceOverrideMode`() }
+        set { `setAngularDampSpaceOverrideMode`(newValue) }
     }
-    public var `angular_damp`: Double {
-        get { `get_angular_damp`() }
-        set { `set_angular_damp`(newValue) }
+    public var `angularDamp`: Double {
+        get { `getAngularDamp`() }
+        set { `setAngularDamp`(newValue) }
     }
-    public var `wind_force_magnitude`: Double {
-        get { `get_wind_force_magnitude`() }
-        set { `set_wind_force_magnitude`(newValue) }
+    public var `windForceMagnitude`: Double {
+        get { `getWindForceMagnitude`() }
+        set { `setWindForceMagnitude`(newValue) }
     }
-    public var `wind_attenuation_factor`: Double {
-        get { `get_wind_attenuation_factor`() }
-        set { `set_wind_attenuation_factor`(newValue) }
+    public var `windAttenuationFactor`: Double {
+        get { `getWindAttenuationFactor`() }
+        set { `setWindAttenuationFactor`(newValue) }
     }
-    public var `wind_source_path`: GodotNodePath {
-        get { `get_wind_source_path`() }
-        set { `set_wind_source_path`(newValue) }
+    public var `windSourcePath`: GodotNodePath {
+        get { `getWindSourcePath`() }
+        set { `setWindSourcePath`(newValue) }
     }
-    public var `audio_bus_override`: Bool {
-        get { `is_overriding_audio_bus`() }
-        set { `set_audio_bus_override`(newValue) }
+    public var `audioBusOverride`: Bool {
+        get { `isOverridingAudioBus`() }
+        set { `setAudioBusOverride`(newValue) }
     }
-    public var `audio_bus_name`: GodotStringName {
-        get { `get_audio_bus_name`() }
-        set { `set_audio_bus_name`(newValue) }
+    public var `audioBusName`: GodotStringName {
+        get { `getAudioBusName`() }
+        set { `setAudioBusName`(newValue) }
     }
-    public var `reverb_bus_enabled`: Bool {
-        get { `is_using_reverb_bus`() }
-        set { `set_use_reverb_bus`(newValue) }
+    public var `reverbBusEnabled`: Bool {
+        get { `isUsingReverbBus`() }
+        set { `setUseReverbBus`(newValue) }
     }
-    public var `reverb_bus_name`: GodotStringName {
-        get { `get_reverb_bus_name`() }
-        set { `set_reverb_bus_name`(newValue) }
+    public var `reverbBusName`: GodotStringName {
+        get { `getReverbBusName`() }
+        set { `setReverbBusName`(newValue) }
     }
-    public var `reverb_bus_amount`: Double {
-        get { `get_reverb_amount`() }
-        set { `set_reverb_amount`(newValue) }
+    public var `reverbBusAmount`: Double {
+        get { `getReverbAmount`() }
+        set { `setReverbAmount`(newValue) }
     }
-    public var `reverb_bus_uniformity`: Double {
-        get { `get_reverb_uniformity`() }
-        set { `set_reverb_uniformity`(newValue) }
+    public var `reverbBusUniformity`: Double {
+        get { `getReverbUniformity`() }
+        set { `setReverbUniformity`(newValue) }
     }
 }
 extension AreaLight3D {
-    public var `area_range`: Double {
-        get { `get_param`(4) }
-        set { `set_param`(4, newValue) }
+    public var `areaRange`: Double {
+        get { `getParam`(4) }
+        set { `setParam`(4, newValue) }
     }
-    public var `area_attenuation`: Double {
-        get { `get_param`(6) }
-        set { `set_param`(6, newValue) }
+    public var `areaAttenuation`: Double {
+        get { `getParam`(6) }
+        set { `setParam`(6, newValue) }
     }
-    public var `area_normalize_energy`: Bool {
-        get { `is_area_normalizing_energy`() }
-        set { `set_area_normalize_energy`(newValue) }
+    public var `areaNormalizeEnergy`: Bool {
+        get { `isAreaNormalizingEnergy`() }
+        set { `setAreaNormalizeEnergy`(newValue) }
     }
     @inlinable
-    public var `area_size`: Vector2 {
-        get { `get_area_size`() }
-        set { `set_area_size`(newValue) }
+    public var `areaSize`: Vector2 {
+        get { `getAreaSize`() }
+        set { `setAreaSize`(newValue) }
     }
 }
 extension ArrayMesh {
-    public var `blend_shape_mode`: Mesh.BlendShapeMode {
-        get { `get_blend_shape_mode`() }
-        set { `set_blend_shape_mode`(newValue) }
+    public var `blendShapeMode`: Mesh.BlendShapeMode {
+        get { `getBlendShapeMode`() }
+        set { `setBlendShapeMode`(newValue) }
     }
     @inlinable
-    public var `custom_aabb`: AABB {
-        get { `get_custom_aabb`() }
-        set { `set_custom_aabb`(newValue) }
+    public var `customAabb`: AABB {
+        get { `getCustomAabb`() }
+        set { `setCustomAabb`(newValue) }
     }
-    public var `shadow_mesh`: ArrayMesh? {
-        get { `get_shadow_mesh`() }
-        set { `set_shadow_mesh`(newValue) }
+    public var `shadowMesh`: ArrayMesh? {
+        get { `getShadowMesh`() }
+        set { `setShadowMesh`(newValue) }
     }
 }
 extension ArrayOccluder3D {
     public var `vertices`: GodotPackedVector3Array {
-        get { `get_vertices`() }
-        set { `set_vertices`(newValue) }
+        get { `getVertices`() }
+        set { `setVertices`(newValue) }
     }
     public var `indices`: GodotPackedInt32Array {
-        get { `get_indices`() }
-        set { `set_indices`(newValue) }
+        get { `getIndices`() }
+        set { `setIndices`(newValue) }
     }
 }
 extension AspectRatioContainer {
     public var `ratio`: Double {
-        get { `get_ratio`() }
-        set { `set_ratio`(newValue) }
+        get { `getRatio`() }
+        set { `setRatio`(newValue) }
     }
-    public var `stretch_mode`: AspectRatioContainer.StretchMode {
-        get { `get_stretch_mode`() }
-        set { `set_stretch_mode`(newValue) }
+    public var `stretchMode`: AspectRatioContainer.StretchMode {
+        get { `getStretchMode`() }
+        set { `setStretchMode`(newValue) }
     }
-    public var `alignment_horizontal`: AspectRatioContainer.AlignmentMode {
-        get { `get_alignment_horizontal`() }
-        set { `set_alignment_horizontal`(newValue) }
+    public var `alignmentHorizontal`: AspectRatioContainer.AlignmentMode {
+        get { `getAlignmentHorizontal`() }
+        set { `setAlignmentHorizontal`(newValue) }
     }
-    public var `alignment_vertical`: AspectRatioContainer.AlignmentMode {
-        get { `get_alignment_vertical`() }
-        set { `set_alignment_vertical`(newValue) }
+    public var `alignmentVertical`: AspectRatioContainer.AlignmentMode {
+        get { `getAlignmentVertical`() }
+        set { `setAlignmentVertical`(newValue) }
     }
 }
 extension AtlasTexture {
     public var `atlas`: Texture2D? {
-        get { `get_atlas`() }
-        set { `set_atlas`(newValue) }
+        get { `getAtlas`() }
+        set { `setAtlas`(newValue) }
     }
     @inlinable
     public var `region`: Rect2 {
-        get { `get_region`() }
-        set { `set_region`(newValue) }
+        get { `getRegion`() }
+        set { `setRegion`(newValue) }
     }
     @inlinable
     public var `margin`: Rect2 {
-        get { `get_margin`() }
-        set { `set_margin`(newValue) }
+        get { `getMargin`() }
+        set { `setMargin`(newValue) }
     }
-    public var `filter_clip`: Bool {
-        get { `has_filter_clip`() }
-        set { `set_filter_clip`(newValue) }
+    public var `filterClip`: Bool {
+        get { `hasFilterClip`() }
+        set { `setFilterClip`(newValue) }
     }
 }
 extension AudioEffectAmplify {
-    public var `volume_db`: Double {
-        get { `get_volume_db`() }
-        set { `set_volume_db`(newValue) }
+    public var `volumeDb`: Double {
+        get { `getVolumeDb`() }
+        set { `setVolumeDb`(newValue) }
     }
-    public var `volume_linear`: Double {
-        get { `get_volume_linear`() }
-        set { `set_volume_linear`(newValue) }
+    public var `volumeLinear`: Double {
+        get { `getVolumeLinear`() }
+        set { `setVolumeLinear`(newValue) }
     }
 }
 extension AudioEffectCapture {
-    public var `buffer_length`: Double {
-        get { `get_buffer_length`() }
-        set { `set_buffer_length`(newValue) }
+    public var `bufferLength`: Double {
+        get { `getBufferLength`() }
+        set { `setBufferLength`(newValue) }
     }
 }
 extension AudioEffectChorus {
-    public var `voice_count`: Int64 {
-        get { `get_voice_count`() }
-        set { `set_voice_count`(newValue) }
+    public var `voiceCount`: Int64 {
+        get { `getVoiceCount`() }
+        set { `setVoiceCount`(newValue) }
     }
     public var `dry`: Double {
-        get { `get_dry`() }
-        set { `set_dry`(newValue) }
+        get { `getDry`() }
+        set { `setDry`(newValue) }
     }
     public var `wet`: Double {
-        get { `get_wet`() }
-        set { `set_wet`(newValue) }
+        get { `getWet`() }
+        set { `setWet`(newValue) }
     }
 }
 extension AudioEffectCompressor {
     public var `threshold`: Double {
-        get { `get_threshold`() }
-        set { `set_threshold`(newValue) }
+        get { `getThreshold`() }
+        set { `setThreshold`(newValue) }
     }
     public var `ratio`: Double {
-        get { `get_ratio`() }
-        set { `set_ratio`(newValue) }
+        get { `getRatio`() }
+        set { `setRatio`(newValue) }
     }
     public var `gain`: Double {
-        get { `get_gain`() }
-        set { `set_gain`(newValue) }
+        get { `getGain`() }
+        set { `setGain`(newValue) }
     }
-    public var `attack_us`: Double {
-        get { `get_attack_us`() }
-        set { `set_attack_us`(newValue) }
+    public var `attackUs`: Double {
+        get { `getAttackUs`() }
+        set { `setAttackUs`(newValue) }
     }
-    public var `release_ms`: Double {
-        get { `get_release_ms`() }
-        set { `set_release_ms`(newValue) }
+    public var `releaseMs`: Double {
+        get { `getReleaseMs`() }
+        set { `setReleaseMs`(newValue) }
     }
     public var `mix`: Double {
-        get { `get_mix`() }
-        set { `set_mix`(newValue) }
+        get { `getMix`() }
+        set { `setMix`(newValue) }
     }
     public var `sidechain`: GodotStringName {
-        get { `get_sidechain`() }
-        set { `set_sidechain`(newValue) }
+        get { `getSidechain`() }
+        set { `setSidechain`(newValue) }
     }
 }
 extension AudioEffectDelay {
     public var `dry`: Double {
-        get { `get_dry`() }
-        set { `set_dry`(newValue) }
+        get { `getDry`() }
+        set { `setDry`(newValue) }
     }
-    public var `tap1_active`: Bool {
-        get { `is_tap1_active`() }
-        set { `set_tap1_active`(newValue) }
+    public var `tap1Active`: Bool {
+        get { `isTap1Active`() }
+        set { `setTap1Active`(newValue) }
     }
-    public var `tap1_delay_ms`: Double {
-        get { `get_tap1_delay_ms`() }
-        set { `set_tap1_delay_ms`(newValue) }
+    public var `tap1DelayMs`: Double {
+        get { `getTap1DelayMs`() }
+        set { `setTap1DelayMs`(newValue) }
     }
-    public var `tap1_level_db`: Double {
-        get { `get_tap1_level_db`() }
-        set { `set_tap1_level_db`(newValue) }
+    public var `tap1LevelDb`: Double {
+        get { `getTap1LevelDb`() }
+        set { `setTap1LevelDb`(newValue) }
     }
-    public var `tap1_pan`: Double {
-        get { `get_tap1_pan`() }
-        set { `set_tap1_pan`(newValue) }
+    public var `tap1Pan`: Double {
+        get { `getTap1Pan`() }
+        set { `setTap1Pan`(newValue) }
     }
-    public var `tap2_active`: Bool {
-        get { `is_tap2_active`() }
-        set { `set_tap2_active`(newValue) }
+    public var `tap2Active`: Bool {
+        get { `isTap2Active`() }
+        set { `setTap2Active`(newValue) }
     }
-    public var `tap2_delay_ms`: Double {
-        get { `get_tap2_delay_ms`() }
-        set { `set_tap2_delay_ms`(newValue) }
+    public var `tap2DelayMs`: Double {
+        get { `getTap2DelayMs`() }
+        set { `setTap2DelayMs`(newValue) }
     }
-    public var `tap2_level_db`: Double {
-        get { `get_tap2_level_db`() }
-        set { `set_tap2_level_db`(newValue) }
+    public var `tap2LevelDb`: Double {
+        get { `getTap2LevelDb`() }
+        set { `setTap2LevelDb`(newValue) }
     }
-    public var `tap2_pan`: Double {
-        get { `get_tap2_pan`() }
-        set { `set_tap2_pan`(newValue) }
+    public var `tap2Pan`: Double {
+        get { `getTap2Pan`() }
+        set { `setTap2Pan`(newValue) }
     }
-    public var `feedback_active`: Bool {
-        get { `is_feedback_active`() }
-        set { `set_feedback_active`(newValue) }
+    public var `feedbackActive`: Bool {
+        get { `isFeedbackActive`() }
+        set { `setFeedbackActive`(newValue) }
     }
-    public var `feedback_delay_ms`: Double {
-        get { `get_feedback_delay_ms`() }
-        set { `set_feedback_delay_ms`(newValue) }
+    public var `feedbackDelayMs`: Double {
+        get { `getFeedbackDelayMs`() }
+        set { `setFeedbackDelayMs`(newValue) }
     }
-    public var `feedback_level_db`: Double {
-        get { `get_feedback_level_db`() }
-        set { `set_feedback_level_db`(newValue) }
+    public var `feedbackLevelDb`: Double {
+        get { `getFeedbackLevelDb`() }
+        set { `setFeedbackLevelDb`(newValue) }
     }
-    public var `feedback_lowpass`: Double {
-        get { `get_feedback_lowpass`() }
-        set { `set_feedback_lowpass`(newValue) }
+    public var `feedbackLowpass`: Double {
+        get { `getFeedbackLowpass`() }
+        set { `setFeedbackLowpass`(newValue) }
     }
 }
 extension AudioEffectDistortion {
     public var `mode`: AudioEffectDistortion.Mode {
-        get { `get_mode`() }
-        set { `set_mode`(newValue) }
+        get { `getMode`() }
+        set { `setMode`(newValue) }
     }
-    public var `pre_gain`: Double {
-        get { `get_pre_gain`() }
-        set { `set_pre_gain`(newValue) }
+    public var `preGain`: Double {
+        get { `getPreGain`() }
+        set { `setPreGain`(newValue) }
     }
-    public var `keep_hf_hz`: Double {
-        get { `get_keep_hf_hz`() }
-        set { `set_keep_hf_hz`(newValue) }
+    public var `keepHfHz`: Double {
+        get { `getKeepHfHz`() }
+        set { `setKeepHfHz`(newValue) }
     }
     public var `drive`: Double {
-        get { `get_drive`() }
-        set { `set_drive`(newValue) }
+        get { `getDrive`() }
+        set { `setDrive`(newValue) }
     }
-    public var `post_gain`: Double {
-        get { `get_post_gain`() }
-        set { `set_post_gain`(newValue) }
+    public var `postGain`: Double {
+        get { `getPostGain`() }
+        set { `setPostGain`(newValue) }
     }
 }
 extension AudioEffectFilter {
-    public var `cutoff_hz`: Double {
-        get { `get_cutoff`() }
-        set { `set_cutoff`(newValue) }
+    public var `cutoffHz`: Double {
+        get { `getCutoff`() }
+        set { `setCutoff`(newValue) }
     }
     public var `resonance`: Double {
-        get { `get_resonance`() }
-        set { `set_resonance`(newValue) }
+        get { `getResonance`() }
+        set { `setResonance`(newValue) }
     }
     public var `gain`: Double {
-        get { `get_gain`() }
-        set { `set_gain`(newValue) }
+        get { `getGain`() }
+        set { `setGain`(newValue) }
     }
     public var `db`: AudioEffectFilter.FilterDB {
-        get { `get_db`() }
-        set { `set_db`(newValue) }
+        get { `getDb`() }
+        set { `setDb`(newValue) }
     }
 }
 extension AudioEffectHardLimiter {
-    public var `pre_gain_db`: Double {
-        get { `get_pre_gain_db`() }
-        set { `set_pre_gain_db`(newValue) }
+    public var `preGainDb`: Double {
+        get { `getPreGainDb`() }
+        set { `setPreGainDb`(newValue) }
     }
-    public var `ceiling_db`: Double {
-        get { `get_ceiling_db`() }
-        set { `set_ceiling_db`(newValue) }
+    public var `ceilingDb`: Double {
+        get { `getCeilingDb`() }
+        set { `setCeilingDb`(newValue) }
     }
     public var `release`: Double {
-        get { `get_release`() }
-        set { `set_release`(newValue) }
+        get { `getRelease`() }
+        set { `setRelease`(newValue) }
     }
 }
 extension AudioEffectLimiter {
-    public var `ceiling_db`: Double {
-        get { `get_ceiling_db`() }
-        set { `set_ceiling_db`(newValue) }
+    public var `ceilingDb`: Double {
+        get { `getCeilingDb`() }
+        set { `setCeilingDb`(newValue) }
     }
-    public var `threshold_db`: Double {
-        get { `get_threshold_db`() }
-        set { `set_threshold_db`(newValue) }
+    public var `thresholdDb`: Double {
+        get { `getThresholdDb`() }
+        set { `setThresholdDb`(newValue) }
     }
-    public var `soft_clip_db`: Double {
-        get { `get_soft_clip_db`() }
-        set { `set_soft_clip_db`(newValue) }
+    public var `softClipDb`: Double {
+        get { `getSoftClipDb`() }
+        set { `setSoftClipDb`(newValue) }
     }
-    public var `soft_clip_ratio`: Double {
-        get { `get_soft_clip_ratio`() }
-        set { `set_soft_clip_ratio`(newValue) }
+    public var `softClipRatio`: Double {
+        get { `getSoftClipRatio`() }
+        set { `setSoftClipRatio`(newValue) }
     }
 }
 extension AudioEffectPanner {
     public var `pan`: Double {
-        get { `get_pan`() }
-        set { `set_pan`(newValue) }
+        get { `getPan`() }
+        set { `setPan`(newValue) }
     }
 }
 extension AudioEffectPhaser {
-    public var `range_min_hz`: Double {
-        get { `get_range_min_hz`() }
-        set { `set_range_min_hz`(newValue) }
+    public var `rangeMinHz`: Double {
+        get { `getRangeMinHz`() }
+        set { `setRangeMinHz`(newValue) }
     }
-    public var `range_max_hz`: Double {
-        get { `get_range_max_hz`() }
-        set { `set_range_max_hz`(newValue) }
+    public var `rangeMaxHz`: Double {
+        get { `getRangeMaxHz`() }
+        set { `setRangeMaxHz`(newValue) }
     }
-    public var `rate_hz`: Double {
-        get { `get_rate_hz`() }
-        set { `set_rate_hz`(newValue) }
+    public var `rateHz`: Double {
+        get { `getRateHz`() }
+        set { `setRateHz`(newValue) }
     }
     public var `feedback`: Double {
-        get { `get_feedback`() }
-        set { `set_feedback`(newValue) }
+        get { `getFeedback`() }
+        set { `setFeedback`(newValue) }
     }
     public var `depth`: Double {
-        get { `get_depth`() }
-        set { `set_depth`(newValue) }
+        get { `getDepth`() }
+        set { `setDepth`(newValue) }
     }
 }
 extension AudioEffectPitchShift {
-    public var `pitch_scale`: Double {
-        get { `get_pitch_scale`() }
-        set { `set_pitch_scale`(newValue) }
+    public var `pitchScale`: Double {
+        get { `getPitchScale`() }
+        set { `setPitchScale`(newValue) }
     }
-    public var `fft_size`: AudioEffectPitchShift.FFTSize {
-        get { `get_fft_size`() }
-        set { `set_fft_size`(newValue) }
+    public var `fftSize`: AudioEffectPitchShift.FFTSize {
+        get { `getFftSize`() }
+        set { `setFftSize`(newValue) }
     }
 }
 extension AudioEffectRecord {
     public var `format`: AudioStreamWAV.Format {
-        get { `get_format`() }
-        set { `set_format`(newValue) }
+        get { `getFormat`() }
+        set { `setFormat`(newValue) }
     }
 }
 extension AudioEffectReverb {
-    public var `predelay_msec`: Double {
-        get { `get_predelay_msec`() }
-        set { `set_predelay_msec`(newValue) }
+    public var `predelayMsec`: Double {
+        get { `getPredelayMsec`() }
+        set { `setPredelayMsec`(newValue) }
     }
-    public var `predelay_feedback`: Double {
-        get { `get_predelay_feedback`() }
-        set { `set_predelay_feedback`(newValue) }
+    public var `predelayFeedback`: Double {
+        get { `getPredelayFeedback`() }
+        set { `setPredelayFeedback`(newValue) }
     }
-    public var `room_size`: Double {
-        get { `get_room_size`() }
-        set { `set_room_size`(newValue) }
+    public var `roomSize`: Double {
+        get { `getRoomSize`() }
+        set { `setRoomSize`(newValue) }
     }
     public var `damping`: Double {
-        get { `get_damping`() }
-        set { `set_damping`(newValue) }
+        get { `getDamping`() }
+        set { `setDamping`(newValue) }
     }
     public var `spread`: Double {
-        get { `get_spread`() }
-        set { `set_spread`(newValue) }
+        get { `getSpread`() }
+        set { `setSpread`(newValue) }
     }
     public var `hipass`: Double {
-        get { `get_hpf`() }
-        set { `set_hpf`(newValue) }
+        get { `getHpf`() }
+        set { `setHpf`(newValue) }
     }
     public var `dry`: Double {
-        get { `get_dry`() }
-        set { `set_dry`(newValue) }
+        get { `getDry`() }
+        set { `setDry`(newValue) }
     }
     public var `wet`: Double {
-        get { `get_wet`() }
-        set { `set_wet`(newValue) }
+        get { `getWet`() }
+        set { `setWet`(newValue) }
     }
 }
 extension AudioEffectSpectrumAnalyzer {
-    public var `buffer_length`: Double {
-        get { `get_buffer_length`() }
-        set { `set_buffer_length`(newValue) }
+    public var `bufferLength`: Double {
+        get { `getBufferLength`() }
+        set { `setBufferLength`(newValue) }
     }
-    public var `fft_size`: AudioEffectSpectrumAnalyzer.FFTSize {
-        get { `get_fft_size`() }
-        set { `set_fft_size`(newValue) }
+    public var `fftSize`: AudioEffectSpectrumAnalyzer.FFTSize {
+        get { `getFftSize`() }
+        set { `setFftSize`(newValue) }
     }
 }
 extension AudioEffectStereoEnhance {
-    public var `pan_pullout`: Double {
-        get { `get_pan_pullout`() }
-        set { `set_pan_pullout`(newValue) }
+    public var `panPullout`: Double {
+        get { `getPanPullout`() }
+        set { `setPanPullout`(newValue) }
     }
-    public var `time_pullout_ms`: Double {
-        get { `get_time_pullout`() }
-        set { `set_time_pullout`(newValue) }
+    public var `timePulloutMs`: Double {
+        get { `getTimePullout`() }
+        set { `setTimePullout`(newValue) }
     }
     public var `surround`: Double {
-        get { `get_surround`() }
-        set { `set_surround`(newValue) }
+        get { `getSurround`() }
+        set { `setSurround`(newValue) }
     }
 }
 extension AudioListener3D {
-    public var `doppler_tracking`: AudioListener3D.DopplerTracking {
-        get { `get_doppler_tracking`() }
-        set { `set_doppler_tracking`(newValue) }
+    public var `dopplerTracking`: AudioListener3D.DopplerTracking {
+        get { `getDopplerTracking`() }
+        set { `setDopplerTracking`(newValue) }
     }
 }
 extension AudioServer {
-    public var `bus_count`: Int64 {
-        get { `get_bus_count`() }
-        set { `set_bus_count`(newValue) }
+    public var `busCount`: Int64 {
+        get { `getBusCount`() }
+        set { `setBusCount`(newValue) }
     }
-    public var `output_device`: GodotString {
-        get { `get_output_device`() }
-        set { `set_output_device`(newValue) }
+    public var `outputDevice`: GodotString {
+        get { `getOutputDevice`() }
+        set { `setOutputDevice`(newValue) }
     }
-    public var `input_device`: GodotString {
-        get { `get_input_device`() }
-        set { `set_input_device`(newValue) }
+    public var `inputDevice`: GodotString {
+        get { `getInputDevice`() }
+        set { `setInputDevice`(newValue) }
     }
-    public var `playback_speed_scale`: Double {
-        get { `get_playback_speed_scale`() }
-        set { `set_playback_speed_scale`(newValue) }
+    public var `playbackSpeedScale`: Double {
+        get { `getPlaybackSpeedScale`() }
+        set { `setPlaybackSpeedScale`(newValue) }
     }
 }
 extension AudioStreamGenerator {
-    public var `mix_rate_mode`: AudioStreamGenerator.AudioStreamGeneratorMixRate {
-        get { `get_mix_rate_mode`() }
-        set { `set_mix_rate_mode`(newValue) }
+    public var `mixRateMode`: AudioStreamGenerator.AudioStreamGeneratorMixRate {
+        get { `getMixRateMode`() }
+        set { `setMixRateMode`(newValue) }
     }
-    public var `mix_rate`: Double {
-        get { `get_mix_rate`() }
-        set { `set_mix_rate`(newValue) }
+    public var `mixRate`: Double {
+        get { `getMixRate`() }
+        set { `setMixRate`(newValue) }
     }
-    public var `buffer_length`: Double {
-        get { `get_buffer_length`() }
-        set { `set_buffer_length`(newValue) }
+    public var `bufferLength`: Double {
+        get { `getBufferLength`() }
+        set { `setBufferLength`(newValue) }
     }
 }
 extension AudioStreamInteractive {
-    public var `clip_count`: Int64 {
-        get { `get_clip_count`() }
-        set { `set_clip_count`(newValue) }
+    public var `clipCount`: Int64 {
+        get { `getClipCount`() }
+        set { `setClipCount`(newValue) }
     }
-    public var `initial_clip`: Int64 {
-        get { `get_initial_clip`() }
-        set { `set_initial_clip`(newValue) }
+    public var `initialClip`: Int64 {
+        get { `getInitialClip`() }
+        set { `setInitialClip`(newValue) }
     }
 }
 extension AudioStreamMP3 {
     public var `data`: GodotPackedByteArray {
-        get { `get_data`() }
-        set { `set_data`(newValue) }
+        get { `getData`() }
+        set { `setData`(newValue) }
     }
     public var `bpm`: Double {
-        get { `get_bpm`() }
-        set { `set_bpm`(newValue) }
+        get { `getBpm`() }
+        set { `setBpm`(newValue) }
     }
-    public var `beat_count`: Int64 {
-        get { `get_beat_count`() }
-        set { `set_beat_count`(newValue) }
+    public var `beatCount`: Int64 {
+        get { `getBeatCount`() }
+        set { `setBeatCount`(newValue) }
     }
-    public var `bar_beats`: Int64 {
-        get { `get_bar_beats`() }
-        set { `set_bar_beats`(newValue) }
+    public var `barBeats`: Int64 {
+        get { `getBarBeats`() }
+        set { `setBarBeats`(newValue) }
     }
     public var `loop`: Bool {
-        get { `has_loop`() }
-        set { `set_loop`(newValue) }
+        get { `hasLoop`() }
+        set { `setLoop`(newValue) }
     }
-    public var `loop_offset`: Double {
-        get { `get_loop_offset`() }
-        set { `set_loop_offset`(newValue) }
+    public var `loopOffset`: Double {
+        get { `getLoopOffset`() }
+        set { `setLoopOffset`(newValue) }
     }
 }
 extension AudioStreamOggVorbis {
     public var `bpm`: Double {
-        get { `get_bpm`() }
-        set { `set_bpm`(newValue) }
+        get { `getBpm`() }
+        set { `setBpm`(newValue) }
     }
-    public var `beat_count`: Int64 {
-        get { `get_beat_count`() }
-        set { `set_beat_count`(newValue) }
+    public var `beatCount`: Int64 {
+        get { `getBeatCount`() }
+        set { `setBeatCount`(newValue) }
     }
-    public var `bar_beats`: Int64 {
-        get { `get_bar_beats`() }
-        set { `set_bar_beats`(newValue) }
+    public var `barBeats`: Int64 {
+        get { `getBarBeats`() }
+        set { `setBarBeats`(newValue) }
     }
     public var `tags`: GodotDictionary {
-        get { `get_tags`() }
-        set { `set_tags`(newValue) }
+        get { `getTags`() }
+        set { `setTags`(newValue) }
     }
     public var `loop`: Bool {
-        get { `has_loop`() }
-        set { `set_loop`(newValue) }
+        get { `hasLoop`() }
+        set { `setLoop`(newValue) }
     }
-    public var `loop_offset`: Double {
-        get { `get_loop_offset`() }
-        set { `set_loop_offset`(newValue) }
+    public var `loopOffset`: Double {
+        get { `getLoopOffset`() }
+        set { `setLoopOffset`(newValue) }
     }
 }
 extension AudioStreamPlayer {
     public var `stream`: AudioStream? {
-        get { `get_stream`() }
-        set { `set_stream`(newValue) }
+        get { `getStream`() }
+        set { `setStream`(newValue) }
     }
-    public var `volume_db`: Double {
-        get { `get_volume_db`() }
-        set { `set_volume_db`(newValue) }
+    public var `volumeDb`: Double {
+        get { `getVolumeDb`() }
+        set { `setVolumeDb`(newValue) }
     }
-    public var `volume_linear`: Double {
-        get { `get_volume_linear`() }
-        set { `set_volume_linear`(newValue) }
+    public var `volumeLinear`: Double {
+        get { `getVolumeLinear`() }
+        set { `setVolumeLinear`(newValue) }
     }
-    public var `pitch_scale`: Double {
-        get { `get_pitch_scale`() }
-        set { `set_pitch_scale`(newValue) }
+    public var `pitchScale`: Double {
+        get { `getPitchScale`() }
+        set { `setPitchScale`(newValue) }
     }
     public var `playing`: Bool {
-        get { `is_playing`() }
-        set { `set_playing`(newValue) }
+        get { `isPlaying`() }
+        set { `setPlaying`(newValue) }
     }
     public var `autoplay`: Bool {
-        get { `is_autoplay_enabled`() }
-        set { `set_autoplay`(newValue) }
+        get { `isAutoplayEnabled`() }
+        set { `setAutoplay`(newValue) }
     }
-    public var `stream_paused`: Bool {
-        get { `get_stream_paused`() }
-        set { `set_stream_paused`(newValue) }
+    public var `streamPaused`: Bool {
+        get { `getStreamPaused`() }
+        set { `setStreamPaused`(newValue) }
     }
-    public var `mix_target`: AudioStreamPlayer.MixTarget {
-        get { `get_mix_target`() }
-        set { `set_mix_target`(newValue) }
+    public var `mixTarget`: AudioStreamPlayer.MixTarget {
+        get { `getMixTarget`() }
+        set { `setMixTarget`(newValue) }
     }
-    public var `max_polyphony`: Int64 {
-        get { `get_max_polyphony`() }
-        set { `set_max_polyphony`(newValue) }
+    public var `maxPolyphony`: Int64 {
+        get { `getMaxPolyphony`() }
+        set { `setMaxPolyphony`(newValue) }
     }
     public var `bus`: GodotStringName {
-        get { `get_bus`() }
-        set { `set_bus`(newValue) }
+        get { `getBus`() }
+        set { `setBus`(newValue) }
     }
-    public var `playback_type`: AudioServer.PlaybackType {
-        get { `get_playback_type`() }
-        set { `set_playback_type`(newValue) }
+    public var `playbackType`: AudioServer.PlaybackType {
+        get { `getPlaybackType`() }
+        set { `setPlaybackType`(newValue) }
     }
 }
 extension AudioStreamPlayer2D {
     public var `stream`: AudioStream? {
-        get { `get_stream`() }
-        set { `set_stream`(newValue) }
+        get { `getStream`() }
+        set { `setStream`(newValue) }
     }
-    public var `volume_db`: Double {
-        get { `get_volume_db`() }
-        set { `set_volume_db`(newValue) }
+    public var `volumeDb`: Double {
+        get { `getVolumeDb`() }
+        set { `setVolumeDb`(newValue) }
     }
-    public var `volume_linear`: Double {
-        get { `get_volume_linear`() }
-        set { `set_volume_linear`(newValue) }
+    public var `volumeLinear`: Double {
+        get { `getVolumeLinear`() }
+        set { `setVolumeLinear`(newValue) }
     }
-    public var `pitch_scale`: Double {
-        get { `get_pitch_scale`() }
-        set { `set_pitch_scale`(newValue) }
+    public var `pitchScale`: Double {
+        get { `getPitchScale`() }
+        set { `setPitchScale`(newValue) }
     }
     public var `playing`: Bool {
-        get { `is_playing`() }
-        set { `set_playing`(newValue) }
+        get { `isPlaying`() }
+        set { `setPlaying`(newValue) }
     }
     public var `autoplay`: Bool {
-        get { `is_autoplay_enabled`() }
-        set { `set_autoplay`(newValue) }
+        get { `isAutoplayEnabled`() }
+        set { `setAutoplay`(newValue) }
     }
-    public var `stream_paused`: Bool {
-        get { `get_stream_paused`() }
-        set { `set_stream_paused`(newValue) }
+    public var `streamPaused`: Bool {
+        get { `getStreamPaused`() }
+        set { `setStreamPaused`(newValue) }
     }
-    public var `max_distance`: Double {
-        get { `get_max_distance`() }
-        set { `set_max_distance`(newValue) }
+    public var `maxDistance`: Double {
+        get { `getMaxDistance`() }
+        set { `setMaxDistance`(newValue) }
     }
     public var `attenuation`: Double {
-        get { `get_attenuation`() }
-        set { `set_attenuation`(newValue) }
+        get { `getAttenuation`() }
+        set { `setAttenuation`(newValue) }
     }
-    public var `max_polyphony`: Int64 {
-        get { `get_max_polyphony`() }
-        set { `set_max_polyphony`(newValue) }
+    public var `maxPolyphony`: Int64 {
+        get { `getMaxPolyphony`() }
+        set { `setMaxPolyphony`(newValue) }
     }
-    public var `panning_strength`: Double {
-        get { `get_panning_strength`() }
-        set { `set_panning_strength`(newValue) }
+    public var `panningStrength`: Double {
+        get { `getPanningStrength`() }
+        set { `setPanningStrength`(newValue) }
     }
     public var `bus`: GodotStringName {
-        get { `get_bus`() }
-        set { `set_bus`(newValue) }
+        get { `getBus`() }
+        set { `setBus`(newValue) }
     }
-    public var `area_mask`: Int64 {
-        get { `get_area_mask`() }
-        set { `set_area_mask`(newValue) }
+    public var `areaMask`: Int64 {
+        get { `getAreaMask`() }
+        set { `setAreaMask`(newValue) }
     }
-    public var `playback_type`: AudioServer.PlaybackType {
-        get { `get_playback_type`() }
-        set { `set_playback_type`(newValue) }
+    public var `playbackType`: AudioServer.PlaybackType {
+        get { `getPlaybackType`() }
+        set { `setPlaybackType`(newValue) }
     }
 }
 extension AudioStreamPlayer3D {
     public var `stream`: AudioStream? {
-        get { `get_stream`() }
-        set { `set_stream`(newValue) }
+        get { `getStream`() }
+        set { `setStream`(newValue) }
     }
-    public var `attenuation_model`: AudioStreamPlayer3D.AttenuationModel {
-        get { `get_attenuation_model`() }
-        set { `set_attenuation_model`(newValue) }
+    public var `attenuationModel`: AudioStreamPlayer3D.AttenuationModel {
+        get { `getAttenuationModel`() }
+        set { `setAttenuationModel`(newValue) }
     }
-    public var `volume_db`: Double {
-        get { `get_volume_db`() }
-        set { `set_volume_db`(newValue) }
+    public var `volumeDb`: Double {
+        get { `getVolumeDb`() }
+        set { `setVolumeDb`(newValue) }
     }
-    public var `volume_linear`: Double {
-        get { `get_volume_linear`() }
-        set { `set_volume_linear`(newValue) }
+    public var `volumeLinear`: Double {
+        get { `getVolumeLinear`() }
+        set { `setVolumeLinear`(newValue) }
     }
-    public var `unit_size`: Double {
-        get { `get_unit_size`() }
-        set { `set_unit_size`(newValue) }
+    public var `unitSize`: Double {
+        get { `getUnitSize`() }
+        set { `setUnitSize`(newValue) }
     }
-    public var `max_db`: Double {
-        get { `get_max_db`() }
-        set { `set_max_db`(newValue) }
+    public var `maxDb`: Double {
+        get { `getMaxDb`() }
+        set { `setMaxDb`(newValue) }
     }
-    public var `pitch_scale`: Double {
-        get { `get_pitch_scale`() }
-        set { `set_pitch_scale`(newValue) }
+    public var `pitchScale`: Double {
+        get { `getPitchScale`() }
+        set { `setPitchScale`(newValue) }
     }
     public var `playing`: Bool {
-        get { `is_playing`() }
-        set { `set_playing`(newValue) }
+        get { `isPlaying`() }
+        set { `setPlaying`(newValue) }
     }
     public var `autoplay`: Bool {
-        get { `is_autoplay_enabled`() }
-        set { `set_autoplay`(newValue) }
+        get { `isAutoplayEnabled`() }
+        set { `setAutoplay`(newValue) }
     }
-    public var `stream_paused`: Bool {
-        get { `get_stream_paused`() }
-        set { `set_stream_paused`(newValue) }
+    public var `streamPaused`: Bool {
+        get { `getStreamPaused`() }
+        set { `setStreamPaused`(newValue) }
     }
-    public var `max_distance`: Double {
-        get { `get_max_distance`() }
-        set { `set_max_distance`(newValue) }
+    public var `maxDistance`: Double {
+        get { `getMaxDistance`() }
+        set { `setMaxDistance`(newValue) }
     }
-    public var `max_polyphony`: Int64 {
-        get { `get_max_polyphony`() }
-        set { `set_max_polyphony`(newValue) }
+    public var `maxPolyphony`: Int64 {
+        get { `getMaxPolyphony`() }
+        set { `setMaxPolyphony`(newValue) }
     }
-    public var `panning_strength`: Double {
-        get { `get_panning_strength`() }
-        set { `set_panning_strength`(newValue) }
+    public var `panningStrength`: Double {
+        get { `getPanningStrength`() }
+        set { `setPanningStrength`(newValue) }
     }
     public var `bus`: GodotStringName {
-        get { `get_bus`() }
-        set { `set_bus`(newValue) }
+        get { `getBus`() }
+        set { `setBus`(newValue) }
     }
-    public var `area_mask`: Int64 {
-        get { `get_area_mask`() }
-        set { `set_area_mask`(newValue) }
+    public var `areaMask`: Int64 {
+        get { `getAreaMask`() }
+        set { `setAreaMask`(newValue) }
     }
-    public var `playback_type`: AudioServer.PlaybackType {
-        get { `get_playback_type`() }
-        set { `set_playback_type`(newValue) }
+    public var `playbackType`: AudioServer.PlaybackType {
+        get { `getPlaybackType`() }
+        set { `setPlaybackType`(newValue) }
     }
-    public var `emission_angle_enabled`: Bool {
-        get { `is_emission_angle_enabled`() }
-        set { `set_emission_angle_enabled`(newValue) }
+    public var `emissionAngleEnabled`: Bool {
+        get { `isEmissionAngleEnabled`() }
+        set { `setEmissionAngleEnabled`(newValue) }
     }
-    public var `emission_angle_degrees`: Double {
-        get { `get_emission_angle`() }
-        set { `set_emission_angle`(newValue) }
+    public var `emissionAngleDegrees`: Double {
+        get { `getEmissionAngle`() }
+        set { `setEmissionAngle`(newValue) }
     }
-    public var `emission_angle_filter_attenuation_db`: Double {
-        get { `get_emission_angle_filter_attenuation_db`() }
-        set { `set_emission_angle_filter_attenuation_db`(newValue) }
+    public var `emissionAngleFilterAttenuationDb`: Double {
+        get { `getEmissionAngleFilterAttenuationDb`() }
+        set { `setEmissionAngleFilterAttenuationDb`(newValue) }
     }
-    public var `attenuation_filter_cutoff_hz`: Double {
-        get { `get_attenuation_filter_cutoff_hz`() }
-        set { `set_attenuation_filter_cutoff_hz`(newValue) }
+    public var `attenuationFilterCutoffHz`: Double {
+        get { `getAttenuationFilterCutoffHz`() }
+        set { `setAttenuationFilterCutoffHz`(newValue) }
     }
-    public var `attenuation_filter_db`: Double {
-        get { `get_attenuation_filter_db`() }
-        set { `set_attenuation_filter_db`(newValue) }
+    public var `attenuationFilterDb`: Double {
+        get { `getAttenuationFilterDb`() }
+        set { `setAttenuationFilterDb`(newValue) }
     }
-    public var `doppler_tracking`: AudioStreamPlayer3D.DopplerTracking {
-        get { `get_doppler_tracking`() }
-        set { `set_doppler_tracking`(newValue) }
+    public var `dopplerTracking`: AudioStreamPlayer3D.DopplerTracking {
+        get { `getDopplerTracking`() }
+        set { `setDopplerTracking`(newValue) }
     }
 }
 extension AudioStreamPlaylist {
     public var `shuffle`: Bool {
-        get { `get_shuffle`() }
-        set { `set_shuffle`(newValue) }
+        get { `getShuffle`() }
+        set { `setShuffle`(newValue) }
     }
     public var `loop`: Bool {
-        get { `has_loop`() }
-        set { `set_loop`(newValue) }
-    }
-    public var `fade_time`: Double {
-        get { `get_fade_time`() }
-        set { `set_fade_time`(newValue) }
-    }
-    public var `stream_count`: Int64 {
-        get { `get_stream_count`() }
-        set { `set_stream_count`(newValue) }
-    }
-    public var `stream_0`: AudioStream? {
-        get { `get_list_stream`(0) }
-        set { `set_list_stream`(0, newValue) }
-    }
-    public var `stream_1`: AudioStream? {
-        get { `get_list_stream`(1) }
-        set { `set_list_stream`(1, newValue) }
-    }
-    public var `stream_2`: AudioStream? {
-        get { `get_list_stream`(2) }
-        set { `set_list_stream`(2, newValue) }
-    }
-    public var `stream_3`: AudioStream? {
-        get { `get_list_stream`(3) }
-        set { `set_list_stream`(3, newValue) }
-    }
-    public var `stream_4`: AudioStream? {
-        get { `get_list_stream`(4) }
-        set { `set_list_stream`(4, newValue) }
-    }
-    public var `stream_5`: AudioStream? {
-        get { `get_list_stream`(5) }
-        set { `set_list_stream`(5, newValue) }
-    }
-    public var `stream_6`: AudioStream? {
-        get { `get_list_stream`(6) }
-        set { `set_list_stream`(6, newValue) }
-    }
-    public var `stream_7`: AudioStream? {
-        get { `get_list_stream`(7) }
-        set { `set_list_stream`(7, newValue) }
-    }
-    public var `stream_8`: AudioStream? {
-        get { `get_list_stream`(8) }
-        set { `set_list_stream`(8, newValue) }
-    }
-    public var `stream_9`: AudioStream? {
-        get { `get_list_stream`(9) }
-        set { `set_list_stream`(9, newValue) }
-    }
-    public var `stream_10`: AudioStream? {
-        get { `get_list_stream`(10) }
-        set { `set_list_stream`(10, newValue) }
-    }
-    public var `stream_11`: AudioStream? {
-        get { `get_list_stream`(11) }
-        set { `set_list_stream`(11, newValue) }
-    }
-    public var `stream_12`: AudioStream? {
-        get { `get_list_stream`(12) }
-        set { `set_list_stream`(12, newValue) }
-    }
-    public var `stream_13`: AudioStream? {
-        get { `get_list_stream`(13) }
-        set { `set_list_stream`(13, newValue) }
-    }
-    public var `stream_14`: AudioStream? {
-        get { `get_list_stream`(14) }
-        set { `set_list_stream`(14, newValue) }
-    }
-    public var `stream_15`: AudioStream? {
-        get { `get_list_stream`(15) }
-        set { `set_list_stream`(15, newValue) }
-    }
-    public var `stream_16`: AudioStream? {
-        get { `get_list_stream`(16) }
-        set { `set_list_stream`(16, newValue) }
-    }
-    public var `stream_17`: AudioStream? {
-        get { `get_list_stream`(17) }
-        set { `set_list_stream`(17, newValue) }
-    }
-    public var `stream_18`: AudioStream? {
-        get { `get_list_stream`(18) }
-        set { `set_list_stream`(18, newValue) }
-    }
-    public var `stream_19`: AudioStream? {
-        get { `get_list_stream`(19) }
-        set { `set_list_stream`(19, newValue) }
-    }
-    public var `stream_20`: AudioStream? {
-        get { `get_list_stream`(20) }
-        set { `set_list_stream`(20, newValue) }
-    }
-    public var `stream_21`: AudioStream? {
-        get { `get_list_stream`(21) }
-        set { `set_list_stream`(21, newValue) }
-    }
-    public var `stream_22`: AudioStream? {
-        get { `get_list_stream`(22) }
-        set { `set_list_stream`(22, newValue) }
-    }
-    public var `stream_23`: AudioStream? {
-        get { `get_list_stream`(23) }
-        set { `set_list_stream`(23, newValue) }
-    }
-    public var `stream_24`: AudioStream? {
-        get { `get_list_stream`(24) }
-        set { `set_list_stream`(24, newValue) }
-    }
-    public var `stream_25`: AudioStream? {
-        get { `get_list_stream`(25) }
-        set { `set_list_stream`(25, newValue) }
-    }
-    public var `stream_26`: AudioStream? {
-        get { `get_list_stream`(26) }
-        set { `set_list_stream`(26, newValue) }
-    }
-    public var `stream_27`: AudioStream? {
-        get { `get_list_stream`(27) }
-        set { `set_list_stream`(27, newValue) }
-    }
-    public var `stream_28`: AudioStream? {
-        get { `get_list_stream`(28) }
-        set { `set_list_stream`(28, newValue) }
-    }
-    public var `stream_29`: AudioStream? {
-        get { `get_list_stream`(29) }
-        set { `set_list_stream`(29, newValue) }
-    }
-    public var `stream_30`: AudioStream? {
-        get { `get_list_stream`(30) }
-        set { `set_list_stream`(30, newValue) }
-    }
-    public var `stream_31`: AudioStream? {
-        get { `get_list_stream`(31) }
-        set { `set_list_stream`(31, newValue) }
-    }
-    public var `stream_32`: AudioStream? {
-        get { `get_list_stream`(32) }
-        set { `set_list_stream`(32, newValue) }
-    }
-    public var `stream_33`: AudioStream? {
-        get { `get_list_stream`(33) }
-        set { `set_list_stream`(33, newValue) }
-    }
-    public var `stream_34`: AudioStream? {
-        get { `get_list_stream`(34) }
-        set { `set_list_stream`(34, newValue) }
-    }
-    public var `stream_35`: AudioStream? {
-        get { `get_list_stream`(35) }
-        set { `set_list_stream`(35, newValue) }
-    }
-    public var `stream_36`: AudioStream? {
-        get { `get_list_stream`(36) }
-        set { `set_list_stream`(36, newValue) }
-    }
-    public var `stream_37`: AudioStream? {
-        get { `get_list_stream`(37) }
-        set { `set_list_stream`(37, newValue) }
-    }
-    public var `stream_38`: AudioStream? {
-        get { `get_list_stream`(38) }
-        set { `set_list_stream`(38, newValue) }
-    }
-    public var `stream_39`: AudioStream? {
-        get { `get_list_stream`(39) }
-        set { `set_list_stream`(39, newValue) }
-    }
-    public var `stream_40`: AudioStream? {
-        get { `get_list_stream`(40) }
-        set { `set_list_stream`(40, newValue) }
-    }
-    public var `stream_41`: AudioStream? {
-        get { `get_list_stream`(41) }
-        set { `set_list_stream`(41, newValue) }
-    }
-    public var `stream_42`: AudioStream? {
-        get { `get_list_stream`(42) }
-        set { `set_list_stream`(42, newValue) }
-    }
-    public var `stream_43`: AudioStream? {
-        get { `get_list_stream`(43) }
-        set { `set_list_stream`(43, newValue) }
-    }
-    public var `stream_44`: AudioStream? {
-        get { `get_list_stream`(44) }
-        set { `set_list_stream`(44, newValue) }
-    }
-    public var `stream_45`: AudioStream? {
-        get { `get_list_stream`(45) }
-        set { `set_list_stream`(45, newValue) }
-    }
-    public var `stream_46`: AudioStream? {
-        get { `get_list_stream`(46) }
-        set { `set_list_stream`(46, newValue) }
-    }
-    public var `stream_47`: AudioStream? {
-        get { `get_list_stream`(47) }
-        set { `set_list_stream`(47, newValue) }
-    }
-    public var `stream_48`: AudioStream? {
-        get { `get_list_stream`(48) }
-        set { `set_list_stream`(48, newValue) }
-    }
-    public var `stream_49`: AudioStream? {
-        get { `get_list_stream`(49) }
-        set { `set_list_stream`(49, newValue) }
-    }
-    public var `stream_50`: AudioStream? {
-        get { `get_list_stream`(50) }
-        set { `set_list_stream`(50, newValue) }
-    }
-    public var `stream_51`: AudioStream? {
-        get { `get_list_stream`(51) }
-        set { `set_list_stream`(51, newValue) }
-    }
-    public var `stream_52`: AudioStream? {
-        get { `get_list_stream`(52) }
-        set { `set_list_stream`(52, newValue) }
-    }
-    public var `stream_53`: AudioStream? {
-        get { `get_list_stream`(53) }
-        set { `set_list_stream`(53, newValue) }
-    }
-    public var `stream_54`: AudioStream? {
-        get { `get_list_stream`(54) }
-        set { `set_list_stream`(54, newValue) }
-    }
-    public var `stream_55`: AudioStream? {
-        get { `get_list_stream`(55) }
-        set { `set_list_stream`(55, newValue) }
-    }
-    public var `stream_56`: AudioStream? {
-        get { `get_list_stream`(56) }
-        set { `set_list_stream`(56, newValue) }
-    }
-    public var `stream_57`: AudioStream? {
-        get { `get_list_stream`(57) }
-        set { `set_list_stream`(57, newValue) }
-    }
-    public var `stream_58`: AudioStream? {
-        get { `get_list_stream`(58) }
-        set { `set_list_stream`(58, newValue) }
-    }
-    public var `stream_59`: AudioStream? {
-        get { `get_list_stream`(59) }
-        set { `set_list_stream`(59, newValue) }
-    }
-    public var `stream_60`: AudioStream? {
-        get { `get_list_stream`(60) }
-        set { `set_list_stream`(60, newValue) }
-    }
-    public var `stream_61`: AudioStream? {
-        get { `get_list_stream`(61) }
-        set { `set_list_stream`(61, newValue) }
-    }
-    public var `stream_62`: AudioStream? {
-        get { `get_list_stream`(62) }
-        set { `set_list_stream`(62, newValue) }
-    }
-    public var `stream_63`: AudioStream? {
-        get { `get_list_stream`(63) }
-        set { `set_list_stream`(63, newValue) }
+        get { `hasLoop`() }
+        set { `setLoop`(newValue) }
+    }
+    public var `fadeTime`: Double {
+        get { `getFadeTime`() }
+        set { `setFadeTime`(newValue) }
+    }
+    public var `streamCount`: Int64 {
+        get { `getStreamCount`() }
+        set { `setStreamCount`(newValue) }
+    }
+    public var `stream0`: AudioStream? {
+        get { `getListStream`(0) }
+        set { `setListStream`(0, newValue) }
+    }
+    public var `stream1`: AudioStream? {
+        get { `getListStream`(1) }
+        set { `setListStream`(1, newValue) }
+    }
+    public var `stream2`: AudioStream? {
+        get { `getListStream`(2) }
+        set { `setListStream`(2, newValue) }
+    }
+    public var `stream3`: AudioStream? {
+        get { `getListStream`(3) }
+        set { `setListStream`(3, newValue) }
+    }
+    public var `stream4`: AudioStream? {
+        get { `getListStream`(4) }
+        set { `setListStream`(4, newValue) }
+    }
+    public var `stream5`: AudioStream? {
+        get { `getListStream`(5) }
+        set { `setListStream`(5, newValue) }
+    }
+    public var `stream6`: AudioStream? {
+        get { `getListStream`(6) }
+        set { `setListStream`(6, newValue) }
+    }
+    public var `stream7`: AudioStream? {
+        get { `getListStream`(7) }
+        set { `setListStream`(7, newValue) }
+    }
+    public var `stream8`: AudioStream? {
+        get { `getListStream`(8) }
+        set { `setListStream`(8, newValue) }
+    }
+    public var `stream9`: AudioStream? {
+        get { `getListStream`(9) }
+        set { `setListStream`(9, newValue) }
+    }
+    public var `stream10`: AudioStream? {
+        get { `getListStream`(10) }
+        set { `setListStream`(10, newValue) }
+    }
+    public var `stream11`: AudioStream? {
+        get { `getListStream`(11) }
+        set { `setListStream`(11, newValue) }
+    }
+    public var `stream12`: AudioStream? {
+        get { `getListStream`(12) }
+        set { `setListStream`(12, newValue) }
+    }
+    public var `stream13`: AudioStream? {
+        get { `getListStream`(13) }
+        set { `setListStream`(13, newValue) }
+    }
+    public var `stream14`: AudioStream? {
+        get { `getListStream`(14) }
+        set { `setListStream`(14, newValue) }
+    }
+    public var `stream15`: AudioStream? {
+        get { `getListStream`(15) }
+        set { `setListStream`(15, newValue) }
+    }
+    public var `stream16`: AudioStream? {
+        get { `getListStream`(16) }
+        set { `setListStream`(16, newValue) }
+    }
+    public var `stream17`: AudioStream? {
+        get { `getListStream`(17) }
+        set { `setListStream`(17, newValue) }
+    }
+    public var `stream18`: AudioStream? {
+        get { `getListStream`(18) }
+        set { `setListStream`(18, newValue) }
+    }
+    public var `stream19`: AudioStream? {
+        get { `getListStream`(19) }
+        set { `setListStream`(19, newValue) }
+    }
+    public var `stream20`: AudioStream? {
+        get { `getListStream`(20) }
+        set { `setListStream`(20, newValue) }
+    }
+    public var `stream21`: AudioStream? {
+        get { `getListStream`(21) }
+        set { `setListStream`(21, newValue) }
+    }
+    public var `stream22`: AudioStream? {
+        get { `getListStream`(22) }
+        set { `setListStream`(22, newValue) }
+    }
+    public var `stream23`: AudioStream? {
+        get { `getListStream`(23) }
+        set { `setListStream`(23, newValue) }
+    }
+    public var `stream24`: AudioStream? {
+        get { `getListStream`(24) }
+        set { `setListStream`(24, newValue) }
+    }
+    public var `stream25`: AudioStream? {
+        get { `getListStream`(25) }
+        set { `setListStream`(25, newValue) }
+    }
+    public var `stream26`: AudioStream? {
+        get { `getListStream`(26) }
+        set { `setListStream`(26, newValue) }
+    }
+    public var `stream27`: AudioStream? {
+        get { `getListStream`(27) }
+        set { `setListStream`(27, newValue) }
+    }
+    public var `stream28`: AudioStream? {
+        get { `getListStream`(28) }
+        set { `setListStream`(28, newValue) }
+    }
+    public var `stream29`: AudioStream? {
+        get { `getListStream`(29) }
+        set { `setListStream`(29, newValue) }
+    }
+    public var `stream30`: AudioStream? {
+        get { `getListStream`(30) }
+        set { `setListStream`(30, newValue) }
+    }
+    public var `stream31`: AudioStream? {
+        get { `getListStream`(31) }
+        set { `setListStream`(31, newValue) }
+    }
+    public var `stream32`: AudioStream? {
+        get { `getListStream`(32) }
+        set { `setListStream`(32, newValue) }
+    }
+    public var `stream33`: AudioStream? {
+        get { `getListStream`(33) }
+        set { `setListStream`(33, newValue) }
+    }
+    public var `stream34`: AudioStream? {
+        get { `getListStream`(34) }
+        set { `setListStream`(34, newValue) }
+    }
+    public var `stream35`: AudioStream? {
+        get { `getListStream`(35) }
+        set { `setListStream`(35, newValue) }
+    }
+    public var `stream36`: AudioStream? {
+        get { `getListStream`(36) }
+        set { `setListStream`(36, newValue) }
+    }
+    public var `stream37`: AudioStream? {
+        get { `getListStream`(37) }
+        set { `setListStream`(37, newValue) }
+    }
+    public var `stream38`: AudioStream? {
+        get { `getListStream`(38) }
+        set { `setListStream`(38, newValue) }
+    }
+    public var `stream39`: AudioStream? {
+        get { `getListStream`(39) }
+        set { `setListStream`(39, newValue) }
+    }
+    public var `stream40`: AudioStream? {
+        get { `getListStream`(40) }
+        set { `setListStream`(40, newValue) }
+    }
+    public var `stream41`: AudioStream? {
+        get { `getListStream`(41) }
+        set { `setListStream`(41, newValue) }
+    }
+    public var `stream42`: AudioStream? {
+        get { `getListStream`(42) }
+        set { `setListStream`(42, newValue) }
+    }
+    public var `stream43`: AudioStream? {
+        get { `getListStream`(43) }
+        set { `setListStream`(43, newValue) }
+    }
+    public var `stream44`: AudioStream? {
+        get { `getListStream`(44) }
+        set { `setListStream`(44, newValue) }
+    }
+    public var `stream45`: AudioStream? {
+        get { `getListStream`(45) }
+        set { `setListStream`(45, newValue) }
+    }
+    public var `stream46`: AudioStream? {
+        get { `getListStream`(46) }
+        set { `setListStream`(46, newValue) }
+    }
+    public var `stream47`: AudioStream? {
+        get { `getListStream`(47) }
+        set { `setListStream`(47, newValue) }
+    }
+    public var `stream48`: AudioStream? {
+        get { `getListStream`(48) }
+        set { `setListStream`(48, newValue) }
+    }
+    public var `stream49`: AudioStream? {
+        get { `getListStream`(49) }
+        set { `setListStream`(49, newValue) }
+    }
+    public var `stream50`: AudioStream? {
+        get { `getListStream`(50) }
+        set { `setListStream`(50, newValue) }
+    }
+    public var `stream51`: AudioStream? {
+        get { `getListStream`(51) }
+        set { `setListStream`(51, newValue) }
+    }
+    public var `stream52`: AudioStream? {
+        get { `getListStream`(52) }
+        set { `setListStream`(52, newValue) }
+    }
+    public var `stream53`: AudioStream? {
+        get { `getListStream`(53) }
+        set { `setListStream`(53, newValue) }
+    }
+    public var `stream54`: AudioStream? {
+        get { `getListStream`(54) }
+        set { `setListStream`(54, newValue) }
+    }
+    public var `stream55`: AudioStream? {
+        get { `getListStream`(55) }
+        set { `setListStream`(55, newValue) }
+    }
+    public var `stream56`: AudioStream? {
+        get { `getListStream`(56) }
+        set { `setListStream`(56, newValue) }
+    }
+    public var `stream57`: AudioStream? {
+        get { `getListStream`(57) }
+        set { `setListStream`(57, newValue) }
+    }
+    public var `stream58`: AudioStream? {
+        get { `getListStream`(58) }
+        set { `setListStream`(58, newValue) }
+    }
+    public var `stream59`: AudioStream? {
+        get { `getListStream`(59) }
+        set { `setListStream`(59, newValue) }
+    }
+    public var `stream60`: AudioStream? {
+        get { `getListStream`(60) }
+        set { `setListStream`(60, newValue) }
+    }
+    public var `stream61`: AudioStream? {
+        get { `getListStream`(61) }
+        set { `setListStream`(61, newValue) }
+    }
+    public var `stream62`: AudioStream? {
+        get { `getListStream`(62) }
+        set { `setListStream`(62, newValue) }
+    }
+    public var `stream63`: AudioStream? {
+        get { `getListStream`(63) }
+        set { `setListStream`(63, newValue) }
     }
 }
 extension AudioStreamPolyphonic {
     public var `polyphony`: Int64 {
-        get { `get_polyphony`() }
-        set { `set_polyphony`(newValue) }
+        get { `getPolyphony`() }
+        set { `setPolyphony`(newValue) }
     }
 }
 extension AudioStreamRandomizer {
-    public var `playback_mode`: AudioStreamRandomizer.PlaybackMode {
-        get { `get_playback_mode`() }
-        set { `set_playback_mode`(newValue) }
+    public var `playbackMode`: AudioStreamRandomizer.PlaybackMode {
+        get { `getPlaybackMode`() }
+        set { `setPlaybackMode`(newValue) }
     }
-    public var `random_pitch`: Double {
-        get { `get_random_pitch`() }
-        set { `set_random_pitch`(newValue) }
+    public var `randomPitch`: Double {
+        get { `getRandomPitch`() }
+        set { `setRandomPitch`(newValue) }
     }
-    public var `random_pitch_semitones`: Double {
-        get { `get_random_pitch_semitones`() }
-        set { `set_random_pitch_semitones`(newValue) }
+    public var `randomPitchSemitones`: Double {
+        get { `getRandomPitchSemitones`() }
+        set { `setRandomPitchSemitones`(newValue) }
     }
-    public var `random_volume_offset_db`: Double {
-        get { `get_random_volume_offset_db`() }
-        set { `set_random_volume_offset_db`(newValue) }
+    public var `randomVolumeOffsetDb`: Double {
+        get { `getRandomVolumeOffsetDb`() }
+        set { `setRandomVolumeOffsetDb`(newValue) }
     }
-    public var `streams_count`: Int64 {
-        get { `get_streams_count`() }
-        set { `set_streams_count`(newValue) }
+    public var `streamsCount`: Int64 {
+        get { `getStreamsCount`() }
+        set { `setStreamsCount`(newValue) }
     }
 }
 extension AudioStreamSynchronized {
-    public var `stream_count`: Int64 {
-        get { `get_stream_count`() }
-        set { `set_stream_count`(newValue) }
+    public var `streamCount`: Int64 {
+        get { `getStreamCount`() }
+        set { `setStreamCount`(newValue) }
     }
 }
 extension AudioStreamWAV {
     public var `data`: GodotPackedByteArray {
-        get { `get_data`() }
-        set { `set_data`(newValue) }
+        get { `getData`() }
+        set { `setData`(newValue) }
     }
     public var `format`: AudioStreamWAV.Format {
-        get { `get_format`() }
-        set { `set_format`(newValue) }
+        get { `getFormat`() }
+        set { `setFormat`(newValue) }
     }
-    public var `loop_mode`: AudioStreamWAV.LoopMode {
-        get { `get_loop_mode`() }
-        set { `set_loop_mode`(newValue) }
+    public var `loopMode`: AudioStreamWAV.LoopMode {
+        get { `getLoopMode`() }
+        set { `setLoopMode`(newValue) }
     }
-    public var `loop_begin`: Int64 {
-        get { `get_loop_begin`() }
-        set { `set_loop_begin`(newValue) }
+    public var `loopBegin`: Int64 {
+        get { `getLoopBegin`() }
+        set { `setLoopBegin`(newValue) }
     }
-    public var `loop_end`: Int64 {
-        get { `get_loop_end`() }
-        set { `set_loop_end`(newValue) }
+    public var `loopEnd`: Int64 {
+        get { `getLoopEnd`() }
+        set { `setLoopEnd`(newValue) }
     }
-    public var `mix_rate`: Int64 {
-        get { `get_mix_rate`() }
-        set { `set_mix_rate`(newValue) }
+    public var `mixRate`: Int64 {
+        get { `getMixRate`() }
+        set { `setMixRate`(newValue) }
     }
     public var `stereo`: Bool {
-        get { `is_stereo`() }
-        set { `set_stereo`(newValue) }
+        get { `isStereo`() }
+        set { `setStereo`(newValue) }
     }
     public var `tags`: GodotDictionary {
-        get { `get_tags`() }
-        set { `set_tags`(newValue) }
+        get { `getTags`() }
+        set { `setTags`(newValue) }
     }
 }
 extension BackBufferCopy {
-    public var `copy_mode`: BackBufferCopy.CopyMode {
-        get { `get_copy_mode`() }
-        set { `set_copy_mode`(newValue) }
+    public var `copyMode`: BackBufferCopy.CopyMode {
+        get { `getCopyMode`() }
+        set { `setCopyMode`(newValue) }
     }
     @inlinable
     public var `rect`: Rect2 {
-        get { `get_rect`() }
-        set { `set_rect`(newValue) }
+        get { `getRect`() }
+        set { `setRect`(newValue) }
     }
 }
 extension BaseButton {
     public var `disabled`: Bool {
-        get { `is_disabled`() }
-        set { `set_disabled`(newValue) }
+        get { `isDisabled`() }
+        set { `setDisabled`(newValue) }
     }
-    public var `toggle_mode`: Bool {
-        get { `is_toggle_mode`() }
-        set { `set_toggle_mode`(newValue) }
+    public var `toggleMode`: Bool {
+        get { `isToggleMode`() }
+        set { `setToggleMode`(newValue) }
     }
-    public var `button_pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+    public var `buttonPressed`: Bool {
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
-    public var `action_mode`: BaseButton.ActionMode {
-        get { `get_action_mode`() }
-        set { `set_action_mode`(newValue) }
+    public var `actionMode`: BaseButton.ActionMode {
+        get { `getActionMode`() }
+        set { `setActionMode`(newValue) }
     }
-    public var `button_mask`: Godot.MouseButtonMask {
-        get { `get_button_mask`() }
-        set { `set_button_mask`(newValue) }
+    public var `buttonMask`: Godot.MouseButtonMask {
+        get { `getButtonMask`() }
+        set { `setButtonMask`(newValue) }
     }
-    public var `keep_pressed_outside`: Bool {
-        get { `is_keep_pressed_outside`() }
-        set { `set_keep_pressed_outside`(newValue) }
+    public var `keepPressedOutside`: Bool {
+        get { `isKeepPressedOutside`() }
+        set { `setKeepPressedOutside`(newValue) }
     }
-    public var `button_group`: ButtonGroup? {
-        get { `get_button_group`() }
-        set { `set_button_group`(newValue) }
+    public var `buttonGroup`: ButtonGroup? {
+        get { `getButtonGroup`() }
+        set { `setButtonGroup`(newValue) }
     }
     public var `shortcut`: Shortcut? {
-        get { `get_shortcut`() }
-        set { `set_shortcut`(newValue) }
+        get { `getShortcut`() }
+        set { `setShortcut`(newValue) }
     }
-    public var `shortcut_feedback`: Bool {
-        get { `is_shortcut_feedback`() }
-        set { `set_shortcut_feedback`(newValue) }
+    public var `shortcutFeedback`: Bool {
+        get { `isShortcutFeedback`() }
+        set { `setShortcutFeedback`(newValue) }
     }
-    public var `shortcut_in_tooltip`: Bool {
-        get { `is_shortcut_in_tooltip_enabled`() }
-        set { `set_shortcut_in_tooltip`(newValue) }
+    public var `shortcutInTooltip`: Bool {
+        get { `isShortcutInTooltipEnabled`() }
+        set { `setShortcutInTooltip`(newValue) }
     }
 }
 extension BaseMaterial3D {
     public var `transparency`: BaseMaterial3D.Transparency {
-        get { `get_transparency`() }
-        set { `set_transparency`(newValue) }
+        get { `getTransparency`() }
+        set { `setTransparency`(newValue) }
     }
-    public var `alpha_scissor_threshold`: Double {
-        get { `get_alpha_scissor_threshold`() }
-        set { `set_alpha_scissor_threshold`(newValue) }
+    public var `alphaScissorThreshold`: Double {
+        get { `getAlphaScissorThreshold`() }
+        set { `setAlphaScissorThreshold`(newValue) }
     }
-    public var `alpha_hash_scale`: Double {
-        get { `get_alpha_hash_scale`() }
-        set { `set_alpha_hash_scale`(newValue) }
+    public var `alphaHashScale`: Double {
+        get { `getAlphaHashScale`() }
+        set { `setAlphaHashScale`(newValue) }
     }
-    public var `alpha_antialiasing_mode`: BaseMaterial3D.AlphaAntiAliasing {
-        get { `get_alpha_antialiasing`() }
-        set { `set_alpha_antialiasing`(newValue) }
+    public var `alphaAntialiasingMode`: BaseMaterial3D.AlphaAntiAliasing {
+        get { `getAlphaAntialiasing`() }
+        set { `setAlphaAntialiasing`(newValue) }
     }
-    public var `alpha_antialiasing_edge`: Double {
-        get { `get_alpha_antialiasing_edge`() }
-        set { `set_alpha_antialiasing_edge`(newValue) }
+    public var `alphaAntialiasingEdge`: Double {
+        get { `getAlphaAntialiasingEdge`() }
+        set { `setAlphaAntialiasingEdge`(newValue) }
     }
-    public var `blend_mode`: BaseMaterial3D.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: BaseMaterial3D.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
-    public var `cull_mode`: BaseMaterial3D.CullMode {
-        get { `get_cull_mode`() }
-        set { `set_cull_mode`(newValue) }
+    public var `cullMode`: BaseMaterial3D.CullMode {
+        get { `getCullMode`() }
+        set { `setCullMode`(newValue) }
     }
-    public var `depth_draw_mode`: BaseMaterial3D.DepthDrawMode {
-        get { `get_depth_draw_mode`() }
-        set { `set_depth_draw_mode`(newValue) }
+    public var `depthDrawMode`: BaseMaterial3D.DepthDrawMode {
+        get { `getDepthDrawMode`() }
+        set { `setDepthDrawMode`(newValue) }
     }
-    public var `no_depth_test`: Bool {
-        get { `get_flag`(0) }
-        set { `set_flag`(0, newValue) }
+    public var `noDepthTest`: Bool {
+        get { `getFlag`(0) }
+        set { `setFlag`(0, newValue) }
     }
-    public var `depth_test`: BaseMaterial3D.DepthTest {
-        get { `get_depth_test`() }
-        set { `set_depth_test`(newValue) }
+    public var `depthTest`: BaseMaterial3D.DepthTest {
+        get { `getDepthTest`() }
+        set { `setDepthTest`(newValue) }
     }
-    public var `shading_mode`: BaseMaterial3D.ShadingMode {
-        get { `get_shading_mode`() }
-        set { `set_shading_mode`(newValue) }
+    public var `shadingMode`: BaseMaterial3D.ShadingMode {
+        get { `getShadingMode`() }
+        set { `setShadingMode`(newValue) }
     }
-    public var `diffuse_mode`: BaseMaterial3D.DiffuseMode {
-        get { `get_diffuse_mode`() }
-        set { `set_diffuse_mode`(newValue) }
+    public var `diffuseMode`: BaseMaterial3D.DiffuseMode {
+        get { `getDiffuseMode`() }
+        set { `setDiffuseMode`(newValue) }
     }
-    public var `specular_mode`: BaseMaterial3D.SpecularMode {
-        get { `get_specular_mode`() }
-        set { `set_specular_mode`(newValue) }
+    public var `specularMode`: BaseMaterial3D.SpecularMode {
+        get { `getSpecularMode`() }
+        set { `setSpecularMode`(newValue) }
     }
-    public var `disable_ambient_light`: Bool {
-        get { `get_flag`(14) }
-        set { `set_flag`(14, newValue) }
+    public var `disableAmbientLight`: Bool {
+        get { `getFlag`(14) }
+        set { `setFlag`(14, newValue) }
     }
-    public var `disable_fog`: Bool {
-        get { `get_flag`(21) }
-        set { `set_flag`(21, newValue) }
+    public var `disableFog`: Bool {
+        get { `getFlag`(21) }
+        set { `setFlag`(21, newValue) }
     }
-    public var `disable_specular_occlusion`: Bool {
-        get { `get_flag`(22) }
-        set { `set_flag`(22, newValue) }
+    public var `disableSpecularOcclusion`: Bool {
+        get { `getFlag`(22) }
+        set { `setFlag`(22, newValue) }
     }
-    public var `vertex_color_use_as_albedo`: Bool {
-        get { `get_flag`(1) }
-        set { `set_flag`(1, newValue) }
+    public var `vertexColorUseAsAlbedo`: Bool {
+        get { `getFlag`(1) }
+        set { `setFlag`(1, newValue) }
     }
-    public var `vertex_color_is_srgb`: Bool {
-        get { `get_flag`(2) }
-        set { `set_flag`(2, newValue) }
+    public var `vertexColorIsSrgb`: Bool {
+        get { `getFlag`(2) }
+        set { `setFlag`(2, newValue) }
     }
     @inlinable
-    public var `albedo_color`: Color {
-        get { `get_albedo`() }
-        set { `set_albedo`(newValue) }
+    public var `albedoColor`: Color {
+        get { `getAlbedo`() }
+        set { `setAlbedo`(newValue) }
     }
-    public var `albedo_texture`: Texture2D? {
-        get { `get_texture`(0) }
-        set { `set_texture`(0, newValue) }
+    public var `albedoTexture`: Texture2D? {
+        get { `getTexture`(0) }
+        set { `setTexture`(0, newValue) }
     }
-    public var `albedo_texture_force_srgb`: Bool {
-        get { `get_flag`(12) }
-        set { `set_flag`(12, newValue) }
+    public var `albedoTextureForceSrgb`: Bool {
+        get { `getFlag`(12) }
+        set { `setFlag`(12, newValue) }
     }
-    public var `albedo_texture_msdf`: Bool {
-        get { `get_flag`(20) }
-        set { `set_flag`(20, newValue) }
+    public var `albedoTextureMsdf`: Bool {
+        get { `getFlag`(20) }
+        set { `setFlag`(20, newValue) }
     }
-    public var `orm_texture`: Texture2D? {
-        get { `get_texture`(17) }
-        set { `set_texture`(17, newValue) }
+    public var `ormTexture`: Texture2D? {
+        get { `getTexture`(17) }
+        set { `setTexture`(17, newValue) }
     }
     public var `metallic`: Double {
-        get { `get_metallic`() }
-        set { `set_metallic`(newValue) }
+        get { `getMetallic`() }
+        set { `setMetallic`(newValue) }
     }
-    public var `metallic_specular`: Double {
-        get { `get_specular`() }
-        set { `set_specular`(newValue) }
+    public var `metallicSpecular`: Double {
+        get { `getSpecular`() }
+        set { `setSpecular`(newValue) }
     }
-    public var `metallic_texture`: Texture2D? {
-        get { `get_texture`(1) }
-        set { `set_texture`(1, newValue) }
+    public var `metallicTexture`: Texture2D? {
+        get { `getTexture`(1) }
+        set { `setTexture`(1, newValue) }
     }
-    public var `metallic_texture_channel`: BaseMaterial3D.TextureChannel {
-        get { `get_metallic_texture_channel`() }
-        set { `set_metallic_texture_channel`(newValue) }
+    public var `metallicTextureChannel`: BaseMaterial3D.TextureChannel {
+        get { `getMetallicTextureChannel`() }
+        set { `setMetallicTextureChannel`(newValue) }
     }
     public var `roughness`: Double {
-        get { `get_roughness`() }
-        set { `set_roughness`(newValue) }
+        get { `getRoughness`() }
+        set { `setRoughness`(newValue) }
     }
-    public var `roughness_texture`: Texture2D? {
-        get { `get_texture`(2) }
-        set { `set_texture`(2, newValue) }
+    public var `roughnessTexture`: Texture2D? {
+        get { `getTexture`(2) }
+        set { `setTexture`(2, newValue) }
     }
-    public var `roughness_texture_channel`: BaseMaterial3D.TextureChannel {
-        get { `get_roughness_texture_channel`() }
-        set { `set_roughness_texture_channel`(newValue) }
+    public var `roughnessTextureChannel`: BaseMaterial3D.TextureChannel {
+        get { `getRoughnessTextureChannel`() }
+        set { `setRoughnessTextureChannel`(newValue) }
     }
-    public var `emission_enabled`: Bool {
-        get { `get_feature`(0) }
-        set { `set_feature`(0, newValue) }
+    public var `emissionEnabled`: Bool {
+        get { `getFeature`(0) }
+        set { `setFeature`(0, newValue) }
     }
     @inlinable
     public var `emission`: Color {
-        get { `get_emission`() }
-        set { `set_emission`(newValue) }
+        get { `getEmission`() }
+        set { `setEmission`(newValue) }
     }
-    public var `emission_energy_multiplier`: Double {
-        get { `get_emission_energy_multiplier`() }
-        set { `set_emission_energy_multiplier`(newValue) }
+    public var `emissionEnergyMultiplier`: Double {
+        get { `getEmissionEnergyMultiplier`() }
+        set { `setEmissionEnergyMultiplier`(newValue) }
     }
-    public var `emission_intensity`: Double {
-        get { `get_emission_intensity`() }
-        set { `set_emission_intensity`(newValue) }
+    public var `emissionIntensity`: Double {
+        get { `getEmissionIntensity`() }
+        set { `setEmissionIntensity`(newValue) }
     }
-    public var `emission_operator`: BaseMaterial3D.EmissionOperator {
-        get { `get_emission_operator`() }
-        set { `set_emission_operator`(newValue) }
+    public var `emissionOperator`: BaseMaterial3D.EmissionOperator {
+        get { `getEmissionOperator`() }
+        set { `setEmissionOperator`(newValue) }
     }
-    public var `emission_on_uv2`: Bool {
-        get { `get_flag`(11) }
-        set { `set_flag`(11, newValue) }
+    public var `emissionOnUv2`: Bool {
+        get { `getFlag`(11) }
+        set { `setFlag`(11, newValue) }
     }
-    public var `emission_texture`: Texture2D? {
-        get { `get_texture`(3) }
-        set { `set_texture`(3, newValue) }
+    public var `emissionTexture`: Texture2D? {
+        get { `getTexture`(3) }
+        set { `setTexture`(3, newValue) }
     }
-    public var `normal_enabled`: Bool {
-        get { `get_feature`(1) }
-        set { `set_feature`(1, newValue) }
+    public var `normalEnabled`: Bool {
+        get { `getFeature`(1) }
+        set { `setFeature`(1, newValue) }
     }
-    public var `normal_scale`: Double {
-        get { `get_normal_scale`() }
-        set { `set_normal_scale`(newValue) }
+    public var `normalScale`: Double {
+        get { `getNormalScale`() }
+        set { `setNormalScale`(newValue) }
     }
-    public var `normal_texture`: Texture2D? {
-        get { `get_texture`(4) }
-        set { `set_texture`(4, newValue) }
+    public var `normalTexture`: Texture2D? {
+        get { `getTexture`(4) }
+        set { `setTexture`(4, newValue) }
     }
-    public var `bent_normal_enabled`: Bool {
-        get { `get_feature`(12) }
-        set { `set_feature`(12, newValue) }
+    public var `bentNormalEnabled`: Bool {
+        get { `getFeature`(12) }
+        set { `setFeature`(12, newValue) }
     }
-    public var `bent_normal_texture`: Texture2D? {
-        get { `get_texture`(18) }
-        set { `set_texture`(18, newValue) }
+    public var `bentNormalTexture`: Texture2D? {
+        get { `getTexture`(18) }
+        set { `setTexture`(18, newValue) }
     }
-    public var `rim_enabled`: Bool {
-        get { `get_feature`(2) }
-        set { `set_feature`(2, newValue) }
+    public var `rimEnabled`: Bool {
+        get { `getFeature`(2) }
+        set { `setFeature`(2, newValue) }
     }
     public var `rim`: Double {
-        get { `get_rim`() }
-        set { `set_rim`(newValue) }
+        get { `getRim`() }
+        set { `setRim`(newValue) }
     }
-    public var `rim_tint`: Double {
-        get { `get_rim_tint`() }
-        set { `set_rim_tint`(newValue) }
+    public var `rimTint`: Double {
+        get { `getRimTint`() }
+        set { `setRimTint`(newValue) }
     }
-    public var `rim_texture`: Texture2D? {
-        get { `get_texture`(5) }
-        set { `set_texture`(5, newValue) }
+    public var `rimTexture`: Texture2D? {
+        get { `getTexture`(5) }
+        set { `setTexture`(5, newValue) }
     }
-    public var `clearcoat_enabled`: Bool {
-        get { `get_feature`(3) }
-        set { `set_feature`(3, newValue) }
+    public var `clearcoatEnabled`: Bool {
+        get { `getFeature`(3) }
+        set { `setFeature`(3, newValue) }
     }
     public var `clearcoat`: Double {
-        get { `get_clearcoat`() }
-        set { `set_clearcoat`(newValue) }
+        get { `getClearcoat`() }
+        set { `setClearcoat`(newValue) }
     }
-    public var `clearcoat_roughness`: Double {
-        get { `get_clearcoat_roughness`() }
-        set { `set_clearcoat_roughness`(newValue) }
+    public var `clearcoatRoughness`: Double {
+        get { `getClearcoatRoughness`() }
+        set { `setClearcoatRoughness`(newValue) }
     }
-    public var `clearcoat_texture`: Texture2D? {
-        get { `get_texture`(6) }
-        set { `set_texture`(6, newValue) }
+    public var `clearcoatTexture`: Texture2D? {
+        get { `getTexture`(6) }
+        set { `setTexture`(6, newValue) }
     }
-    public var `anisotropy_enabled`: Bool {
-        get { `get_feature`(4) }
-        set { `set_feature`(4, newValue) }
+    public var `anisotropyEnabled`: Bool {
+        get { `getFeature`(4) }
+        set { `setFeature`(4, newValue) }
     }
     public var `anisotropy`: Double {
-        get { `get_anisotropy`() }
-        set { `set_anisotropy`(newValue) }
+        get { `getAnisotropy`() }
+        set { `setAnisotropy`(newValue) }
     }
-    public var `anisotropy_flowmap`: Texture2D? {
-        get { `get_texture`(7) }
-        set { `set_texture`(7, newValue) }
+    public var `anisotropyFlowmap`: Texture2D? {
+        get { `getTexture`(7) }
+        set { `setTexture`(7, newValue) }
     }
-    public var `ao_enabled`: Bool {
-        get { `get_feature`(5) }
-        set { `set_feature`(5, newValue) }
+    public var `aoEnabled`: Bool {
+        get { `getFeature`(5) }
+        set { `setFeature`(5, newValue) }
     }
-    public var `ao_light_affect`: Double {
-        get { `get_ao_light_affect`() }
-        set { `set_ao_light_affect`(newValue) }
+    public var `aoLightAffect`: Double {
+        get { `getAoLightAffect`() }
+        set { `setAoLightAffect`(newValue) }
     }
-    public var `ao_texture`: Texture2D? {
-        get { `get_texture`(8) }
-        set { `set_texture`(8, newValue) }
+    public var `aoTexture`: Texture2D? {
+        get { `getTexture`(8) }
+        set { `setTexture`(8, newValue) }
     }
-    public var `ao_on_uv2`: Bool {
-        get { `get_flag`(10) }
-        set { `set_flag`(10, newValue) }
+    public var `aoOnUv2`: Bool {
+        get { `getFlag`(10) }
+        set { `setFlag`(10, newValue) }
     }
-    public var `ao_texture_channel`: BaseMaterial3D.TextureChannel {
-        get { `get_ao_texture_channel`() }
-        set { `set_ao_texture_channel`(newValue) }
+    public var `aoTextureChannel`: BaseMaterial3D.TextureChannel {
+        get { `getAoTextureChannel`() }
+        set { `setAoTextureChannel`(newValue) }
     }
-    public var `heightmap_enabled`: Bool {
-        get { `get_feature`(6) }
-        set { `set_feature`(6, newValue) }
+    public var `heightmapEnabled`: Bool {
+        get { `getFeature`(6) }
+        set { `setFeature`(6, newValue) }
     }
-    public var `heightmap_scale`: Double {
-        get { `get_heightmap_scale`() }
-        set { `set_heightmap_scale`(newValue) }
+    public var `heightmapScale`: Double {
+        get { `getHeightmapScale`() }
+        set { `setHeightmapScale`(newValue) }
     }
-    public var `heightmap_deep_parallax`: Bool {
-        get { `is_heightmap_deep_parallax_enabled`() }
-        set { `set_heightmap_deep_parallax`(newValue) }
+    public var `heightmapDeepParallax`: Bool {
+        get { `isHeightmapDeepParallaxEnabled`() }
+        set { `setHeightmapDeepParallax`(newValue) }
     }
-    public var `heightmap_min_layers`: Int64 {
-        get { `get_heightmap_deep_parallax_min_layers`() }
-        set { `set_heightmap_deep_parallax_min_layers`(newValue) }
+    public var `heightmapMinLayers`: Int64 {
+        get { `getHeightmapDeepParallaxMinLayers`() }
+        set { `setHeightmapDeepParallaxMinLayers`(newValue) }
     }
-    public var `heightmap_max_layers`: Int64 {
-        get { `get_heightmap_deep_parallax_max_layers`() }
-        set { `set_heightmap_deep_parallax_max_layers`(newValue) }
+    public var `heightmapMaxLayers`: Int64 {
+        get { `getHeightmapDeepParallaxMaxLayers`() }
+        set { `setHeightmapDeepParallaxMaxLayers`(newValue) }
     }
-    public var `heightmap_flip_tangent`: Bool {
-        get { `get_heightmap_deep_parallax_flip_tangent`() }
-        set { `set_heightmap_deep_parallax_flip_tangent`(newValue) }
+    public var `heightmapFlipTangent`: Bool {
+        get { `getHeightmapDeepParallaxFlipTangent`() }
+        set { `setHeightmapDeepParallaxFlipTangent`(newValue) }
     }
-    public var `heightmap_flip_binormal`: Bool {
-        get { `get_heightmap_deep_parallax_flip_binormal`() }
-        set { `set_heightmap_deep_parallax_flip_binormal`(newValue) }
+    public var `heightmapFlipBinormal`: Bool {
+        get { `getHeightmapDeepParallaxFlipBinormal`() }
+        set { `setHeightmapDeepParallaxFlipBinormal`(newValue) }
     }
-    public var `heightmap_texture`: Texture2D? {
-        get { `get_texture`(9) }
-        set { `set_texture`(9, newValue) }
+    public var `heightmapTexture`: Texture2D? {
+        get { `getTexture`(9) }
+        set { `setTexture`(9, newValue) }
     }
-    public var `heightmap_flip_texture`: Bool {
-        get { `get_flag`(17) }
-        set { `set_flag`(17, newValue) }
+    public var `heightmapFlipTexture`: Bool {
+        get { `getFlag`(17) }
+        set { `setFlag`(17, newValue) }
     }
-    public var `subsurf_scatter_enabled`: Bool {
-        get { `get_feature`(7) }
-        set { `set_feature`(7, newValue) }
+    public var `subsurfScatterEnabled`: Bool {
+        get { `getFeature`(7) }
+        set { `setFeature`(7, newValue) }
     }
-    public var `subsurf_scatter_strength`: Double {
-        get { `get_subsurface_scattering_strength`() }
-        set { `set_subsurface_scattering_strength`(newValue) }
+    public var `subsurfScatterStrength`: Double {
+        get { `getSubsurfaceScatteringStrength`() }
+        set { `setSubsurfaceScatteringStrength`(newValue) }
     }
-    public var `subsurf_scatter_skin_mode`: Bool {
-        get { `get_flag`(18) }
-        set { `set_flag`(18, newValue) }
+    public var `subsurfScatterSkinMode`: Bool {
+        get { `getFlag`(18) }
+        set { `setFlag`(18, newValue) }
     }
-    public var `subsurf_scatter_texture`: Texture2D? {
-        get { `get_texture`(10) }
-        set { `set_texture`(10, newValue) }
+    public var `subsurfScatterTexture`: Texture2D? {
+        get { `getTexture`(10) }
+        set { `setTexture`(10, newValue) }
     }
-    public var `subsurf_scatter_transmittance_enabled`: Bool {
-        get { `get_feature`(8) }
-        set { `set_feature`(8, newValue) }
+    public var `subsurfScatterTransmittanceEnabled`: Bool {
+        get { `getFeature`(8) }
+        set { `setFeature`(8, newValue) }
     }
     @inlinable
-    public var `subsurf_scatter_transmittance_color`: Color {
-        get { `get_transmittance_color`() }
-        set { `set_transmittance_color`(newValue) }
+    public var `subsurfScatterTransmittanceColor`: Color {
+        get { `getTransmittanceColor`() }
+        set { `setTransmittanceColor`(newValue) }
     }
-    public var `subsurf_scatter_transmittance_texture`: Texture2D? {
-        get { `get_texture`(11) }
-        set { `set_texture`(11, newValue) }
+    public var `subsurfScatterTransmittanceTexture`: Texture2D? {
+        get { `getTexture`(11) }
+        set { `setTexture`(11, newValue) }
     }
-    public var `subsurf_scatter_transmittance_depth`: Double {
-        get { `get_transmittance_depth`() }
-        set { `set_transmittance_depth`(newValue) }
+    public var `subsurfScatterTransmittanceDepth`: Double {
+        get { `getTransmittanceDepth`() }
+        set { `setTransmittanceDepth`(newValue) }
     }
-    public var `subsurf_scatter_transmittance_boost`: Double {
-        get { `get_transmittance_boost`() }
-        set { `set_transmittance_boost`(newValue) }
+    public var `subsurfScatterTransmittanceBoost`: Double {
+        get { `getTransmittanceBoost`() }
+        set { `setTransmittanceBoost`(newValue) }
     }
-    public var `backlight_enabled`: Bool {
-        get { `get_feature`(9) }
-        set { `set_feature`(9, newValue) }
+    public var `backlightEnabled`: Bool {
+        get { `getFeature`(9) }
+        set { `setFeature`(9, newValue) }
     }
     @inlinable
     public var `backlight`: Color {
-        get { `get_backlight`() }
-        set { `set_backlight`(newValue) }
+        get { `getBacklight`() }
+        set { `setBacklight`(newValue) }
     }
-    public var `backlight_texture`: Texture2D? {
-        get { `get_texture`(12) }
-        set { `set_texture`(12, newValue) }
+    public var `backlightTexture`: Texture2D? {
+        get { `getTexture`(12) }
+        set { `setTexture`(12, newValue) }
     }
-    public var `refraction_enabled`: Bool {
-        get { `get_feature`(10) }
-        set { `set_feature`(10, newValue) }
+    public var `refractionEnabled`: Bool {
+        get { `getFeature`(10) }
+        set { `setFeature`(10, newValue) }
     }
-    public var `refraction_scale`: Double {
-        get { `get_refraction`() }
-        set { `set_refraction`(newValue) }
+    public var `refractionScale`: Double {
+        get { `getRefraction`() }
+        set { `setRefraction`(newValue) }
     }
-    public var `refraction_texture`: Texture2D? {
-        get { `get_texture`(13) }
-        set { `set_texture`(13, newValue) }
+    public var `refractionTexture`: Texture2D? {
+        get { `getTexture`(13) }
+        set { `setTexture`(13, newValue) }
     }
-    public var `refraction_texture_channel`: BaseMaterial3D.TextureChannel {
-        get { `get_refraction_texture_channel`() }
-        set { `set_refraction_texture_channel`(newValue) }
+    public var `refractionTextureChannel`: BaseMaterial3D.TextureChannel {
+        get { `getRefractionTextureChannel`() }
+        set { `setRefractionTextureChannel`(newValue) }
     }
-    public var `detail_enabled`: Bool {
-        get { `get_feature`(11) }
-        set { `set_feature`(11, newValue) }
+    public var `detailEnabled`: Bool {
+        get { `getFeature`(11) }
+        set { `setFeature`(11, newValue) }
     }
-    public var `detail_mask`: Texture2D? {
-        get { `get_texture`(14) }
-        set { `set_texture`(14, newValue) }
+    public var `detailMask`: Texture2D? {
+        get { `getTexture`(14) }
+        set { `setTexture`(14, newValue) }
     }
-    public var `detail_blend_mode`: BaseMaterial3D.BlendMode {
-        get { `get_detail_blend_mode`() }
-        set { `set_detail_blend_mode`(newValue) }
+    public var `detailBlendMode`: BaseMaterial3D.BlendMode {
+        get { `getDetailBlendMode`() }
+        set { `setDetailBlendMode`(newValue) }
     }
-    public var `detail_uv_layer`: BaseMaterial3D.DetailUV {
-        get { `get_detail_uv`() }
-        set { `set_detail_uv`(newValue) }
+    public var `detailUvLayer`: BaseMaterial3D.DetailUV {
+        get { `getDetailUv`() }
+        set { `setDetailUv`(newValue) }
     }
-    public var `detail_albedo`: Texture2D? {
-        get { `get_texture`(15) }
-        set { `set_texture`(15, newValue) }
+    public var `detailAlbedo`: Texture2D? {
+        get { `getTexture`(15) }
+        set { `setTexture`(15, newValue) }
     }
-    public var `detail_normal`: Texture2D? {
-        get { `get_texture`(16) }
-        set { `set_texture`(16, newValue) }
-    }
-    @inlinable
-    public var `uv1_scale`: Vector3 {
-        get { `get_uv1_scale`() }
-        set { `set_uv1_scale`(newValue) }
+    public var `detailNormal`: Texture2D? {
+        get { `getTexture`(16) }
+        set { `setTexture`(16, newValue) }
     }
     @inlinable
-    public var `uv1_offset`: Vector3 {
-        get { `get_uv1_offset`() }
-        set { `set_uv1_offset`(newValue) }
-    }
-    public var `uv1_triplanar`: Bool {
-        get { `get_flag`(6) }
-        set { `set_flag`(6, newValue) }
-    }
-    public var `uv1_triplanar_sharpness`: Double {
-        get { `get_uv1_triplanar_blend_sharpness`() }
-        set { `set_uv1_triplanar_blend_sharpness`(newValue) }
-    }
-    public var `uv1_world_triplanar`: Bool {
-        get { `get_flag`(8) }
-        set { `set_flag`(8, newValue) }
+    public var `uv1Scale`: Vector3 {
+        get { `getUv1Scale`() }
+        set { `setUv1Scale`(newValue) }
     }
     @inlinable
-    public var `uv2_scale`: Vector3 {
-        get { `get_uv2_scale`() }
-        set { `set_uv2_scale`(newValue) }
+    public var `uv1Offset`: Vector3 {
+        get { `getUv1Offset`() }
+        set { `setUv1Offset`(newValue) }
+    }
+    public var `uv1Triplanar`: Bool {
+        get { `getFlag`(6) }
+        set { `setFlag`(6, newValue) }
+    }
+    public var `uv1TriplanarSharpness`: Double {
+        get { `getUv1TriplanarBlendSharpness`() }
+        set { `setUv1TriplanarBlendSharpness`(newValue) }
+    }
+    public var `uv1WorldTriplanar`: Bool {
+        get { `getFlag`(8) }
+        set { `setFlag`(8, newValue) }
     }
     @inlinable
-    public var `uv2_offset`: Vector3 {
-        get { `get_uv2_offset`() }
-        set { `set_uv2_offset`(newValue) }
+    public var `uv2Scale`: Vector3 {
+        get { `getUv2Scale`() }
+        set { `setUv2Scale`(newValue) }
     }
-    public var `uv2_triplanar`: Bool {
-        get { `get_flag`(7) }
-        set { `set_flag`(7, newValue) }
+    @inlinable
+    public var `uv2Offset`: Vector3 {
+        get { `getUv2Offset`() }
+        set { `setUv2Offset`(newValue) }
     }
-    public var `uv2_triplanar_sharpness`: Double {
-        get { `get_uv2_triplanar_blend_sharpness`() }
-        set { `set_uv2_triplanar_blend_sharpness`(newValue) }
+    public var `uv2Triplanar`: Bool {
+        get { `getFlag`(7) }
+        set { `setFlag`(7, newValue) }
     }
-    public var `uv2_world_triplanar`: Bool {
-        get { `get_flag`(9) }
-        set { `set_flag`(9, newValue) }
+    public var `uv2TriplanarSharpness`: Double {
+        get { `getUv2TriplanarBlendSharpness`() }
+        set { `setUv2TriplanarBlendSharpness`(newValue) }
     }
-    public var `texture_filter`: BaseMaterial3D.TextureFilter {
-        get { `get_texture_filter`() }
-        set { `set_texture_filter`(newValue) }
+    public var `uv2WorldTriplanar`: Bool {
+        get { `getFlag`(9) }
+        set { `setFlag`(9, newValue) }
     }
-    public var `texture_repeat`: Bool {
-        get { `get_flag`(16) }
-        set { `set_flag`(16, newValue) }
+    public var `textureFilter`: BaseMaterial3D.TextureFilter {
+        get { `getTextureFilter`() }
+        set { `setTextureFilter`(newValue) }
     }
-    public var `disable_receive_shadows`: Bool {
-        get { `get_flag`(13) }
-        set { `set_flag`(13, newValue) }
+    public var `textureRepeat`: Bool {
+        get { `getFlag`(16) }
+        set { `setFlag`(16, newValue) }
     }
-    public var `shadow_to_opacity`: Bool {
-        get { `get_flag`(15) }
-        set { `set_flag`(15, newValue) }
+    public var `disableReceiveShadows`: Bool {
+        get { `getFlag`(13) }
+        set { `setFlag`(13, newValue) }
     }
-    public var `billboard_mode`: BaseMaterial3D.BillboardMode {
-        get { `get_billboard_mode`() }
-        set { `set_billboard_mode`(newValue) }
+    public var `shadowToOpacity`: Bool {
+        get { `getFlag`(15) }
+        set { `setFlag`(15, newValue) }
     }
-    public var `billboard_keep_scale`: Bool {
-        get { `get_flag`(5) }
-        set { `set_flag`(5, newValue) }
+    public var `billboardMode`: BaseMaterial3D.BillboardMode {
+        get { `getBillboardMode`() }
+        set { `setBillboardMode`(newValue) }
     }
-    public var `particles_anim_enabled`: Bool {
-        get { `get_feature`(13) }
-        set { `set_feature`(13, newValue) }
+    public var `billboardKeepScale`: Bool {
+        get { `getFlag`(5) }
+        set { `setFlag`(5, newValue) }
     }
-    public var `particles_anim_h_frames`: Int64 {
-        get { `get_particles_anim_h_frames`() }
-        set { `set_particles_anim_h_frames`(newValue) }
+    public var `particlesAnimEnabled`: Bool {
+        get { `getFeature`(13) }
+        set { `setFeature`(13, newValue) }
     }
-    public var `particles_anim_v_frames`: Int64 {
-        get { `get_particles_anim_v_frames`() }
-        set { `set_particles_anim_v_frames`(newValue) }
+    public var `particlesAnimHFrames`: Int64 {
+        get { `getParticlesAnimHFrames`() }
+        set { `setParticlesAnimHFrames`(newValue) }
     }
-    public var `particles_anim_loop`: Bool {
-        get { `get_particles_anim_loop`() }
-        set { `set_particles_anim_loop`(newValue) }
+    public var `particlesAnimVFrames`: Int64 {
+        get { `getParticlesAnimVFrames`() }
+        set { `setParticlesAnimVFrames`(newValue) }
+    }
+    public var `particlesAnimLoop`: Bool {
+        get { `getParticlesAnimLoop`() }
+        set { `setParticlesAnimLoop`(newValue) }
     }
     public var `grow`: Bool {
-        get { `is_grow_enabled`() }
-        set { `set_grow_enabled`(newValue) }
+        get { `isGrowEnabled`() }
+        set { `setGrowEnabled`(newValue) }
     }
-    public var `grow_amount`: Double {
-        get { `get_grow`() }
-        set { `set_grow`(newValue) }
+    public var `growAmount`: Double {
+        get { `getGrow`() }
+        set { `setGrow`(newValue) }
     }
-    public var `fixed_size`: Bool {
-        get { `get_flag`(4) }
-        set { `set_flag`(4, newValue) }
+    public var `fixedSize`: Bool {
+        get { `getFlag`(4) }
+        set { `setFlag`(4, newValue) }
     }
-    public var `use_point_size`: Bool {
-        get { `get_flag`(3) }
-        set { `set_flag`(3, newValue) }
+    public var `usePointSize`: Bool {
+        get { `getFlag`(3) }
+        set { `setFlag`(3, newValue) }
     }
-    public var `point_size`: Double {
-        get { `get_point_size`() }
-        set { `set_point_size`(newValue) }
+    public var `pointSize`: Double {
+        get { `getPointSize`() }
+        set { `setPointSize`(newValue) }
     }
-    public var `use_particle_trails`: Bool {
-        get { `get_flag`(19) }
-        set { `set_flag`(19, newValue) }
+    public var `useParticleTrails`: Bool {
+        get { `getFlag`(19) }
+        set { `setFlag`(19, newValue) }
     }
-    public var `use_z_clip_scale`: Bool {
-        get { `get_flag`(23) }
-        set { `set_flag`(23, newValue) }
+    public var `useZClipScale`: Bool {
+        get { `getFlag`(23) }
+        set { `setFlag`(23, newValue) }
     }
-    public var `z_clip_scale`: Double {
-        get { `get_z_clip_scale`() }
-        set { `set_z_clip_scale`(newValue) }
+    public var `zClipScale`: Double {
+        get { `getZClipScale`() }
+        set { `setZClipScale`(newValue) }
     }
-    public var `use_fov_override`: Bool {
-        get { `get_flag`(24) }
-        set { `set_flag`(24, newValue) }
+    public var `useFovOverride`: Bool {
+        get { `getFlag`(24) }
+        set { `setFlag`(24, newValue) }
     }
-    public var `fov_override`: Double {
-        get { `get_fov_override`() }
-        set { `set_fov_override`(newValue) }
+    public var `fovOverride`: Double {
+        get { `getFovOverride`() }
+        set { `setFovOverride`(newValue) }
     }
-    public var `proximity_fade_enabled`: Bool {
-        get { `is_proximity_fade_enabled`() }
-        set { `set_proximity_fade_enabled`(newValue) }
+    public var `proximityFadeEnabled`: Bool {
+        get { `isProximityFadeEnabled`() }
+        set { `setProximityFadeEnabled`(newValue) }
     }
-    public var `proximity_fade_distance`: Double {
-        get { `get_proximity_fade_distance`() }
-        set { `set_proximity_fade_distance`(newValue) }
+    public var `proximityFadeDistance`: Double {
+        get { `getProximityFadeDistance`() }
+        set { `setProximityFadeDistance`(newValue) }
     }
-    public var `msdf_pixel_range`: Double {
-        get { `get_msdf_pixel_range`() }
-        set { `set_msdf_pixel_range`(newValue) }
+    public var `msdfPixelRange`: Double {
+        get { `getMsdfPixelRange`() }
+        set { `setMsdfPixelRange`(newValue) }
     }
-    public var `msdf_outline_size`: Double {
-        get { `get_msdf_outline_size`() }
-        set { `set_msdf_outline_size`(newValue) }
+    public var `msdfOutlineSize`: Double {
+        get { `getMsdfOutlineSize`() }
+        set { `setMsdfOutlineSize`(newValue) }
     }
-    public var `distance_fade_mode`: BaseMaterial3D.DistanceFadeMode {
-        get { `get_distance_fade`() }
-        set { `set_distance_fade`(newValue) }
+    public var `distanceFadeMode`: BaseMaterial3D.DistanceFadeMode {
+        get { `getDistanceFade`() }
+        set { `setDistanceFade`(newValue) }
     }
-    public var `distance_fade_min_distance`: Double {
-        get { `get_distance_fade_min_distance`() }
-        set { `set_distance_fade_min_distance`(newValue) }
+    public var `distanceFadeMinDistance`: Double {
+        get { `getDistanceFadeMinDistance`() }
+        set { `setDistanceFadeMinDistance`(newValue) }
     }
-    public var `distance_fade_max_distance`: Double {
-        get { `get_distance_fade_max_distance`() }
-        set { `set_distance_fade_max_distance`(newValue) }
+    public var `distanceFadeMaxDistance`: Double {
+        get { `getDistanceFadeMaxDistance`() }
+        set { `setDistanceFadeMaxDistance`(newValue) }
     }
-    public var `stencil_mode`: BaseMaterial3D.StencilMode {
-        get { `get_stencil_mode`() }
-        set { `set_stencil_mode`(newValue) }
+    public var `stencilMode`: BaseMaterial3D.StencilMode {
+        get { `getStencilMode`() }
+        set { `setStencilMode`(newValue) }
     }
-    public var `stencil_flags`: Int64 {
-        get { `get_stencil_flags`() }
-        set { `set_stencil_flags`(newValue) }
+    public var `stencilFlags`: Int64 {
+        get { `getStencilFlags`() }
+        set { `setStencilFlags`(newValue) }
     }
-    public var `stencil_compare`: BaseMaterial3D.StencilCompare {
-        get { `get_stencil_compare`() }
-        set { `set_stencil_compare`(newValue) }
+    public var `stencilCompare`: BaseMaterial3D.StencilCompare {
+        get { `getStencilCompare`() }
+        set { `setStencilCompare`(newValue) }
     }
-    public var `stencil_reference`: Int64 {
-        get { `get_stencil_reference`() }
-        set { `set_stencil_reference`(newValue) }
+    public var `stencilReference`: Int64 {
+        get { `getStencilReference`() }
+        set { `setStencilReference`(newValue) }
     }
     @inlinable
-    public var `stencil_color`: Color {
-        get { `get_stencil_effect_color`() }
-        set { `set_stencil_effect_color`(newValue) }
+    public var `stencilColor`: Color {
+        get { `getStencilEffectColor`() }
+        set { `setStencilEffectColor`(newValue) }
     }
-    public var `stencil_outline_thickness`: Double {
-        get { `get_stencil_effect_outline_thickness`() }
-        set { `set_stencil_effect_outline_thickness`(newValue) }
+    public var `stencilOutlineThickness`: Double {
+        get { `getStencilEffectOutlineThickness`() }
+        set { `setStencilEffectOutlineThickness`(newValue) }
     }
 }
 extension BlitMaterial {
-    public var `blend_mode`: BlitMaterial.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: BlitMaterial.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
 }
 extension Bone2D {
     @inlinable
     public var `rest`: Transform2D {
-        get { `get_rest`() }
-        set { `set_rest`(newValue) }
+        get { `getRest`() }
+        set { `setRest`(newValue) }
     }
 }
 extension BoneAttachment3D {
-    public var `bone_idx`: Int64 {
-        get { `get_bone_idx`() }
-        set { `set_bone_idx`(newValue) }
+    public var `boneIdx`: Int64 {
+        get { `getBoneIdx`() }
+        set { `setBoneIdx`(newValue) }
     }
-    public var `override_pose`: Bool {
-        get { `get_override_pose`() }
-        set { `set_override_pose`(newValue) }
+    public var `overridePose`: Bool {
+        get { `getOverridePose`() }
+        set { `setOverridePose`(newValue) }
     }
-    public var `use_external_skeleton`: Bool {
-        get { `get_use_external_skeleton`() }
-        set { `set_use_external_skeleton`(newValue) }
+    public var `useExternalSkeleton`: Bool {
+        get { `getUseExternalSkeleton`() }
+        set { `setUseExternalSkeleton`(newValue) }
     }
-    public var `external_skeleton`: GodotNodePath {
-        get { `get_external_skeleton`() }
-        set { `set_external_skeleton`(newValue) }
+    public var `externalSkeleton`: GodotNodePath {
+        get { `getExternalSkeleton`() }
+        set { `setExternalSkeleton`(newValue) }
     }
 }
 extension BoneMap {
     public var `profile`: SkeletonProfile? {
-        get { `get_profile`() }
-        set { `set_profile`(newValue) }
+        get { `getProfile`() }
+        set { `setProfile`(newValue) }
     }
 }
 extension BoneSpaceAdjuster3D {
-    public var `use_bone_skin_scale_for_all_bones`: Bool {
-        get { `are_all_bones_using_bone_skin_scale`() }
-        set { `set_use_bone_skin_scale_for_all_bones`(newValue) }
+    public var `useBoneSkinScaleForAllBones`: Bool {
+        get { `areAllBonesUsingBoneSkinScale`() }
+        set { `setUseBoneSkinScaleForAllBones`(newValue) }
     }
-    public var `setting_size`: Int64 {
-        get { `get_setting_size`() }
-        set { `set_setting_size`(newValue) }
+    public var `settingSize`: Int64 {
+        get { `getSettingSize`() }
+        set { `setSettingSize`(newValue) }
     }
 }
 extension BoneTwistDisperser3D {
-    public var `mutable_bone_axes`: Bool {
-        get { `are_bone_axes_mutable`() }
-        set { `set_mutable_bone_axes`(newValue) }
+    public var `mutableBoneAxes`: Bool {
+        get { `areBoneAxesMutable`() }
+        set { `setMutableBoneAxes`(newValue) }
     }
-    public var `setting_count`: Int64 {
-        get { `get_setting_count`() }
-        set { `set_setting_count`(newValue) }
+    public var `settingCount`: Int64 {
+        get { `getSettingCount`() }
+        set { `setSettingCount`(newValue) }
     }
 }
 extension BoxContainer {
     public var `alignment`: BoxContainer.AlignmentMode {
-        get { `get_alignment`() }
-        set { `set_alignment`(newValue) }
+        get { `getAlignment`() }
+        set { `setAlignment`(newValue) }
     }
     public var `vertical`: Bool {
-        get { `is_vertical`() }
-        set { `set_vertical`(newValue) }
+        get { `isVertical`() }
+        set { `setVertical`(newValue) }
     }
-    public var `reverse_sort`: Bool {
-        get { `is_reverse_sort`() }
-        set { `set_reverse_sort`(newValue) }
+    public var `reverseSort`: Bool {
+        get { `isReverseSort`() }
+        set { `setReverseSort`(newValue) }
     }
 }
 extension BoxMesh {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
-    public var `subdivide_width`: Int64 {
-        get { `get_subdivide_width`() }
-        set { `set_subdivide_width`(newValue) }
+    public var `subdivideWidth`: Int64 {
+        get { `getSubdivideWidth`() }
+        set { `setSubdivideWidth`(newValue) }
     }
-    public var `subdivide_height`: Int64 {
-        get { `get_subdivide_height`() }
-        set { `set_subdivide_height`(newValue) }
+    public var `subdivideHeight`: Int64 {
+        get { `getSubdivideHeight`() }
+        set { `setSubdivideHeight`(newValue) }
     }
-    public var `subdivide_depth`: Int64 {
-        get { `get_subdivide_depth`() }
-        set { `set_subdivide_depth`(newValue) }
+    public var `subdivideDepth`: Int64 {
+        get { `getSubdivideDepth`() }
+        set { `setSubdivideDepth`(newValue) }
     }
 }
 extension BoxOccluder3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension BoxShape3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension Button {
     public var `text`: GodotString {
-        get { `get_text`() }
-        set { `set_text`(newValue) }
+        get { `getText`() }
+        set { `setText`(newValue) }
     }
     public var `icon`: Texture2D? {
-        get { `get_button_icon`() }
-        set { `set_button_icon`(newValue) }
+        get { `getButtonIcon`() }
+        set { `setButtonIcon`(newValue) }
     }
     public var `flat`: Bool {
-        get { `is_flat`() }
-        set { `set_flat`(newValue) }
+        get { `isFlat`() }
+        set { `setFlat`(newValue) }
     }
     public var `alignment`: Godot.HorizontalAlignment {
-        get { `get_text_alignment`() }
-        set { `set_text_alignment`(newValue) }
+        get { `getTextAlignment`() }
+        set { `setTextAlignment`(newValue) }
     }
-    public var `text_overrun_behavior`: TextServer.OverrunBehavior {
-        get { `get_text_overrun_behavior`() }
-        set { `set_text_overrun_behavior`(newValue) }
+    public var `textOverrunBehavior`: TextServer.OverrunBehavior {
+        get { `getTextOverrunBehavior`() }
+        set { `setTextOverrunBehavior`(newValue) }
     }
-    public var `autowrap_mode`: TextServer.AutowrapMode {
-        get { `get_autowrap_mode`() }
-        set { `set_autowrap_mode`(newValue) }
+    public var `autowrapMode`: TextServer.AutowrapMode {
+        get { `getAutowrapMode`() }
+        set { `setAutowrapMode`(newValue) }
     }
-    public var `autowrap_trim_flags`: TextServer.LineBreakFlag {
-        get { `get_autowrap_trim_flags`() }
-        set { `set_autowrap_trim_flags`(newValue) }
+    public var `autowrapTrimFlags`: TextServer.LineBreakFlag {
+        get { `getAutowrapTrimFlags`() }
+        set { `setAutowrapTrimFlags`(newValue) }
     }
-    public var `clip_text`: Bool {
-        get { `get_clip_text`() }
-        set { `set_clip_text`(newValue) }
+    public var `clipText`: Bool {
+        get { `getClipText`() }
+        set { `setClipText`(newValue) }
     }
-    public var `icon_alignment`: Godot.HorizontalAlignment {
-        get { `get_icon_alignment`() }
-        set { `set_icon_alignment`(newValue) }
+    public var `iconAlignment`: Godot.HorizontalAlignment {
+        get { `getIconAlignment`() }
+        set { `setIconAlignment`(newValue) }
     }
-    public var `vertical_icon_alignment`: Godot.VerticalAlignment {
-        get { `get_vertical_icon_alignment`() }
-        set { `set_vertical_icon_alignment`(newValue) }
+    public var `verticalIconAlignment`: Godot.VerticalAlignment {
+        get { `getVerticalIconAlignment`() }
+        set { `setVerticalIconAlignment`(newValue) }
     }
-    public var `expand_icon`: Bool {
-        get { `is_expand_icon`() }
-        set { `set_expand_icon`(newValue) }
+    public var `expandIcon`: Bool {
+        get { `isExpandIcon`() }
+        set { `setExpandIcon`(newValue) }
     }
-    public var `text_direction`: Control.TextDirection {
-        get { `get_text_direction`() }
-        set { `set_text_direction`(newValue) }
+    public var `textDirection`: Control.TextDirection {
+        get { `getTextDirection`() }
+        set { `setTextDirection`(newValue) }
     }
     public var `language`: GodotString {
-        get { `get_language`() }
-        set { `set_language`(newValue) }
+        get { `getLanguage`() }
+        set { `setLanguage`(newValue) }
     }
 }
 extension ButtonGroup {
-    public var `allow_unpress`: Bool {
-        get { `is_allow_unpress`() }
-        set { `set_allow_unpress`(newValue) }
+    public var `allowUnpress`: Bool {
+        get { `isAllowUnpress`() }
+        set { `setAllowUnpress`(newValue) }
     }
 }
 extension CPUParticles2D {
     public var `emitting`: Bool {
-        get { `is_emitting`() }
-        set { `set_emitting`(newValue) }
+        get { `isEmitting`() }
+        set { `setEmitting`(newValue) }
     }
     public var `amount`: Int64 {
-        get { `get_amount`() }
-        set { `set_amount`(newValue) }
+        get { `getAmount`() }
+        set { `setAmount`(newValue) }
     }
     public var `texture`: Texture2D? {
-        get { `get_texture`() }
-        set { `set_texture`(newValue) }
+        get { `getTexture`() }
+        set { `setTexture`(newValue) }
     }
     public var `lifetime`: Double {
-        get { `get_lifetime`() }
-        set { `set_lifetime`(newValue) }
+        get { `getLifetime`() }
+        set { `setLifetime`(newValue) }
     }
-    public var `one_shot`: Bool {
-        get { `get_one_shot`() }
-        set { `set_one_shot`(newValue) }
+    public var `oneShot`: Bool {
+        get { `getOneShot`() }
+        set { `setOneShot`(newValue) }
     }
     public var `preprocess`: Double {
-        get { `get_pre_process_time`() }
-        set { `set_pre_process_time`(newValue) }
+        get { `getPreProcessTime`() }
+        set { `setPreProcessTime`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
     public var `explosiveness`: Double {
-        get { `get_explosiveness_ratio`() }
-        set { `set_explosiveness_ratio`(newValue) }
+        get { `getExplosivenessRatio`() }
+        set { `setExplosivenessRatio`(newValue) }
     }
     public var `randomness`: Double {
-        get { `get_randomness_ratio`() }
-        set { `set_randomness_ratio`(newValue) }
+        get { `getRandomnessRatio`() }
+        set { `setRandomnessRatio`(newValue) }
     }
-    public var `use_fixed_seed`: Bool {
-        get { `get_use_fixed_seed`() }
-        set { `set_use_fixed_seed`(newValue) }
+    public var `useFixedSeed`: Bool {
+        get { `getUseFixedSeed`() }
+        set { `setUseFixedSeed`(newValue) }
     }
     public var `seed`: Int64 {
-        get { `get_seed`() }
-        set { `set_seed`(newValue) }
+        get { `getSeed`() }
+        set { `setSeed`(newValue) }
     }
-    public var `lifetime_randomness`: Double {
-        get { `get_lifetime_randomness`() }
-        set { `set_lifetime_randomness`(newValue) }
+    public var `lifetimeRandomness`: Double {
+        get { `getLifetimeRandomness`() }
+        set { `setLifetimeRandomness`(newValue) }
     }
-    public var `fixed_fps`: Int64 {
-        get { `get_fixed_fps`() }
-        set { `set_fixed_fps`(newValue) }
+    public var `fixedFps`: Int64 {
+        get { `getFixedFps`() }
+        set { `setFixedFps`(newValue) }
     }
-    public var `fract_delta`: Bool {
-        get { `get_fractional_delta`() }
-        set { `set_fractional_delta`(newValue) }
+    public var `fractDelta`: Bool {
+        get { `getFractionalDelta`() }
+        set { `setFractionalDelta`(newValue) }
     }
-    public var `local_coords`: Bool {
-        get { `get_use_local_coordinates`() }
-        set { `set_use_local_coordinates`(newValue) }
+    public var `localCoords`: Bool {
+        get { `getUseLocalCoordinates`() }
+        set { `setUseLocalCoordinates`(newValue) }
     }
-    public var `draw_order`: CPUParticles2D.DrawOrder {
-        get { `get_draw_order`() }
-        set { `set_draw_order`(newValue) }
+    public var `drawOrder`: CPUParticles2D.DrawOrder {
+        get { `getDrawOrder`() }
+        set { `setDrawOrder`(newValue) }
     }
-    public var `emission_shape`: CPUParticles2D.EmissionShape {
-        get { `get_emission_shape`() }
-        set { `set_emission_shape`(newValue) }
+    public var `emissionShape`: CPUParticles2D.EmissionShape {
+        get { `getEmissionShape`() }
+        set { `setEmissionShape`(newValue) }
     }
-    public var `emission_sphere_radius`: Double {
-        get { `get_emission_sphere_radius`() }
-        set { `set_emission_sphere_radius`(newValue) }
+    public var `emissionSphereRadius`: Double {
+        get { `getEmissionSphereRadius`() }
+        set { `setEmissionSphereRadius`(newValue) }
     }
     @inlinable
-    public var `emission_rect_extents`: Vector2 {
-        get { `get_emission_rect_extents`() }
-        set { `set_emission_rect_extents`(newValue) }
+    public var `emissionRectExtents`: Vector2 {
+        get { `getEmissionRectExtents`() }
+        set { `setEmissionRectExtents`(newValue) }
     }
-    public var `emission_points`: GodotPackedVector2Array {
-        get { `get_emission_points`() }
-        set { `set_emission_points`(newValue) }
+    public var `emissionPoints`: GodotPackedVector2Array {
+        get { `getEmissionPoints`() }
+        set { `setEmissionPoints`(newValue) }
     }
-    public var `emission_normals`: GodotPackedVector2Array {
-        get { `get_emission_normals`() }
-        set { `set_emission_normals`(newValue) }
+    public var `emissionNormals`: GodotPackedVector2Array {
+        get { `getEmissionNormals`() }
+        set { `setEmissionNormals`(newValue) }
     }
-    public var `emission_colors`: GodotPackedColorArray {
-        get { `get_emission_colors`() }
-        set { `set_emission_colors`(newValue) }
+    public var `emissionColors`: GodotPackedColorArray {
+        get { `getEmissionColors`() }
+        set { `setEmissionColors`(newValue) }
     }
-    public var `emission_ring_inner_radius`: Double {
-        get { `get_emission_ring_inner_radius`() }
-        set { `set_emission_ring_inner_radius`(newValue) }
+    public var `emissionRingInnerRadius`: Double {
+        get { `getEmissionRingInnerRadius`() }
+        set { `setEmissionRingInnerRadius`(newValue) }
     }
-    public var `emission_ring_radius`: Double {
-        get { `get_emission_ring_radius`() }
-        set { `set_emission_ring_radius`(newValue) }
+    public var `emissionRingRadius`: Double {
+        get { `getEmissionRingRadius`() }
+        set { `setEmissionRingRadius`(newValue) }
     }
-    public var `particle_flag_align_y`: Bool {
-        get { `get_particle_flag`(0) }
-        set { `set_particle_flag`(0, newValue) }
+    public var `particleFlagAlignY`: Bool {
+        get { `getParticleFlag`(0) }
+        set { `setParticleFlag`(0, newValue) }
     }
     @inlinable
     public var `direction`: Vector2 {
-        get { `get_direction`() }
-        set { `set_direction`(newValue) }
+        get { `getDirection`() }
+        set { `setDirection`(newValue) }
     }
     public var `spread`: Double {
-        get { `get_spread`() }
-        set { `set_spread`(newValue) }
+        get { `getSpread`() }
+        set { `setSpread`(newValue) }
     }
     @inlinable
     public var `gravity`: Vector2 {
-        get { `get_gravity`() }
-        set { `set_gravity`(newValue) }
+        get { `getGravity`() }
+        set { `setGravity`(newValue) }
     }
-    public var `initial_velocity_min`: Double {
-        get { `get_param_min`(0) }
-        set { `set_param_min`(0, newValue) }
+    public var `initialVelocityMin`: Double {
+        get { `getParamMin`(0) }
+        set { `setParamMin`(0, newValue) }
     }
-    public var `initial_velocity_max`: Double {
-        get { `get_param_max`(0) }
-        set { `set_param_max`(0, newValue) }
+    public var `initialVelocityMax`: Double {
+        get { `getParamMax`(0) }
+        set { `setParamMax`(0, newValue) }
     }
-    public var `angular_velocity_min`: Double {
-        get { `get_param_min`(1) }
-        set { `set_param_min`(1, newValue) }
+    public var `angularVelocityMin`: Double {
+        get { `getParamMin`(1) }
+        set { `setParamMin`(1, newValue) }
     }
-    public var `angular_velocity_max`: Double {
-        get { `get_param_max`(1) }
-        set { `set_param_max`(1, newValue) }
+    public var `angularVelocityMax`: Double {
+        get { `getParamMax`(1) }
+        set { `setParamMax`(1, newValue) }
     }
-    public var `angular_velocity_curve`: Curve? {
-        get { `get_param_curve`(1) }
-        set { `set_param_curve`(1, newValue) }
+    public var `angularVelocityCurve`: Curve? {
+        get { `getParamCurve`(1) }
+        set { `setParamCurve`(1, newValue) }
     }
-    public var `orbit_velocity_min`: Double {
-        get { `get_param_min`(2) }
-        set { `set_param_min`(2, newValue) }
+    public var `orbitVelocityMin`: Double {
+        get { `getParamMin`(2) }
+        set { `setParamMin`(2, newValue) }
     }
-    public var `orbit_velocity_max`: Double {
-        get { `get_param_max`(2) }
-        set { `set_param_max`(2, newValue) }
+    public var `orbitVelocityMax`: Double {
+        get { `getParamMax`(2) }
+        set { `setParamMax`(2, newValue) }
     }
-    public var `orbit_velocity_curve`: Curve? {
-        get { `get_param_curve`(2) }
-        set { `set_param_curve`(2, newValue) }
+    public var `orbitVelocityCurve`: Curve? {
+        get { `getParamCurve`(2) }
+        set { `setParamCurve`(2, newValue) }
     }
-    public var `linear_accel_min`: Double {
-        get { `get_param_min`(3) }
-        set { `set_param_min`(3, newValue) }
+    public var `linearAccelMin`: Double {
+        get { `getParamMin`(3) }
+        set { `setParamMin`(3, newValue) }
     }
-    public var `linear_accel_max`: Double {
-        get { `get_param_max`(3) }
-        set { `set_param_max`(3, newValue) }
+    public var `linearAccelMax`: Double {
+        get { `getParamMax`(3) }
+        set { `setParamMax`(3, newValue) }
     }
-    public var `linear_accel_curve`: Curve? {
-        get { `get_param_curve`(3) }
-        set { `set_param_curve`(3, newValue) }
+    public var `linearAccelCurve`: Curve? {
+        get { `getParamCurve`(3) }
+        set { `setParamCurve`(3, newValue) }
     }
-    public var `radial_accel_min`: Double {
-        get { `get_param_min`(4) }
-        set { `set_param_min`(4, newValue) }
+    public var `radialAccelMin`: Double {
+        get { `getParamMin`(4) }
+        set { `setParamMin`(4, newValue) }
     }
-    public var `radial_accel_max`: Double {
-        get { `get_param_max`(4) }
-        set { `set_param_max`(4, newValue) }
+    public var `radialAccelMax`: Double {
+        get { `getParamMax`(4) }
+        set { `setParamMax`(4, newValue) }
     }
-    public var `radial_accel_curve`: Curve? {
-        get { `get_param_curve`(4) }
-        set { `set_param_curve`(4, newValue) }
+    public var `radialAccelCurve`: Curve? {
+        get { `getParamCurve`(4) }
+        set { `setParamCurve`(4, newValue) }
     }
-    public var `tangential_accel_min`: Double {
-        get { `get_param_min`(5) }
-        set { `set_param_min`(5, newValue) }
+    public var `tangentialAccelMin`: Double {
+        get { `getParamMin`(5) }
+        set { `setParamMin`(5, newValue) }
     }
-    public var `tangential_accel_max`: Double {
-        get { `get_param_max`(5) }
-        set { `set_param_max`(5, newValue) }
+    public var `tangentialAccelMax`: Double {
+        get { `getParamMax`(5) }
+        set { `setParamMax`(5, newValue) }
     }
-    public var `tangential_accel_curve`: Curve? {
-        get { `get_param_curve`(5) }
-        set { `set_param_curve`(5, newValue) }
+    public var `tangentialAccelCurve`: Curve? {
+        get { `getParamCurve`(5) }
+        set { `setParamCurve`(5, newValue) }
     }
-    public var `damping_min`: Double {
-        get { `get_param_min`(6) }
-        set { `set_param_min`(6, newValue) }
+    public var `dampingMin`: Double {
+        get { `getParamMin`(6) }
+        set { `setParamMin`(6, newValue) }
     }
-    public var `damping_max`: Double {
-        get { `get_param_max`(6) }
-        set { `set_param_max`(6, newValue) }
+    public var `dampingMax`: Double {
+        get { `getParamMax`(6) }
+        set { `setParamMax`(6, newValue) }
     }
-    public var `damping_curve`: Curve? {
-        get { `get_param_curve`(6) }
-        set { `set_param_curve`(6, newValue) }
+    public var `dampingCurve`: Curve? {
+        get { `getParamCurve`(6) }
+        set { `setParamCurve`(6, newValue) }
     }
-    public var `angle_min`: Double {
-        get { `get_param_min`(7) }
-        set { `set_param_min`(7, newValue) }
+    public var `angleMin`: Double {
+        get { `getParamMin`(7) }
+        set { `setParamMin`(7, newValue) }
     }
-    public var `angle_max`: Double {
-        get { `get_param_max`(7) }
-        set { `set_param_max`(7, newValue) }
+    public var `angleMax`: Double {
+        get { `getParamMax`(7) }
+        set { `setParamMax`(7, newValue) }
     }
-    public var `angle_curve`: Curve? {
-        get { `get_param_curve`(7) }
-        set { `set_param_curve`(7, newValue) }
+    public var `angleCurve`: Curve? {
+        get { `getParamCurve`(7) }
+        set { `setParamCurve`(7, newValue) }
     }
-    public var `scale_amount_min`: Double {
-        get { `get_param_min`(8) }
-        set { `set_param_min`(8, newValue) }
+    public var `scaleAmountMin`: Double {
+        get { `getParamMin`(8) }
+        set { `setParamMin`(8, newValue) }
     }
-    public var `scale_amount_max`: Double {
-        get { `get_param_max`(8) }
-        set { `set_param_max`(8, newValue) }
+    public var `scaleAmountMax`: Double {
+        get { `getParamMax`(8) }
+        set { `setParamMax`(8, newValue) }
     }
-    public var `scale_amount_curve`: Curve? {
-        get { `get_param_curve`(8) }
-        set { `set_param_curve`(8, newValue) }
+    public var `scaleAmountCurve`: Curve? {
+        get { `getParamCurve`(8) }
+        set { `setParamCurve`(8, newValue) }
     }
-    public var `split_scale`: Bool {
-        get { `get_split_scale`() }
-        set { `set_split_scale`(newValue) }
+    public var `splitScale`: Bool {
+        get { `getSplitScale`() }
+        set { `setSplitScale`(newValue) }
     }
-    public var `scale_curve_x`: Curve? {
-        get { `get_scale_curve_x`() }
-        set { `set_scale_curve_x`(newValue) }
+    public var `scaleCurveX`: Curve? {
+        get { `getScaleCurveX`() }
+        set { `setScaleCurveX`(newValue) }
     }
-    public var `scale_curve_y`: Curve? {
-        get { `get_scale_curve_y`() }
-        set { `set_scale_curve_y`(newValue) }
+    public var `scaleCurveY`: Curve? {
+        get { `getScaleCurveY`() }
+        set { `setScaleCurveY`(newValue) }
     }
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
-    public var `color_ramp`: Gradient? {
-        get { `get_color_ramp`() }
-        set { `set_color_ramp`(newValue) }
+    public var `colorRamp`: Gradient? {
+        get { `getColorRamp`() }
+        set { `setColorRamp`(newValue) }
     }
-    public var `color_initial_ramp`: Gradient? {
-        get { `get_color_initial_ramp`() }
-        set { `set_color_initial_ramp`(newValue) }
+    public var `colorInitialRamp`: Gradient? {
+        get { `getColorInitialRamp`() }
+        set { `setColorInitialRamp`(newValue) }
     }
-    public var `hue_variation_min`: Double {
-        get { `get_param_min`(9) }
-        set { `set_param_min`(9, newValue) }
+    public var `hueVariationMin`: Double {
+        get { `getParamMin`(9) }
+        set { `setParamMin`(9, newValue) }
     }
-    public var `hue_variation_max`: Double {
-        get { `get_param_max`(9) }
-        set { `set_param_max`(9, newValue) }
+    public var `hueVariationMax`: Double {
+        get { `getParamMax`(9) }
+        set { `setParamMax`(9, newValue) }
     }
-    public var `hue_variation_curve`: Curve? {
-        get { `get_param_curve`(9) }
-        set { `set_param_curve`(9, newValue) }
+    public var `hueVariationCurve`: Curve? {
+        get { `getParamCurve`(9) }
+        set { `setParamCurve`(9, newValue) }
     }
-    public var `anim_speed_min`: Double {
-        get { `get_param_min`(10) }
-        set { `set_param_min`(10, newValue) }
+    public var `animSpeedMin`: Double {
+        get { `getParamMin`(10) }
+        set { `setParamMin`(10, newValue) }
     }
-    public var `anim_speed_max`: Double {
-        get { `get_param_max`(10) }
-        set { `set_param_max`(10, newValue) }
+    public var `animSpeedMax`: Double {
+        get { `getParamMax`(10) }
+        set { `setParamMax`(10, newValue) }
     }
-    public var `anim_speed_curve`: Curve? {
-        get { `get_param_curve`(10) }
-        set { `set_param_curve`(10, newValue) }
+    public var `animSpeedCurve`: Curve? {
+        get { `getParamCurve`(10) }
+        set { `setParamCurve`(10, newValue) }
     }
-    public var `anim_offset_min`: Double {
-        get { `get_param_min`(11) }
-        set { `set_param_min`(11, newValue) }
+    public var `animOffsetMin`: Double {
+        get { `getParamMin`(11) }
+        set { `setParamMin`(11, newValue) }
     }
-    public var `anim_offset_max`: Double {
-        get { `get_param_max`(11) }
-        set { `set_param_max`(11, newValue) }
+    public var `animOffsetMax`: Double {
+        get { `getParamMax`(11) }
+        set { `setParamMax`(11, newValue) }
     }
-    public var `anim_offset_curve`: Curve? {
-        get { `get_param_curve`(11) }
-        set { `set_param_curve`(11, newValue) }
+    public var `animOffsetCurve`: Curve? {
+        get { `getParamCurve`(11) }
+        set { `setParamCurve`(11, newValue) }
     }
 }

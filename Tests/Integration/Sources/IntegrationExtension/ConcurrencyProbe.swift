@@ -9,19 +9,19 @@ import Godot
 
     @Callable func begin(_ bridge: Node, _ driver: Node) {
         let host = GodotConcurrencyHost()
-        host.set_name("AsyncHost")
-        add_child(host)
+        host.setName("AsyncHost")
+        addChild(host)
         let tasks = GodotTasks()
-        add_child(tasks)
-        let probeID = get_instance_id()
-        let scopeID = tasks.get_instance_id()
-        let bridgeID = bridge.get_instance_id()
-        let driverID = driver.get_instance_id()
+        addChild(tasks)
+        let probeID = getInstanceId()
+        let scopeID = tasks.getInstanceId()
+        let bridgeID = bridge.getInstanceId()
+        let driverID = driver.getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let probe = Godot.instance_from_id(probeID) as? ConcurrencyProbe,
-                  let tasks = Godot.instance_from_id(scopeID) as? GodotTasks,
-                  let bridge = Godot.instance_from_id(bridgeID) as? Node,
-                  let driver = Godot.instance_from_id(driverID) as? Node else { return }
+            guard let probe = Godot.instanceFromId(probeID) as? ConcurrencyProbe,
+                  let tasks = Godot.instanceFromId(scopeID) as? GodotTasks,
+                  let bridge = Godot.instanceFromId(bridgeID) as? Node,
+                  let driver = Godot.instanceFromId(driverID) as? Node else { return }
             tasks.start("discard") { [weak probe] in
                 do throws(GodotFrameError) { try await GodotFrames.sleep(for: 60) }
                 catch .cancelled { probe?.cancelled = true }
@@ -55,11 +55,11 @@ import Godot
     @Callable func startSleep(_ seconds: Double, _ physics: Bool) {
         sleepStarted = false
         sleepOutcome = 0
-        let probeID = get_instance_id()
+        let probeID = getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let probe = Godot.instance_from_id(probeID) as? ConcurrencyProbe else { return }
+            guard let probe = Godot.instanceFromId(probeID) as? ConcurrencyProbe else { return }
             probe.sleepTask = GodotMainActor.task { @GodotMainActor in
-                guard let probe = Godot.instance_from_id(probeID) as? ConcurrencyProbe else { return }
+                guard let probe = Godot.instanceFromId(probeID) as? ConcurrencyProbe else { return }
                 probe.sleepStarted = true
                 do throws(GodotFrameError) {
                     try await GodotFrames.sleep(for: seconds, phase: physics ? .physics : .idle)
@@ -78,9 +78,9 @@ import Godot
     }
 
     @Callable func cancelSleep() {
-        let probeID = get_instance_id()
+        let probeID = getInstanceId()
         GodotMainActor.assumeIsolated {
-            (Godot.instance_from_id(probeID) as? ConcurrencyProbe)?.sleepTask?.cancel()
+            (Godot.instanceFromId(probeID) as? ConcurrencyProbe)?.sleepTask?.cancel()
         }
     }
 
@@ -89,13 +89,13 @@ import Godot
 
     @Callable func startSignalWait(_ emitter: Node, _ signalName: String) {
         signalOutcome = 0
-        let probeID = get_instance_id()
-        let emitterID = emitter.get_instance_id()
+        let probeID = getInstanceId()
+        let emitterID = emitter.getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let probe = Godot.instance_from_id(probeID) as? ConcurrencyProbe else { return }
+            guard let probe = Godot.instanceFromId(probeID) as? ConcurrencyProbe else { return }
             probe.signalTask = GodotMainActor.task { @GodotMainActor in
-                guard let probe = Godot.instance_from_id(probeID) as? ConcurrencyProbe,
-                      let emitter = Godot.instance_from_id(emitterID) else { return }
+                guard let probe = Godot.instanceFromId(probeID) as? ConcurrencyProbe,
+                      let emitter = Godot.instanceFromId(emitterID) else { return }
                 let signal: Signal< > = Signal(owner: emitter, name: signalName)
                 do throws(SignalEmissionError) {
                     try await signal.emitted
@@ -116,9 +116,9 @@ import Godot
     }
 
     @Callable func cancelSignalWait() {
-        let probeID = get_instance_id()
+        let probeID = getInstanceId()
         GodotMainActor.assumeIsolated {
-            (Godot.instance_from_id(probeID) as? ConcurrencyProbe)?.signalTask?.cancel()
+            (Godot.instanceFromId(probeID) as? ConcurrencyProbe)?.signalTask?.cancel()
         }
     }
 

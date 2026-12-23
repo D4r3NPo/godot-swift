@@ -103,7 +103,13 @@ func generateValues(_ model:APIModel)throws->[String:String] {
     for cls in model.builtinList where count(cls["constants"])>0 {
         let n=string(cls,"name")
         constants.append("extension \(model.names[n]!) {")
-        for value in items(cls["constants"]) { constants.append("    public static let `\(string(value,"name"))`: \(model.names[n]!) = nativeBuiltinConstant(\(model.kind(n)), \"\(string(value,"name"))\", as: \(model.names[n]!).self)") }
+        for value in items(cls["constants"]) {
+            let native = string(value, "name")
+            // AdditiveArithmetic already provides zero without a runtime lookup.
+            if native == "ZERO", vectorAxes[n] != nil { continue }
+            let name = swiftConstantName(native)
+            constants.append("    public static let `\(name)`: \(model.names[n]!) = nativeBuiltinConstant(\(model.kind(n)), \(quote(native)), as: \(model.names[n]!).self)")
+        }
         constants.append("}")
     }
     constants += ["private func nativeBuiltinConstant<T: GodotValue & ~Copyable>(_ type: GDExtensionVariantType, _ name: String, as target: T.Type) -> T {","    let value = GodotVariant(initializing: { api.variant_get_constant_value!(type, makeName(name), $0) })","    return try! value.withStorage { try T.decodeVariant($0) }","}"]
@@ -120,8 +126,8 @@ func generateEnums(_ api:Item)throws->String {
         output += ["extension \(owner) {","    public struct \(name): "+(flag(item,"is_bitfield") ? "OptionSet, ":"")+"GodotIntegerValue {","        public let rawValue: Int64","        public init(rawValue: Int64) { self.rawValue = rawValue }"]
         let hints=items(item["values"]).map{string($0,"name")+":"+string($0,"value")}.joined(separator:",")
         output += ["        public static var godotPropertyHint: UInt32 { \(flag(item,"is_bitfield") ? 6:2) }","        public static var godotHintString: Swift.String { \(quote(hints)) }"]
-        output += items(item["values"]).map{"        public static let `\(string($0,"name"))` = Self(rawValue: \(string($0,"value")))"};output.append("    }")
-        output += items(item["values"]).map{"    public static let `\(string($0,"name"))`: \(name) = .`\(string($0,"name"))`"};output.append("}")
+        output += items(item["values"]).map{"        public static let `\(swiftConstantName(string($0,"name")))` = Self(rawValue: \(string($0,"value")))"};output.append("    }")
+        output += items(item["values"]).map{"    public static let `\(swiftConstantName(string($0,"name")))`: \(name) = .`\(swiftConstantName(string($0,"name")))`"};output.append("}")
     }
     return lines(output)
 }
@@ -149,9 +155,9 @@ func inlineVectorMethod(_ owner: String, _ method: String, _ args: [Item], _ res
     case ("length_squared", [], "float"):
         return ["return dot(self)"]
     case ("length", [], "float"):
-        return ["return Double(Float(length_squared()).squareRoot())"]
+        return ["return Double(Float(lengthSquared()).squareRoot())"]
     case ("distance_squared_to", [owner], "float"):
-        return ["return (self - `to`).length_squared()"]
+        return ["return (self - `to`).lengthSquared()"]
     case ("distance_to", [owner], "float"):
         return ["return (self - `to`).length()"]
     case ("lerp", [owner, "float"], owner):
@@ -253,7 +259,7 @@ func generateOperators(_ model:APIModel)throws->(String,Int) {
             let field=string(member,"name"),type=string(member,"type")
             if model.offsets[n]==nil || model.offsets[n]?[field] != nil { continue }
             let getter=try model.bridge([],type,"withStorage { NativeMembers.\(n)_\(field)_get($0, RESULT) }"),setter=try model.bridge([["type":type]],nil,"withMutableStorage { NativeMembers.\(n)_\(field)_set($0, p0) }")
-            output += ["extension \(try model.swiftType(n)) {","    public var `\(field)`: \(try model.swiftType(type)) {","        get {"]+getter.map{"            "+$0}+["        }","        set {","            let value0 = newValue"]+setter.map{"            "+$0}+["        }","    }","}"]
+            output += ["extension \(try model.swiftType(n)) {","    public var `\(swiftMemberName(field))`: \(try model.swiftType(type)) {","        get {"]+getter.map{"            "+$0}+["        }","        set {","            let value0 = newValue"]+setter.map{"            "+$0}+["        }","    }","}"]
         }
     }
     output.append("private enum NativeMembers {")

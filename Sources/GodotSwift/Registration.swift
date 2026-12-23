@@ -174,8 +174,8 @@ public func registerGeneratedExport<Value: ~Copyable, Native: GodotValue & ~Copy
             GodotString("").withStorage { api.classdb_register_extension_class_property_subgroup!(library, owner, title, $0) }
         }
     }
-    var flags = usage ?? (setter.isEmpty ? .PROPERTY_USAGE_EDITOR : .PROPERTY_USAGE_DEFAULT)
-    if setter.isEmpty { flags.insert(.PROPERTY_USAGE_READ_ONLY) }
+    var flags = usage ?? (setter.isEmpty ? .propertyUsageEditor : .propertyUsageDefault)
+    if setter.isEmpty { flags.insert(.propertyUsageReadOnly) }
     registerGeneratedProperty(owner, name, type: native.godotVariantType, setter: setter, getter: getter,
         className: native.godotTypeName, hint: descriptor.map { UInt32($0.hint.rawValue) } ?? native.godotPropertyHint,
         hintString: descriptor?.text ?? native.godotHintString, dependencies: native.godotDependencies,
@@ -187,7 +187,7 @@ public func registerGeneratedExport<Value: ~Copyable, Native: GodotValue & ~Copy
     let discovered = Set(classes.map(ObjectIdentifier.init))
     let excluded = Set(exclusions.map(ObjectIdentifier.init))
     for type in exclusions where !discovered.contains(ObjectIdentifier(type)) {
-        Godot.push_error("Godot discovery exclusion is outside this target: \(type.nativeClassName)")
+        Godot.pushError("Godot discovery exclusion is outside this target: \(type.nativeClassName)")
         return
     }
 
@@ -199,7 +199,7 @@ public func registerGeneratedExport<Value: ~Copyable, Native: GodotValue & ~Copy
         while let current = ancestor {
             let id = ObjectIdentifier(current)
             if excluded.contains(id) {
-                Godot.push_error("Godot discovery cannot exclude \(current.nativeClassName) while retaining \(type.nativeClassName)")
+                Godot.pushError("Godot discovery cannot exclude \(current.nativeClassName) while retaining \(type.nativeClassName)")
                 return
             }
             if visited.contains(id) { break }

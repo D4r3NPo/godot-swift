@@ -40,13 +40,13 @@ extension EngineGenerator {
         }
         let receiver = modifier.contains("static") ? "Self" : "self"
         let result = returns.isEmpty ? "" : "return "
-        let declaration = "    \(resultAttribute)public \(modifier)func `\(name)`"
+        let declaration = "    \(resultAttribute)public \(modifier)func `\(swiftMemberName(name))`"
         if vararg {
             // Object.call already has a hand-written String entry point.
             if owner != "Object" || name != "call" {
                 stringOverloads += [
                     declaration + "(\(fixed), arguments: borrowing VariantArguments) throws\(returns) {",
-                    "        \(result)try \(receiver).`\(name)`(\((values + ["arguments: arguments"]).joined(separator: ", ")))",
+                    "        \(result)try \(receiver).`\(swiftMemberName(name))`(\((values + ["arguments: arguments"]).joined(separator: ", ")))",
                     "    }",
                 ]
             }
@@ -57,7 +57,7 @@ extension EngineGenerator {
         } else {
             stringOverloads += [
                 declaration + "(\(fixed))\(returns) {",
-                "        \(result)\(receiver).`\(name)`(\(values.joined(separator: ", ")))",
+                "        \(result)\(receiver).`\(swiftMemberName(name))`(\(values.joined(separator: ", ")))",
                 "    }",
             ]
         }

@@ -83,10 +83,10 @@
     }
 
     @Callable func group_generic(_ count: Int) -> Int {
-        guard let tree = get_tree(), let child = get_node_or_null("Target") else { return 0 }
+        guard let tree = getTree(), let child = getNodeOrNull("Target") else { return 0 }
         let group = GodotStringName("bench")
-        child.add_to_group(group)
-        defer { child.remove_from_group(group) }
+        child.addToGroup(group)
+        defer { child.removeFromGroup(group) }
         var total = 0
         for _ in 0..<count {
             let nodes: [Node] = tree.getNodesInGroup("bench")
@@ -96,15 +96,15 @@
     }
 
     @Callable func group_64(_ count: Int) -> Int {
-        guard let tree = get_tree() else { return 0 }
+        guard let tree = getTree() else { return 0 }
         let group = GodotStringName("bench_many")
         let container = Node()
-        add_child(container)
+        addChild(container)
         defer { container.free() }
         for _ in 0..<64 {
             let member = Node()
-            container.add_child(member)
-            member.add_to_group(group)
+            container.addChild(member)
+            member.addToGroup(group)
         }
         var total = 0
         for _ in 0..<count {
@@ -115,39 +115,39 @@
     }
 
     @Callable func ray_2d_reuse(_ count: Int) -> Int {
-        guard let space = get_viewport()?.find_world_2d()?.get_direct_space_state(),
+        guard let space = getViewport()?.findWorld2d()?.getDirectSpaceState(),
               let query = PhysicsRayQueryParameters2D.create(Vector2(-4, 0), Vector2(4, 0)) else { return 0 }
         let result = PhysicsIntersectRayResult2D()
         var total = 0
         for _ in 0..<count {
             if space.intersectRay(query, reusing: result) {
-                let position = result.get_position()
-                let normal = result.get_normal()
-                let object = result.get_collider()
-                let id = result.get_collider_id()
-                let rid = result.get_collider_rid()
-                let shape = result.get_collider_shape()
-                if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.get_id() != 0 && shape == 0 { total += 1 }
+                let position = result.getPosition()
+                let normal = result.getNormal()
+                let object = result.getCollider()
+                let id = result.getColliderId()
+                let rid = result.getColliderRid()
+                let shape = result.getColliderShape()
+                if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.getId() != 0 && shape == 0 { total += 1 }
             }
         }
         return total
     }
 
     @Callable func ray_3d_reuse(_ count: Int) -> Int {
-        guard let space = get_viewport()?.find_world_3d()?.get_direct_space_state(),
+        guard let space = getViewport()?.findWorld3d()?.getDirectSpaceState(),
               let query = PhysicsRayQueryParameters3D.create(Vector3(-4, 0, 0), Vector3(4, 0, 0)) else { return 0 }
         let result = PhysicsIntersectRayResult3D()
         var total = 0
         for _ in 0..<count {
             if space.intersectRay(query, reusing: result) {
-                let position = result.get_position()
-                let normal = result.get_normal()
-                let object = result.get_collider()
-                let id = result.get_collider_id()
-                let rid = result.get_collider_rid()
-                let shape = result.get_collider_shape()
-                let face = result.get_collider_face_index()
-                if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.get_id() != 0 && shape == 0 && face == -1 { total += 1 }
+                let position = result.getPosition()
+                let normal = result.getNormal()
+                let object = result.getCollider()
+                let id = result.getColliderId()
+                let rid = result.getColliderRid()
+                let shape = result.getColliderShape()
+                let face = result.getColliderFaceIndex()
+                if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.getId() != 0 && shape == 0 && face == -1 { total += 1 }
             }
         }
         return total

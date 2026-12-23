@@ -39,7 +39,7 @@ public enum GodotFrames {
         @GodotMainActor func abort(with error: GodotFrameError) {
             timer.disconnect(GodotStringName("timeout"), callable)
             // SceneTree owns the timer until its next eligible tick.
-            timer.set_time_left(0)
+            timer.setTimeLeft(0)
             continuation.resume(returning: error)
         }
     }
@@ -63,15 +63,15 @@ public enum GodotFrames {
                 guard !Task.isCancelled else { continuation.resume(returning: .cancelled); return }
                 guard SceneDriver.activate(), let tree else { continuation.resume(returning: .hostUnavailable); return }
 
-                let timer = tree.create_timer(seconds, false, phase == .physics, false)
+                let timer = tree.createTimer(seconds, false, phase == .physics, false)
                 let callable = GodotCallable {
                     GodotMainActor.assumeIsolated {
                         sleeps.removeValue(forKey: id)?.continuation.resume(returning: nil)
                     }
                 }
-                let error = timer.connect(GodotStringName("timeout"), callable, flags: [.CONNECT_ONE_SHOT])
-                guard error == .OK else {
-                    timer.set_time_left(0)
+                let error = timer.connect(GodotStringName("timeout"), callable, flags: [.connectOneShot])
+                guard error == .ok else {
+                    timer.setTimeLeft(0)
                     continuation.resume(returning: .timerConnectionFailed(error))
                     return
                 }

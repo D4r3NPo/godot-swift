@@ -2,7 +2,7 @@
 import CGodot
 extension NavigationAgent3D {
     nonisolated(unsafe) private static let mb_get_rid = lookupMethod("NavigationAgent3D", "get_rid", 2944877500)
-    public func `get_rid`() -> GodotRID {
+    public func `getRid`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -12,7 +12,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_enabled = lookupMethod("NavigationAgent3D", "set_avoidance_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_avoidance_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -24,14 +24,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_enabled = lookupMethod("NavigationAgent3D", "get_avoidance_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_avoidance_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_desired_distance = lookupMethod("NavigationAgent3D", "set_path_desired_distance", 373806689)
-    @inlinable @inline(__always) public func `set_path_desired_distance`(_ `desired_distance`: Double) {
+    @inlinable @inline(__always) public func `setPathDesiredDistance`(_ `desired_distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `desired_distance`
@@ -43,14 +43,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_desired_distance = lookupMethod("NavigationAgent3D", "get_path_desired_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_path_desired_distance`() -> Double {
+    @inlinable @inline(__always) public func `getPathDesiredDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_desired_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_target_desired_distance = lookupMethod("NavigationAgent3D", "set_target_desired_distance", 373806689)
-    @inlinable @inline(__always) public func `set_target_desired_distance`(_ `desired_distance`: Double) {
+    @inlinable @inline(__always) public func `setTargetDesiredDistance`(_ `desired_distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `desired_distance`
@@ -62,14 +62,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_target_desired_distance = lookupMethod("NavigationAgent3D", "get_target_desired_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_target_desired_distance`() -> Double {
+    @inlinable @inline(__always) public func `getTargetDesiredDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_target_desired_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_radius = lookupMethod("NavigationAgent3D", "set_radius", 373806689)
-    @inlinable @inline(__always) public func `set_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -81,14 +81,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_radius = lookupMethod("NavigationAgent3D", "get_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_radius`() -> Double {
+    @inlinable @inline(__always) public func `getRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_height = lookupMethod("NavigationAgent3D", "set_height", 373806689)
-    @inlinable @inline(__always) public func `set_height`(_ `height`: Double) {
+    @inlinable @inline(__always) public func `setHeight`(_ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `height`
@@ -100,14 +100,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_height = lookupMethod("NavigationAgent3D", "get_height", 1740695150)
-    @inlinable @inline(__always) public func `get_height`() -> Double {
+    @inlinable @inline(__always) public func `getHeight`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_height, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_height_offset = lookupMethod("NavigationAgent3D", "set_path_height_offset", 373806689)
-    @inlinable @inline(__always) public func `set_path_height_offset`(_ `path_height_offset`: Double) {
+    @inlinable @inline(__always) public func `setPathHeightOffset`(_ `path_height_offset`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `path_height_offset`
@@ -119,14 +119,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_height_offset = lookupMethod("NavigationAgent3D", "get_path_height_offset", 1740695150)
-    @inlinable @inline(__always) public func `get_path_height_offset`() -> Double {
+    @inlinable @inline(__always) public func `getPathHeightOffset`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_height_offset, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_use_3d_avoidance = lookupMethod("NavigationAgent3D", "set_use_3d_avoidance", 2586408642)
-    @inlinable @inline(__always) public func `set_use_3d_avoidance`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setUse3dAvoidance`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -138,14 +138,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_use_3d_avoidance = lookupMethod("NavigationAgent3D", "get_use_3d_avoidance", 36873697)
-    @inlinable @inline(__always) public func `get_use_3d_avoidance`() -> Bool {
+    @inlinable @inline(__always) public func `getUse3dAvoidance`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_use_3d_avoidance, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_keep_y_velocity = lookupMethod("NavigationAgent3D", "set_keep_y_velocity", 2586408642)
-    @inlinable @inline(__always) public func `set_keep_y_velocity`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setKeepYVelocity`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -157,14 +157,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_keep_y_velocity = lookupMethod("NavigationAgent3D", "get_keep_y_velocity", 36873697)
-    @inlinable @inline(__always) public func `get_keep_y_velocity`() -> Bool {
+    @inlinable @inline(__always) public func `getKeepYVelocity`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_keep_y_velocity, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_neighbor_distance = lookupMethod("NavigationAgent3D", "set_neighbor_distance", 373806689)
-    @inlinable @inline(__always) public func `set_neighbor_distance`(_ `neighbor_distance`: Double) {
+    @inlinable @inline(__always) public func `setNeighborDistance`(_ `neighbor_distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `neighbor_distance`
@@ -176,14 +176,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_neighbor_distance = lookupMethod("NavigationAgent3D", "get_neighbor_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_neighbor_distance`() -> Double {
+    @inlinable @inline(__always) public func `getNeighborDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_neighbor_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_max_neighbors = lookupMethod("NavigationAgent3D", "set_max_neighbors", 1286410249)
-    @inlinable @inline(__always) public func `set_max_neighbors`(_ `max_neighbors`: Int64) {
+    @inlinable @inline(__always) public func `setMaxNeighbors`(_ `max_neighbors`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `max_neighbors`
@@ -195,14 +195,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_max_neighbors = lookupMethod("NavigationAgent3D", "get_max_neighbors", 3905245786)
-    @inlinable @inline(__always) public func `get_max_neighbors`() -> Int64 {
+    @inlinable @inline(__always) public func `getMaxNeighbors`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_max_neighbors, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_time_horizon_agents = lookupMethod("NavigationAgent3D", "set_time_horizon_agents", 373806689)
-    @inlinable @inline(__always) public func `set_time_horizon_agents`(_ `time_horizon`: Double) {
+    @inlinable @inline(__always) public func `setTimeHorizonAgents`(_ `time_horizon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `time_horizon`
@@ -214,14 +214,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_time_horizon_agents = lookupMethod("NavigationAgent3D", "get_time_horizon_agents", 1740695150)
-    @inlinable @inline(__always) public func `get_time_horizon_agents`() -> Double {
+    @inlinable @inline(__always) public func `getTimeHorizonAgents`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_time_horizon_agents, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_time_horizon_obstacles = lookupMethod("NavigationAgent3D", "set_time_horizon_obstacles", 373806689)
-    @inlinable @inline(__always) public func `set_time_horizon_obstacles`(_ `time_horizon`: Double) {
+    @inlinable @inline(__always) public func `setTimeHorizonObstacles`(_ `time_horizon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `time_horizon`
@@ -233,14 +233,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_time_horizon_obstacles = lookupMethod("NavigationAgent3D", "get_time_horizon_obstacles", 1740695150)
-    @inlinable @inline(__always) public func `get_time_horizon_obstacles`() -> Double {
+    @inlinable @inline(__always) public func `getTimeHorizonObstacles`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_time_horizon_obstacles, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_max_speed = lookupMethod("NavigationAgent3D", "set_max_speed", 373806689)
-    @inlinable @inline(__always) public func `set_max_speed`(_ `max_speed`: Double) {
+    @inlinable @inline(__always) public func `setMaxSpeed`(_ `max_speed`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `max_speed`
@@ -252,14 +252,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_max_speed = lookupMethod("NavigationAgent3D", "get_max_speed", 1740695150)
-    @inlinable @inline(__always) public func `get_max_speed`() -> Double {
+    @inlinable @inline(__always) public func `getMaxSpeed`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_max_speed, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_max_distance = lookupMethod("NavigationAgent3D", "set_path_max_distance", 373806689)
-    @inlinable @inline(__always) public func `set_path_max_distance`(_ `max_speed`: Double) {
+    @inlinable @inline(__always) public func `setPathMaxDistance`(_ `max_speed`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `max_speed`
@@ -271,14 +271,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_max_distance = lookupMethod("NavigationAgent3D", "get_path_max_distance", 191475506)
-    @inlinable @inline(__always) public func `get_path_max_distance`() -> Double {
+    @inlinable @inline(__always) public func `getPathMaxDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_max_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layers = lookupMethod("NavigationAgent3D", "set_navigation_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_navigation_layers`(_ `navigation_layers`: Int64) {
+    @inlinable @inline(__always) public func `setNavigationLayers`(_ `navigation_layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `navigation_layers`
@@ -290,14 +290,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layers = lookupMethod("NavigationAgent3D", "get_navigation_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_navigation_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getNavigationLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_navigation_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layer_value = lookupMethod("NavigationAgent3D", "set_navigation_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_navigation_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setNavigationLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -314,7 +314,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layer_value = lookupMethod("NavigationAgent3D", "get_navigation_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_navigation_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getNavigationLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -328,7 +328,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_pathfinding_algorithm = lookupMethod("NavigationAgent3D", "set_pathfinding_algorithm", 394560454)
-    @inlinable @inline(__always) public func `set_pathfinding_algorithm`(_ `pathfinding_algorithm`: NavigationPathQueryParameters3D.PathfindingAlgorithm) {
+    @inlinable @inline(__always) public func `setPathfindingAlgorithm`(_ `pathfinding_algorithm`: NavigationPathQueryParameters3D.PathfindingAlgorithm) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `pathfinding_algorithm`.rawValue
@@ -340,14 +340,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_pathfinding_algorithm = lookupMethod("NavigationAgent3D", "get_pathfinding_algorithm", 3398491350)
-    @inlinable @inline(__always) public func `get_pathfinding_algorithm`() -> NavigationPathQueryParameters3D.PathfindingAlgorithm {
+    @inlinable @inline(__always) public func `getPathfindingAlgorithm`() -> NavigationPathQueryParameters3D.PathfindingAlgorithm {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_pathfinding_algorithm, requireHandle(), nil, &result)
         return NavigationPathQueryParameters3D.PathfindingAlgorithm(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_postprocessing = lookupMethod("NavigationAgent3D", "set_path_postprocessing", 2267362344)
-    @inlinable @inline(__always) public func `set_path_postprocessing`(_ `path_postprocessing`: NavigationPathQueryParameters3D.PathPostProcessing) {
+    @inlinable @inline(__always) public func `setPathPostprocessing`(_ `path_postprocessing`: NavigationPathQueryParameters3D.PathPostProcessing) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `path_postprocessing`.rawValue
@@ -359,14 +359,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_postprocessing = lookupMethod("NavigationAgent3D", "get_path_postprocessing", 3883858360)
-    @inlinable @inline(__always) public func `get_path_postprocessing`() -> NavigationPathQueryParameters3D.PathPostProcessing {
+    @inlinable @inline(__always) public func `getPathPostprocessing`() -> NavigationPathQueryParameters3D.PathPostProcessing {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_postprocessing, requireHandle(), nil, &result)
         return NavigationPathQueryParameters3D.PathPostProcessing(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_metadata_flags = lookupMethod("NavigationAgent3D", "set_path_metadata_flags", 2713846708)
-    @inlinable @inline(__always) public func `set_path_metadata_flags`(_ `flags`: NavigationPathQueryParameters3D.PathMetadataFlags) {
+    @inlinable @inline(__always) public func `setPathMetadataFlags`(_ `flags`: NavigationPathQueryParameters3D.PathMetadataFlags) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flags`.rawValue
@@ -378,14 +378,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_metadata_flags = lookupMethod("NavigationAgent3D", "get_path_metadata_flags", 1582332802)
-    @inlinable @inline(__always) public func `get_path_metadata_flags`() -> NavigationPathQueryParameters3D.PathMetadataFlags {
+    @inlinable @inline(__always) public func `getPathMetadataFlags`() -> NavigationPathQueryParameters3D.PathMetadataFlags {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_metadata_flags, requireHandle(), nil, &result)
         return NavigationPathQueryParameters3D.PathMetadataFlags(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("NavigationAgent3D", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+    public func `setNavigationMap`(_ `navigation_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `navigation_map`.withStorage { p0 in
@@ -396,7 +396,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("NavigationAgent3D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -406,7 +406,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_target_position = lookupMethod("NavigationAgent3D", "set_target_position", 3460891852)
-    @inlinable @inline(__always) public func `set_target_position`(_ `position`: Vector3) {
+    @inlinable @inline(__always) public func `setTargetPosition`(_ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -417,7 +417,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_target_position = lookupMethod("NavigationAgent3D", "get_target_position", 3360562783)
-    @inlinable @inline(__always) public func `get_target_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getTargetPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -428,7 +428,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_simplify_path = lookupMethod("NavigationAgent3D", "set_simplify_path", 2586408642)
-    @inlinable @inline(__always) public func `set_simplify_path`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setSimplifyPath`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -440,14 +440,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_simplify_path = lookupMethod("NavigationAgent3D", "get_simplify_path", 36873697)
-    @inlinable @inline(__always) public func `get_simplify_path`() -> Bool {
+    @inlinable @inline(__always) public func `getSimplifyPath`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_simplify_path, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_simplify_epsilon = lookupMethod("NavigationAgent3D", "set_simplify_epsilon", 373806689)
-    @inlinable @inline(__always) public func `set_simplify_epsilon`(_ `epsilon`: Double) {
+    @inlinable @inline(__always) public func `setSimplifyEpsilon`(_ `epsilon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `epsilon`
@@ -459,14 +459,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_simplify_epsilon = lookupMethod("NavigationAgent3D", "get_simplify_epsilon", 1740695150)
-    @inlinable @inline(__always) public func `get_simplify_epsilon`() -> Double {
+    @inlinable @inline(__always) public func `getSimplifyEpsilon`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_simplify_epsilon, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_return_max_length = lookupMethod("NavigationAgent3D", "set_path_return_max_length", 373806689)
-    @inlinable @inline(__always) public func `set_path_return_max_length`(_ `length`: Double) {
+    @inlinable @inline(__always) public func `setPathReturnMaxLength`(_ `length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `length`
@@ -478,14 +478,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_return_max_length = lookupMethod("NavigationAgent3D", "get_path_return_max_length", 1740695150)
-    @inlinable @inline(__always) public func `get_path_return_max_length`() -> Double {
+    @inlinable @inline(__always) public func `getPathReturnMaxLength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_return_max_length, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_return_max_radius = lookupMethod("NavigationAgent3D", "set_path_return_max_radius", 373806689)
-    @inlinable @inline(__always) public func `set_path_return_max_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setPathReturnMaxRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -497,14 +497,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_return_max_radius = lookupMethod("NavigationAgent3D", "get_path_return_max_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_path_return_max_radius`() -> Double {
+    @inlinable @inline(__always) public func `getPathReturnMaxRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_return_max_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_search_max_polygons = lookupMethod("NavigationAgent3D", "set_path_search_max_polygons", 1286410249)
-    @inlinable @inline(__always) public func `set_path_search_max_polygons`(_ `max_polygons`: Int64) {
+    @inlinable @inline(__always) public func `setPathSearchMaxPolygons`(_ `max_polygons`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `max_polygons`
@@ -516,14 +516,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_search_max_polygons = lookupMethod("NavigationAgent3D", "get_path_search_max_polygons", 3905245786)
-    @inlinable @inline(__always) public func `get_path_search_max_polygons`() -> Int64 {
+    @inlinable @inline(__always) public func `getPathSearchMaxPolygons`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_search_max_polygons, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_path_search_max_distance = lookupMethod("NavigationAgent3D", "set_path_search_max_distance", 373806689)
-    @inlinable @inline(__always) public func `set_path_search_max_distance`(_ `distance`: Double) {
+    @inlinable @inline(__always) public func `setPathSearchMaxDistance`(_ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `distance`
@@ -535,21 +535,21 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_search_max_distance = lookupMethod("NavigationAgent3D", "get_path_search_max_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_path_search_max_distance`() -> Double {
+    @inlinable @inline(__always) public func `getPathSearchMaxDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_search_max_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_path_length = lookupMethod("NavigationAgent3D", "get_path_length", 1740695150)
-    @inlinable @inline(__always) public func `get_path_length`() -> Double {
+    @inlinable @inline(__always) public func `getPathLength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_path_length, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_next_path_position = lookupMethod("NavigationAgent3D", "get_next_path_position", 3783033775)
-    @inlinable @inline(__always) public func `get_next_path_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getNextPathPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -560,7 +560,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_velocity_forced = lookupMethod("NavigationAgent3D", "set_velocity_forced", 3460891852)
-    @inlinable @inline(__always) public func `set_velocity_forced`(_ `velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setVelocityForced`(_ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -571,7 +571,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_velocity = lookupMethod("NavigationAgent3D", "set_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_velocity`(_ `velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setVelocity`(_ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -582,7 +582,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_velocity = lookupMethod("NavigationAgent3D", "get_velocity", 3783033775)
-    @inlinable @inline(__always) public func `get_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -593,14 +593,14 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_distance_to_target = lookupMethod("NavigationAgent3D", "distance_to_target", 1740695150)
-    @inlinable @inline(__always) public func `distance_to_target`() -> Double {
+    @inlinable @inline(__always) public func `distanceToTarget`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_distance_to_target, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_get_current_navigation_result = lookupMethod("NavigationAgent3D", "get_current_navigation_result", 728825684)
-    public func `get_current_navigation_result`() -> NavigationPathQueryResult3D? {
+    public func `getCurrentNavigationResult`() -> NavigationPathQueryResult3D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_current_navigation_result, requireHandle(), nil, &nativeResult)
@@ -610,7 +610,7 @@ extension NavigationAgent3D {
         return object as? NavigationPathQueryResult3D
 }
     nonisolated(unsafe) private static let mb_get_current_navigation_path = lookupMethod("NavigationAgent3D", "get_current_navigation_path", 497664490)
-    public func `get_current_navigation_path`() -> GodotPackedVector3Array {
+    public func `getCurrentNavigationPath`() -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -620,35 +620,35 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_current_navigation_path_index = lookupMethod("NavigationAgent3D", "get_current_navigation_path_index", 3905245786)
-    @inlinable @inline(__always) public func `get_current_navigation_path_index`() -> Int64 {
+    @inlinable @inline(__always) public func `getCurrentNavigationPathIndex`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_current_navigation_path_index, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_target_reached = lookupMethod("NavigationAgent3D", "is_target_reached", 36873697)
-    @inlinable @inline(__always) public func `is_target_reached`() -> Bool {
+    @inlinable @inline(__always) public func `isTargetReached`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_target_reached, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_target_reachable = lookupMethod("NavigationAgent3D", "is_target_reachable", 2240911060)
-    @inlinable @inline(__always) public func `is_target_reachable`() -> Bool {
+    @inlinable @inline(__always) public func `isTargetReachable`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_target_reachable, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_navigation_finished = lookupMethod("NavigationAgent3D", "is_navigation_finished", 2240911060)
-    @inlinable @inline(__always) public func `is_navigation_finished`() -> Bool {
+    @inlinable @inline(__always) public func `isNavigationFinished`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_navigation_finished, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_final_position = lookupMethod("NavigationAgent3D", "get_final_position", 3783033775)
-    @inlinable @inline(__always) public func `get_final_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getFinalPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -659,7 +659,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layers = lookupMethod("NavigationAgent3D", "set_avoidance_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_avoidance_layers`(_ `layers`: Int64) {
+    @inlinable @inline(__always) public func `setAvoidanceLayers`(_ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layers`
@@ -671,14 +671,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layers = lookupMethod("NavigationAgent3D", "get_avoidance_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_avoidance_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getAvoidanceLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_mask = lookupMethod("NavigationAgent3D", "set_avoidance_mask", 1286410249)
-    @inlinable @inline(__always) public func `set_avoidance_mask`(_ `mask`: Int64) {
+    @inlinable @inline(__always) public func `setAvoidanceMask`(_ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mask`
@@ -690,14 +690,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_mask = lookupMethod("NavigationAgent3D", "get_avoidance_mask", 3905245786)
-    @inlinable @inline(__always) public func `get_avoidance_mask`() -> Int64 {
+    @inlinable @inline(__always) public func `getAvoidanceMask`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_mask, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layer_value = lookupMethod("NavigationAgent3D", "set_avoidance_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_avoidance_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -714,7 +714,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layer_value = lookupMethod("NavigationAgent3D", "get_avoidance_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_avoidance_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -728,7 +728,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_mask_value = lookupMethod("NavigationAgent3D", "set_avoidance_mask_value", 300928843)
-    @inlinable @inline(__always) public func `set_avoidance_mask_value`(_ `mask_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceMaskValue`(_ `mask_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mask_number`
@@ -745,7 +745,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_mask_value = lookupMethod("NavigationAgent3D", "get_avoidance_mask_value", 1116898809)
-    @inlinable @inline(__always) public func `get_avoidance_mask_value`(_ `mask_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceMaskValue`(_ `mask_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `mask_number`
@@ -759,7 +759,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_priority = lookupMethod("NavigationAgent3D", "set_avoidance_priority", 373806689)
-    @inlinable @inline(__always) public func `set_avoidance_priority`(_ `priority`: Double) {
+    @inlinable @inline(__always) public func `setAvoidancePriority`(_ `priority`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `priority`
@@ -771,14 +771,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_priority = lookupMethod("NavigationAgent3D", "get_avoidance_priority", 1740695150)
-    @inlinable @inline(__always) public func `get_avoidance_priority`() -> Double {
+    @inlinable @inline(__always) public func `getAvoidancePriority`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_priority, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_enabled = lookupMethod("NavigationAgent3D", "set_debug_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_debug_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setDebugEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -790,14 +790,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_enabled = lookupMethod("NavigationAgent3D", "get_debug_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_debug_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getDebugEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_debug_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_use_custom = lookupMethod("NavigationAgent3D", "set_debug_use_custom", 2586408642)
-    @inlinable @inline(__always) public func `set_debug_use_custom`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setDebugUseCustom`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -809,14 +809,14 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_use_custom = lookupMethod("NavigationAgent3D", "get_debug_use_custom", 36873697)
-    @inlinable @inline(__always) public func `get_debug_use_custom`() -> Bool {
+    @inlinable @inline(__always) public func `getDebugUseCustom`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_debug_use_custom, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_path_custom_color = lookupMethod("NavigationAgent3D", "set_debug_path_custom_color", 2920490490)
-    @inlinable @inline(__always) public func `set_debug_path_custom_color`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setDebugPathCustomColor`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -827,7 +827,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_path_custom_color = lookupMethod("NavigationAgent3D", "get_debug_path_custom_color", 3444240500)
-    @inlinable @inline(__always) public func `get_debug_path_custom_color`() -> Color {
+    @inlinable @inline(__always) public func `getDebugPathCustomColor`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -838,7 +838,7 @@ extension NavigationAgent3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_path_custom_point_size = lookupMethod("NavigationAgent3D", "set_debug_path_custom_point_size", 373806689)
-    @inlinable @inline(__always) public func `set_debug_path_custom_point_size`(_ `point_size`: Double) {
+    @inlinable @inline(__always) public func `setDebugPathCustomPointSize`(_ `point_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `point_size`
@@ -850,7 +850,7 @@ extension NavigationAgent3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_path_custom_point_size = lookupMethod("NavigationAgent3D", "get_debug_path_custom_point_size", 1740695150)
-    @inlinable @inline(__always) public func `get_debug_path_custom_point_size`() -> Double {
+    @inlinable @inline(__always) public func `getDebugPathCustomPointSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_debug_path_custom_point_size, requireHandle(), nil, &result)
@@ -859,7 +859,7 @@ extension NavigationAgent3D {
 }
 extension NavigationLink2D {
     nonisolated(unsafe) private static let mb_get_rid = lookupMethod("NavigationLink2D", "get_rid", 2944877500)
-    public func `get_rid`() -> GodotRID {
+    public func `getRid`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -869,7 +869,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enabled = lookupMethod("NavigationLink2D", "set_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -881,14 +881,14 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_enabled = lookupMethod("NavigationLink2D", "is_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("NavigationLink2D", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+    public func `setNavigationMap`(_ `navigation_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `navigation_map`.withStorage { p0 in
@@ -899,7 +899,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("NavigationLink2D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -909,7 +909,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bidirectional = lookupMethod("NavigationLink2D", "set_bidirectional", 2586408642)
-    @inlinable @inline(__always) public func `set_bidirectional`(_ `bidirectional`: Bool) {
+    @inlinable @inline(__always) public func `setBidirectional`(_ `bidirectional`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bidirectional` ? UInt8(1) : UInt8(0)
@@ -921,14 +921,14 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_bidirectional = lookupMethod("NavigationLink2D", "is_bidirectional", 36873697)
-    @inlinable @inline(__always) public func `is_bidirectional`() -> Bool {
+    @inlinable @inline(__always) public func `isBidirectional`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_bidirectional, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layers = lookupMethod("NavigationLink2D", "set_navigation_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_navigation_layers`(_ `navigation_layers`: Int64) {
+    @inlinable @inline(__always) public func `setNavigationLayers`(_ `navigation_layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `navigation_layers`
@@ -940,14 +940,14 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layers = lookupMethod("NavigationLink2D", "get_navigation_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_navigation_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getNavigationLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_navigation_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layer_value = lookupMethod("NavigationLink2D", "set_navigation_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_navigation_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setNavigationLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -964,7 +964,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layer_value = lookupMethod("NavigationLink2D", "get_navigation_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_navigation_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getNavigationLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -978,7 +978,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_start_position = lookupMethod("NavigationLink2D", "set_start_position", 743155724)
-    @inlinable @inline(__always) public func `set_start_position`(_ `position`: Vector2) {
+    @inlinable @inline(__always) public func `setStartPosition`(_ `position`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -989,7 +989,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_start_position = lookupMethod("NavigationLink2D", "get_start_position", 3341600327)
-    @inlinable @inline(__always) public func `get_start_position`() -> Vector2 {
+    @inlinable @inline(__always) public func `getStartPosition`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1000,7 +1000,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_end_position = lookupMethod("NavigationLink2D", "set_end_position", 743155724)
-    @inlinable @inline(__always) public func `set_end_position`(_ `position`: Vector2) {
+    @inlinable @inline(__always) public func `setEndPosition`(_ `position`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1011,7 +1011,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_end_position = lookupMethod("NavigationLink2D", "get_end_position", 3341600327)
-    @inlinable @inline(__always) public func `get_end_position`() -> Vector2 {
+    @inlinable @inline(__always) public func `getEndPosition`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1022,7 +1022,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_global_start_position = lookupMethod("NavigationLink2D", "set_global_start_position", 743155724)
-    @inlinable @inline(__always) public func `set_global_start_position`(_ `position`: Vector2) {
+    @inlinable @inline(__always) public func `setGlobalStartPosition`(_ `position`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1033,7 +1033,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_global_start_position = lookupMethod("NavigationLink2D", "get_global_start_position", 3341600327)
-    @inlinable @inline(__always) public func `get_global_start_position`() -> Vector2 {
+    @inlinable @inline(__always) public func `getGlobalStartPosition`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1044,7 +1044,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_global_end_position = lookupMethod("NavigationLink2D", "set_global_end_position", 743155724)
-    @inlinable @inline(__always) public func `set_global_end_position`(_ `position`: Vector2) {
+    @inlinable @inline(__always) public func `setGlobalEndPosition`(_ `position`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1055,7 +1055,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_global_end_position = lookupMethod("NavigationLink2D", "get_global_end_position", 3341600327)
-    @inlinable @inline(__always) public func `get_global_end_position`() -> Vector2 {
+    @inlinable @inline(__always) public func `getGlobalEndPosition`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1066,7 +1066,7 @@ extension NavigationLink2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enter_cost = lookupMethod("NavigationLink2D", "set_enter_cost", 373806689)
-    @inlinable @inline(__always) public func `set_enter_cost`(_ `enter_cost`: Double) {
+    @inlinable @inline(__always) public func `setEnterCost`(_ `enter_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enter_cost`
@@ -1078,14 +1078,14 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_enter_cost = lookupMethod("NavigationLink2D", "get_enter_cost", 1740695150)
-    @inlinable @inline(__always) public func `get_enter_cost`() -> Double {
+    @inlinable @inline(__always) public func `getEnterCost`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_enter_cost, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_travel_cost = lookupMethod("NavigationLink2D", "set_travel_cost", 373806689)
-    @inlinable @inline(__always) public func `set_travel_cost`(_ `travel_cost`: Double) {
+    @inlinable @inline(__always) public func `setTravelCost`(_ `travel_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `travel_cost`
@@ -1097,7 +1097,7 @@ extension NavigationLink2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_travel_cost = lookupMethod("NavigationLink2D", "get_travel_cost", 1740695150)
-    @inlinable @inline(__always) public func `get_travel_cost`() -> Double {
+    @inlinable @inline(__always) public func `getTravelCost`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_travel_cost, requireHandle(), nil, &result)
@@ -1106,7 +1106,7 @@ extension NavigationLink2D {
 }
 extension NavigationLink3D {
     nonisolated(unsafe) private static let mb_get_rid = lookupMethod("NavigationLink3D", "get_rid", 2944877500)
-    public func `get_rid`() -> GodotRID {
+    public func `getRid`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1116,7 +1116,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enabled = lookupMethod("NavigationLink3D", "set_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1128,14 +1128,14 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_enabled = lookupMethod("NavigationLink3D", "is_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("NavigationLink3D", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+    public func `setNavigationMap`(_ `navigation_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `navigation_map`.withStorage { p0 in
@@ -1146,7 +1146,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("NavigationLink3D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1156,7 +1156,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bidirectional = lookupMethod("NavigationLink3D", "set_bidirectional", 2586408642)
-    @inlinable @inline(__always) public func `set_bidirectional`(_ `bidirectional`: Bool) {
+    @inlinable @inline(__always) public func `setBidirectional`(_ `bidirectional`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bidirectional` ? UInt8(1) : UInt8(0)
@@ -1168,14 +1168,14 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_bidirectional = lookupMethod("NavigationLink3D", "is_bidirectional", 36873697)
-    @inlinable @inline(__always) public func `is_bidirectional`() -> Bool {
+    @inlinable @inline(__always) public func `isBidirectional`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_bidirectional, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layers = lookupMethod("NavigationLink3D", "set_navigation_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_navigation_layers`(_ `navigation_layers`: Int64) {
+    @inlinable @inline(__always) public func `setNavigationLayers`(_ `navigation_layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `navigation_layers`
@@ -1187,14 +1187,14 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layers = lookupMethod("NavigationLink3D", "get_navigation_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_navigation_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getNavigationLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_navigation_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_layer_value = lookupMethod("NavigationLink3D", "set_navigation_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_navigation_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setNavigationLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -1211,7 +1211,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_layer_value = lookupMethod("NavigationLink3D", "get_navigation_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_navigation_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getNavigationLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -1225,7 +1225,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_start_position = lookupMethod("NavigationLink3D", "set_start_position", 3460891852)
-    @inlinable @inline(__always) public func `set_start_position`(_ `position`: Vector3) {
+    @inlinable @inline(__always) public func `setStartPosition`(_ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1236,7 +1236,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_start_position = lookupMethod("NavigationLink3D", "get_start_position", 3360562783)
-    @inlinable @inline(__always) public func `get_start_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getStartPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1247,7 +1247,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_end_position = lookupMethod("NavigationLink3D", "set_end_position", 3460891852)
-    @inlinable @inline(__always) public func `set_end_position`(_ `position`: Vector3) {
+    @inlinable @inline(__always) public func `setEndPosition`(_ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1258,7 +1258,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_end_position = lookupMethod("NavigationLink3D", "get_end_position", 3360562783)
-    @inlinable @inline(__always) public func `get_end_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getEndPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1269,7 +1269,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_global_start_position = lookupMethod("NavigationLink3D", "set_global_start_position", 3460891852)
-    @inlinable @inline(__always) public func `set_global_start_position`(_ `position`: Vector3) {
+    @inlinable @inline(__always) public func `setGlobalStartPosition`(_ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1280,7 +1280,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_global_start_position = lookupMethod("NavigationLink3D", "get_global_start_position", 3360562783)
-    @inlinable @inline(__always) public func `get_global_start_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getGlobalStartPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1291,7 +1291,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_global_end_position = lookupMethod("NavigationLink3D", "set_global_end_position", 3460891852)
-    @inlinable @inline(__always) public func `set_global_end_position`(_ `position`: Vector3) {
+    @inlinable @inline(__always) public func `setGlobalEndPosition`(_ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `position`.withStorage { p0 in
@@ -1302,7 +1302,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_global_end_position = lookupMethod("NavigationLink3D", "get_global_end_position", 3360562783)
-    @inlinable @inline(__always) public func `get_global_end_position`() -> Vector3 {
+    @inlinable @inline(__always) public func `getGlobalEndPosition`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1313,7 +1313,7 @@ extension NavigationLink3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enter_cost = lookupMethod("NavigationLink3D", "set_enter_cost", 373806689)
-    @inlinable @inline(__always) public func `set_enter_cost`(_ `enter_cost`: Double) {
+    @inlinable @inline(__always) public func `setEnterCost`(_ `enter_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enter_cost`
@@ -1325,14 +1325,14 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_enter_cost = lookupMethod("NavigationLink3D", "get_enter_cost", 1740695150)
-    @inlinable @inline(__always) public func `get_enter_cost`() -> Double {
+    @inlinable @inline(__always) public func `getEnterCost`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_enter_cost, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_travel_cost = lookupMethod("NavigationLink3D", "set_travel_cost", 373806689)
-    @inlinable @inline(__always) public func `set_travel_cost`(_ `travel_cost`: Double) {
+    @inlinable @inline(__always) public func `setTravelCost`(_ `travel_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `travel_cost`
@@ -1344,7 +1344,7 @@ extension NavigationLink3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_travel_cost = lookupMethod("NavigationLink3D", "get_travel_cost", 1740695150)
-    @inlinable @inline(__always) public func `get_travel_cost`() -> Double {
+    @inlinable @inline(__always) public func `getTravelCost`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_travel_cost, requireHandle(), nil, &result)
@@ -1353,7 +1353,7 @@ extension NavigationLink3D {
 }
 extension NavigationMesh {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sample_partition_type = lookupMethod("NavigationMesh", "set_sample_partition_type", 2472437533)
-    @inlinable @inline(__always) public func `set_sample_partition_type`(_ `sample_partition_type`: NavigationMesh.SamplePartitionType) {
+    @inlinable @inline(__always) public func `setSamplePartitionType`(_ `sample_partition_type`: NavigationMesh.SamplePartitionType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sample_partition_type`.rawValue
@@ -1365,14 +1365,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sample_partition_type = lookupMethod("NavigationMesh", "get_sample_partition_type", 833513918)
-    @inlinable @inline(__always) public func `get_sample_partition_type`() -> NavigationMesh.SamplePartitionType {
+    @inlinable @inline(__always) public func `getSamplePartitionType`() -> NavigationMesh.SamplePartitionType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sample_partition_type, requireHandle(), nil, &result)
         return NavigationMesh.SamplePartitionType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_parsed_geometry_type = lookupMethod("NavigationMesh", "set_parsed_geometry_type", 3064713163)
-    @inlinable @inline(__always) public func `set_parsed_geometry_type`(_ `geometry_type`: NavigationMesh.ParsedGeometryType) {
+    @inlinable @inline(__always) public func `setParsedGeometryType`(_ `geometry_type`: NavigationMesh.ParsedGeometryType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `geometry_type`.rawValue
@@ -1384,14 +1384,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_parsed_geometry_type = lookupMethod("NavigationMesh", "get_parsed_geometry_type", 3928011953)
-    @inlinable @inline(__always) public func `get_parsed_geometry_type`() -> NavigationMesh.ParsedGeometryType {
+    @inlinable @inline(__always) public func `getParsedGeometryType`() -> NavigationMesh.ParsedGeometryType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_parsed_geometry_type, requireHandle(), nil, &result)
         return NavigationMesh.ParsedGeometryType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_mask = lookupMethod("NavigationMesh", "set_collision_mask", 1286410249)
-    @inlinable @inline(__always) public func `set_collision_mask`(_ `mask`: Int64) {
+    @inlinable @inline(__always) public func `setCollisionMask`(_ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mask`
@@ -1403,14 +1403,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_mask = lookupMethod("NavigationMesh", "get_collision_mask", 3905245786)
-    @inlinable @inline(__always) public func `get_collision_mask`() -> Int64 {
+    @inlinable @inline(__always) public func `getCollisionMask`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_collision_mask, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_mask_value = lookupMethod("NavigationMesh", "set_collision_mask_value", 300928843)
-    @inlinable @inline(__always) public func `set_collision_mask_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setCollisionMaskValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -1427,7 +1427,7 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_mask_value = lookupMethod("NavigationMesh", "get_collision_mask_value", 1116898809)
-    @inlinable @inline(__always) public func `get_collision_mask_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getCollisionMaskValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -1441,7 +1441,7 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_source_geometry_mode = lookupMethod("NavigationMesh", "set_source_geometry_mode", 2700825194)
-    @inlinable @inline(__always) public func `set_source_geometry_mode`(_ `mask`: NavigationMesh.SourceGeometryMode) {
+    @inlinable @inline(__always) public func `setSourceGeometryMode`(_ `mask`: NavigationMesh.SourceGeometryMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mask`.rawValue
@@ -1453,14 +1453,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_source_geometry_mode = lookupMethod("NavigationMesh", "get_source_geometry_mode", 2770484141)
-    @inlinable @inline(__always) public func `get_source_geometry_mode`() -> NavigationMesh.SourceGeometryMode {
+    @inlinable @inline(__always) public func `getSourceGeometryMode`() -> NavigationMesh.SourceGeometryMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_source_geometry_mode, requireHandle(), nil, &result)
         return NavigationMesh.SourceGeometryMode(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_set_source_group_name = lookupMethod("NavigationMesh", "set_source_group_name", 3304788590)
-    public func `set_source_group_name`(_ `mask`: borrowing GodotStringName) {
+    public func `setSourceGroupName`(_ `mask`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mask`.withStorage { p0 in
@@ -1471,7 +1471,7 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_source_group_name = lookupMethod("NavigationMesh", "get_source_group_name", 2002593661)
-    public func `get_source_group_name`() -> GodotStringName {
+    public func `getSourceGroupName`() -> GodotStringName {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotStringName {
             return GodotStringName(initializing: { result in
@@ -1481,7 +1481,7 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cell_size = lookupMethod("NavigationMesh", "set_cell_size", 373806689)
-    @inlinable @inline(__always) public func `set_cell_size`(_ `cell_size`: Double) {
+    @inlinable @inline(__always) public func `setCellSize`(_ `cell_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `cell_size`
@@ -1493,14 +1493,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_size = lookupMethod("NavigationMesh", "get_cell_size", 1740695150)
-    @inlinable @inline(__always) public func `get_cell_size`() -> Double {
+    @inlinable @inline(__always) public func `getCellSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_cell_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cell_height = lookupMethod("NavigationMesh", "set_cell_height", 373806689)
-    @inlinable @inline(__always) public func `set_cell_height`(_ `cell_height`: Double) {
+    @inlinable @inline(__always) public func `setCellHeight`(_ `cell_height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `cell_height`
@@ -1512,14 +1512,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_height = lookupMethod("NavigationMesh", "get_cell_height", 1740695150)
-    @inlinable @inline(__always) public func `get_cell_height`() -> Double {
+    @inlinable @inline(__always) public func `getCellHeight`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_cell_height, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_border_size = lookupMethod("NavigationMesh", "set_border_size", 373806689)
-    @inlinable @inline(__always) public func `set_border_size`(_ `border_size`: Double) {
+    @inlinable @inline(__always) public func `setBorderSize`(_ `border_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `border_size`
@@ -1531,14 +1531,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_border_size = lookupMethod("NavigationMesh", "get_border_size", 1740695150)
-    @inlinable @inline(__always) public func `get_border_size`() -> Double {
+    @inlinable @inline(__always) public func `getBorderSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_border_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_agent_height = lookupMethod("NavigationMesh", "set_agent_height", 373806689)
-    @inlinable @inline(__always) public func `set_agent_height`(_ `agent_height`: Double) {
+    @inlinable @inline(__always) public func `setAgentHeight`(_ `agent_height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `agent_height`
@@ -1550,14 +1550,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_agent_height = lookupMethod("NavigationMesh", "get_agent_height", 1740695150)
-    @inlinable @inline(__always) public func `get_agent_height`() -> Double {
+    @inlinable @inline(__always) public func `getAgentHeight`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_agent_height, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_agent_radius = lookupMethod("NavigationMesh", "set_agent_radius", 373806689)
-    @inlinable @inline(__always) public func `set_agent_radius`(_ `agent_radius`: Double) {
+    @inlinable @inline(__always) public func `setAgentRadius`(_ `agent_radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `agent_radius`
@@ -1569,14 +1569,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_agent_radius = lookupMethod("NavigationMesh", "get_agent_radius", 191475506)
-    @inlinable @inline(__always) public func `get_agent_radius`() -> Double {
+    @inlinable @inline(__always) public func `getAgentRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_agent_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_agent_max_climb = lookupMethod("NavigationMesh", "set_agent_max_climb", 373806689)
-    @inlinable @inline(__always) public func `set_agent_max_climb`(_ `agent_max_climb`: Double) {
+    @inlinable @inline(__always) public func `setAgentMaxClimb`(_ `agent_max_climb`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `agent_max_climb`
@@ -1588,14 +1588,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_agent_max_climb = lookupMethod("NavigationMesh", "get_agent_max_climb", 1740695150)
-    @inlinable @inline(__always) public func `get_agent_max_climb`() -> Double {
+    @inlinable @inline(__always) public func `getAgentMaxClimb`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_agent_max_climb, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_agent_max_slope = lookupMethod("NavigationMesh", "set_agent_max_slope", 373806689)
-    @inlinable @inline(__always) public func `set_agent_max_slope`(_ `agent_max_slope`: Double) {
+    @inlinable @inline(__always) public func `setAgentMaxSlope`(_ `agent_max_slope`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `agent_max_slope`
@@ -1607,14 +1607,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_agent_max_slope = lookupMethod("NavigationMesh", "get_agent_max_slope", 1740695150)
-    @inlinable @inline(__always) public func `get_agent_max_slope`() -> Double {
+    @inlinable @inline(__always) public func `getAgentMaxSlope`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_agent_max_slope, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_min_size = lookupMethod("NavigationMesh", "set_region_min_size", 373806689)
-    @inlinable @inline(__always) public func `set_region_min_size`(_ `region_min_size`: Double) {
+    @inlinable @inline(__always) public func `setRegionMinSize`(_ `region_min_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `region_min_size`
@@ -1626,14 +1626,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_region_min_size = lookupMethod("NavigationMesh", "get_region_min_size", 1740695150)
-    @inlinable @inline(__always) public func `get_region_min_size`() -> Double {
+    @inlinable @inline(__always) public func `getRegionMinSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_region_min_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_merge_size = lookupMethod("NavigationMesh", "set_region_merge_size", 373806689)
-    @inlinable @inline(__always) public func `set_region_merge_size`(_ `region_merge_size`: Double) {
+    @inlinable @inline(__always) public func `setRegionMergeSize`(_ `region_merge_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `region_merge_size`
@@ -1645,14 +1645,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_region_merge_size = lookupMethod("NavigationMesh", "get_region_merge_size", 1740695150)
-    @inlinable @inline(__always) public func `get_region_merge_size`() -> Double {
+    @inlinable @inline(__always) public func `getRegionMergeSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_region_merge_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_edge_max_length = lookupMethod("NavigationMesh", "set_edge_max_length", 373806689)
-    @inlinable @inline(__always) public func `set_edge_max_length`(_ `edge_max_length`: Double) {
+    @inlinable @inline(__always) public func `setEdgeMaxLength`(_ `edge_max_length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `edge_max_length`
@@ -1664,14 +1664,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_edge_max_length = lookupMethod("NavigationMesh", "get_edge_max_length", 1740695150)
-    @inlinable @inline(__always) public func `get_edge_max_length`() -> Double {
+    @inlinable @inline(__always) public func `getEdgeMaxLength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_edge_max_length, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_edge_max_error = lookupMethod("NavigationMesh", "set_edge_max_error", 373806689)
-    @inlinable @inline(__always) public func `set_edge_max_error`(_ `edge_max_error`: Double) {
+    @inlinable @inline(__always) public func `setEdgeMaxError`(_ `edge_max_error`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `edge_max_error`
@@ -1683,14 +1683,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_edge_max_error = lookupMethod("NavigationMesh", "get_edge_max_error", 1740695150)
-    @inlinable @inline(__always) public func `get_edge_max_error`() -> Double {
+    @inlinable @inline(__always) public func `getEdgeMaxError`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_edge_max_error, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vertices_per_polygon = lookupMethod("NavigationMesh", "set_vertices_per_polygon", 373806689)
-    @inlinable @inline(__always) public func `set_vertices_per_polygon`(_ `vertices_per_polygon`: Double) {
+    @inlinable @inline(__always) public func `setVerticesPerPolygon`(_ `vertices_per_polygon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `vertices_per_polygon`
@@ -1702,14 +1702,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vertices_per_polygon = lookupMethod("NavigationMesh", "get_vertices_per_polygon", 1740695150)
-    @inlinable @inline(__always) public func `get_vertices_per_polygon`() -> Double {
+    @inlinable @inline(__always) public func `getVerticesPerPolygon`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_vertices_per_polygon, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_detail_sample_distance = lookupMethod("NavigationMesh", "set_detail_sample_distance", 373806689)
-    @inlinable @inline(__always) public func `set_detail_sample_distance`(_ `detail_sample_dist`: Double) {
+    @inlinable @inline(__always) public func `setDetailSampleDistance`(_ `detail_sample_dist`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `detail_sample_dist`
@@ -1721,14 +1721,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_detail_sample_distance = lookupMethod("NavigationMesh", "get_detail_sample_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_detail_sample_distance`() -> Double {
+    @inlinable @inline(__always) public func `getDetailSampleDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_detail_sample_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_detail_sample_max_error = lookupMethod("NavigationMesh", "set_detail_sample_max_error", 373806689)
-    @inlinable @inline(__always) public func `set_detail_sample_max_error`(_ `detail_sample_max_error`: Double) {
+    @inlinable @inline(__always) public func `setDetailSampleMaxError`(_ `detail_sample_max_error`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `detail_sample_max_error`
@@ -1740,14 +1740,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_detail_sample_max_error = lookupMethod("NavigationMesh", "get_detail_sample_max_error", 1740695150)
-    @inlinable @inline(__always) public func `get_detail_sample_max_error`() -> Double {
+    @inlinable @inline(__always) public func `getDetailSampleMaxError`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_detail_sample_max_error, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_filter_low_hanging_obstacles = lookupMethod("NavigationMesh", "set_filter_low_hanging_obstacles", 2586408642)
-    @inlinable @inline(__always) public func `set_filter_low_hanging_obstacles`(_ `filter_low_hanging_obstacles`: Bool) {
+    @inlinable @inline(__always) public func `setFilterLowHangingObstacles`(_ `filter_low_hanging_obstacles`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `filter_low_hanging_obstacles` ? UInt8(1) : UInt8(0)
@@ -1759,14 +1759,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_filter_low_hanging_obstacles = lookupMethod("NavigationMesh", "get_filter_low_hanging_obstacles", 36873697)
-    @inlinable @inline(__always) public func `get_filter_low_hanging_obstacles`() -> Bool {
+    @inlinable @inline(__always) public func `getFilterLowHangingObstacles`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_filter_low_hanging_obstacles, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_filter_ledge_spans = lookupMethod("NavigationMesh", "set_filter_ledge_spans", 2586408642)
-    @inlinable @inline(__always) public func `set_filter_ledge_spans`(_ `filter_ledge_spans`: Bool) {
+    @inlinable @inline(__always) public func `setFilterLedgeSpans`(_ `filter_ledge_spans`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `filter_ledge_spans` ? UInt8(1) : UInt8(0)
@@ -1778,14 +1778,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_filter_ledge_spans = lookupMethod("NavigationMesh", "get_filter_ledge_spans", 36873697)
-    @inlinable @inline(__always) public func `get_filter_ledge_spans`() -> Bool {
+    @inlinable @inline(__always) public func `getFilterLedgeSpans`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_filter_ledge_spans, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_filter_walkable_low_height_spans = lookupMethod("NavigationMesh", "set_filter_walkable_low_height_spans", 2586408642)
-    @inlinable @inline(__always) public func `set_filter_walkable_low_height_spans`(_ `filter_walkable_low_height_spans`: Bool) {
+    @inlinable @inline(__always) public func `setFilterWalkableLowHeightSpans`(_ `filter_walkable_low_height_spans`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `filter_walkable_low_height_spans` ? UInt8(1) : UInt8(0)
@@ -1797,14 +1797,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_filter_walkable_low_height_spans = lookupMethod("NavigationMesh", "get_filter_walkable_low_height_spans", 36873697)
-    @inlinable @inline(__always) public func `get_filter_walkable_low_height_spans`() -> Bool {
+    @inlinable @inline(__always) public func `getFilterWalkableLowHeightSpans`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_filter_walkable_low_height_spans, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_filter_baking_aabb = lookupMethod("NavigationMesh", "set_filter_baking_aabb", 259215842)
-    @inlinable @inline(__always) public func `set_filter_baking_aabb`(_ `baking_aabb`: AABB) {
+    @inlinable @inline(__always) public func `setFilterBakingAabb`(_ `baking_aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `baking_aabb`.withStorage { p0 in
@@ -1815,7 +1815,7 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_filter_baking_aabb = lookupMethod("NavigationMesh", "get_filter_baking_aabb", 1068685055)
-    @inlinable @inline(__always) public func `get_filter_baking_aabb`() -> AABB {
+    @inlinable @inline(__always) public func `getFilterBakingAabb`() -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -1826,7 +1826,7 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_filter_baking_aabb_offset = lookupMethod("NavigationMesh", "set_filter_baking_aabb_offset", 3460891852)
-    @inlinable @inline(__always) public func `set_filter_baking_aabb_offset`(_ `baking_aabb_offset`: Vector3) {
+    @inlinable @inline(__always) public func `setFilterBakingAabbOffset`(_ `baking_aabb_offset`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `baking_aabb_offset`.withStorage { p0 in
@@ -1837,7 +1837,7 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_filter_baking_aabb_offset = lookupMethod("NavigationMesh", "get_filter_baking_aabb_offset", 3360562783)
-    @inlinable @inline(__always) public func `get_filter_baking_aabb_offset`() -> Vector3 {
+    @inlinable @inline(__always) public func `getFilterBakingAabbOffset`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1848,7 +1848,7 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_vertices = lookupMethod("NavigationMesh", "set_vertices", 334873810)
-    public func `set_vertices`(_ `vertices`: borrowing GodotPackedVector3Array) {
+    public func `setVertices`(_ `vertices`: borrowing GodotPackedVector3Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vertices`.withStorage { p0 in
@@ -1859,7 +1859,7 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_vertices = lookupMethod("NavigationMesh", "get_vertices", 497664490)
-    public func `get_vertices`() -> GodotPackedVector3Array {
+    public func `getVertices`() -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -1869,7 +1869,7 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_polygon = lookupMethod("NavigationMesh", "add_polygon", 3614634198)
-    public func `add_polygon`(_ `polygon`: borrowing GodotPackedInt32Array) {
+    public func `addPolygon`(_ `polygon`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `polygon`.withStorage { p0 in
@@ -1880,14 +1880,14 @@ extension NavigationMesh {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_polygon_count = lookupMethod("NavigationMesh", "get_polygon_count", 3905245786)
-    @inlinable @inline(__always) public func `get_polygon_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getPolygonCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_polygon_count, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_get_polygon = lookupMethod("NavigationMesh", "get_polygon", 3668444399)
-    public func `get_polygon`(_ `idx`: Int64) -> GodotPackedInt32Array {
+    public func `getPolygon`(_ `idx`: Int64) -> GodotPackedInt32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt32Array {
             var a0 = `idx`
@@ -1901,12 +1901,12 @@ extension NavigationMesh {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_polygons = lookupMethod("NavigationMesh", "clear_polygons", 3218959716)
-    @inlinable @inline(__always) public func `clear_polygons`() {
+    @inlinable @inline(__always) public func `clearPolygons`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_polygons, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_create_from_mesh = lookupMethod("NavigationMesh", "create_from_mesh", 194775623)
-    public func `create_from_mesh`(_ `mesh`: Mesh?) {
+    public func `createFromMesh`(_ `mesh`: Mesh?) {
         defer { withExtendedLifetime((self, `mesh`)) { @Sendable in } }
         let __handle0 = `mesh`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1958,7 +1958,7 @@ extension NavigationMeshGenerator {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_parse_source_geometry_data = lookupMethod("NavigationMeshGenerator", "parse_source_geometry_data", 3172802542)
-    public func `parse_source_geometry_data`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `root_node`: Node?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `parseSourceGeometryData`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `root_node`: Node?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `source_geometry_data`, `root_node`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `source_geometry_data`?.requireHandle()
@@ -1983,7 +1983,7 @@ extension NavigationMeshGenerator {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_bake_from_source_geometry_data = lookupMethod("NavigationMeshGenerator", "bake_from_source_geometry_data", 1286748856)
-    public func `bake_from_source_geometry_data`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `bakeFromSourceGeometryData`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `source_geometry_data`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `source_geometry_data`?.requireHandle()
@@ -2011,14 +2011,14 @@ extension NavigationMeshSourceGeometryData2D {
         api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_data = lookupMethod("NavigationMeshSourceGeometryData2D", "has_data", 2240911060)
-    @inlinable @inline(__always) public func `has_data`() -> Bool {
+    @inlinable @inline(__always) public func `hasData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_has_data, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_traversable_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "set_traversable_outlines", 381264803)
-    public func `set_traversable_outlines`(_ `traversable_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
+    public func `setTraversableOutlines`(_ `traversable_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `traversable_outlines`.withStorage { p0 in
@@ -2029,7 +2029,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_traversable_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "get_traversable_outlines", 3995934104)
-    public func `get_traversable_outlines`() -> GodotArrayOf<GodotPackedVector2Array> {
+    public func `getTraversableOutlines`() -> GodotArrayOf<GodotPackedVector2Array> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotPackedVector2Array> {
             return GodotArrayOf<GodotPackedVector2Array>(initializing: { result in
@@ -2039,7 +2039,7 @@ extension NavigationMeshSourceGeometryData2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_obstruction_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "set_obstruction_outlines", 381264803)
-    public func `set_obstruction_outlines`(_ `obstruction_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
+    public func `setObstructionOutlines`(_ `obstruction_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstruction_outlines`.withStorage { p0 in
@@ -2050,7 +2050,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_obstruction_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "get_obstruction_outlines", 3995934104)
-    public func `get_obstruction_outlines`() -> GodotArrayOf<GodotPackedVector2Array> {
+    public func `getObstructionOutlines`() -> GodotArrayOf<GodotPackedVector2Array> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotPackedVector2Array> {
             return GodotArrayOf<GodotPackedVector2Array>(initializing: { result in
@@ -2060,7 +2060,7 @@ extension NavigationMeshSourceGeometryData2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_append_traversable_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "append_traversable_outlines", 381264803)
-    public func `append_traversable_outlines`(_ `traversable_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
+    public func `appendTraversableOutlines`(_ `traversable_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `traversable_outlines`.withStorage { p0 in
@@ -2071,7 +2071,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_append_obstruction_outlines = lookupMethod("NavigationMeshSourceGeometryData2D", "append_obstruction_outlines", 381264803)
-    public func `append_obstruction_outlines`(_ `obstruction_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
+    public func `appendObstructionOutlines`(_ `obstruction_outlines`: borrowing GodotArrayOf<GodotPackedVector2Array>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstruction_outlines`.withStorage { p0 in
@@ -2082,7 +2082,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_traversable_outline = lookupMethod("NavigationMeshSourceGeometryData2D", "add_traversable_outline", 1509147220)
-    public func `add_traversable_outline`(_ `shape_outline`: borrowing GodotPackedVector2Array) {
+    public func `addTraversableOutline`(_ `shape_outline`: borrowing GodotPackedVector2Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `shape_outline`.withStorage { p0 in
@@ -2093,7 +2093,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_obstruction_outline = lookupMethod("NavigationMeshSourceGeometryData2D", "add_obstruction_outline", 1509147220)
-    public func `add_obstruction_outline`(_ `shape_outline`: borrowing GodotPackedVector2Array) {
+    public func `addObstructionOutline`(_ `shape_outline`: borrowing GodotPackedVector2Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `shape_outline`.withStorage { p0 in
@@ -2117,7 +2117,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_projected_obstruction = lookupMethod("NavigationMeshSourceGeometryData2D", "add_projected_obstruction", 3882407395)
-    public func `add_projected_obstruction`(_ `vertices`: borrowing GodotPackedVector2Array, _ `carve`: Bool) {
+    public func `addProjectedObstruction`(_ `vertices`: borrowing GodotPackedVector2Array, _ `carve`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `carve` ? UInt8(1) : UInt8(0)
@@ -2133,12 +2133,12 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData2D", "clear_projected_obstructions", 3218959716)
-    @inlinable @inline(__always) public func `clear_projected_obstructions`() {
+    @inlinable @inline(__always) public func `clearProjectedObstructions`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_projected_obstructions, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_set_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData2D", "set_projected_obstructions", 381264803)
-    public func `set_projected_obstructions`(_ `projected_obstructions`: borrowing GodotArray) {
+    public func `setProjectedObstructions`(_ `projected_obstructions`: borrowing GodotArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `projected_obstructions`.withStorage { p0 in
@@ -2149,7 +2149,7 @@ extension NavigationMeshSourceGeometryData2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData2D", "get_projected_obstructions", 3995934104)
-    public func `get_projected_obstructions`() -> GodotArray {
+    public func `getProjectedObstructions`() -> GodotArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
             return GodotArray(initializing: { result in
@@ -2159,7 +2159,7 @@ extension NavigationMeshSourceGeometryData2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bounds = lookupMethod("NavigationMeshSourceGeometryData2D", "get_bounds", 3248174)
-    @inlinable @inline(__always) public func `get_bounds`() -> Rect2 {
+    @inlinable @inline(__always) public func `getBounds`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -2172,7 +2172,7 @@ extension NavigationMeshSourceGeometryData2D {
 }
 extension NavigationMeshSourceGeometryData3D {
     nonisolated(unsafe) private static let mb_set_vertices = lookupMethod("NavigationMeshSourceGeometryData3D", "set_vertices", 2899603908)
-    public func `set_vertices`(_ `vertices`: borrowing GodotPackedFloat32Array) {
+    public func `setVertices`(_ `vertices`: borrowing GodotPackedFloat32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vertices`.withStorage { p0 in
@@ -2183,7 +2183,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_vertices = lookupMethod("NavigationMeshSourceGeometryData3D", "get_vertices", 675695659)
-    public func `get_vertices`() -> GodotPackedFloat32Array {
+    public func `getVertices`() -> GodotPackedFloat32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedFloat32Array {
             return GodotPackedFloat32Array(initializing: { result in
@@ -2193,7 +2193,7 @@ extension NavigationMeshSourceGeometryData3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_indices = lookupMethod("NavigationMeshSourceGeometryData3D", "set_indices", 3614634198)
-    public func `set_indices`(_ `indices`: borrowing GodotPackedInt32Array) {
+    public func `setIndices`(_ `indices`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `indices`.withStorage { p0 in
@@ -2204,7 +2204,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_indices = lookupMethod("NavigationMeshSourceGeometryData3D", "get_indices", 1930428628)
-    public func `get_indices`() -> GodotPackedInt32Array {
+    public func `getIndices`() -> GodotPackedInt32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt32Array {
             return GodotPackedInt32Array(initializing: { result in
@@ -2214,7 +2214,7 @@ extension NavigationMeshSourceGeometryData3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_append_arrays = lookupMethod("NavigationMeshSourceGeometryData3D", "append_arrays", 3117535015)
-    public func `append_arrays`(_ `vertices`: borrowing GodotPackedFloat32Array, _ `indices`: borrowing GodotPackedInt32Array) {
+    public func `appendArrays`(_ `vertices`: borrowing GodotPackedFloat32Array, _ `indices`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vertices`.withStorage { p0 in
@@ -2234,14 +2234,14 @@ extension NavigationMeshSourceGeometryData3D {
         api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_data = lookupMethod("NavigationMeshSourceGeometryData3D", "has_data", 2240911060)
-    @inlinable @inline(__always) public func `has_data`() -> Bool {
+    @inlinable @inline(__always) public func `hasData`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_has_data, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_add_mesh = lookupMethod("NavigationMeshSourceGeometryData3D", "add_mesh", 975462459)
-    public func `add_mesh`(_ `mesh`: Mesh?, _ `xform`: Transform3D) {
+    public func `addMesh`(_ `mesh`: Mesh?, _ `xform`: Transform3D) {
         defer { withExtendedLifetime((self, `mesh`)) { @Sendable in } }
         let __handle0 = `mesh`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2258,7 +2258,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_mesh_array = lookupMethod("NavigationMeshSourceGeometryData3D", "add_mesh_array", 4235710913)
-    public func `add_mesh_array`(_ `mesh_array`: borrowing GodotArray, _ `xform`: Transform3D) {
+    public func `addMeshArray`(_ `mesh_array`: borrowing GodotArray, _ `xform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mesh_array`.withStorage { p0 in
@@ -2273,7 +2273,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_faces = lookupMethod("NavigationMeshSourceGeometryData3D", "add_faces", 1440358797)
-    public func `add_faces`(_ `faces`: borrowing GodotPackedVector3Array, _ `xform`: Transform3D) {
+    public func `addFaces`(_ `faces`: borrowing GodotPackedVector3Array, _ `xform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `faces`.withStorage { p0 in
@@ -2301,7 +2301,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_projected_obstruction = lookupMethod("NavigationMeshSourceGeometryData3D", "add_projected_obstruction", 3351846707)
-    public func `add_projected_obstruction`(_ `vertices`: borrowing GodotPackedVector3Array, _ `elevation`: Double, _ `height`: Double, _ `carve`: Bool) {
+    public func `addProjectedObstruction`(_ `vertices`: borrowing GodotPackedVector3Array, _ `elevation`: Double, _ `height`: Double, _ `carve`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `elevation`
@@ -2323,12 +2323,12 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData3D", "clear_projected_obstructions", 3218959716)
-    @inlinable @inline(__always) public func `clear_projected_obstructions`() {
+    @inlinable @inline(__always) public func `clearProjectedObstructions`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_projected_obstructions, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_set_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData3D", "set_projected_obstructions", 381264803)
-    public func `set_projected_obstructions`(_ `projected_obstructions`: borrowing GodotArray) {
+    public func `setProjectedObstructions`(_ `projected_obstructions`: borrowing GodotArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `projected_obstructions`.withStorage { p0 in
@@ -2339,7 +2339,7 @@ extension NavigationMeshSourceGeometryData3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_projected_obstructions = lookupMethod("NavigationMeshSourceGeometryData3D", "get_projected_obstructions", 3995934104)
-    public func `get_projected_obstructions`() -> GodotArray {
+    public func `getProjectedObstructions`() -> GodotArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
             return GodotArray(initializing: { result in
@@ -2349,7 +2349,7 @@ extension NavigationMeshSourceGeometryData3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bounds = lookupMethod("NavigationMeshSourceGeometryData3D", "get_bounds", 1021181044)
-    @inlinable @inline(__always) public func `get_bounds`() -> AABB {
+    @inlinable @inline(__always) public func `getBounds`() -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -2362,7 +2362,7 @@ extension NavigationMeshSourceGeometryData3D {
 }
 extension NavigationObstacle2D {
     nonisolated(unsafe) private static let mb_get_rid = lookupMethod("NavigationObstacle2D", "get_rid", 2944877500)
-    public func `get_rid`() -> GodotRID {
+    public func `getRid`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2372,7 +2372,7 @@ extension NavigationObstacle2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_enabled = lookupMethod("NavigationObstacle2D", "set_avoidance_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_avoidance_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2384,14 +2384,14 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_enabled = lookupMethod("NavigationObstacle2D", "get_avoidance_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_avoidance_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("NavigationObstacle2D", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+    public func `setNavigationMap`(_ `navigation_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `navigation_map`.withStorage { p0 in
@@ -2402,7 +2402,7 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("NavigationObstacle2D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2412,7 +2412,7 @@ extension NavigationObstacle2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_radius = lookupMethod("NavigationObstacle2D", "set_radius", 373806689)
-    @inlinable @inline(__always) public func `set_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -2424,14 +2424,14 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_radius = lookupMethod("NavigationObstacle2D", "get_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_radius`() -> Double {
+    @inlinable @inline(__always) public func `getRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_velocity = lookupMethod("NavigationObstacle2D", "set_velocity", 743155724)
-    @inlinable @inline(__always) public func `set_velocity`(_ `velocity`: Vector2) {
+    @inlinable @inline(__always) public func `setVelocity`(_ `velocity`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -2442,7 +2442,7 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_velocity = lookupMethod("NavigationObstacle2D", "get_velocity", 3341600327)
-    @inlinable @inline(__always) public func `get_velocity`() -> Vector2 {
+    @inlinable @inline(__always) public func `getVelocity`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -2453,7 +2453,7 @@ extension NavigationObstacle2D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_vertices = lookupMethod("NavigationObstacle2D", "set_vertices", 1509147220)
-    public func `set_vertices`(_ `vertices`: borrowing GodotPackedVector2Array) {
+    public func `setVertices`(_ `vertices`: borrowing GodotPackedVector2Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vertices`.withStorage { p0 in
@@ -2464,7 +2464,7 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_vertices = lookupMethod("NavigationObstacle2D", "get_vertices", 2961356807)
-    public func `get_vertices`() -> GodotPackedVector2Array {
+    public func `getVertices`() -> GodotPackedVector2Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector2Array {
             return GodotPackedVector2Array(initializing: { result in
@@ -2474,7 +2474,7 @@ extension NavigationObstacle2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layers = lookupMethod("NavigationObstacle2D", "set_avoidance_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_avoidance_layers`(_ `layers`: Int64) {
+    @inlinable @inline(__always) public func `setAvoidanceLayers`(_ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layers`
@@ -2486,14 +2486,14 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layers = lookupMethod("NavigationObstacle2D", "get_avoidance_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_avoidance_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getAvoidanceLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layer_value = lookupMethod("NavigationObstacle2D", "set_avoidance_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_avoidance_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -2510,7 +2510,7 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layer_value = lookupMethod("NavigationObstacle2D", "get_avoidance_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_avoidance_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -2524,7 +2524,7 @@ extension NavigationObstacle2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_affect_navigation_mesh = lookupMethod("NavigationObstacle2D", "set_affect_navigation_mesh", 2586408642)
-    @inlinable @inline(__always) public func `set_affect_navigation_mesh`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAffectNavigationMesh`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2536,14 +2536,14 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_affect_navigation_mesh = lookupMethod("NavigationObstacle2D", "get_affect_navigation_mesh", 36873697)
-    @inlinable @inline(__always) public func `get_affect_navigation_mesh`() -> Bool {
+    @inlinable @inline(__always) public func `getAffectNavigationMesh`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_affect_navigation_mesh, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_carve_navigation_mesh = lookupMethod("NavigationObstacle2D", "set_carve_navigation_mesh", 2586408642)
-    @inlinable @inline(__always) public func `set_carve_navigation_mesh`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCarveNavigationMesh`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2555,7 +2555,7 @@ extension NavigationObstacle2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_carve_navigation_mesh = lookupMethod("NavigationObstacle2D", "get_carve_navigation_mesh", 36873697)
-    @inlinable @inline(__always) public func `get_carve_navigation_mesh`() -> Bool {
+    @inlinable @inline(__always) public func `getCarveNavigationMesh`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_carve_navigation_mesh, requireHandle(), nil, &result)
@@ -2564,7 +2564,7 @@ extension NavigationObstacle2D {
 }
 extension NavigationObstacle3D {
     nonisolated(unsafe) private static let mb_get_rid = lookupMethod("NavigationObstacle3D", "get_rid", 2944877500)
-    public func `get_rid`() -> GodotRID {
+    public func `getRid`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2574,7 +2574,7 @@ extension NavigationObstacle3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_enabled = lookupMethod("NavigationObstacle3D", "set_avoidance_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_avoidance_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2586,14 +2586,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_enabled = lookupMethod("NavigationObstacle3D", "get_avoidance_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_avoidance_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("NavigationObstacle3D", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `navigation_map`: GodotRID) {
+    public func `setNavigationMap`(_ `navigation_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `navigation_map`.withStorage { p0 in
@@ -2604,7 +2604,7 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("NavigationObstacle3D", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2614,7 +2614,7 @@ extension NavigationObstacle3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_radius = lookupMethod("NavigationObstacle3D", "set_radius", 373806689)
-    @inlinable @inline(__always) public func `set_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -2626,14 +2626,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_radius = lookupMethod("NavigationObstacle3D", "get_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_radius`() -> Double {
+    @inlinable @inline(__always) public func `getRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_height = lookupMethod("NavigationObstacle3D", "set_height", 373806689)
-    @inlinable @inline(__always) public func `set_height`(_ `height`: Double) {
+    @inlinable @inline(__always) public func `setHeight`(_ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `height`
@@ -2645,14 +2645,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_height = lookupMethod("NavigationObstacle3D", "get_height", 1740695150)
-    @inlinable @inline(__always) public func `get_height`() -> Double {
+    @inlinable @inline(__always) public func `getHeight`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_height, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_velocity = lookupMethod("NavigationObstacle3D", "set_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_velocity`(_ `velocity`: Vector3) {
+    @inlinable @inline(__always) public func `setVelocity`(_ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `velocity`.withStorage { p0 in
@@ -2663,7 +2663,7 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_velocity = lookupMethod("NavigationObstacle3D", "get_velocity", 3360562783)
-    @inlinable @inline(__always) public func `get_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2674,7 +2674,7 @@ extension NavigationObstacle3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_vertices = lookupMethod("NavigationObstacle3D", "set_vertices", 334873810)
-    public func `set_vertices`(_ `vertices`: borrowing GodotPackedVector3Array) {
+    public func `setVertices`(_ `vertices`: borrowing GodotPackedVector3Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vertices`.withStorage { p0 in
@@ -2685,7 +2685,7 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_vertices = lookupMethod("NavigationObstacle3D", "get_vertices", 497664490)
-    public func `get_vertices`() -> GodotPackedVector3Array {
+    public func `getVertices`() -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -2695,7 +2695,7 @@ extension NavigationObstacle3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layers = lookupMethod("NavigationObstacle3D", "set_avoidance_layers", 1286410249)
-    @inlinable @inline(__always) public func `set_avoidance_layers`(_ `layers`: Int64) {
+    @inlinable @inline(__always) public func `setAvoidanceLayers`(_ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layers`
@@ -2707,14 +2707,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layers = lookupMethod("NavigationObstacle3D", "get_avoidance_layers", 3905245786)
-    @inlinable @inline(__always) public func `get_avoidance_layers`() -> Int64 {
+    @inlinable @inline(__always) public func `getAvoidanceLayers`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_avoidance_layers, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_avoidance_layer_value = lookupMethod("NavigationObstacle3D", "set_avoidance_layer_value", 300928843)
-    @inlinable @inline(__always) public func `set_avoidance_layer_value`(_ `layer_number`: Int64, _ `value`: Bool) {
+    @inlinable @inline(__always) public func `setAvoidanceLayerValue`(_ `layer_number`: Int64, _ `value`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_number`
@@ -2731,7 +2731,7 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_avoidance_layer_value = lookupMethod("NavigationObstacle3D", "get_avoidance_layer_value", 1116898809)
-    @inlinable @inline(__always) public func `get_avoidance_layer_value`(_ `layer_number`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `getAvoidanceLayerValue`(_ `layer_number`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_number`
@@ -2745,7 +2745,7 @@ extension NavigationObstacle3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_use_3d_avoidance = lookupMethod("NavigationObstacle3D", "set_use_3d_avoidance", 2586408642)
-    @inlinable @inline(__always) public func `set_use_3d_avoidance`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setUse3dAvoidance`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2757,14 +2757,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_use_3d_avoidance = lookupMethod("NavigationObstacle3D", "get_use_3d_avoidance", 36873697)
-    @inlinable @inline(__always) public func `get_use_3d_avoidance`() -> Bool {
+    @inlinable @inline(__always) public func `getUse3dAvoidance`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_use_3d_avoidance, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_affect_navigation_mesh = lookupMethod("NavigationObstacle3D", "set_affect_navigation_mesh", 2586408642)
-    @inlinable @inline(__always) public func `set_affect_navigation_mesh`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAffectNavigationMesh`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2776,14 +2776,14 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_affect_navigation_mesh = lookupMethod("NavigationObstacle3D", "get_affect_navigation_mesh", 36873697)
-    @inlinable @inline(__always) public func `get_affect_navigation_mesh`() -> Bool {
+    @inlinable @inline(__always) public func `getAffectNavigationMesh`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_affect_navigation_mesh, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_carve_navigation_mesh = lookupMethod("NavigationObstacle3D", "set_carve_navigation_mesh", 2586408642)
-    @inlinable @inline(__always) public func `set_carve_navigation_mesh`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCarveNavigationMesh`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2795,7 +2795,7 @@ extension NavigationObstacle3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_carve_navigation_mesh = lookupMethod("NavigationObstacle3D", "get_carve_navigation_mesh", 36873697)
-    @inlinable @inline(__always) public func `get_carve_navigation_mesh`() -> Bool {
+    @inlinable @inline(__always) public func `getCarveNavigationMesh`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_carve_navigation_mesh, requireHandle(), nil, &result)

@@ -2,7 +2,7 @@
 import CGodot
 extension SpringBoneSimulator3D {
     nonisolated(unsafe) private static let mb_set_root_bone_name = lookupMethod("SpringBoneSimulator3D", "set_root_bone_name", 501894301)
-    public func `set_root_bone_name`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
+    public func `setRootBoneName`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -18,7 +18,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_root_bone_name = lookupMethod("SpringBoneSimulator3D", "get_root_bone_name", 844755477)
-    public func `get_root_bone_name`(_ `index`: Int64) -> GodotString {
+    public func `getRootBoneName`(_ `index`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `index`
@@ -32,7 +32,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_root_bone = lookupMethod("SpringBoneSimulator3D", "set_root_bone", 3937882851)
-    @inlinable @inline(__always) public func `set_root_bone`(_ `index`: Int64, _ `bone`: Int64) {
+    @inlinable @inline(__always) public func `setRootBone`(_ `index`: Int64, _ `bone`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -49,7 +49,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_root_bone = lookupMethod("SpringBoneSimulator3D", "get_root_bone", 923996154)
-    @inlinable @inline(__always) public func `get_root_bone`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getRootBone`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -63,7 +63,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_end_bone_name = lookupMethod("SpringBoneSimulator3D", "set_end_bone_name", 501894301)
-    public func `set_end_bone_name`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
+    public func `setEndBoneName`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -79,7 +79,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_end_bone_name = lookupMethod("SpringBoneSimulator3D", "get_end_bone_name", 844755477)
-    public func `get_end_bone_name`(_ `index`: Int64) -> GodotString {
+    public func `getEndBoneName`(_ `index`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `index`
@@ -93,7 +93,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_end_bone = lookupMethod("SpringBoneSimulator3D", "set_end_bone", 3937882851)
-    @inlinable @inline(__always) public func `set_end_bone`(_ `index`: Int64, _ `bone`: Int64) {
+    @inlinable @inline(__always) public func `setEndBone`(_ `index`: Int64, _ `bone`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -110,7 +110,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_end_bone = lookupMethod("SpringBoneSimulator3D", "get_end_bone", 923996154)
-    @inlinable @inline(__always) public func `get_end_bone`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getEndBone`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -124,7 +124,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_extend_end_bone = lookupMethod("SpringBoneSimulator3D", "set_extend_end_bone", 300928843)
-    @inlinable @inline(__always) public func `set_extend_end_bone`(_ `index`: Int64, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setExtendEndBone`(_ `index`: Int64, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -141,7 +141,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_end_bone_extended = lookupMethod("SpringBoneSimulator3D", "is_end_bone_extended", 1116898809)
-    @inlinable @inline(__always) public func `is_end_bone_extended`(_ `index`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isEndBoneExtended`(_ `index`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `index`
@@ -155,7 +155,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_end_bone_direction = lookupMethod("SpringBoneSimulator3D", "set_end_bone_direction", 2838484201)
-    @inlinable @inline(__always) public func `set_end_bone_direction`(_ `index`: Int64, _ `bone_direction`: SkeletonModifier3D.BoneDirection) {
+    @inlinable @inline(__always) public func `setEndBoneDirection`(_ `index`: Int64, _ `bone_direction`: SkeletonModifier3D.BoneDirection) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -172,7 +172,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_end_bone_direction = lookupMethod("SpringBoneSimulator3D", "get_end_bone_direction", 1843036459)
-    @inlinable @inline(__always) public func `get_end_bone_direction`(_ `index`: Int64) -> SkeletonModifier3D.BoneDirection {
+    @inlinable @inline(__always) public func `getEndBoneDirection`(_ `index`: Int64) -> SkeletonModifier3D.BoneDirection {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> SkeletonModifier3D.BoneDirection {
             var a0 = `index`
@@ -186,7 +186,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_end_bone_length = lookupMethod("SpringBoneSimulator3D", "set_end_bone_length", 1602489585)
-    @inlinable @inline(__always) public func `set_end_bone_length`(_ `index`: Int64, _ `length`: Double) {
+    @inlinable @inline(__always) public func `setEndBoneLength`(_ `index`: Int64, _ `length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -203,7 +203,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_end_bone_length = lookupMethod("SpringBoneSimulator3D", "get_end_bone_length", 2339986948)
-    @inlinable @inline(__always) public func `get_end_bone_length`(_ `index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getEndBoneLength`(_ `index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -217,7 +217,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_center_from = lookupMethod("SpringBoneSimulator3D", "set_center_from", 2551505749)
-    @inlinable @inline(__always) public func `set_center_from`(_ `index`: Int64, _ `center_from`: SpringBoneSimulator3D.CenterFrom) {
+    @inlinable @inline(__always) public func `setCenterFrom`(_ `index`: Int64, _ `center_from`: SpringBoneSimulator3D.CenterFrom) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -234,7 +234,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_center_from = lookupMethod("SpringBoneSimulator3D", "get_center_from", 2721930813)
-    @inlinable @inline(__always) public func `get_center_from`(_ `index`: Int64) -> SpringBoneSimulator3D.CenterFrom {
+    @inlinable @inline(__always) public func `getCenterFrom`(_ `index`: Int64) -> SpringBoneSimulator3D.CenterFrom {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> SpringBoneSimulator3D.CenterFrom {
             var a0 = `index`
@@ -248,7 +248,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_center_node = lookupMethod("SpringBoneSimulator3D", "set_center_node", 2761262315)
-    public func `set_center_node`(_ `index`: Int64, _ `node_path`: borrowing GodotNodePath) {
+    public func `setCenterNode`(_ `index`: Int64, _ `node_path`: borrowing GodotNodePath) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -264,7 +264,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_center_node = lookupMethod("SpringBoneSimulator3D", "get_center_node", 408788394)
-    public func `get_center_node`(_ `index`: Int64) -> GodotNodePath {
+    public func `getCenterNode`(_ `index`: Int64) -> GodotNodePath {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotNodePath {
             var a0 = `index`
@@ -278,7 +278,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_center_bone_name = lookupMethod("SpringBoneSimulator3D", "set_center_bone_name", 501894301)
-    public func `set_center_bone_name`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
+    public func `setCenterBoneName`(_ `index`: Int64, _ `bone_name`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -294,7 +294,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_center_bone_name = lookupMethod("SpringBoneSimulator3D", "get_center_bone_name", 844755477)
-    public func `get_center_bone_name`(_ `index`: Int64) -> GodotString {
+    public func `getCenterBoneName`(_ `index`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `index`
@@ -308,7 +308,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_center_bone = lookupMethod("SpringBoneSimulator3D", "set_center_bone", 3937882851)
-    @inlinable @inline(__always) public func `set_center_bone`(_ `index`: Int64, _ `bone`: Int64) {
+    @inlinable @inline(__always) public func `setCenterBone`(_ `index`: Int64, _ `bone`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -325,7 +325,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_center_bone = lookupMethod("SpringBoneSimulator3D", "get_center_bone", 923996154)
-    @inlinable @inline(__always) public func `get_center_bone`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getCenterBone`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -339,7 +339,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_radius = lookupMethod("SpringBoneSimulator3D", "set_radius", 1602489585)
-    @inlinable @inline(__always) public func `set_radius`(_ `index`: Int64, _ `radius`: Double) {
+    @inlinable @inline(__always) public func `setRadius`(_ `index`: Int64, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -356,7 +356,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_radius = lookupMethod("SpringBoneSimulator3D", "get_radius", 2339986948)
-    @inlinable @inline(__always) public func `get_radius`(_ `index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getRadius`(_ `index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -370,7 +370,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_rotation_axis = lookupMethod("SpringBoneSimulator3D", "set_rotation_axis", 1539703856)
-    @inlinable @inline(__always) public func `set_rotation_axis`(_ `index`: Int64, _ `axis`: SkeletonModifier3D.RotationAxis) {
+    @inlinable @inline(__always) public func `setRotationAxis`(_ `index`: Int64, _ `axis`: SkeletonModifier3D.RotationAxis) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -387,7 +387,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rotation_axis = lookupMethod("SpringBoneSimulator3D", "get_rotation_axis", 2844851118)
-    @inlinable @inline(__always) public func `get_rotation_axis`(_ `index`: Int64) -> SkeletonModifier3D.RotationAxis {
+    @inlinable @inline(__always) public func `getRotationAxis`(_ `index`: Int64) -> SkeletonModifier3D.RotationAxis {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> SkeletonModifier3D.RotationAxis {
             var a0 = `index`
@@ -401,7 +401,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_rotation_axis_vector = lookupMethod("SpringBoneSimulator3D", "set_rotation_axis_vector", 1530502735)
-    @inlinable @inline(__always) public func `set_rotation_axis_vector`(_ `index`: Int64, _ `vector`: Vector3) {
+    @inlinable @inline(__always) public func `setRotationAxisVector`(_ `index`: Int64, _ `vector`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -417,7 +417,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rotation_axis_vector = lookupMethod("SpringBoneSimulator3D", "get_rotation_axis_vector", 711720468)
-    @inlinable @inline(__always) public func `get_rotation_axis_vector`(_ `index`: Int64) -> Vector3 {
+    @inlinable @inline(__always) public func `getRotationAxisVector`(_ `index`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `index`
@@ -432,7 +432,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_radius_damping_curve = lookupMethod("SpringBoneSimulator3D", "set_radius_damping_curve", 1447180063)
-    public func `set_radius_damping_curve`(_ `index`: Int64, _ `curve`: Curve?) {
+    public func `setRadiusDampingCurve`(_ `index`: Int64, _ `curve`: Curve?) {
         defer { withExtendedLifetime((self, `curve`)) { @Sendable in } }
         let __handle1 = `curve`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -450,7 +450,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_radius_damping_curve = lookupMethod("SpringBoneSimulator3D", "get_radius_damping_curve", 747537754)
-    public func `get_radius_damping_curve`(_ `index`: Int64) -> Curve? {
+    public func `getRadiusDampingCurve`(_ `index`: Int64) -> Curve? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `index`
@@ -468,7 +468,7 @@ extension SpringBoneSimulator3D {
         return object as? Curve
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_stiffness = lookupMethod("SpringBoneSimulator3D", "set_stiffness", 1602489585)
-    @inlinable @inline(__always) public func `set_stiffness`(_ `index`: Int64, _ `stiffness`: Double) {
+    @inlinable @inline(__always) public func `setStiffness`(_ `index`: Int64, _ `stiffness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -485,7 +485,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_stiffness = lookupMethod("SpringBoneSimulator3D", "get_stiffness", 2339986948)
-    @inlinable @inline(__always) public func `get_stiffness`(_ `index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getStiffness`(_ `index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -499,7 +499,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_stiffness_damping_curve = lookupMethod("SpringBoneSimulator3D", "set_stiffness_damping_curve", 1447180063)
-    public func `set_stiffness_damping_curve`(_ `index`: Int64, _ `curve`: Curve?) {
+    public func `setStiffnessDampingCurve`(_ `index`: Int64, _ `curve`: Curve?) {
         defer { withExtendedLifetime((self, `curve`)) { @Sendable in } }
         let __handle1 = `curve`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -517,7 +517,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_stiffness_damping_curve = lookupMethod("SpringBoneSimulator3D", "get_stiffness_damping_curve", 747537754)
-    public func `get_stiffness_damping_curve`(_ `index`: Int64) -> Curve? {
+    public func `getStiffnessDampingCurve`(_ `index`: Int64) -> Curve? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `index`
@@ -535,7 +535,7 @@ extension SpringBoneSimulator3D {
         return object as? Curve
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_drag = lookupMethod("SpringBoneSimulator3D", "set_drag", 1602489585)
-    @inlinable @inline(__always) public func `set_drag`(_ `index`: Int64, _ `drag`: Double) {
+    @inlinable @inline(__always) public func `setDrag`(_ `index`: Int64, _ `drag`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -552,7 +552,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_drag = lookupMethod("SpringBoneSimulator3D", "get_drag", 2339986948)
-    @inlinable @inline(__always) public func `get_drag`(_ `index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getDrag`(_ `index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -566,7 +566,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_drag_damping_curve = lookupMethod("SpringBoneSimulator3D", "set_drag_damping_curve", 1447180063)
-    public func `set_drag_damping_curve`(_ `index`: Int64, _ `curve`: Curve?) {
+    public func `setDragDampingCurve`(_ `index`: Int64, _ `curve`: Curve?) {
         defer { withExtendedLifetime((self, `curve`)) { @Sendable in } }
         let __handle1 = `curve`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -584,7 +584,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_drag_damping_curve = lookupMethod("SpringBoneSimulator3D", "get_drag_damping_curve", 747537754)
-    public func `get_drag_damping_curve`(_ `index`: Int64) -> Curve? {
+    public func `getDragDampingCurve`(_ `index`: Int64) -> Curve? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `index`
@@ -602,7 +602,7 @@ extension SpringBoneSimulator3D {
         return object as? Curve
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_gravity = lookupMethod("SpringBoneSimulator3D", "set_gravity", 1602489585)
-    @inlinable @inline(__always) public func `set_gravity`(_ `index`: Int64, _ `gravity`: Double) {
+    @inlinable @inline(__always) public func `setGravity`(_ `index`: Int64, _ `gravity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -619,7 +619,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_gravity = lookupMethod("SpringBoneSimulator3D", "get_gravity", 2339986948)
-    @inlinable @inline(__always) public func `get_gravity`(_ `index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getGravity`(_ `index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -633,7 +633,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_gravity_damping_curve = lookupMethod("SpringBoneSimulator3D", "set_gravity_damping_curve", 1447180063)
-    public func `set_gravity_damping_curve`(_ `index`: Int64, _ `curve`: Curve?) {
+    public func `setGravityDampingCurve`(_ `index`: Int64, _ `curve`: Curve?) {
         defer { withExtendedLifetime((self, `curve`)) { @Sendable in } }
         let __handle1 = `curve`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -651,7 +651,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_gravity_damping_curve = lookupMethod("SpringBoneSimulator3D", "get_gravity_damping_curve", 747537754)
-    public func `get_gravity_damping_curve`(_ `index`: Int64) -> Curve? {
+    public func `getGravityDampingCurve`(_ `index`: Int64) -> Curve? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `index`
@@ -669,7 +669,7 @@ extension SpringBoneSimulator3D {
         return object as? Curve
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_gravity_direction = lookupMethod("SpringBoneSimulator3D", "set_gravity_direction", 1530502735)
-    @inlinable @inline(__always) public func `set_gravity_direction`(_ `index`: Int64, _ `gravity_direction`: Vector3) {
+    @inlinable @inline(__always) public func `setGravityDirection`(_ `index`: Int64, _ `gravity_direction`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -685,7 +685,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_gravity_direction = lookupMethod("SpringBoneSimulator3D", "get_gravity_direction", 711720468)
-    @inlinable @inline(__always) public func `get_gravity_direction`(_ `index`: Int64) -> Vector3 {
+    @inlinable @inline(__always) public func `getGravityDirection`(_ `index`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `index`
@@ -700,7 +700,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_setting_count = lookupMethod("SpringBoneSimulator3D", "set_setting_count", 1286410249)
-    @inlinable @inline(__always) public func `set_setting_count`(_ `count`: Int64) {
+    @inlinable @inline(__always) public func `setSettingCount`(_ `count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `count`
@@ -712,19 +712,19 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_setting_count = lookupMethod("SpringBoneSimulator3D", "get_setting_count", 3905245786)
-    @inlinable @inline(__always) public func `get_setting_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getSettingCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_setting_count, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_settings = lookupMethod("SpringBoneSimulator3D", "clear_settings", 3218959716)
-    @inlinable @inline(__always) public func `clear_settings`() {
+    @inlinable @inline(__always) public func `clearSettings`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_settings, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_individual_config = lookupMethod("SpringBoneSimulator3D", "set_individual_config", 300928843)
-    @inlinable @inline(__always) public func `set_individual_config`(_ `index`: Int64, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setIndividualConfig`(_ `index`: Int64, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -741,7 +741,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_config_individual = lookupMethod("SpringBoneSimulator3D", "is_config_individual", 1116898809)
-    @inlinable @inline(__always) public func `is_config_individual`(_ `index`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isConfigIndividual`(_ `index`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `index`
@@ -755,7 +755,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_joint_bone_name = lookupMethod("SpringBoneSimulator3D", "get_joint_bone_name", 1391810591)
-    public func `get_joint_bone_name`(_ `index`: Int64, _ `joint`: Int64) -> GodotString {
+    public func `getJointBoneName`(_ `index`: Int64, _ `joint`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `index`
@@ -774,7 +774,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_bone = lookupMethod("SpringBoneSimulator3D", "get_joint_bone", 3175239445)
-    @inlinable @inline(__always) public func `get_joint_bone`(_ `index`: Int64, _ `joint`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getJointBone`(_ `index`: Int64, _ `joint`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -793,7 +793,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_rotation_axis = lookupMethod("SpringBoneSimulator3D", "set_joint_rotation_axis", 1391134969)
-    @inlinable @inline(__always) public func `set_joint_rotation_axis`(_ `index`: Int64, _ `joint`: Int64, _ `axis`: SkeletonModifier3D.RotationAxis) {
+    @inlinable @inline(__always) public func `setJointRotationAxis`(_ `index`: Int64, _ `joint`: Int64, _ `axis`: SkeletonModifier3D.RotationAxis) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -813,7 +813,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_rotation_axis = lookupMethod("SpringBoneSimulator3D", "get_joint_rotation_axis", 3312594080)
-    @inlinable @inline(__always) public func `get_joint_rotation_axis`(_ `index`: Int64, _ `joint`: Int64) -> SkeletonModifier3D.RotationAxis {
+    @inlinable @inline(__always) public func `getJointRotationAxis`(_ `index`: Int64, _ `joint`: Int64) -> SkeletonModifier3D.RotationAxis {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> SkeletonModifier3D.RotationAxis {
             var a0 = `index`
@@ -832,7 +832,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_rotation_axis_vector = lookupMethod("SpringBoneSimulator3D", "set_joint_rotation_axis_vector", 2866752138)
-    @inlinable @inline(__always) public func `set_joint_rotation_axis_vector`(_ `index`: Int64, _ `joint`: Int64, _ `vector`: Vector3) {
+    @inlinable @inline(__always) public func `setJointRotationAxisVector`(_ `index`: Int64, _ `joint`: Int64, _ `vector`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -851,7 +851,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_rotation_axis_vector = lookupMethod("SpringBoneSimulator3D", "get_joint_rotation_axis_vector", 1592972041)
-    @inlinable @inline(__always) public func `get_joint_rotation_axis_vector`(_ `index`: Int64, _ `joint`: Int64) -> Vector3 {
+    @inlinable @inline(__always) public func `getJointRotationAxisVector`(_ `index`: Int64, _ `joint`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `index`
@@ -871,7 +871,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_radius = lookupMethod("SpringBoneSimulator3D", "set_joint_radius", 3506521499)
-    @inlinable @inline(__always) public func `set_joint_radius`(_ `index`: Int64, _ `joint`: Int64, _ `radius`: Double) {
+    @inlinable @inline(__always) public func `setJointRadius`(_ `index`: Int64, _ `joint`: Int64, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -891,7 +891,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_radius = lookupMethod("SpringBoneSimulator3D", "get_joint_radius", 3085491603)
-    @inlinable @inline(__always) public func `get_joint_radius`(_ `index`: Int64, _ `joint`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getJointRadius`(_ `index`: Int64, _ `joint`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -910,7 +910,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_stiffness = lookupMethod("SpringBoneSimulator3D", "set_joint_stiffness", 3506521499)
-    @inlinable @inline(__always) public func `set_joint_stiffness`(_ `index`: Int64, _ `joint`: Int64, _ `stiffness`: Double) {
+    @inlinable @inline(__always) public func `setJointStiffness`(_ `index`: Int64, _ `joint`: Int64, _ `stiffness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -930,7 +930,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_stiffness = lookupMethod("SpringBoneSimulator3D", "get_joint_stiffness", 3085491603)
-    @inlinable @inline(__always) public func `get_joint_stiffness`(_ `index`: Int64, _ `joint`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getJointStiffness`(_ `index`: Int64, _ `joint`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -949,7 +949,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_drag = lookupMethod("SpringBoneSimulator3D", "set_joint_drag", 3506521499)
-    @inlinable @inline(__always) public func `set_joint_drag`(_ `index`: Int64, _ `joint`: Int64, _ `drag`: Double) {
+    @inlinable @inline(__always) public func `setJointDrag`(_ `index`: Int64, _ `joint`: Int64, _ `drag`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -969,7 +969,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_drag = lookupMethod("SpringBoneSimulator3D", "get_joint_drag", 3085491603)
-    @inlinable @inline(__always) public func `get_joint_drag`(_ `index`: Int64, _ `joint`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getJointDrag`(_ `index`: Int64, _ `joint`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -988,7 +988,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_gravity = lookupMethod("SpringBoneSimulator3D", "set_joint_gravity", 3506521499)
-    @inlinable @inline(__always) public func `set_joint_gravity`(_ `index`: Int64, _ `joint`: Int64, _ `gravity`: Double) {
+    @inlinable @inline(__always) public func `setJointGravity`(_ `index`: Int64, _ `joint`: Int64, _ `gravity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1008,7 +1008,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_gravity = lookupMethod("SpringBoneSimulator3D", "get_joint_gravity", 3085491603)
-    @inlinable @inline(__always) public func `get_joint_gravity`(_ `index`: Int64, _ `joint`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getJointGravity`(_ `index`: Int64, _ `joint`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `index`
@@ -1027,7 +1027,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_joint_gravity_direction = lookupMethod("SpringBoneSimulator3D", "set_joint_gravity_direction", 2866752138)
-    @inlinable @inline(__always) public func `set_joint_gravity_direction`(_ `index`: Int64, _ `joint`: Int64, _ `gravity_direction`: Vector3) {
+    @inlinable @inline(__always) public func `setJointGravityDirection`(_ `index`: Int64, _ `joint`: Int64, _ `gravity_direction`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1046,7 +1046,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_gravity_direction = lookupMethod("SpringBoneSimulator3D", "get_joint_gravity_direction", 1592972041)
-    @inlinable @inline(__always) public func `get_joint_gravity_direction`(_ `index`: Int64, _ `joint`: Int64) -> Vector3 {
+    @inlinable @inline(__always) public func `getJointGravityDirection`(_ `index`: Int64, _ `joint`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a0 = `index`
@@ -1066,7 +1066,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_joint_count = lookupMethod("SpringBoneSimulator3D", "get_joint_count", 923996154)
-    @inlinable @inline(__always) public func `get_joint_count`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getJointCount`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -1080,7 +1080,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enable_all_child_collisions = lookupMethod("SpringBoneSimulator3D", "set_enable_all_child_collisions", 300928843)
-    @inlinable @inline(__always) public func `set_enable_all_child_collisions`(_ `index`: Int64, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setEnableAllChildCollisions`(_ `index`: Int64, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1097,7 +1097,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_are_all_child_collisions_enabled = lookupMethod("SpringBoneSimulator3D", "are_all_child_collisions_enabled", 1116898809)
-    @inlinable @inline(__always) public func `are_all_child_collisions_enabled`(_ `index`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `areAllChildCollisionsEnabled`(_ `index`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `index`
@@ -1111,7 +1111,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_exclude_collision_path = lookupMethod("SpringBoneSimulator3D", "set_exclude_collision_path", 132481804)
-    public func `set_exclude_collision_path`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: borrowing GodotNodePath) {
+    public func `setExcludeCollisionPath`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: borrowing GodotNodePath) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1130,7 +1130,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_exclude_collision_path = lookupMethod("SpringBoneSimulator3D", "get_exclude_collision_path", 464924783)
-    public func `get_exclude_collision_path`(_ `index`: Int64, _ `collision`: Int64) -> GodotNodePath {
+    public func `getExcludeCollisionPath`(_ `index`: Int64, _ `collision`: Int64) -> GodotNodePath {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotNodePath {
             var a0 = `index`
@@ -1149,7 +1149,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_exclude_collision_count = lookupMethod("SpringBoneSimulator3D", "set_exclude_collision_count", 3937882851)
-    @inlinable @inline(__always) public func `set_exclude_collision_count`(_ `index`: Int64, _ `count`: Int64) {
+    @inlinable @inline(__always) public func `setExcludeCollisionCount`(_ `index`: Int64, _ `count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1166,7 +1166,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_exclude_collision_count = lookupMethod("SpringBoneSimulator3D", "get_exclude_collision_count", 923996154)
-    @inlinable @inline(__always) public func `get_exclude_collision_count`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getExcludeCollisionCount`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -1180,7 +1180,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_exclude_collisions = lookupMethod("SpringBoneSimulator3D", "clear_exclude_collisions", 1286410249)
-    @inlinable @inline(__always) public func `clear_exclude_collisions`(_ `index`: Int64) {
+    @inlinable @inline(__always) public func `clearExcludeCollisions`(_ `index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1192,7 +1192,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_collision_path = lookupMethod("SpringBoneSimulator3D", "set_collision_path", 132481804)
-    public func `set_collision_path`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: borrowing GodotNodePath) {
+    public func `setCollisionPath`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: borrowing GodotNodePath) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1211,7 +1211,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_collision_path = lookupMethod("SpringBoneSimulator3D", "get_collision_path", 464924783)
-    public func `get_collision_path`(_ `index`: Int64, _ `collision`: Int64) -> GodotNodePath {
+    public func `getCollisionPath`(_ `index`: Int64, _ `collision`: Int64) -> GodotNodePath {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotNodePath {
             var a0 = `index`
@@ -1230,7 +1230,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_count = lookupMethod("SpringBoneSimulator3D", "set_collision_count", 3937882851)
-    @inlinable @inline(__always) public func `set_collision_count`(_ `index`: Int64, _ `count`: Int64) {
+    @inlinable @inline(__always) public func `setCollisionCount`(_ `index`: Int64, _ `count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1247,7 +1247,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_count = lookupMethod("SpringBoneSimulator3D", "get_collision_count", 923996154)
-    @inlinable @inline(__always) public func `get_collision_count`(_ `index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getCollisionCount`(_ `index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `index`
@@ -1261,7 +1261,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_collisions = lookupMethod("SpringBoneSimulator3D", "clear_collisions", 1286410249)
-    @inlinable @inline(__always) public func `clear_collisions`(_ `index`: Int64) {
+    @inlinable @inline(__always) public func `clearCollisions`(_ `index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `index`
@@ -1273,7 +1273,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_external_force = lookupMethod("SpringBoneSimulator3D", "set_external_force", 3460891852)
-    @inlinable @inline(__always) public func `set_external_force`(_ `force`: Vector3) {
+    @inlinable @inline(__always) public func `setExternalForce`(_ `force`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `force`.withStorage { p0 in
@@ -1284,7 +1284,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_external_force = lookupMethod("SpringBoneSimulator3D", "get_external_force", 3360562783)
-    @inlinable @inline(__always) public func `get_external_force`() -> Vector3 {
+    @inlinable @inline(__always) public func `getExternalForce`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1295,7 +1295,7 @@ extension SpringBoneSimulator3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_mutable_bone_axes = lookupMethod("SpringBoneSimulator3D", "set_mutable_bone_axes", 2586408642)
-    @inlinable @inline(__always) public func `set_mutable_bone_axes`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setMutableBoneAxes`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1307,7 +1307,7 @@ extension SpringBoneSimulator3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_are_bone_axes_mutable = lookupMethod("SpringBoneSimulator3D", "are_bone_axes_mutable", 36873697)
-    @inlinable @inline(__always) public func `are_bone_axes_mutable`() -> Bool {
+    @inlinable @inline(__always) public func `areBoneAxesMutable`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_are_bone_axes_mutable, requireHandle(), nil, &result)
@@ -1321,7 +1321,7 @@ extension SpringBoneSimulator3D {
 }
 extension Sprite2D {
     nonisolated(unsafe) private static let mb_set_texture = lookupMethod("Sprite2D", "set_texture", 4051416890)
-    public func `set_texture`(_ `texture`: Texture2D?) {
+    public func `setTexture`(_ `texture`: Texture2D?) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle0 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1334,7 +1334,7 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_texture = lookupMethod("Sprite2D", "get_texture", 3635182373)
-    public func `get_texture`() -> Texture2D? {
+    public func `getTexture`() -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_texture, requireHandle(), nil, &nativeResult)
@@ -1344,7 +1344,7 @@ extension Sprite2D {
         return object as? Texture2D
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_centered = lookupMethod("Sprite2D", "set_centered", 2586408642)
-    @inlinable @inline(__always) public func `set_centered`(_ `centered`: Bool) {
+    @inlinable @inline(__always) public func `setCentered`(_ `centered`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `centered` ? UInt8(1) : UInt8(0)
@@ -1356,14 +1356,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_centered = lookupMethod("Sprite2D", "is_centered", 36873697)
-    @inlinable @inline(__always) public func `is_centered`() -> Bool {
+    @inlinable @inline(__always) public func `isCentered`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_centered, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_offset = lookupMethod("Sprite2D", "set_offset", 743155724)
-    @inlinable @inline(__always) public func `set_offset`(_ `offset`: Vector2) {
+    @inlinable @inline(__always) public func `setOffset`(_ `offset`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `offset`.withStorage { p0 in
@@ -1374,7 +1374,7 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_offset = lookupMethod("Sprite2D", "get_offset", 3341600327)
-    @inlinable @inline(__always) public func `get_offset`() -> Vector2 {
+    @inlinable @inline(__always) public func `getOffset`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1385,7 +1385,7 @@ extension Sprite2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_h = lookupMethod("Sprite2D", "set_flip_h", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_h`(_ `flip_h`: Bool) {
+    @inlinable @inline(__always) public func `setFlipH`(_ `flip_h`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_h` ? UInt8(1) : UInt8(0)
@@ -1397,14 +1397,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_flipped_h = lookupMethod("Sprite2D", "is_flipped_h", 36873697)
-    @inlinable @inline(__always) public func `is_flipped_h`() -> Bool {
+    @inlinable @inline(__always) public func `isFlippedH`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_flipped_h, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_v = lookupMethod("Sprite2D", "set_flip_v", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_v`(_ `flip_v`: Bool) {
+    @inlinable @inline(__always) public func `setFlipV`(_ `flip_v`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_v` ? UInt8(1) : UInt8(0)
@@ -1416,14 +1416,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_flipped_v = lookupMethod("Sprite2D", "is_flipped_v", 36873697)
-    @inlinable @inline(__always) public func `is_flipped_v`() -> Bool {
+    @inlinable @inline(__always) public func `isFlippedV`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_flipped_v, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_enabled = lookupMethod("Sprite2D", "set_region_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_region_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setRegionEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1435,14 +1435,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_region_enabled = lookupMethod("Sprite2D", "is_region_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_region_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isRegionEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_region_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_pixel_opaque = lookupMethod("Sprite2D", "is_pixel_opaque", 556197845)
-    @inlinable @inline(__always) public func `is_pixel_opaque`(_ `pos`: Vector2) -> Bool {
+    @inlinable @inline(__always) public func `isPixelOpaque`(_ `pos`: Vector2) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1455,7 +1455,7 @@ extension Sprite2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_rect = lookupMethod("Sprite2D", "set_region_rect", 2046264180)
-    @inlinable @inline(__always) public func `set_region_rect`(_ `rect`: Rect2) {
+    @inlinable @inline(__always) public func `setRegionRect`(_ `rect`: Rect2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `rect`.withStorage { p0 in
@@ -1466,7 +1466,7 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_region_rect = lookupMethod("Sprite2D", "get_region_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_region_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getRegionRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -1477,7 +1477,7 @@ extension Sprite2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_filter_clip_enabled = lookupMethod("Sprite2D", "set_region_filter_clip_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_region_filter_clip_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setRegionFilterClipEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1489,14 +1489,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_region_filter_clip_enabled = lookupMethod("Sprite2D", "is_region_filter_clip_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_region_filter_clip_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isRegionFilterClipEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_region_filter_clip_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_frame = lookupMethod("Sprite2D", "set_frame", 1286410249)
-    @inlinable @inline(__always) public func `set_frame`(_ `frame`: Int64) {
+    @inlinable @inline(__always) public func `setFrame`(_ `frame`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `frame`
@@ -1508,14 +1508,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frame = lookupMethod("Sprite2D", "get_frame", 3905245786)
-    @inlinable @inline(__always) public func `get_frame`() -> Int64 {
+    @inlinable @inline(__always) public func `getFrame`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_frame, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_frame_coords = lookupMethod("Sprite2D", "set_frame_coords", 1130785943)
-    @inlinable @inline(__always) public func `set_frame_coords`(_ `coords`: Vector2i) {
+    @inlinable @inline(__always) public func `setFrameCoords`(_ `coords`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `coords`.withStorage { p0 in
@@ -1526,7 +1526,7 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frame_coords = lookupMethod("Sprite2D", "get_frame_coords", 3690982128)
-    @inlinable @inline(__always) public func `get_frame_coords`() -> Vector2i {
+    @inlinable @inline(__always) public func `getFrameCoords`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1537,7 +1537,7 @@ extension Sprite2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vframes = lookupMethod("Sprite2D", "set_vframes", 1286410249)
-    @inlinable @inline(__always) public func `set_vframes`(_ `vframes`: Int64) {
+    @inlinable @inline(__always) public func `setVframes`(_ `vframes`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `vframes`
@@ -1549,14 +1549,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vframes = lookupMethod("Sprite2D", "get_vframes", 3905245786)
-    @inlinable @inline(__always) public func `get_vframes`() -> Int64 {
+    @inlinable @inline(__always) public func `getVframes`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_vframes, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hframes = lookupMethod("Sprite2D", "set_hframes", 1286410249)
-    @inlinable @inline(__always) public func `set_hframes`(_ `hframes`: Int64) {
+    @inlinable @inline(__always) public func `setHframes`(_ `hframes`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `hframes`
@@ -1568,14 +1568,14 @@ extension Sprite2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hframes = lookupMethod("Sprite2D", "get_hframes", 3905245786)
-    @inlinable @inline(__always) public func `get_hframes`() -> Int64 {
+    @inlinable @inline(__always) public func `getHframes`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_hframes, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rect = lookupMethod("Sprite2D", "get_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -1588,7 +1588,7 @@ extension Sprite2D {
 }
 extension Sprite3D {
     nonisolated(unsafe) private static let mb_set_texture = lookupMethod("Sprite3D", "set_texture", 4051416890)
-    public func `set_texture`(_ `texture`: Texture2D?) {
+    public func `setTexture`(_ `texture`: Texture2D?) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle0 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1601,7 +1601,7 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_texture = lookupMethod("Sprite3D", "get_texture", 3635182373)
-    public func `get_texture`() -> Texture2D? {
+    public func `getTexture`() -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_texture, requireHandle(), nil, &nativeResult)
@@ -1611,7 +1611,7 @@ extension Sprite3D {
         return object as? Texture2D
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_enabled = lookupMethod("Sprite3D", "set_region_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_region_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setRegionEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1623,14 +1623,14 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_region_enabled = lookupMethod("Sprite3D", "is_region_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_region_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isRegionEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_region_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_rect = lookupMethod("Sprite3D", "set_region_rect", 2046264180)
-    @inlinable @inline(__always) public func `set_region_rect`(_ `rect`: Rect2) {
+    @inlinable @inline(__always) public func `setRegionRect`(_ `rect`: Rect2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `rect`.withStorage { p0 in
@@ -1641,7 +1641,7 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_region_rect = lookupMethod("Sprite3D", "get_region_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_region_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getRegionRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -1652,7 +1652,7 @@ extension Sprite3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_frame = lookupMethod("Sprite3D", "set_frame", 1286410249)
-    @inlinable @inline(__always) public func `set_frame`(_ `frame`: Int64) {
+    @inlinable @inline(__always) public func `setFrame`(_ `frame`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `frame`
@@ -1664,14 +1664,14 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frame = lookupMethod("Sprite3D", "get_frame", 3905245786)
-    @inlinable @inline(__always) public func `get_frame`() -> Int64 {
+    @inlinable @inline(__always) public func `getFrame`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_frame, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_frame_coords = lookupMethod("Sprite3D", "set_frame_coords", 1130785943)
-    @inlinable @inline(__always) public func `set_frame_coords`(_ `coords`: Vector2i) {
+    @inlinable @inline(__always) public func `setFrameCoords`(_ `coords`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `coords`.withStorage { p0 in
@@ -1682,7 +1682,7 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frame_coords = lookupMethod("Sprite3D", "get_frame_coords", 3690982128)
-    @inlinable @inline(__always) public func `get_frame_coords`() -> Vector2i {
+    @inlinable @inline(__always) public func `getFrameCoords`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1693,7 +1693,7 @@ extension Sprite3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_vframes = lookupMethod("Sprite3D", "set_vframes", 1286410249)
-    @inlinable @inline(__always) public func `set_vframes`(_ `vframes`: Int64) {
+    @inlinable @inline(__always) public func `setVframes`(_ `vframes`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `vframes`
@@ -1705,14 +1705,14 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_vframes = lookupMethod("Sprite3D", "get_vframes", 3905245786)
-    @inlinable @inline(__always) public func `get_vframes`() -> Int64 {
+    @inlinable @inline(__always) public func `getVframes`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_vframes, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_hframes = lookupMethod("Sprite3D", "set_hframes", 1286410249)
-    @inlinable @inline(__always) public func `set_hframes`(_ `hframes`: Int64) {
+    @inlinable @inline(__always) public func `setHframes`(_ `hframes`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `hframes`
@@ -1724,7 +1724,7 @@ extension Sprite3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_hframes = lookupMethod("Sprite3D", "get_hframes", 3905245786)
-    @inlinable @inline(__always) public func `get_hframes`() -> Int64 {
+    @inlinable @inline(__always) public func `getHframes`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_hframes, requireHandle(), nil, &result)
@@ -1733,7 +1733,7 @@ extension Sprite3D {
 }
 extension SpriteBase3D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_centered = lookupMethod("SpriteBase3D", "set_centered", 2586408642)
-    @inlinable @inline(__always) public func `set_centered`(_ `centered`: Bool) {
+    @inlinable @inline(__always) public func `setCentered`(_ `centered`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `centered` ? UInt8(1) : UInt8(0)
@@ -1745,14 +1745,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_centered = lookupMethod("SpriteBase3D", "is_centered", 36873697)
-    @inlinable @inline(__always) public func `is_centered`() -> Bool {
+    @inlinable @inline(__always) public func `isCentered`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_centered, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_offset = lookupMethod("SpriteBase3D", "set_offset", 743155724)
-    @inlinable @inline(__always) public func `set_offset`(_ `offset`: Vector2) {
+    @inlinable @inline(__always) public func `setOffset`(_ `offset`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `offset`.withStorage { p0 in
@@ -1763,7 +1763,7 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_offset = lookupMethod("SpriteBase3D", "get_offset", 3341600327)
-    @inlinable @inline(__always) public func `get_offset`() -> Vector2 {
+    @inlinable @inline(__always) public func `getOffset`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1774,7 +1774,7 @@ extension SpriteBase3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_h = lookupMethod("SpriteBase3D", "set_flip_h", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_h`(_ `flip_h`: Bool) {
+    @inlinable @inline(__always) public func `setFlipH`(_ `flip_h`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_h` ? UInt8(1) : UInt8(0)
@@ -1786,14 +1786,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_flipped_h = lookupMethod("SpriteBase3D", "is_flipped_h", 36873697)
-    @inlinable @inline(__always) public func `is_flipped_h`() -> Bool {
+    @inlinable @inline(__always) public func `isFlippedH`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_flipped_h, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_v = lookupMethod("SpriteBase3D", "set_flip_v", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_v`(_ `flip_v`: Bool) {
+    @inlinable @inline(__always) public func `setFlipV`(_ `flip_v`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_v` ? UInt8(1) : UInt8(0)
@@ -1805,14 +1805,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_flipped_v = lookupMethod("SpriteBase3D", "is_flipped_v", 36873697)
-    @inlinable @inline(__always) public func `is_flipped_v`() -> Bool {
+    @inlinable @inline(__always) public func `isFlippedV`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_flipped_v, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_modulate = lookupMethod("SpriteBase3D", "set_modulate", 2920490490)
-    @inlinable @inline(__always) public func `set_modulate`(_ `modulate`: Color) {
+    @inlinable @inline(__always) public func `setModulate`(_ `modulate`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `modulate`.withStorage { p0 in
@@ -1823,7 +1823,7 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_modulate = lookupMethod("SpriteBase3D", "get_modulate", 3444240500)
-    @inlinable @inline(__always) public func `get_modulate`() -> Color {
+    @inlinable @inline(__always) public func `getModulate`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -1834,7 +1834,7 @@ extension SpriteBase3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_render_priority = lookupMethod("SpriteBase3D", "set_render_priority", 1286410249)
-    @inlinable @inline(__always) public func `set_render_priority`(_ `priority`: Int64) {
+    @inlinable @inline(__always) public func `setRenderPriority`(_ `priority`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `priority`
@@ -1846,14 +1846,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_render_priority = lookupMethod("SpriteBase3D", "get_render_priority", 3905245786)
-    @inlinable @inline(__always) public func `get_render_priority`() -> Int64 {
+    @inlinable @inline(__always) public func `getRenderPriority`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_render_priority, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_pixel_size = lookupMethod("SpriteBase3D", "set_pixel_size", 373806689)
-    @inlinable @inline(__always) public func `set_pixel_size`(_ `pixel_size`: Double) {
+    @inlinable @inline(__always) public func `setPixelSize`(_ `pixel_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `pixel_size`
@@ -1865,14 +1865,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_pixel_size = lookupMethod("SpriteBase3D", "get_pixel_size", 1740695150)
-    @inlinable @inline(__always) public func `get_pixel_size`() -> Double {
+    @inlinable @inline(__always) public func `getPixelSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_pixel_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_axis = lookupMethod("SpriteBase3D", "set_axis", 1144690656)
-    @inlinable @inline(__always) public func `set_axis`(_ `axis`: Vector3.Axis) {
+    @inlinable @inline(__always) public func `setAxis`(_ `axis`: Vector3.Axis) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `axis`.rawValue
@@ -1884,14 +1884,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_axis = lookupMethod("SpriteBase3D", "get_axis", 3050976882)
-    @inlinable @inline(__always) public func `get_axis`() -> Vector3.Axis {
+    @inlinable @inline(__always) public func `getAxis`() -> Vector3.Axis {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_axis, requireHandle(), nil, &result)
         return Vector3.Axis(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_draw_flag = lookupMethod("SpriteBase3D", "set_draw_flag", 1135633219)
-    @inlinable @inline(__always) public func `set_draw_flag`(_ `flag`: SpriteBase3D.DrawFlags, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setDrawFlag`(_ `flag`: SpriteBase3D.DrawFlags, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flag`.rawValue
@@ -1908,7 +1908,7 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_draw_flag = lookupMethod("SpriteBase3D", "get_draw_flag", 1733036628)
-    @inlinable @inline(__always) public func `get_draw_flag`(_ `flag`: SpriteBase3D.DrawFlags) -> Bool {
+    @inlinable @inline(__always) public func `getDrawFlag`(_ `flag`: SpriteBase3D.DrawFlags) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `flag`.rawValue
@@ -1922,7 +1922,7 @@ extension SpriteBase3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_alpha_cut_mode = lookupMethod("SpriteBase3D", "set_alpha_cut_mode", 227561226)
-    @inlinable @inline(__always) public func `set_alpha_cut_mode`(_ `mode`: SpriteBase3D.AlphaCutMode) {
+    @inlinable @inline(__always) public func `setAlphaCutMode`(_ `mode`: SpriteBase3D.AlphaCutMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -1934,14 +1934,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_alpha_cut_mode = lookupMethod("SpriteBase3D", "get_alpha_cut_mode", 336003791)
-    @inlinable @inline(__always) public func `get_alpha_cut_mode`() -> SpriteBase3D.AlphaCutMode {
+    @inlinable @inline(__always) public func `getAlphaCutMode`() -> SpriteBase3D.AlphaCutMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_alpha_cut_mode, requireHandle(), nil, &result)
         return SpriteBase3D.AlphaCutMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_alpha_scissor_threshold = lookupMethod("SpriteBase3D", "set_alpha_scissor_threshold", 373806689)
-    @inlinable @inline(__always) public func `set_alpha_scissor_threshold`(_ `threshold`: Double) {
+    @inlinable @inline(__always) public func `setAlphaScissorThreshold`(_ `threshold`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `threshold`
@@ -1953,14 +1953,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_alpha_scissor_threshold = lookupMethod("SpriteBase3D", "get_alpha_scissor_threshold", 1740695150)
-    @inlinable @inline(__always) public func `get_alpha_scissor_threshold`() -> Double {
+    @inlinable @inline(__always) public func `getAlphaScissorThreshold`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_alpha_scissor_threshold, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_alpha_hash_scale = lookupMethod("SpriteBase3D", "set_alpha_hash_scale", 373806689)
-    @inlinable @inline(__always) public func `set_alpha_hash_scale`(_ `threshold`: Double) {
+    @inlinable @inline(__always) public func `setAlphaHashScale`(_ `threshold`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `threshold`
@@ -1972,14 +1972,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_alpha_hash_scale = lookupMethod("SpriteBase3D", "get_alpha_hash_scale", 1740695150)
-    @inlinable @inline(__always) public func `get_alpha_hash_scale`() -> Double {
+    @inlinable @inline(__always) public func `getAlphaHashScale`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_alpha_hash_scale, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_alpha_antialiasing = lookupMethod("SpriteBase3D", "set_alpha_antialiasing", 3212649852)
-    @inlinable @inline(__always) public func `set_alpha_antialiasing`(_ `alpha_aa`: BaseMaterial3D.AlphaAntiAliasing) {
+    @inlinable @inline(__always) public func `setAlphaAntialiasing`(_ `alpha_aa`: BaseMaterial3D.AlphaAntiAliasing) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `alpha_aa`.rawValue
@@ -1991,14 +1991,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_alpha_antialiasing = lookupMethod("SpriteBase3D", "get_alpha_antialiasing", 2889939400)
-    @inlinable @inline(__always) public func `get_alpha_antialiasing`() -> BaseMaterial3D.AlphaAntiAliasing {
+    @inlinable @inline(__always) public func `getAlphaAntialiasing`() -> BaseMaterial3D.AlphaAntiAliasing {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_alpha_antialiasing, requireHandle(), nil, &result)
         return BaseMaterial3D.AlphaAntiAliasing(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_alpha_antialiasing_edge = lookupMethod("SpriteBase3D", "set_alpha_antialiasing_edge", 373806689)
-    @inlinable @inline(__always) public func `set_alpha_antialiasing_edge`(_ `edge`: Double) {
+    @inlinable @inline(__always) public func `setAlphaAntialiasingEdge`(_ `edge`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `edge`
@@ -2010,14 +2010,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_alpha_antialiasing_edge = lookupMethod("SpriteBase3D", "get_alpha_antialiasing_edge", 1740695150)
-    @inlinable @inline(__always) public func `get_alpha_antialiasing_edge`() -> Double {
+    @inlinable @inline(__always) public func `getAlphaAntialiasingEdge`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_alpha_antialiasing_edge, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_billboard_mode = lookupMethod("SpriteBase3D", "set_billboard_mode", 4202036497)
-    @inlinable @inline(__always) public func `set_billboard_mode`(_ `mode`: BaseMaterial3D.BillboardMode) {
+    @inlinable @inline(__always) public func `setBillboardMode`(_ `mode`: BaseMaterial3D.BillboardMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -2029,14 +2029,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_billboard_mode = lookupMethod("SpriteBase3D", "get_billboard_mode", 1283840139)
-    @inlinable @inline(__always) public func `get_billboard_mode`() -> BaseMaterial3D.BillboardMode {
+    @inlinable @inline(__always) public func `getBillboardMode`() -> BaseMaterial3D.BillboardMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_billboard_mode, requireHandle(), nil, &result)
         return BaseMaterial3D.BillboardMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_texture_filter = lookupMethod("SpriteBase3D", "set_texture_filter", 22904437)
-    @inlinable @inline(__always) public func `set_texture_filter`(_ `mode`: BaseMaterial3D.TextureFilter) {
+    @inlinable @inline(__always) public func `setTextureFilter`(_ `mode`: BaseMaterial3D.TextureFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -2048,14 +2048,14 @@ extension SpriteBase3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_texture_filter = lookupMethod("SpriteBase3D", "get_texture_filter", 3289213076)
-    @inlinable @inline(__always) public func `get_texture_filter`() -> BaseMaterial3D.TextureFilter {
+    @inlinable @inline(__always) public func `getTextureFilter`() -> BaseMaterial3D.TextureFilter {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_texture_filter, requireHandle(), nil, &result)
         return BaseMaterial3D.TextureFilter(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_item_rect = lookupMethod("SpriteBase3D", "get_item_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_item_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getItemRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -2066,7 +2066,7 @@ extension SpriteBase3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_generate_triangle_mesh = lookupMethod("SpriteBase3D", "generate_triangle_mesh", 3476533166)
-    public func `generate_triangle_mesh`() -> TriangleMesh? {
+    public func `generateTriangleMesh`() -> TriangleMesh? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_generate_triangle_mesh, requireHandle(), nil, &nativeResult)
@@ -2078,7 +2078,7 @@ extension SpriteBase3D {
 }
 extension SpriteFrames {
     nonisolated(unsafe) private static let mb_add_animation = lookupMethod("SpriteFrames", "add_animation", 3304788590)
-    public func `add_animation`(_ `anim`: borrowing GodotStringName) {
+    public func `addAnimation`(_ `anim`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `anim`.withStorage { p0 in
@@ -2089,7 +2089,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_animation = lookupMethod("SpriteFrames", "has_animation", 2619796661)
-    public func `has_animation`(_ `anim`: borrowing GodotStringName) -> Bool {
+    public func `hasAnimation`(_ `anim`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -2102,7 +2102,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_duplicate_animation = lookupMethod("SpriteFrames", "duplicate_animation", 3740211285)
-    public func `duplicate_animation`(_ `anim_from`: borrowing GodotStringName, _ `anim_to`: borrowing GodotStringName) {
+    public func `duplicateAnimation`(_ `anim_from`: borrowing GodotStringName, _ `anim_to`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `anim_from`.withStorage { p0 in
@@ -2117,7 +2117,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_animation = lookupMethod("SpriteFrames", "remove_animation", 3304788590)
-    public func `remove_animation`(_ `anim`: borrowing GodotStringName) {
+    public func `removeAnimation`(_ `anim`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `anim`.withStorage { p0 in
@@ -2128,7 +2128,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_rename_animation = lookupMethod("SpriteFrames", "rename_animation", 3740211285)
-    public func `rename_animation`(_ `anim`: borrowing GodotStringName, _ `newname`: borrowing GodotStringName) {
+    public func `renameAnimation`(_ `anim`: borrowing GodotStringName, _ `newname`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `anim`.withStorage { p0 in
@@ -2143,7 +2143,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_animation_names = lookupMethod("SpriteFrames", "get_animation_names", 1139954409)
-    public func `get_animation_names`() -> GodotPackedStringArray {
+    public func `getAnimationNames`() -> GodotPackedStringArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedStringArray {
             return GodotPackedStringArray(initializing: { result in
@@ -2153,7 +2153,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_animation_speed = lookupMethod("SpriteFrames", "set_animation_speed", 4135858297)
-    public func `set_animation_speed`(_ `anim`: borrowing GodotStringName, _ `fps`: Double) {
+    public func `setAnimationSpeed`(_ `anim`: borrowing GodotStringName, _ `fps`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `fps`
@@ -2169,7 +2169,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_animation_speed = lookupMethod("SpriteFrames", "get_animation_speed", 2349060816)
-    public func `get_animation_speed`(_ `anim`: borrowing GodotStringName) -> Double {
+    public func `getAnimationSpeed`(_ `anim`: borrowing GodotStringName) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -2182,7 +2182,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_animation_loop = lookupMethod("SpriteFrames", "set_animation_loop", 2524380260)
-    public func `set_animation_loop`(_ `anim`: borrowing GodotStringName, _ `loop`: Bool) {
+    public func `setAnimationLoop`(_ `anim`: borrowing GodotStringName, _ `loop`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `loop` ? UInt8(1) : UInt8(0)
@@ -2198,7 +2198,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_animation_loop = lookupMethod("SpriteFrames", "get_animation_loop", 2619796661)
-    public func `get_animation_loop`(_ `anim`: borrowing GodotStringName) -> Bool {
+    public func `getAnimationLoop`(_ `anim`: borrowing GodotStringName) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -2211,7 +2211,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_animation_loop_mode = lookupMethod("SpriteFrames", "set_animation_loop_mode", 918068248)
-    public func `set_animation_loop_mode`(_ `anim`: borrowing GodotStringName, _ `loop_mode`: SpriteFrames.LoopMode) {
+    public func `setAnimationLoopMode`(_ `anim`: borrowing GodotStringName, _ `loop_mode`: SpriteFrames.LoopMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `loop_mode`.rawValue
@@ -2227,7 +2227,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_animation_loop_mode = lookupMethod("SpriteFrames", "get_animation_loop_mode", 3606360228)
-    public func `get_animation_loop_mode`(_ `anim`: borrowing GodotStringName) -> SpriteFrames.LoopMode {
+    public func `getAnimationLoopMode`(_ `anim`: borrowing GodotStringName) -> SpriteFrames.LoopMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> SpriteFrames.LoopMode {
             var result: Int64 = 0
@@ -2240,7 +2240,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_add_frame = lookupMethod("SpriteFrames", "add_frame", 1351332740)
-    public func `add_frame`(_ `anim`: borrowing GodotStringName, _ `texture`: Texture2D?, _ `duration`: Double = 1.0, _ `at_position`: Int64 = -1) {
+    public func `addFrame`(_ `anim`: borrowing GodotStringName, _ `texture`: Texture2D?, _ `duration`: Double = 1.0, _ `at_position`: Int64 = -1) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle1 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2263,7 +2263,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_frame = lookupMethod("SpriteFrames", "set_frame", 56804795)
-    public func `set_frame`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64, _ `texture`: Texture2D?, _ `duration`: Double = 1.0) {
+    public func `setFrame`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64, _ `texture`: Texture2D?, _ `duration`: Double = 1.0) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle2 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2286,7 +2286,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_remove_frame = lookupMethod("SpriteFrames", "remove_frame", 2415702435)
-    public func `remove_frame`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) {
+    public func `removeFrame`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `idx`
@@ -2302,7 +2302,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_frame_count = lookupMethod("SpriteFrames", "get_frame_count", 2458036349)
-    public func `get_frame_count`(_ `anim`: borrowing GodotStringName) -> Int64 {
+    public func `getFrameCount`(_ `anim`: borrowing GodotStringName) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -2315,7 +2315,7 @@ extension SpriteFrames {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_frame_texture = lookupMethod("SpriteFrames", "get_frame_texture", 2900517879)
-    public func `get_frame_texture`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) -> Texture2D? {
+    public func `getFrameTexture`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a1 = `idx`
@@ -2337,7 +2337,7 @@ extension SpriteFrames {
         return object as? Texture2D
 }
     nonisolated(unsafe) private static let mb_get_frame_duration = lookupMethod("SpriteFrames", "get_frame_duration", 1129309260)
-    public func `get_frame_duration`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) -> Double {
+    public func `getFrameDuration`(_ `anim`: borrowing GodotStringName, _ `idx`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a1 = `idx`
@@ -2366,7 +2366,7 @@ extension SpriteFrames {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_all = lookupMethod("SpriteFrames", "clear_all", 3218959716)
-    @inlinable @inline(__always) public func `clear_all`() {
+    @inlinable @inline(__always) public func `clearAll`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_clear_all, requireHandle(), nil, nil)
 }
@@ -2375,7 +2375,7 @@ extension StandardMaterial3D {
 }
 extension StaticBody2D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_linear_velocity = lookupMethod("StaticBody2D", "set_constant_linear_velocity", 743155724)
-    @inlinable @inline(__always) public func `set_constant_linear_velocity`(_ `vel`: Vector2) {
+    @inlinable @inline(__always) public func `setConstantLinearVelocity`(_ `vel`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vel`.withStorage { p0 in
@@ -2386,7 +2386,7 @@ extension StaticBody2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_angular_velocity = lookupMethod("StaticBody2D", "set_constant_angular_velocity", 373806689)
-    @inlinable @inline(__always) public func `set_constant_angular_velocity`(_ `vel`: Double) {
+    @inlinable @inline(__always) public func `setConstantAngularVelocity`(_ `vel`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `vel`
@@ -2398,7 +2398,7 @@ extension StaticBody2D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_linear_velocity = lookupMethod("StaticBody2D", "get_constant_linear_velocity", 3341600327)
-    @inlinable @inline(__always) public func `get_constant_linear_velocity`() -> Vector2 {
+    @inlinable @inline(__always) public func `getConstantLinearVelocity`() -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -2409,14 +2409,14 @@ extension StaticBody2D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_angular_velocity = lookupMethod("StaticBody2D", "get_constant_angular_velocity", 1740695150)
-    @inlinable @inline(__always) public func `get_constant_angular_velocity`() -> Double {
+    @inlinable @inline(__always) public func `getConstantAngularVelocity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_constant_angular_velocity, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_physics_material_override = lookupMethod("StaticBody2D", "set_physics_material_override", 1784508650)
-    public func `set_physics_material_override`(_ `physics_material_override`: PhysicsMaterial?) {
+    public func `setPhysicsMaterialOverride`(_ `physics_material_override`: PhysicsMaterial?) {
         defer { withExtendedLifetime((self, `physics_material_override`)) { @Sendable in } }
         let __handle0 = `physics_material_override`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2429,7 +2429,7 @@ extension StaticBody2D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_physics_material_override = lookupMethod("StaticBody2D", "get_physics_material_override", 2521850424)
-    public func `get_physics_material_override`() -> PhysicsMaterial? {
+    public func `getPhysicsMaterialOverride`() -> PhysicsMaterial? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_physics_material_override, requireHandle(), nil, &nativeResult)
@@ -2441,7 +2441,7 @@ extension StaticBody2D {
 }
 extension StaticBody3D {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_linear_velocity = lookupMethod("StaticBody3D", "set_constant_linear_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_constant_linear_velocity`(_ `vel`: Vector3) {
+    @inlinable @inline(__always) public func `setConstantLinearVelocity`(_ `vel`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vel`.withStorage { p0 in
@@ -2452,7 +2452,7 @@ extension StaticBody3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_angular_velocity = lookupMethod("StaticBody3D", "set_constant_angular_velocity", 3460891852)
-    @inlinable @inline(__always) public func `set_constant_angular_velocity`(_ `vel`: Vector3) {
+    @inlinable @inline(__always) public func `setConstantAngularVelocity`(_ `vel`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `vel`.withStorage { p0 in
@@ -2463,7 +2463,7 @@ extension StaticBody3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_linear_velocity = lookupMethod("StaticBody3D", "get_constant_linear_velocity", 3360562783)
-    @inlinable @inline(__always) public func `get_constant_linear_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getConstantLinearVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2474,7 +2474,7 @@ extension StaticBody3D {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_angular_velocity = lookupMethod("StaticBody3D", "get_constant_angular_velocity", 3360562783)
-    @inlinable @inline(__always) public func `get_constant_angular_velocity`() -> Vector3 {
+    @inlinable @inline(__always) public func `getConstantAngularVelocity`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2485,7 +2485,7 @@ extension StaticBody3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_physics_material_override = lookupMethod("StaticBody3D", "set_physics_material_override", 1784508650)
-    public func `set_physics_material_override`(_ `physics_material_override`: PhysicsMaterial?) {
+    public func `setPhysicsMaterialOverride`(_ `physics_material_override`: PhysicsMaterial?) {
         defer { withExtendedLifetime((self, `physics_material_override`)) { @Sendable in } }
         let __handle0 = `physics_material_override`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2498,7 +2498,7 @@ extension StaticBody3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_physics_material_override = lookupMethod("StaticBody3D", "get_physics_material_override", 2521850424)
-    public func `get_physics_material_override`() -> PhysicsMaterial? {
+    public func `getPhysicsMaterialOverride`() -> PhysicsMaterial? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_physics_material_override, requireHandle(), nil, &nativeResult)
@@ -2510,7 +2510,7 @@ extension StaticBody3D {
 }
 extension StatusIndicator {
     nonisolated(unsafe) private static let mb_set_tooltip = lookupMethod("StatusIndicator", "set_tooltip", 83702148)
-    public func `set_tooltip`(_ `tooltip`: borrowing GodotString) {
+    public func `setTooltip`(_ `tooltip`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tooltip`.withStorage { p0 in
@@ -2521,7 +2521,7 @@ extension StatusIndicator {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tooltip = lookupMethod("StatusIndicator", "get_tooltip", 201670096)
-    public func `get_tooltip`() -> GodotString {
+    public func `getTooltip`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -2531,7 +2531,7 @@ extension StatusIndicator {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_icon = lookupMethod("StatusIndicator", "set_icon", 4051416890)
-    public func `set_icon`(_ `texture`: Texture2D?) {
+    public func `setIcon`(_ `texture`: Texture2D?) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle0 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2544,7 +2544,7 @@ extension StatusIndicator {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_icon = lookupMethod("StatusIndicator", "get_icon", 3635182373)
-    public func `get_icon`() -> Texture2D? {
+    public func `getIcon`() -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_icon, requireHandle(), nil, &nativeResult)
@@ -2554,7 +2554,7 @@ extension StatusIndicator {
         return object as? Texture2D
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_visible = lookupMethod("StatusIndicator", "set_visible", 2586408642)
-    @inlinable @inline(__always) public func `set_visible`(_ `visible`: Bool) {
+    @inlinable @inline(__always) public func `setVisible`(_ `visible`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `visible` ? UInt8(1) : UInt8(0)
@@ -2566,14 +2566,14 @@ extension StatusIndicator {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_visible = lookupMethod("StatusIndicator", "is_visible", 36873697)
-    @inlinable @inline(__always) public func `is_visible`() -> Bool {
+    @inlinable @inline(__always) public func `isVisible`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_visible, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_menu = lookupMethod("StatusIndicator", "set_menu", 1348162250)
-    public func `set_menu`(_ `menu`: borrowing GodotNodePath) {
+    public func `setMenu`(_ `menu`: borrowing GodotNodePath) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `menu`.withStorage { p0 in
@@ -2584,7 +2584,7 @@ extension StatusIndicator {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_menu = lookupMethod("StatusIndicator", "get_menu", 4075236667)
-    public func `get_menu`() -> GodotNodePath {
+    public func `getMenu`() -> GodotNodePath {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotNodePath {
             return GodotNodePath(initializing: { result in
@@ -2594,7 +2594,7 @@ extension StatusIndicator {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rect = lookupMethod("StatusIndicator", "get_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in

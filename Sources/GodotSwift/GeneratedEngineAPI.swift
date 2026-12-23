@@ -5,20 +5,20 @@ open class AESContext: RefCounted {
 }
 open class AStar2D: RefCounted {
     override open class var nativeClassName: String { "AStar2D" }
-    open func `_filter_neighbor`(_ `from_id`: Int64, _ `neighbor_id`: Int64) -> Bool { return false }
-    open func `_estimate_cost`(_ `from_id`: Int64, _ `end_id`: Int64) -> Double { return 0 }
-    open func `_compute_cost`(_ `from_id`: Int64, _ `to_id`: Int64) -> Double { return 0 }
+    open func `_filterNeighbor`(_ `from_id`: Int64, _ `neighbor_id`: Int64) -> Bool { return false }
+    open func `_estimateCost`(_ `from_id`: Int64, _ `end_id`: Int64) -> Double { return 0 }
+    open func `_computeCost`(_ `from_id`: Int64, _ `to_id`: Int64) -> Double { return 0 }
 }
 open class AStar3D: RefCounted {
     override open class var nativeClassName: String { "AStar3D" }
-    open func `_filter_neighbor`(_ `from_id`: Int64, _ `neighbor_id`: Int64) -> Bool { return false }
-    open func `_estimate_cost`(_ `from_id`: Int64, _ `end_id`: Int64) -> Double { return 0 }
-    open func `_compute_cost`(_ `from_id`: Int64, _ `to_id`: Int64) -> Double { return 0 }
+    open func `_filterNeighbor`(_ `from_id`: Int64, _ `neighbor_id`: Int64) -> Bool { return false }
+    open func `_estimateCost`(_ `from_id`: Int64, _ `end_id`: Int64) -> Double { return 0 }
+    open func `_computeCost`(_ `from_id`: Int64, _ `to_id`: Int64) -> Double { return 0 }
 }
 open class AStarGrid2D: RefCounted {
     override open class var nativeClassName: String { "AStarGrid2D" }
-    open func `_estimate_cost`(_ `from_id`: Vector2i, _ `end_id`: Vector2i) -> Double { return 0 }
-    open func `_compute_cost`(_ `from_id`: Vector2i, _ `to_id`: Vector2i) -> Double { return 0 }
+    open func `_estimateCost`(_ `from_id`: Vector2i, _ `end_id`: Vector2i) -> Double { return 0 }
+    open func `_computeCost`(_ `from_id`: Vector2i, _ `to_id`: Vector2i) -> Double { return 0 }
 }
 open class AcceptDialog: Window {
     override open class var nativeNodeClassName: String { "AcceptDialog" }
@@ -59,18 +59,18 @@ open class AnimationLibrary: Resource {
 open class AnimationMixer: Node {
     override open class var nativeNodeClassName: String { "AnimationMixer" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_post_process_key_value`(_ `animation`: Animation, _ `track`: Int64, _ `value`: borrowing GodotVariant, _ `object_id`: Int64, _ `object_sub_idx`: Int64) -> GodotVariant { return GodotVariant() }
+    open func `_postProcessKeyValue`(_ `animation`: Animation, _ `track`: Int64, _ `value`: borrowing GodotVariant, _ `object_id`: Int64, _ `object_sub_idx`: Int64) -> GodotVariant { return GodotVariant() }
 }
 open class AnimationNode: Resource {
     override open class var nativeClassName: String { "AnimationNode" }
-    open func `_get_child_nodes`() -> GodotDictionary { return GodotDictionary() }
-    open func `_get_parameter_list`() -> GodotArray { return GodotArray() }
-    open func `_get_child_by_name`(_ `name`: borrowing GodotStringName) -> AnimationNode? { return nil }
-    open func `_get_parameter_default_value`(_ `parameter`: borrowing GodotStringName) -> GodotVariant { return GodotVariant() }
-    open func `_is_parameter_read_only`(_ `parameter`: borrowing GodotStringName) -> Bool { return false }
+    open func `_getChildNodes`() -> GodotDictionary { return GodotDictionary() }
+    open func `_getParameterList`() -> GodotArray { return GodotArray() }
+    open func `_getChildByName`(_ `name`: borrowing GodotStringName) -> AnimationNode? { return nil }
+    open func `_getParameterDefaultValue`(_ `parameter`: borrowing GodotStringName) -> GodotVariant { return GodotVariant() }
+    open func `_isParameterReadOnly`(_ `parameter`: borrowing GodotStringName) -> Bool { return false }
     open func `_process`(_ `time`: Double, _ `seek`: Bool, _ `is_external_seeking`: Bool, _ `test_only`: Bool) -> Double { return 0 }
-    open func `_get_caption`() -> GodotString { return GodotString("") }
-    open func `_has_filter`() -> Bool { return false }
+    open func `_getCaption`() -> GodotString { return GodotString("") }
+    open func `_hasFilter`() -> Bool { return false }
 }
 open class AnimationNodeAdd2: AnimationNodeSync {
     override open class var nativeClassName: String { "AnimationNodeAdd2" }
@@ -98,7 +98,7 @@ open class AnimationNodeBlendTree: AnimationRootNode {
 }
 open class AnimationNodeExtension: AnimationNode {
     override open class var nativeClassName: String { "AnimationNodeExtension" }
-    open func `_process_animation_node`(_ `playback_info`: borrowing GodotPackedFloat64Array, _ `test_only`: Bool) -> GodotPackedFloat32Array { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_processAnimationNode`(_ `playback_info`: borrowing GodotPackedFloat64Array, _ `test_only`: Bool) -> GodotPackedFloat32Array { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class AnimationNodeObserver: Resource {
     override open class var nativeClassName: String { "AnimationNodeObserver" }
@@ -236,7 +236,7 @@ open class AudioEffectHighShelfFilter: AudioEffectFilter {
 open class AudioEffectInstance: RefCounted {
     override open class var nativeClassName: String { "AudioEffectInstance" }
     open func `_process`(_ `src_buffer`: UnsafePointer<GSNativeAudioFrame>?, _ `r_dst_buffer`: UnsafeMutablePointer<GSNativeAudioFrame>?, _ `frame_count`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_process_silence`() -> Bool { return false }
+    open func `_processSilence`() -> Bool { return false }
 }
 open class AudioEffectLimiter: AudioEffect {
     override open class var nativeClassName: String { "AudioEffectLimiter" }
@@ -293,16 +293,16 @@ open class AudioServer: Object {
 }
 open class AudioStream: Resource {
     override open class var nativeClassName: String { "AudioStream" }
-    open func `_instantiate_playback`() -> AudioStreamPlayback? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_stream_name`() -> GodotString { return GodotString("") }
-    open func `_get_length`() -> Double { return 0 }
-    open func `_is_monophonic`() -> Bool { return false }
-    open func `_get_bpm`() -> Double { return 0 }
-    open func `_get_beat_count`() -> Int64 { return 0 }
-    open func `_get_tags`() -> GodotDictionary { return GodotDictionary() }
-    open func `_get_parameter_list`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
-    open func `_has_loop`() -> Bool { return false }
-    open func `_get_bar_beats`() -> Int64 { return 0 }
+    open func `_instantiatePlayback`() -> AudioStreamPlayback? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getStreamName`() -> GodotString { return GodotString("") }
+    open func `_getLength`() -> Double { return 0 }
+    open func `_isMonophonic`() -> Bool { return false }
+    open func `_getBpm`() -> Double { return 0 }
+    open func `_getBeatCount`() -> Int64 { return 0 }
+    open func `_getTags`() -> GodotDictionary { return GodotDictionary() }
+    open func `_getParameterList`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_hasLoop`() -> Bool { return false }
+    open func `_getBarBeats`() -> Int64 { return 0 }
 }
 open class AudioStreamGenerator: AudioStream {
     override open class var nativeClassName: String { "AudioStreamGenerator" }
@@ -326,14 +326,14 @@ open class AudioStreamPlayback: RefCounted {
     override open class var nativeClassName: String { "AudioStreamPlayback" }
     open func `_start`(_ `from_pos`: Double) { preconditionFailure("Required engine virtual must be overridden") }
     open func `_stop`() { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_is_playing`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_loop_count`() -> Int64 { return 0 }
-    open func `_get_playback_position`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isPlaying`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getLoopCount`() -> Int64 { return 0 }
+    open func `_getPlaybackPosition`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
     open func `_seek`(_ `position`: Double) {  }
     open func `_mix`(_ `buffer`: UnsafeMutablePointer<GSNativeAudioFrame>?, _ `rate_scale`: Double, _ `frames`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_tag_used_streams`() {  }
-    open func `_set_parameter`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {  }
-    open func `_get_parameter`(_ `name`: borrowing GodotStringName) -> GodotVariant { return GodotVariant() }
+    open func `_tagUsedStreams`() {  }
+    open func `_setParameter`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {  }
+    open func `_getParameter`(_ `name`: borrowing GodotStringName) -> GodotVariant { return GodotVariant() }
 }
 open class AudioStreamPlaybackInteractive: AudioStreamPlayback {
     override open class var nativeClassName: String { "AudioStreamPlaybackInteractive" }
@@ -349,8 +349,8 @@ open class AudioStreamPlaybackPolyphonic: AudioStreamPlayback {
 }
 open class AudioStreamPlaybackResampled: AudioStreamPlayback {
     override open class var nativeClassName: String { "AudioStreamPlaybackResampled" }
-    open func `_mix_resampled`(_ `dst_buffer`: UnsafeMutablePointer<GSNativeAudioFrame>?, _ `frame_count`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_stream_sampling_rate`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_mixResampled`(_ `dst_buffer`: UnsafeMutablePointer<GSNativeAudioFrame>?, _ `frame_count`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getStreamSamplingRate`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class AudioStreamPlaybackSynchronized: AudioStreamPlayback {
     override open class var nativeClassName: String { "AudioStreamPlaybackSynchronized" }
@@ -517,10 +517,10 @@ open class CameraAttributesPractical: CameraAttributes {
 }
 open class CameraFeed: RefCounted {
     override open class var nativeClassName: String { "CameraFeed" }
-    open func `_activate_feed`() -> Bool { return false }
-    open func `_deactivate_feed`() {  }
-    open func `_set_format`(_ `index`: Int64, _ `parameters`: borrowing GodotDictionary) -> Bool { return false }
-    open func `_get_formats`() -> GodotArray { return GodotArray() }
+    open func `_activateFeed`() -> Bool { return false }
+    open func `_deactivateFeed`() {  }
+    open func `_setFormat`(_ `index`: Int64, _ `parameters`: borrowing GodotDictionary) -> Bool { return false }
+    open func `_getFormats`() -> GodotArray { return GodotArray() }
 }
 open class CameraServer: Object {
     override open class var nativeClassName: String { "CameraServer" }
@@ -596,9 +596,9 @@ open class ClassDB: Object {
 open class CodeEdit: TextEdit {
     override open class var nativeNodeClassName: String { "CodeEdit" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_confirm_code_completion`(_ `replace`: Bool) {  }
-    open func `_request_code_completion`(_ `force`: Bool) {  }
-    open func `_filter_code_completion_candidates`(_ `candidates`: borrowing GodotArrayOf<GodotDictionary>) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_confirmCodeCompletion`(_ `replace`: Bool) {  }
+    open func `_requestCodeCompletion`(_ `force`: Bool) {  }
+    open func `_filterCodeCompletionCandidates`(_ `candidates`: borrowing GodotArrayOf<GodotDictionary>) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
 }
 open class CodeHighlighter: SyntaxHighlighter {
     override open class var nativeClassName: String { "CodeHighlighter" }
@@ -606,18 +606,18 @@ open class CodeHighlighter: SyntaxHighlighter {
 open class CollisionObject2D: Node2D {
     override open class var nativeNodeClassName: String { "CollisionObject2D" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_input_event`(_ `viewport`: Viewport, _ `event`: InputEvent, _ `shape_idx`: Int64) {  }
-    open func `_mouse_enter`() {  }
-    open func `_mouse_exit`() {  }
-    open func `_mouse_shape_enter`(_ `shape_idx`: Int64) {  }
-    open func `_mouse_shape_exit`(_ `shape_idx`: Int64) {  }
+    open func `_inputEvent`(_ `viewport`: Viewport, _ `event`: InputEvent, _ `shape_idx`: Int64) {  }
+    open func `_mouseEnter`() {  }
+    open func `_mouseExit`() {  }
+    open func `_mouseShapeEnter`(_ `shape_idx`: Int64) {  }
+    open func `_mouseShapeExit`(_ `shape_idx`: Int64) {  }
 }
 open class CollisionObject3D: Node3D {
     override open class var nativeNodeClassName: String { "CollisionObject3D" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_input_event`(_ `camera`: Camera3D, _ `event`: InputEvent, _ `event_position`: Vector3, _ `normal`: Vector3, _ `shape_idx`: Int64) {  }
-    open func `_mouse_enter`() {  }
-    open func `_mouse_exit`() {  }
+    open func `_inputEvent`(_ `camera`: Camera3D, _ `event`: InputEvent, _ `event_position`: Vector3, _ `normal`: Vector3, _ `shape_idx`: Int64) {  }
+    open func `_mouseEnter`() {  }
+    open func `_mouseExit`() {  }
 }
 open class CollisionPolygon2D: Node2D {
     override open class var nativeNodeClassName: String { "CollisionPolygon2D" }
@@ -655,7 +655,7 @@ open class Compositor: Resource {
 }
 open class CompositorEffect: Resource {
     override open class var nativeClassName: String { "CompositorEffect" }
-    open func `_render_callback`(_ `effect_callback_type`: Int64, _ `render_data`: RenderData) {  }
+    open func `_renderCallback`(_ `effect_callback_type`: Int64, _ `render_data`: RenderData) {  }
 }
 open class CompressedCubemap: CompressedTextureLayered {
     override open class var nativeClassName: String { "CompressedCubemap" }
@@ -695,26 +695,26 @@ open class ConfirmationDialog: AcceptDialog {
 open class Container: Control {
     override open class var nativeNodeClassName: String { "Container" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_get_allowed_size_flags_horizontal`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
-    open func `_get_allowed_size_flags_vertical`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
+    open func `_getAllowedSizeFlagsHorizontal`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
+    open func `_getAllowedSizeFlagsVertical`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
 }
 open class Control: CanvasItem {
     override open class var nativeNodeClassName: String { "Control" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_has_point`(_ `point`: Vector2) -> Bool { return false }
-    open func `_structured_text_parser`(_ `args`: borrowing GodotArray, _ `text`: borrowing GodotString) -> GodotArrayOf<Vector3i> { return GodotArrayOf<Vector3i>() }
-    open func `_get_maximum_size`() -> Vector2 { return Vector2() }
-    open func `_get_minimum_size`() -> Vector2 { return Vector2() }
-    open func `_get_tooltip`(_ `at_position`: Vector2) -> GodotString { return GodotString("") }
-    open func `_get_tooltip_auto_translate_mode_at`(_ `at_position`: Vector2) -> Node.AutoTranslateMode { return 0 }
-    open func `_get_drag_data`(_ `at_position`: Vector2) -> GodotVariant { return GodotVariant() }
-    open func `_can_drop_data`(_ `at_position`: Vector2, _ `data`: borrowing GodotVariant) -> Bool { return false }
-    open func `_drop_data`(_ `at_position`: Vector2, _ `data`: borrowing GodotVariant) {  }
-    open func `_make_custom_tooltip`(_ `for_text`: borrowing GodotString) -> Object? { return nil }
-    open func `_get_cursor_shape`(_ `at_position`: Vector2) -> Int64 { return 0 }
-    open func `_accessibility_get_contextual_info`() -> GodotString { return GodotString("") }
-    open func `_get_accessibility_container_name`(_ `node`: Node) -> GodotString { return GodotString("") }
-    open func `_gui_input`(_ `event`: InputEvent) {  }
+    open func `_hasPoint`(_ `point`: Vector2) -> Bool { return false }
+    open func `_structuredTextParser`(_ `args`: borrowing GodotArray, _ `text`: borrowing GodotString) -> GodotArrayOf<Vector3i> { return GodotArrayOf<Vector3i>() }
+    open func `_getMaximumSize`() -> Vector2 { return Vector2() }
+    open func `_getMinimumSize`() -> Vector2 { return Vector2() }
+    open func `_getTooltip`(_ `at_position`: Vector2) -> GodotString { return GodotString("") }
+    open func `_getTooltipAutoTranslateModeAt`(_ `at_position`: Vector2) -> Node.AutoTranslateMode { return 0 }
+    open func `_getDragData`(_ `at_position`: Vector2) -> GodotVariant { return GodotVariant() }
+    open func `_canDropData`(_ `at_position`: Vector2, _ `data`: borrowing GodotVariant) -> Bool { return false }
+    open func `_dropData`(_ `at_position`: Vector2, _ `data`: borrowing GodotVariant) {  }
+    open func `_makeCustomTooltip`(_ `for_text`: borrowing GodotString) -> Object? { return nil }
+    open func `_getCursorShape`(_ `at_position`: Vector2) -> Int64 { return 0 }
+    open func `_accessibilityGetContextualInfo`() -> GodotString { return GodotString("") }
+    open func `_getAccessibilityContainerName`(_ `node`: Node) -> GodotString { return GodotString("") }
+    open func `_guiInput`(_ `event`: InputEvent) {  }
 }
 open class ConvertTransformModifier3D: BoneConstraint3D {
     override open class var nativeNodeClassName: String { "ConvertTransformModifier3D" }
@@ -809,17 +809,17 @@ open class EditorCommandPalette: ConfirmationDialog {
 }
 open class EditorContextMenuPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorContextMenuPlugin" }
-    open func `_get_menu_options`(_ `data`: borrowing GodotDictionaryOf<GodotStringName, GodotVariant>) {  }
-    open func `_popup_menu`(_ `paths`: borrowing GodotPackedStringArray) {  }
+    open func `_getMenuOptions`(_ `data`: borrowing GodotDictionaryOf<GodotStringName, GodotVariant>) {  }
+    open func `_popupMenu`(_ `paths`: borrowing GodotPackedStringArray) {  }
 }
 open class EditorDebuggerPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorDebuggerPlugin" }
-    open func `_setup_session`(_ `session_id`: Int64) {  }
-    open func `_has_capture`(_ `capture`: borrowing GodotString) -> Bool { return false }
+    open func `_setupSession`(_ `session_id`: Int64) {  }
+    open func `_hasCapture`(_ `capture`: borrowing GodotString) -> Bool { return false }
     open func `_capture`(_ `message`: borrowing GodotString, _ `data`: borrowing GodotArray, _ `session_id`: Int64) -> Bool { return false }
-    open func `_goto_script_line`(_ `script`: Script, _ `line`: Int64) {  }
-    open func `_breakpoints_cleared_in_tree`() {  }
-    open func `_breakpoint_set_in_tree`(_ `script`: Script, _ `line`: Int64, _ `enabled`: Bool) {  }
+    open func `_gotoScriptLine`(_ `script`: Script, _ `line`: Int64) {  }
+    open func `_breakpointsClearedInTree`() {  }
+    open func `_breakpointSetInTree`(_ `script`: Script, _ `line`: Int64, _ `enabled`: Bool) {  }
 }
 open class EditorDebuggerSession: RefCounted {
     override open class var nativeClassName: String { "EditorDebuggerSession" }
@@ -827,10 +827,10 @@ open class EditorDebuggerSession: RefCounted {
 open class EditorDock: MarginContainer {
     override open class var nativeNodeClassName: String { "EditorDock" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_update_layout_and_slot`(_ `layout`: Int64, _ `slot`: Int64) {  }
-    open func `_save_layout_to_config`(_ `config`: ConfigFile, _ `section`: borrowing GodotString) {  }
-    open func `_load_layout_from_config`(_ `config`: ConfigFile, _ `section`: borrowing GodotString) {  }
-    open func `_update_layout`(_ `layout`: Int64) {  }
+    open func `_updateLayoutAndSlot`(_ `layout`: Int64, _ `slot`: Int64) {  }
+    open func `_saveLayoutToConfig`(_ `config`: ConfigFile, _ `section`: borrowing GodotString) {  }
+    open func `_loadLayoutFromConfig`(_ `config`: ConfigFile, _ `section`: borrowing GodotString) {  }
+    open func `_updateLayout`(_ `layout`: Int64) {  }
 }
 open class EditorExportPlatform: RefCounted {
     override open class var nativeClassName: String { "EditorExportPlatform" }
@@ -843,36 +843,36 @@ open class EditorExportPlatformAppleEmbedded: EditorExportPlatform {
 }
 open class EditorExportPlatformExtension: EditorExportPlatform {
     override open class var nativeClassName: String { "EditorExportPlatformExtension" }
-    open func `_get_preset_features`(_ `preset`: EditorExportPreset) -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_is_executable`(_ `path`: borrowing GodotString) -> Bool { return false }
-    open func `_get_export_options`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
-    open func `_should_update_export_options`() -> Bool { return false }
-    open func `_get_export_option_visibility`(_ `preset`: EditorExportPreset, _ `option`: borrowing GodotString) -> Bool { return false }
-    open func `_get_export_option_warning`(_ `preset`: EditorExportPreset, _ `option`: borrowing GodotStringName) -> GodotString { return GodotString("") }
-    open func `_get_os_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_logo`() -> Texture2D? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_poll_export`() -> Bool { return false }
-    open func `_get_options_count`() -> Int64 { return 0 }
-    open func `_get_options_tooltip`() -> GodotString { return GodotString("") }
-    open func `_get_option_icon`(_ `device`: Int64) -> Texture2D? { return nil }
-    open func `_get_option_label`(_ `device`: Int64) -> GodotString { return GodotString("") }
-    open func `_get_option_tooltip`(_ `device`: Int64) -> GodotString { return GodotString("") }
-    open func `_get_device_architecture`(_ `device`: Int64) -> GodotString { return GodotString("") }
+    open func `_getPresetFeatures`(_ `preset`: EditorExportPreset) -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isExecutable`(_ `path`: borrowing GodotString) -> Bool { return false }
+    open func `_getExportOptions`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_shouldUpdateExportOptions`() -> Bool { return false }
+    open func `_getExportOptionVisibility`(_ `preset`: EditorExportPreset, _ `option`: borrowing GodotString) -> Bool { return false }
+    open func `_getExportOptionWarning`(_ `preset`: EditorExportPreset, _ `option`: borrowing GodotStringName) -> GodotString { return GodotString("") }
+    open func `_getOsName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getLogo`() -> Texture2D? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_pollExport`() -> Bool { return false }
+    open func `_getOptionsCount`() -> Int64 { return 0 }
+    open func `_getOptionsTooltip`() -> GodotString { return GodotString("") }
+    open func `_getOptionIcon`(_ `device`: Int64) -> Texture2D? { return nil }
+    open func `_getOptionLabel`(_ `device`: Int64) -> GodotString { return GodotString("") }
+    open func `_getOptionTooltip`(_ `device`: Int64) -> GodotString { return GodotString("") }
+    open func `_getDeviceArchitecture`(_ `device`: Int64) -> GodotString { return GodotString("") }
     open func `_cleanup`() {  }
     open func `_run`(_ `preset`: EditorExportPreset, _ `device`: Int64, _ `debug_flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
-    open func `_get_run_icon`() -> Texture2D? { return nil }
-    open func `_can_export`(_ `preset`: EditorExportPreset, _ `debug`: Bool) -> Bool { return false }
-    open func `_has_valid_export_configuration`(_ `preset`: EditorExportPreset, _ `debug`: Bool) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_has_valid_project_configuration`(_ `preset`: EditorExportPreset) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_binary_extensions`(_ `preset`: EditorExportPreset) -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_export_project`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_export_pack`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
-    open func `_export_zip`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
-    open func `_export_pack_patch`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `patches`: borrowing GodotPackedStringArray, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
-    open func `_export_zip_patch`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `patches`: borrowing GodotPackedStringArray, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
-    open func `_get_platform_features`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_debug_protocol`() -> GodotString { return GodotString("") }
+    open func `_getRunIcon`() -> Texture2D? { return nil }
+    open func `_canExport`(_ `preset`: EditorExportPreset, _ `debug`: Bool) -> Bool { return false }
+    open func `_hasValidExportConfiguration`(_ `preset`: EditorExportPreset, _ `debug`: Bool) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_hasValidProjectConfiguration`(_ `preset`: EditorExportPreset) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getBinaryExtensions`(_ `preset`: EditorExportPreset) -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_exportProject`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_exportPack`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
+    open func `_exportZip`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
+    open func `_exportPackPatch`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `patches`: borrowing GodotPackedStringArray, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
+    open func `_exportZipPatch`(_ `preset`: EditorExportPreset, _ `debug`: Bool, _ `path`: borrowing GodotString, _ `patches`: borrowing GodotPackedStringArray, _ `flags`: EditorExportPlatform.DebugFlags) -> Godot.Error { return 0 }
+    open func `_getPlatformFeatures`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getDebugProtocol`() -> GodotString { return GodotString("") }
     open func `_initialize`() {  }
 }
 open class EditorExportPlatformIOS: EditorExportPlatformAppleEmbedded {
@@ -898,32 +898,32 @@ open class EditorExportPlatformWindows: EditorExportPlatformPC {
 }
 open class EditorExportPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorExportPlugin" }
-    open func `_export_file`(_ `path`: borrowing GodotString, _ `type`: borrowing GodotString, _ `features`: borrowing GodotPackedStringArray) {  }
-    open func `_export_begin`(_ `features`: borrowing GodotPackedStringArray, _ `is_debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: Int64) {  }
-    open func `_export_end`() {  }
-    open func `_end_generate_apple_embedded_project`(_ `path`: borrowing GodotString, _ `will_build_archive`: Bool) {  }
-    open func `_begin_customize_resources`(_ `platform`: EditorExportPlatform, _ `features`: borrowing GodotPackedStringArray) -> Bool { return false }
-    open func `_customize_resource`(_ `resource`: Resource, _ `path`: borrowing GodotString) -> Resource? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_begin_customize_scenes`(_ `platform`: EditorExportPlatform, _ `features`: borrowing GodotPackedStringArray) -> Bool { return false }
-    open func `_customize_scene`(_ `scene`: Node, _ `path`: borrowing GodotString) -> Node? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_customization_configuration_hash`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_end_customize_scenes`() {  }
-    open func `_end_customize_resources`() {  }
-    open func `_get_export_options`(_ `platform`: EditorExportPlatform) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
-    open func `_get_export_options_overrides`(_ `platform`: EditorExportPlatform) -> GodotDictionary { return GodotDictionary() }
-    open func `_should_update_export_options`(_ `platform`: EditorExportPlatform) -> Bool { return false }
-    open func `_get_export_option_visibility`(_ `platform`: EditorExportPlatform, _ `option`: borrowing GodotString) -> Bool { return false }
-    open func `_get_export_option_warning`(_ `platform`: EditorExportPlatform, _ `option`: borrowing GodotString) -> GodotString { return GodotString("") }
-    open func `_get_export_features`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_get_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_supports_platform`(_ `platform`: EditorExportPlatform) -> Bool { return false }
-    open func `_get_android_dependencies`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_get_android_dependencies_maven_repos`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_get_android_libraries`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_get_android_manifest_activity_element_contents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
-    open func `_get_android_manifest_application_element_contents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
-    open func `_get_android_manifest_element_contents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
-    open func `_update_android_prebuilt_manifest`(_ `platform`: EditorExportPlatform, _ `manifest_data`: borrowing GodotPackedByteArray) -> GodotPackedByteArray { return GodotPackedByteArray() }
+    open func `_exportFile`(_ `path`: borrowing GodotString, _ `type`: borrowing GodotString, _ `features`: borrowing GodotPackedStringArray) {  }
+    open func `_exportBegin`(_ `features`: borrowing GodotPackedStringArray, _ `is_debug`: Bool, _ `path`: borrowing GodotString, _ `flags`: Int64) {  }
+    open func `_exportEnd`() {  }
+    open func `_endGenerateAppleEmbeddedProject`(_ `path`: borrowing GodotString, _ `will_build_archive`: Bool) {  }
+    open func `_beginCustomizeResources`(_ `platform`: EditorExportPlatform, _ `features`: borrowing GodotPackedStringArray) -> Bool { return false }
+    open func `_customizeResource`(_ `resource`: Resource, _ `path`: borrowing GodotString) -> Resource? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_beginCustomizeScenes`(_ `platform`: EditorExportPlatform, _ `features`: borrowing GodotPackedStringArray) -> Bool { return false }
+    open func `_customizeScene`(_ `scene`: Node, _ `path`: borrowing GodotString) -> Node? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCustomizationConfigurationHash`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_endCustomizeScenes`() {  }
+    open func `_endCustomizeResources`() {  }
+    open func `_getExportOptions`(_ `platform`: EditorExportPlatform) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_getExportOptionsOverrides`(_ `platform`: EditorExportPlatform) -> GodotDictionary { return GodotDictionary() }
+    open func `_shouldUpdateExportOptions`(_ `platform`: EditorExportPlatform) -> Bool { return false }
+    open func `_getExportOptionVisibility`(_ `platform`: EditorExportPlatform, _ `option`: borrowing GodotString) -> Bool { return false }
+    open func `_getExportOptionWarning`(_ `platform`: EditorExportPlatform, _ `option`: borrowing GodotString) -> GodotString { return GodotString("") }
+    open func `_getExportFeatures`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_supportsPlatform`(_ `platform`: EditorExportPlatform) -> Bool { return false }
+    open func `_getAndroidDependencies`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getAndroidDependenciesMavenRepos`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getAndroidLibraries`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getAndroidManifestActivityElementContents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
+    open func `_getAndroidManifestApplicationElementContents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
+    open func `_getAndroidManifestElementContents`(_ `platform`: EditorExportPlatform, _ `debug`: Bool) -> GodotString { return GodotString("") }
+    open func `_updateAndroidPrebuiltManifest`(_ `platform`: EditorExportPlatform, _ `manifest_data`: borrowing GodotPackedByteArray) -> GodotPackedByteArray { return GodotPackedByteArray() }
 }
 open class EditorExportPreset: RefCounted {
     override open class var nativeClassName: String { "EditorExportPreset" }
@@ -944,26 +944,26 @@ open class EditorFileSystemDirectory: Object {
 }
 open class EditorFileSystemImportFormatSupportQuery: RefCounted {
     override open class var nativeClassName: String { "EditorFileSystemImportFormatSupportQuery" }
-    open func `_is_active`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_file_extensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isActive`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getFileExtensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
     open func `_query`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class EditorImportPlugin: ResourceImporter {
     override open class var nativeClassName: String { "EditorImportPlugin" }
-    open func `_get_importer_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_visible_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_preset_count`() -> Int64 { return 0 }
-    open func `_get_preset_name`(_ `preset_index`: Int64) -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_recognized_extensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_import_options`(_ `path`: borrowing GodotString, _ `preset_index`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_save_extension`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_resource_type`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_priority`() -> Double { return 0 }
-    open func `_get_import_order`() -> Int64 { return 0 }
-    open func `_get_format_version`() -> Int64 { return 0 }
-    open func `_get_option_visibility`(_ `path`: borrowing GodotString, _ `option_name`: borrowing GodotStringName, _ `options`: borrowing GodotDictionary) -> Bool { return false }
+    open func `_getImporterName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getVisibleName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPresetCount`() -> Int64 { return 0 }
+    open func `_getPresetName`(_ `preset_index`: Int64) -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getRecognizedExtensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getImportOptions`(_ `path`: borrowing GodotString, _ `preset_index`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getSaveExtension`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getResourceType`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPriority`() -> Double { return 0 }
+    open func `_getImportOrder`() -> Int64 { return 0 }
+    open func `_getFormatVersion`() -> Int64 { return 0 }
+    open func `_getOptionVisibility`(_ `path`: borrowing GodotString, _ `option_name`: borrowing GodotStringName, _ `options`: borrowing GodotDictionary) -> Bool { return false }
     open func `_import`(_ `source_file`: borrowing GodotString, _ `save_path`: borrowing GodotString, _ `options`: borrowing GodotDictionary, _ `platform_variants`: borrowing GodotArrayOf<GodotString>, _ `gen_files`: borrowing GodotArrayOf<GodotString>) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_can_import_threaded`() -> Bool { return false }
+    open func `_canImportThreaded`() -> Bool { return false }
 }
 open class EditorInspector: ScrollContainer {
     override open class var nativeNodeClassName: String { "EditorInspector" }
@@ -971,12 +971,12 @@ open class EditorInspector: ScrollContainer {
 }
 open class EditorInspectorPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorInspectorPlugin" }
-    open func `_can_handle`(_ `object_value`: Object) -> Bool { return false }
-    open func `_parse_begin`(_ `object_value`: Object) {  }
-    open func `_parse_category`(_ `object_value`: Object, _ `category`: borrowing GodotString) {  }
-    open func `_parse_group`(_ `object_value`: Object, _ `group`: borrowing GodotString) {  }
-    open func `_parse_property`(_ `object_value`: Object, _ `type`: GodotVariant.VariantType, _ `name`: borrowing GodotString, _ `hint_type`: Godot.PropertyHint, _ `hint_string`: borrowing GodotString, _ `usage_flags`: Godot.PropertyUsageFlags, _ `wide`: Bool) -> Bool { return false }
-    open func `_parse_end`(_ `object_value`: Object) {  }
+    open func `_canHandle`(_ `object_value`: Object) -> Bool { return false }
+    open func `_parseBegin`(_ `object_value`: Object) {  }
+    open func `_parseCategory`(_ `object_value`: Object, _ `category`: borrowing GodotString) {  }
+    open func `_parseGroup`(_ `object_value`: Object, _ `group`: borrowing GodotString) {  }
+    open func `_parseProperty`(_ `object_value`: Object, _ `type`: GodotVariant.VariantType, _ `name`: borrowing GodotString, _ `hint_type`: Godot.PropertyHint, _ `hint_string`: borrowing GodotString, _ `usage_flags`: Godot.PropertyUsageFlags, _ `wide`: Bool) -> Bool { return false }
+    open func `_parseEnd`(_ `object_value`: Object) {  }
 }
 open class EditorInterface: Object {
     override open class var nativeClassName: String { "EditorInterface" }
@@ -984,39 +984,39 @@ open class EditorInterface: Object {
 open class EditorNode3DGizmo: Node3DGizmo {
     override open class var nativeClassName: String { "EditorNode3DGizmo" }
     open func `_redraw`() {  }
-    open func `_get_handle_name`(_ `id`: Int64, _ `secondary`: Bool) -> GodotString { return GodotString("") }
-    open func `_is_handle_highlighted`(_ `id`: Int64, _ `secondary`: Bool) -> Bool { return false }
-    open func `_get_handle_value`(_ `id`: Int64, _ `secondary`: Bool) -> GodotVariant { return GodotVariant() }
-    open func `_begin_handle_action`(_ `id`: Int64, _ `secondary`: Bool) {  }
-    open func `_set_handle`(_ `id`: Int64, _ `secondary`: Bool, _ `camera`: Camera3D, _ `point`: Vector2) {  }
-    open func `_commit_handle`(_ `id`: Int64, _ `secondary`: Bool, _ `restore`: borrowing GodotVariant, _ `cancel`: Bool) {  }
-    open func `_subgizmos_intersect_ray`(_ `camera`: Camera3D, _ `point`: Vector2) -> Int64 { return 0 }
-    open func `_subgizmos_intersect_frustum`(_ `camera`: Camera3D, _ `frustum`: borrowing GodotArrayOf<Plane>) -> GodotPackedInt32Array { return GodotPackedInt32Array() }
-    open func `_set_subgizmo_transform`(_ `id`: Int64, _ `transform`: Transform3D) {  }
-    open func `_get_subgizmo_transform`(_ `id`: Int64) -> Transform3D { return Transform3D() }
-    open func `_commit_subgizmos`(_ `ids`: borrowing GodotPackedInt32Array, _ `restores`: borrowing GodotArrayOf<Transform3D>, _ `cancel`: Bool) {  }
+    open func `_getHandleName`(_ `id`: Int64, _ `secondary`: Bool) -> GodotString { return GodotString("") }
+    open func `_isHandleHighlighted`(_ `id`: Int64, _ `secondary`: Bool) -> Bool { return false }
+    open func `_getHandleValue`(_ `id`: Int64, _ `secondary`: Bool) -> GodotVariant { return GodotVariant() }
+    open func `_beginHandleAction`(_ `id`: Int64, _ `secondary`: Bool) {  }
+    open func `_setHandle`(_ `id`: Int64, _ `secondary`: Bool, _ `camera`: Camera3D, _ `point`: Vector2) {  }
+    open func `_commitHandle`(_ `id`: Int64, _ `secondary`: Bool, _ `restore`: borrowing GodotVariant, _ `cancel`: Bool) {  }
+    open func `_subgizmosIntersectRay`(_ `camera`: Camera3D, _ `point`: Vector2) -> Int64 { return 0 }
+    open func `_subgizmosIntersectFrustum`(_ `camera`: Camera3D, _ `frustum`: borrowing GodotArrayOf<Plane>) -> GodotPackedInt32Array { return GodotPackedInt32Array() }
+    open func `_setSubgizmoTransform`(_ `id`: Int64, _ `transform`: Transform3D) {  }
+    open func `_getSubgizmoTransform`(_ `id`: Int64) -> Transform3D { return Transform3D() }
+    open func `_commitSubgizmos`(_ `ids`: borrowing GodotPackedInt32Array, _ `restores`: borrowing GodotArrayOf<Transform3D>, _ `cancel`: Bool) {  }
 }
 open class EditorNode3DGizmoPlugin: Resource {
     override open class var nativeClassName: String { "EditorNode3DGizmoPlugin" }
-    open func `_has_gizmo`(_ `for_node_3d`: Node3D) -> Bool { return false }
-    open func `_create_gizmo`(_ `for_node_3d`: Node3D) -> EditorNode3DGizmo? { return nil }
-    open func `_get_gizmo_name`() -> GodotString { return GodotString("") }
-    open func `_get_priority`() -> Int64 { return 0 }
-    open func `_can_be_hidden`() -> Bool { return false }
-    open func `_is_selectable_when_hidden`() -> Bool { return false }
-    open func `_can_commit_handle_on_click`() -> Bool { return false }
+    open func `_hasGizmo`(_ `for_node_3d`: Node3D) -> Bool { return false }
+    open func `_createGizmo`(_ `for_node_3d`: Node3D) -> EditorNode3DGizmo? { return nil }
+    open func `_getGizmoName`() -> GodotString { return GodotString("") }
+    open func `_getPriority`() -> Int64 { return 0 }
+    open func `_canBeHidden`() -> Bool { return false }
+    open func `_isSelectableWhenHidden`() -> Bool { return false }
+    open func `_canCommitHandleOnClick`() -> Bool { return false }
     open func `_redraw`(_ `gizmo`: EditorNode3DGizmo) {  }
-    open func `_get_handle_name`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> GodotString { return GodotString("") }
-    open func `_is_handle_highlighted`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> Bool { return false }
-    open func `_get_handle_value`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> GodotVariant { return GodotVariant() }
-    open func `_begin_handle_action`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) {  }
-    open func `_set_handle`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool, _ `camera`: Camera3D, _ `screen_pos`: Vector2) {  }
-    open func `_commit_handle`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool, _ `restore`: borrowing GodotVariant, _ `cancel`: Bool) {  }
-    open func `_subgizmos_intersect_ray`(_ `gizmo`: EditorNode3DGizmo, _ `camera`: Camera3D, _ `screen_pos`: Vector2) -> Int64 { return 0 }
-    open func `_subgizmos_intersect_frustum`(_ `gizmo`: EditorNode3DGizmo, _ `camera`: Camera3D, _ `frustum_planes`: borrowing GodotArrayOf<Plane>) -> GodotPackedInt32Array { return GodotPackedInt32Array() }
-    open func `_get_subgizmo_transform`(_ `gizmo`: EditorNode3DGizmo, _ `subgizmo_id`: Int64) -> Transform3D { return Transform3D() }
-    open func `_set_subgizmo_transform`(_ `gizmo`: EditorNode3DGizmo, _ `subgizmo_id`: Int64, _ `transform`: Transform3D) {  }
-    open func `_commit_subgizmos`(_ `gizmo`: EditorNode3DGizmo, _ `ids`: borrowing GodotPackedInt32Array, _ `restores`: borrowing GodotArrayOf<Transform3D>, _ `cancel`: Bool) {  }
+    open func `_getHandleName`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> GodotString { return GodotString("") }
+    open func `_isHandleHighlighted`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> Bool { return false }
+    open func `_getHandleValue`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) -> GodotVariant { return GodotVariant() }
+    open func `_beginHandleAction`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool) {  }
+    open func `_setHandle`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool, _ `camera`: Camera3D, _ `screen_pos`: Vector2) {  }
+    open func `_commitHandle`(_ `gizmo`: EditorNode3DGizmo, _ `handle_id`: Int64, _ `secondary`: Bool, _ `restore`: borrowing GodotVariant, _ `cancel`: Bool) {  }
+    open func `_subgizmosIntersectRay`(_ `gizmo`: EditorNode3DGizmo, _ `camera`: Camera3D, _ `screen_pos`: Vector2) -> Int64 { return 0 }
+    open func `_subgizmosIntersectFrustum`(_ `gizmo`: EditorNode3DGizmo, _ `camera`: Camera3D, _ `frustum_planes`: borrowing GodotArrayOf<Plane>) -> GodotPackedInt32Array { return GodotPackedInt32Array() }
+    open func `_getSubgizmoTransform`(_ `gizmo`: EditorNode3DGizmo, _ `subgizmo_id`: Int64) -> Transform3D { return Transform3D() }
+    open func `_setSubgizmoTransform`(_ `gizmo`: EditorNode3DGizmo, _ `subgizmo_id`: Int64, _ `transform`: Transform3D) {  }
+    open func `_commitSubgizmos`(_ `gizmo`: EditorNode3DGizmo, _ `ids`: borrowing GodotPackedInt32Array, _ `restores`: borrowing GodotArrayOf<Transform3D>, _ `cancel`: Bool) {  }
 }
 open class EditorPaths: Object {
     override open class var nativeClassName: String { "EditorPaths" }
@@ -1024,49 +1024,49 @@ open class EditorPaths: Object {
 open class EditorPlugin: Node {
     override open class var nativeNodeClassName: String { "EditorPlugin" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_forward_canvas_gui_input`(_ `event`: InputEvent) -> Bool { return false }
-    open func `_forward_canvas_draw_over_viewport`(_ `viewport_control`: Control) {  }
-    open func `_forward_canvas_force_draw_over_viewport`(_ `viewport_control`: Control) {  }
-    open func `_forward_3d_gui_input`(_ `viewport_camera`: Camera3D, _ `event`: InputEvent) -> Int64 { return 0 }
-    open func `_forward_3d_draw_over_viewport`(_ `viewport_control`: Control) {  }
-    open func `_forward_3d_force_draw_over_viewport`(_ `viewport_control`: Control) {  }
-    open func `_get_plugin_name`() -> GodotString { return GodotString("") }
-    open func `_get_plugin_icon`() -> Texture2D? { return nil }
-    open func `_has_main_screen`() -> Bool { return false }
-    open func `_make_visible`(_ `visible`: Bool) {  }
+    open func `_forwardCanvasGuiInput`(_ `event`: InputEvent) -> Bool { return false }
+    open func `_forwardCanvasDrawOverViewport`(_ `viewport_control`: Control) {  }
+    open func `_forwardCanvasForceDrawOverViewport`(_ `viewport_control`: Control) {  }
+    open func `_forward3dGuiInput`(_ `viewport_camera`: Camera3D, _ `event`: InputEvent) -> Int64 { return 0 }
+    open func `_forward3dDrawOverViewport`(_ `viewport_control`: Control) {  }
+    open func `_forward3dForceDrawOverViewport`(_ `viewport_control`: Control) {  }
+    open func `_getPluginName`() -> GodotString { return GodotString("") }
+    open func `_getPluginIcon`() -> Texture2D? { return nil }
+    open func `_hasMainScreen`() -> Bool { return false }
+    open func `_makeVisible`(_ `visible`: Bool) {  }
     open func `_edit`(_ `object_value`: Object) {  }
     open func `_handles`(_ `object_value`: Object) -> Bool { return false }
-    open func `_get_state`() -> GodotDictionary { return GodotDictionary() }
-    open func `_set_state`(_ `state`: borrowing GodotDictionary) {  }
+    open func `_getState`() -> GodotDictionary { return GodotDictionary() }
+    open func `_setState`(_ `state`: borrowing GodotDictionary) {  }
     open func `_clear`() {  }
-    open func `_get_unsaved_status`(_ `for_scene`: borrowing GodotString) -> GodotString { return GodotString("") }
-    open func `_save_external_data`() {  }
-    open func `_apply_changes`() {  }
-    open func `_get_breakpoints`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_set_window_layout`(_ `configuration`: ConfigFile) {  }
-    open func `_get_window_layout`(_ `configuration`: ConfigFile) {  }
+    open func `_getUnsavedStatus`(_ `for_scene`: borrowing GodotString) -> GodotString { return GodotString("") }
+    open func `_saveExternalData`() {  }
+    open func `_applyChanges`() {  }
+    open func `_getBreakpoints`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_setWindowLayout`(_ `configuration`: ConfigFile) {  }
+    open func `_getWindowLayout`(_ `configuration`: ConfigFile) {  }
     open func `_build`() -> Bool { return false }
-    open func `_run_scene`(_ `scene`: borrowing GodotString, _ `args`: borrowing GodotPackedStringArray) -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_enable_plugin`() {  }
-    open func `_disable_plugin`() {  }
+    open func `_runScene`(_ `scene`: borrowing GodotString, _ `args`: borrowing GodotPackedStringArray) -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_enablePlugin`() {  }
+    open func `_disablePlugin`() {  }
 }
 open class EditorProperty: Container {
     override open class var nativeNodeClassName: String { "EditorProperty" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_update_property`() {  }
-    open func `_set_read_only`(_ `read_only`: Bool) {  }
+    open func `_updateProperty`() {  }
+    open func `_setReadOnly`(_ `read_only`: Bool) {  }
 }
 open class EditorResourceConversionPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorResourceConversionPlugin" }
-    open func `_converts_to`() -> GodotString { return GodotString("") }
+    open func `_convertsTo`() -> GodotString { return GodotString("") }
     open func `_handles`(_ `resource`: Resource) -> Bool { return false }
     open func `_convert`(_ `resource`: Resource) -> Resource? { return nil }
 }
 open class EditorResourcePicker: HBoxContainer {
     override open class var nativeNodeClassName: String { "EditorResourcePicker" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_set_create_options`(_ `menu_node`: Object) {  }
-    open func `_handle_menu_selected`(_ `id`: Int64) -> Bool { return false }
+    open func `_setCreateOptions`(_ `menu_node`: Object) {  }
+    open func `_handleMenuSelected`(_ `id`: Int64) -> Bool { return false }
 }
 open class EditorResourcePreview: Node {
     override open class var nativeNodeClassName: String { "EditorResourcePreview" }
@@ -1076,21 +1076,21 @@ open class EditorResourcePreviewGenerator: RefCounted {
     override open class var nativeClassName: String { "EditorResourcePreviewGenerator" }
     open func `_handles`(_ `type`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
     open func `_generate`(_ `resource`: Resource, _ `size`: Vector2i, _ `metadata`: borrowing GodotDictionary) -> Texture2D? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_generate_from_path`(_ `path`: borrowing GodotString, _ `size`: Vector2i, _ `metadata`: borrowing GodotDictionary) -> Texture2D? { return nil }
-    open func `_generate_small_preview_automatically`() -> Bool { return false }
-    open func `_can_generate_small_preview`() -> Bool { return false }
+    open func `_generateFromPath`(_ `path`: borrowing GodotString, _ `size`: Vector2i, _ `metadata`: borrowing GodotDictionary) -> Texture2D? { return nil }
+    open func `_generateSmallPreviewAutomatically`() -> Bool { return false }
+    open func `_canGenerateSmallPreview`() -> Bool { return false }
 }
 open class EditorResourceTooltipPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorResourceTooltipPlugin" }
     open func `_handles`(_ `type`: borrowing GodotString) -> Bool { return false }
-    open func `_make_tooltip_for_path`(_ `path`: borrowing GodotString, _ `metadata`: borrowing GodotDictionary, _ `base_value`: Control) -> Control? { return nil }
+    open func `_makeTooltipForPath`(_ `path`: borrowing GodotString, _ `metadata`: borrowing GodotDictionary, _ `base_value`: Control) -> Control? { return nil }
 }
 open class EditorSceneFormatImporter: RefCounted {
     override open class var nativeClassName: String { "EditorSceneFormatImporter" }
-    open func `_get_extensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_import_scene`(_ `path`: borrowing GodotString, _ `flags`: Int64, _ `options`: borrowing GodotDictionary) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_import_options`(_ `path`: borrowing GodotString) {  }
-    open func `_get_option_visibility`(_ `path`: borrowing GodotString, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
+    open func `_getExtensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_importScene`(_ `path`: borrowing GodotString, _ `flags`: Int64, _ `options`: borrowing GodotDictionary) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getImportOptions`(_ `path`: borrowing GodotString) {  }
+    open func `_getOptionVisibility`(_ `path`: borrowing GodotString, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
 }
 open class EditorSceneFormatImporterBlend: EditorSceneFormatImporter {
     override open class var nativeClassName: String { "EditorSceneFormatImporterBlend" }
@@ -1106,18 +1106,18 @@ open class EditorSceneFormatImporterUFBX: EditorSceneFormatImporter {
 }
 open class EditorScenePostImport: RefCounted {
     override open class var nativeClassName: String { "EditorScenePostImport" }
-    open func `_post_import`(_ `scene`: Node) -> Object? { return nil }
+    open func `_postImport`(_ `scene`: Node) -> Object? { return nil }
 }
 open class EditorScenePostImportPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorScenePostImportPlugin" }
-    open func `_get_internal_import_options`(_ `category`: Int64) {  }
-    open func `_get_internal_option_visibility`(_ `category`: Int64, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
-    open func `_get_internal_option_update_view_required`(_ `category`: Int64, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
-    open func `_internal_process`(_ `category`: Int64, _ `base_node`: Node, _ `node`: Node, _ `resource`: Resource) {  }
-    open func `_get_import_options`(_ `path`: borrowing GodotString) {  }
-    open func `_get_option_visibility`(_ `path`: borrowing GodotString, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
-    open func `_pre_process`(_ `scene`: Node) {  }
-    open func `_post_process`(_ `scene`: Node) {  }
+    open func `_getInternalImportOptions`(_ `category`: Int64) {  }
+    open func `_getInternalOptionVisibility`(_ `category`: Int64, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
+    open func `_getInternalOptionUpdateViewRequired`(_ `category`: Int64, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
+    open func `_internalProcess`(_ `category`: Int64, _ `base_node`: Node, _ `node`: Node, _ `resource`: Resource) {  }
+    open func `_getImportOptions`(_ `path`: borrowing GodotString) {  }
+    open func `_getOptionVisibility`(_ `path`: borrowing GodotString, _ `for_animation`: Bool, _ `option`: borrowing GodotString) -> GodotVariant { return GodotVariant() }
+    open func `_preProcess`(_ `scene`: Node) {  }
+    open func `_postProcess`(_ `scene`: Node) {  }
 }
 open class EditorScript: RefCounted {
     override open class var nativeClassName: String { "EditorScript" }
@@ -1139,8 +1139,8 @@ open class EditorSpinSlider: Range {
 }
 open class EditorSyntaxHighlighter: SyntaxHighlighter {
     override open class var nativeClassName: String { "EditorSyntaxHighlighter" }
-    open func `_get_name`() -> GodotString { return GodotString("") }
-    open func `_get_supported_languages`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getName`() -> GodotString { return GodotString("") }
+    open func `_getSupportedLanguages`() -> GodotPackedStringArray { return GodotPackedStringArray() }
     open func `_create`() -> EditorSyntaxHighlighter? { return nil }
 }
 open class EditorToaster: HBoxContainer {
@@ -1149,9 +1149,9 @@ open class EditorToaster: HBoxContainer {
 }
 open class EditorTranslationParserPlugin: RefCounted {
     override open class var nativeClassName: String { "EditorTranslationParserPlugin" }
-    open func `_parse_file`(_ `path`: borrowing GodotString) -> GodotArrayOf<GodotPackedStringArray> { return GodotArrayOf<GodotPackedStringArray>() }
-    open func `_get_recognized_extensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_customize_strings`(_ `strings`: borrowing GodotArrayOf<GodotPackedStringArray>) -> GodotArrayOf<GodotPackedStringArray> { return GodotArrayOf<GodotPackedStringArray>() }
+    open func `_parseFile`(_ `path`: borrowing GodotString) -> GodotArrayOf<GodotPackedStringArray> { return GodotArrayOf<GodotPackedStringArray>() }
+    open func `_getRecognizedExtensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_customizeStrings`(_ `strings`: borrowing GodotArrayOf<GodotPackedStringArray>) -> GodotArrayOf<GodotPackedStringArray> { return GodotArrayOf<GodotPackedStringArray>() }
 }
 open class EditorUndoRedoManager: Object {
     override open class var nativeClassName: String { "EditorUndoRedoManager" }
@@ -1159,29 +1159,29 @@ open class EditorUndoRedoManager: Object {
 open class EditorVCSInterface: Object {
     override open class var nativeClassName: String { "EditorVCSInterface" }
     open func `_initialize`(_ `project_path`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_credentials`(_ `username`: borrowing GodotString, _ `password`: borrowing GodotString, _ `ssh_public_key_path`: borrowing GodotString, _ `ssh_private_key_path`: borrowing GodotString, _ `ssh_passphrase`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_modified_files_data`() -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_stage_file`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_unstage_file`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_discard_file`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setCredentials`(_ `username`: borrowing GodotString, _ `password`: borrowing GodotString, _ `ssh_public_key_path`: borrowing GodotString, _ `ssh_private_key_path`: borrowing GodotString, _ `ssh_passphrase`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getModifiedFilesData`() -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_stageFile`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_unstageFile`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_discardFile`(_ `file_path`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
     open func `_commit`(_ `msg`: borrowing GodotString, _ `amend`: Bool) {  }
-    open func `_allow_amends`() -> Bool { return false }
-    open func `_get_diff`(_ `identifier`: borrowing GodotString, _ `area`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_shut_down`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_vcs_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_previous_commits`(_ `max_commits`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_branch_list`() -> GodotArrayOf<GodotString> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_remotes`() -> GodotArrayOf<GodotString> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_create_branch`(_ `branch_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_remove_branch`(_ `branch_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_create_remote`(_ `remote_name`: borrowing GodotString, _ `remote_url`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_remove_remote`(_ `remote_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_current_branch_name`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_checkout_branch`(_ `branch_name`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_allowAmends`() -> Bool { return false }
+    open func `_getDiff`(_ `identifier`: borrowing GodotString, _ `area`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shutDown`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getVcsName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPreviousCommits`(_ `max_commits`: Int64) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getBranchList`() -> GodotArrayOf<GodotString> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getRemotes`() -> GodotArrayOf<GodotString> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_createBranch`(_ `branch_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_removeBranch`(_ `branch_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_createRemote`(_ `remote_name`: borrowing GodotString, _ `remote_url`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_removeRemote`(_ `remote_name`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCurrentBranchName`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_checkoutBranch`(_ `branch_name`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
     open func `_pull`(_ `remote`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
     open func `_push`(_ `remote`: borrowing GodotString, _ `force`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
     open func `_fetch`(_ `remote`: borrowing GodotString) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_line_diff`(_ `file_path`: borrowing GodotString, _ `text`: borrowing GodotString) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getLineDiff`(_ `file_path`: borrowing GodotString, _ `text`: borrowing GodotString) -> GodotArrayOf<GodotDictionary> { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class EncodedObjectAsID: RefCounted {
     override open class var nativeClassName: String { "EncodedObjectAsID" }
@@ -1195,7 +1195,7 @@ open class EngineDebugger: Object {
 open class EngineProfiler: RefCounted {
     override open class var nativeClassName: String { "EngineProfiler" }
     open func `_toggle`(_ `enable`: Bool, _ `options`: borrowing GodotArray) {  }
-    open func `_add_frame`(_ `data`: borrowing GodotArray) {  }
+    open func `_addFrame`(_ `data`: borrowing GodotArray) {  }
     open func `_tick`(_ `frame_time`: Double, _ `process_time`: Double, _ `physics_time`: Double, _ `physics_frame_time`: Double) {  }
 }
 open class Environment: Resource {
@@ -1305,30 +1305,30 @@ open class GLTFDocument: Resource {
 }
 open class GLTFDocumentExtension: Resource {
     override open class var nativeClassName: String { "GLTFDocumentExtension" }
-    open func `_import_preflight`(_ `state`: GLTFState, _ `extensions`: borrowing GodotPackedStringArray) -> Godot.Error { return 0 }
-    open func `_get_supported_extensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_parse_node_extensions`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `extensions`: borrowing GodotDictionary) -> Godot.Error { return 0 }
-    open func `_parse_image_data`(_ `state`: GLTFState, _ `image_data`: borrowing GodotPackedByteArray, _ `mime_type`: borrowing GodotString, _ `ret_image`: Image) -> Godot.Error { return 0 }
-    open func `_get_image_file_extension`() -> GodotString { return GodotString("") }
-    open func `_parse_texture_json`(_ `state`: GLTFState, _ `texture_json`: borrowing GodotDictionary, _ `ret_gltf_texture`: GLTFTexture) -> Godot.Error { return 0 }
-    open func `_import_object_model_property`(_ `state`: GLTFState, _ `split_json_pointer`: borrowing GodotPackedStringArray, _ `partial_paths`: borrowing GodotArrayOf<GodotNodePath>) -> GLTFObjectModelProperty? { return nil }
-    open func `_import_post_parse`(_ `state`: GLTFState) -> Godot.Error { return 0 }
-    open func `_import_pre_generate`(_ `state`: GLTFState) -> Godot.Error { return 0 }
-    open func `_generate_scene_node`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `scene_parent`: Node) -> Node3D? { return nil }
-    open func `_import_node`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `json`: borrowing GodotDictionary, _ `node`: Node) -> Godot.Error { return 0 }
-    open func `_import_post`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
-    open func `_export_get_property_list`(_ `root_node`: Node) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
-    open func `_export_preflight`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
-    open func `_convert_scene_node`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `scene_node`: Node) {  }
-    open func `_export_post_convert`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
-    open func `_export_preserialize`(_ `state`: GLTFState) -> Godot.Error { return 0 }
-    open func `_export_object_model_property`(_ `state`: GLTFState, _ `node_path`: borrowing GodotNodePath, _ `godot_node`: Node, _ `gltf_node_index`: Int64, _ `target_object`: Object, _ `target_depth`: Int64) -> GLTFObjectModelProperty? { return nil }
-    open func `_get_saveable_image_formats`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_serialize_image_to_bytes`(_ `state`: GLTFState, _ `image`: Image, _ `image_dict`: borrowing GodotDictionary, _ `image_format`: borrowing GodotString, _ `lossy_quality`: Double) -> GodotPackedByteArray { return GodotPackedByteArray() }
-    open func `_save_image_at_path`(_ `state`: GLTFState, _ `image`: Image, _ `file_path`: borrowing GodotString, _ `image_format`: borrowing GodotString, _ `lossy_quality`: Double) -> Godot.Error { return 0 }
-    open func `_serialize_texture_json`(_ `state`: GLTFState, _ `texture_json`: borrowing GodotDictionary, _ `gltf_texture`: GLTFTexture, _ `image_format`: borrowing GodotString) -> Godot.Error { return 0 }
-    open func `_export_node`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `json`: borrowing GodotDictionary, _ `node`: Node) -> Godot.Error { return 0 }
-    open func `_export_post`(_ `state`: GLTFState) -> Godot.Error { return 0 }
+    open func `_importPreflight`(_ `state`: GLTFState, _ `extensions`: borrowing GodotPackedStringArray) -> Godot.Error { return 0 }
+    open func `_getSupportedExtensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_parseNodeExtensions`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `extensions`: borrowing GodotDictionary) -> Godot.Error { return 0 }
+    open func `_parseImageData`(_ `state`: GLTFState, _ `image_data`: borrowing GodotPackedByteArray, _ `mime_type`: borrowing GodotString, _ `ret_image`: Image) -> Godot.Error { return 0 }
+    open func `_getImageFileExtension`() -> GodotString { return GodotString("") }
+    open func `_parseTextureJson`(_ `state`: GLTFState, _ `texture_json`: borrowing GodotDictionary, _ `ret_gltf_texture`: GLTFTexture) -> Godot.Error { return 0 }
+    open func `_importObjectModelProperty`(_ `state`: GLTFState, _ `split_json_pointer`: borrowing GodotPackedStringArray, _ `partial_paths`: borrowing GodotArrayOf<GodotNodePath>) -> GLTFObjectModelProperty? { return nil }
+    open func `_importPostParse`(_ `state`: GLTFState) -> Godot.Error { return 0 }
+    open func `_importPreGenerate`(_ `state`: GLTFState) -> Godot.Error { return 0 }
+    open func `_generateSceneNode`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `scene_parent`: Node) -> Node3D? { return nil }
+    open func `_importNode`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `json`: borrowing GodotDictionary, _ `node`: Node) -> Godot.Error { return 0 }
+    open func `_importPost`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
+    open func `_exportGetPropertyList`(_ `root_node`: Node) -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_exportPreflight`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
+    open func `_convertSceneNode`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `scene_node`: Node) {  }
+    open func `_exportPostConvert`(_ `state`: GLTFState, _ `root`: Node) -> Godot.Error { return 0 }
+    open func `_exportPreserialize`(_ `state`: GLTFState) -> Godot.Error { return 0 }
+    open func `_exportObjectModelProperty`(_ `state`: GLTFState, _ `node_path`: borrowing GodotNodePath, _ `godot_node`: Node, _ `gltf_node_index`: Int64, _ `target_object`: Object, _ `target_depth`: Int64) -> GLTFObjectModelProperty? { return nil }
+    open func `_getSaveableImageFormats`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_serializeImageToBytes`(_ `state`: GLTFState, _ `image`: Image, _ `image_dict`: borrowing GodotDictionary, _ `image_format`: borrowing GodotString, _ `lossy_quality`: Double) -> GodotPackedByteArray { return GodotPackedByteArray() }
+    open func `_saveImageAtPath`(_ `state`: GLTFState, _ `image`: Image, _ `file_path`: borrowing GodotString, _ `image_format`: borrowing GodotString, _ `lossy_quality`: Double) -> Godot.Error { return 0 }
+    open func `_serializeTextureJson`(_ `state`: GLTFState, _ `texture_json`: borrowing GodotDictionary, _ `gltf_texture`: GLTFTexture, _ `image_format`: borrowing GodotString) -> Godot.Error { return 0 }
+    open func `_exportNode`(_ `state`: GLTFState, _ `gltf_node`: GLTFNode, _ `json`: borrowing GodotDictionary, _ `node`: Node) -> Godot.Error { return 0 }
+    open func `_exportPost`(_ `state`: GLTFState) -> Godot.Error { return 0 }
 }
 open class GLTFDocumentExtensionConvertImporterMesh: GLTFDocumentExtension {
     override open class var nativeClassName: String { "GLTFDocumentExtensionConvertImporterMesh" }
@@ -1442,10 +1442,10 @@ open class GradientTexture2D: Texture2D {
 open class GraphEdit: Control {
     override open class var nativeNodeClassName: String { "GraphEdit" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_is_in_input_hotzone`(_ `in_node`: Object, _ `in_port`: Int64, _ `mouse_position`: Vector2) -> Bool { return false }
-    open func `_is_in_output_hotzone`(_ `in_node`: Object, _ `in_port`: Int64, _ `mouse_position`: Vector2) -> Bool { return false }
-    open func `_get_connection_line`(_ `from_position`: Vector2, _ `to_position`: Vector2) -> GodotPackedVector2Array { return GodotPackedVector2Array() }
-    open func `_is_node_hover_valid`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) -> Bool { return false }
+    open func `_isInInputHotzone`(_ `in_node`: Object, _ `in_port`: Int64, _ `mouse_position`: Vector2) -> Bool { return false }
+    open func `_isInOutputHotzone`(_ `in_node`: Object, _ `in_port`: Int64, _ `mouse_position`: Vector2) -> Bool { return false }
+    open func `_getConnectionLine`(_ `from_position`: Vector2, _ `to_position`: Vector2) -> GodotPackedVector2Array { return GodotPackedVector2Array() }
+    open func `_isNodeHoverValid`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) -> Bool { return false }
 }
 open class GraphElement: Container {
     override open class var nativeNodeClassName: String { "GraphElement" }
@@ -1458,7 +1458,7 @@ open class GraphFrame: GraphElement {
 open class GraphNode: GraphElement {
     override open class var nativeNodeClassName: String { "GraphNode" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_draw_port`(_ `slot_index`: Int64, _ `position`: Vector2i, _ `left`: Bool, _ `color`: Color) {  }
+    open func `_drawPort`(_ `slot_index`: Int64, _ `position`: Vector2i, _ `left`: Bool, _ `color`: Color) {  }
 }
 open class GridContainer: Container {
     override open class var nativeNodeClassName: String { "GridContainer" }
@@ -1535,8 +1535,8 @@ open class ImageFormatLoader: RefCounted {
 }
 open class ImageFormatLoaderExtension: ImageFormatLoader {
     override open class var nativeClassName: String { "ImageFormatLoaderExtension" }
-    open func `_get_recognized_extensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_load_image`(_ `image`: Image, _ `fileaccess`: FileAccess, _ `flags`: ImageFormatLoader.LoaderFlags, _ `scale`: Double) -> Godot.Error { return 0 }
+    open func `_getRecognizedExtensions`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_loadImage`(_ `image`: Image, _ `fileaccess`: FileAccess, _ `flags`: ImageFormatLoader.LoaderFlags, _ `scale`: Double) -> Godot.Error { return 0 }
 }
 open class ImageTexture: Texture2D {
     override open class var nativeClassName: String { "ImageTexture" }
@@ -1739,8 +1739,8 @@ open class LinkButton: BaseButton {
 }
 open class Logger: RefCounted {
     override open class var nativeClassName: String { "Logger" }
-    open func `_log_error`(_ `function`: borrowing GodotString, _ `file`: borrowing GodotString, _ `line`: Int64, _ `code`: borrowing GodotString, _ `rationale`: borrowing GodotString, _ `editor_notify`: Bool, _ `error_type`: Int64, _ `script_backtraces`: borrowing GodotArrayOf<ScriptBacktrace>) {  }
-    open func `_log_message`(_ `message`: borrowing GodotString, _ `error`: Bool) {  }
+    open func `_logError`(_ `function`: borrowing GodotString, _ `file`: borrowing GodotString, _ `line`: Int64, _ `code`: borrowing GodotString, _ `rationale`: borrowing GodotString, _ `editor_notify`: Bool, _ `error_type`: Int64, _ `script_backtraces`: borrowing GodotArrayOf<ScriptBacktrace>) {  }
+    open func `_logMessage`(_ `message`: borrowing GodotString, _ `error`: Bool) {  }
 }
 open class LookAtModifier3D: SkeletonModifier3D {
     override open class var nativeNodeClassName: String { "LookAtModifier3D" }
@@ -1749,7 +1749,7 @@ open class LookAtModifier3D: SkeletonModifier3D {
 open class MainLoop: Object {
     override open class var nativeClassName: String { "MainLoop" }
     open func `_initialize`() {  }
-    open func `_physics_process`(_ `delta`: Double) -> Bool { return false }
+    open func `_physicsProcess`(_ `delta`: Double) -> Bool { return false }
     open func `_process`(_ `delta`: Double) -> Bool { return false }
     open func `_finalize`() {  }
 }
@@ -1770,10 +1770,10 @@ open class Marshalls: Object {
 }
 open class Material: Resource {
     override open class var nativeClassName: String { "Material" }
-    open func `_get_shader_rid`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_shader_mode`() -> Shader.Mode { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_can_do_next_pass`() -> Bool { return false }
-    open func `_can_use_render_priority`() -> Bool { return false }
+    open func `_getShaderRid`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getShaderMode`() -> Shader.Mode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_canDoNextPass`() -> Bool { return false }
+    open func `_canUseRenderPriority`() -> Bool { return false }
 }
 open class MenuBar: Control {
     override open class var nativeNodeClassName: String { "MenuBar" }
@@ -1785,20 +1785,20 @@ open class MenuButton: Button {
 }
 open class Mesh: Resource {
     override open class var nativeClassName: String { "Mesh" }
-    open func `_get_surface_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_array_len`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_array_index_len`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_arrays`(_ `index`: Int64) -> GodotArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_blend_shape_arrays`(_ `index`: Int64) -> GodotArrayOf<GodotArray> { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_lods`(_ `index`: Int64) -> GodotDictionary { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_format`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_primitive_type`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_set_material`(_ `index`: Int64, _ `material`: Material) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_surface_get_material`(_ `index`: Int64) -> Material? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_blend_shape_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_blend_shape_name`(_ `index`: Int64) -> GodotStringName { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_blend_shape_name`(_ `index`: Int64, _ `name`: borrowing GodotStringName) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_aabb`() -> AABB { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getSurfaceCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetArrayLen`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetArrayIndexLen`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetArrays`(_ `index`: Int64) -> GodotArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetBlendShapeArrays`(_ `index`: Int64) -> GodotArrayOf<GodotArray> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetLods`(_ `index`: Int64) -> GodotDictionary { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetFormat`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetPrimitiveType`(_ `index`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceSetMaterial`(_ `index`: Int64, _ `material`: Material) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_surfaceGetMaterial`(_ `index`: Int64) -> Material? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getBlendShapeCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getBlendShapeName`(_ `index`: Int64) -> GodotStringName { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setBlendShapeName`(_ `index`: Int64, _ `name`: borrowing GodotStringName) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getAabb`() -> AABB { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class MeshConvexDecompositionSettings: RefCounted {
     override open class var nativeClassName: String { "MeshConvexDecompositionSettings" }
@@ -1839,13 +1839,13 @@ open class ModifierBoneTarget3D: SkeletonModifier3D {
 }
 open class MovieWriter: Object {
     override open class var nativeClassName: String { "MovieWriter" }
-    open func `_get_audio_mix_rate`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_audio_speaker_mode`() -> AudioServer.SpeakerMode { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_handles_file`(_ `path`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_supported_extensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_write_begin`(_ `movie_size`: Vector2i, _ `fps`: Int64, _ `base_path`: borrowing GodotString) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_write_frame`(_ `frame_image`: Image, _ `audio_frame_block`: UnsafePointer<Int32>?) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_write_end`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getAudioMixRate`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getAudioSpeakerMode`() -> AudioServer.SpeakerMode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_handlesFile`(_ `path`: borrowing GodotString) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getSupportedExtensions`() -> GodotPackedStringArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_writeBegin`(_ `movie_size`: Vector2i, _ `fps`: Int64, _ `base_path`: borrowing GodotString) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_writeFrame`(_ `frame_image`: Image, _ `audio_frame_block`: UnsafePointer<Int32>?) -> Godot.Error { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_writeEnd`() { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class MultiMesh: Resource {
     override open class var nativeClassName: String { "MultiMesh" }
@@ -1864,43 +1864,43 @@ open class MultiplayerAPI: RefCounted {
 open class MultiplayerAPIExtension: MultiplayerAPI {
     override open class var nativeClassName: String { "MultiplayerAPIExtension" }
     open func `_poll`() -> Godot.Error { return 0 }
-    open func `_set_multiplayer_peer`(_ `multiplayer_peer`: MultiplayerPeer) {  }
-    open func `_get_multiplayer_peer`() -> MultiplayerPeer? { return nil }
-    open func `_get_unique_id`() -> Int64 { return 0 }
-    open func `_get_peer_ids`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
+    open func `_setMultiplayerPeer`(_ `multiplayer_peer`: MultiplayerPeer) {  }
+    open func `_getMultiplayerPeer`() -> MultiplayerPeer? { return nil }
+    open func `_getUniqueId`() -> Int64 { return 0 }
+    open func `_getPeerIds`() -> GodotPackedInt32Array { return GodotPackedInt32Array() }
     open func `_rpc`(_ `peer`: Int64, _ `object_value`: Object, _ `method`: borrowing GodotStringName, _ `args`: borrowing GodotArray) -> Godot.Error { return 0 }
-    open func `_get_remote_sender_id`() -> Int64 { return 0 }
-    open func `_object_configuration_add`(_ `object_value`: Object, _ `configuration`: borrowing GodotVariant) -> Godot.Error { return 0 }
-    open func `_object_configuration_remove`(_ `object_value`: Object, _ `configuration`: borrowing GodotVariant) -> Godot.Error { return 0 }
+    open func `_getRemoteSenderId`() -> Int64 { return 0 }
+    open func `_objectConfigurationAdd`(_ `object_value`: Object, _ `configuration`: borrowing GodotVariant) -> Godot.Error { return 0 }
+    open func `_objectConfigurationRemove`(_ `object_value`: Object, _ `configuration`: borrowing GodotVariant) -> Godot.Error { return 0 }
 }
 open class MultiplayerPeer: PacketPeer {
     override open class var nativeClassName: String { "MultiplayerPeer" }
 }
 open class MultiplayerPeerExtension: MultiplayerPeer {
     override open class var nativeClassName: String { "MultiplayerPeerExtension" }
-    open func `_get_packet`(_ `r_buffer`: UnsafeMutablePointer<UnsafePointer<UInt8>?>?, _ `r_buffer_size`: UnsafeMutablePointer<Int32>?) -> Godot.Error { return 0 }
-    open func `_put_packet`(_ `buffer`: UnsafePointer<UInt8>?, _ `buffer_size`: Int64) -> Godot.Error { return 0 }
-    open func `_get_available_packet_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_max_packet_size`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_packet_script`() -> GodotPackedByteArray { return GodotPackedByteArray() }
-    open func `_put_packet_script`(_ `buffer`: borrowing GodotPackedByteArray) -> Godot.Error { return 0 }
-    open func `_get_packet_channel`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_packet_mode`() -> MultiplayerPeer.TransferMode { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_transfer_channel`(_ `channel`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_transfer_channel`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_transfer_mode`(_ `mode`: MultiplayerPeer.TransferMode) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_transfer_mode`() -> MultiplayerPeer.TransferMode { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_target_peer`(_ `peer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_packet_peer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_is_server`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPacket`(_ `r_buffer`: UnsafeMutablePointer<UnsafePointer<UInt8>?>?, _ `r_buffer_size`: UnsafeMutablePointer<Int32>?) -> Godot.Error { return 0 }
+    open func `_putPacket`(_ `buffer`: UnsafePointer<UInt8>?, _ `buffer_size`: Int64) -> Godot.Error { return 0 }
+    open func `_getAvailablePacketCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getMaxPacketSize`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPacketScript`() -> GodotPackedByteArray { return GodotPackedByteArray() }
+    open func `_putPacketScript`(_ `buffer`: borrowing GodotPackedByteArray) -> Godot.Error { return 0 }
+    open func `_getPacketChannel`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPacketMode`() -> MultiplayerPeer.TransferMode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setTransferChannel`(_ `channel`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTransferChannel`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setTransferMode`(_ `mode`: MultiplayerPeer.TransferMode) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTransferMode`() -> MultiplayerPeer.TransferMode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setTargetPeer`(_ `peer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPacketPeer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isServer`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
     open func `_poll`() { preconditionFailure("Required engine virtual must be overridden") }
     open func `_close`() { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_disconnect_peer`(_ `peer`: Int64, _ `force`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_unique_id`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_refuse_new_connections`(_ `enable`: Bool) {  }
-    open func `_is_refusing_new_connections`() -> Bool { return false }
-    open func `_is_server_relay_supported`() -> Bool { return false }
-    open func `_get_connection_status`() -> MultiplayerPeer.ConnectionStatus { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_disconnectPeer`(_ `peer`: Int64, _ `force`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getUniqueId`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setRefuseNewConnections`(_ `enable`: Bool) {  }
+    open func `_isRefusingNewConnections`() -> Bool { return false }
+    open func `_isServerRelaySupported`() -> Bool { return false }
+    open func `_getConnectionStatus`() -> MultiplayerPeer.ConnectionStatus { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class MultiplayerSpawner: Node {
     override open class var nativeNodeClassName: String { "MultiplayerSpawner" }
@@ -2058,8 +2058,8 @@ open class OpenXRAndroidThreadSettingsExtension: OpenXRExtensionWrapper {
 }
 open class OpenXRBindingModifier: Resource {
     override open class var nativeClassName: String { "OpenXRBindingModifier" }
-    open func `_get_description`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_ip_modification`() -> GodotPackedByteArray { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getDescription`() -> GodotString { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getIpModification`() -> GodotPackedByteArray { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class OpenXRBindingModifierEditor: PanelContainer {
     override open class var nativeNodeClassName: String { "OpenXRBindingModifierEditor" }
@@ -2086,55 +2086,55 @@ open class OpenXRDpadBindingModifier: OpenXRIPBindingModifier {
 }
 open class OpenXRExtensionWrapper: Object {
     override open class var nativeClassName: String { "OpenXRExtensionWrapper" }
-    open func `_get_requested_extensions`(_ `xr_version`: Int64) -> GodotDictionary { return GodotDictionary() }
-    open func `_set_system_properties_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_instance_create_info_and_get_next_pointer`(_ `xr_version`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_session_create_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_swapchain_create_info_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_hand_joint_locations_and_get_next_pointer`(_ `hand_index`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_projection_views_and_get_next_pointer`(_ `view_index`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_frame_wait_info_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_frame_end_info_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_projection_layer_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_view_locate_info_and_get_next_pointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_spatial_container_views_locate_info_and_get_next_pointer`(_ `spatial_container`: GodotRID, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_reference_space_create_info_and_get_next_pointer`(_ `reference_space_type`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_set_spatial_container_create_info_and_get_next_pointer`(_ `spatial_container`: GodotRID, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_prepare_view_configuration`(_ `view_count`: Int64) {  }
-    open func `_set_view_configuration_and_get_next_pointer`(_ `view`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_print_view_configuration_info`(_ `view`: Int64) {  }
-    open func `_get_composition_layer_count`() -> Int64 { return 0 }
-    open func `_get_composition_layer`(_ `index`: Int64) -> Int64 { return 0 }
-    open func `_get_composition_layer_order`(_ `index`: Int64) -> Int64 { return 0 }
-    open func `_get_suggested_tracker_names`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_on_register_metadata`(_ `interaction_profile_metadata`: OpenXRInteractionProfileMetadata) {  }
-    open func `_on_before_instance_created`() {  }
-    open func `_on_instance_created`(_ `instance`: Int64) {  }
-    open func `_on_instance_destroyed`() {  }
-    open func `_on_session_created`(_ `session`: Int64) {  }
-    open func `_on_process`() {  }
-    open func `_on_sync_actions`() {  }
-    open func `_on_pre_render`() {  }
-    open func `_on_main_swapchains_created`() {  }
-    open func `_on_pre_draw_viewport`(_ `viewport`: GodotRID) {  }
-    open func `_on_post_draw_viewport`(_ `viewport`: GodotRID) {  }
-    open func `_on_session_destroyed`() {  }
-    open func `_on_state_idle`() {  }
-    open func `_on_state_ready`() {  }
-    open func `_on_state_synchronized`() {  }
-    open func `_on_state_visible`() {  }
-    open func `_on_state_focused`() {  }
-    open func `_on_state_stopping`() {  }
-    open func `_on_state_loss_pending`() {  }
-    open func `_on_state_exiting`() {  }
-    open func `_on_event_polled`(_ `event`: UnsafeRawPointer?) -> Bool { return false }
-    open func `_set_viewport_composition_layer_and_get_next_pointer`(_ `layer`: UnsafeRawPointer?, _ `property_values`: borrowing GodotDictionary, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_get_viewport_composition_layer_extension_properties`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
-    open func `_get_viewport_composition_layer_extension_property_defaults`() -> GodotDictionary { return GodotDictionary() }
-    open func `_on_viewport_composition_layer_destroyed`(_ `layer`: UnsafeRawPointer?) {  }
-    open func `_set_android_surface_swapchain_create_info_and_get_next_pointer`(_ `property_values`: borrowing GodotDictionary, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
-    open func `_get_camera_projections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double) -> GodotArrayOf<Projection> { return GodotArrayOf<Projection>() }
-    open func `_get_camera_offsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> { return GodotArrayOf<Transform3D>() }
+    open func `_getRequestedExtensions`(_ `xr_version`: Int64) -> GodotDictionary { return GodotDictionary() }
+    open func `_setSystemPropertiesAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setInstanceCreateInfoAndGetNextPointer`(_ `xr_version`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setSessionCreateAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setSwapchainCreateInfoAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setHandJointLocationsAndGetNextPointer`(_ `hand_index`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setProjectionViewsAndGetNextPointer`(_ `view_index`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setFrameWaitInfoAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setFrameEndInfoAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setProjectionLayerAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setViewLocateInfoAndGetNextPointer`(_ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setSpatialContainerViewsLocateInfoAndGetNextPointer`(_ `spatial_container`: GodotRID, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setReferenceSpaceCreateInfoAndGetNextPointer`(_ `reference_space_type`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_setSpatialContainerCreateInfoAndGetNextPointer`(_ `spatial_container`: GodotRID, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_prepareViewConfiguration`(_ `view_count`: Int64) {  }
+    open func `_setViewConfigurationAndGetNextPointer`(_ `view`: Int64, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_printViewConfigurationInfo`(_ `view`: Int64) {  }
+    open func `_getCompositionLayerCount`() -> Int64 { return 0 }
+    open func `_getCompositionLayer`(_ `index`: Int64) -> Int64 { return 0 }
+    open func `_getCompositionLayerOrder`(_ `index`: Int64) -> Int64 { return 0 }
+    open func `_getSuggestedTrackerNames`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_onRegisterMetadata`(_ `interaction_profile_metadata`: OpenXRInteractionProfileMetadata) {  }
+    open func `_onBeforeInstanceCreated`() {  }
+    open func `_onInstanceCreated`(_ `instance`: Int64) {  }
+    open func `_onInstanceDestroyed`() {  }
+    open func `_onSessionCreated`(_ `session`: Int64) {  }
+    open func `_onProcess`() {  }
+    open func `_onSyncActions`() {  }
+    open func `_onPreRender`() {  }
+    open func `_onMainSwapchainsCreated`() {  }
+    open func `_onPreDrawViewport`(_ `viewport`: GodotRID) {  }
+    open func `_onPostDrawViewport`(_ `viewport`: GodotRID) {  }
+    open func `_onSessionDestroyed`() {  }
+    open func `_onStateIdle`() {  }
+    open func `_onStateReady`() {  }
+    open func `_onStateSynchronized`() {  }
+    open func `_onStateVisible`() {  }
+    open func `_onStateFocused`() {  }
+    open func `_onStateStopping`() {  }
+    open func `_onStateLossPending`() {  }
+    open func `_onStateExiting`() {  }
+    open func `_onEventPolled`(_ `event`: UnsafeRawPointer?) -> Bool { return false }
+    open func `_setViewportCompositionLayerAndGetNextPointer`(_ `layer`: UnsafeRawPointer?, _ `property_values`: borrowing GodotDictionary, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_getViewportCompositionLayerExtensionProperties`() -> GodotArrayOf<GodotDictionary> { return GodotArrayOf<GodotDictionary>() }
+    open func `_getViewportCompositionLayerExtensionPropertyDefaults`() -> GodotDictionary { return GodotDictionary() }
+    open func `_onViewportCompositionLayerDestroyed`(_ `layer`: UnsafeRawPointer?) {  }
+    open func `_setAndroidSurfaceSwapchainCreateInfoAndGetNextPointer`(_ `property_values`: borrowing GodotDictionary, _ `next_pointer`: UnsafeMutableRawPointer?) -> Int64 { return 0 }
+    open func `_getCameraProjections`(_ `tracker_name`: borrowing GodotStringName, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double) -> GodotArrayOf<Projection> { return GodotArrayOf<Projection>() }
+    open func `_getCameraOffsets`(_ `tracker_name`: borrowing GodotStringName) -> GodotArrayOf<Transform3D> { return GodotArrayOf<Transform3D>() }
 }
 open class OpenXRExtensionWrapperExtension: OpenXRExtensionWrapper {
     override open class var nativeClassName: String { "OpenXRExtensionWrapperExtension" }
@@ -2216,8 +2216,8 @@ open class OpenXRSpatialCapabilityConfigurationAruco: OpenXRSpatialCapabilityCon
 }
 open class OpenXRSpatialCapabilityConfigurationBaseHeader: RefCounted {
     override open class var nativeClassName: String { "OpenXRSpatialCapabilityConfigurationBaseHeader" }
-    open func `_has_valid_configuration`() -> Bool { return false }
-    open func `_get_configuration`() -> Int64 { return 0 }
+    open func `_hasValidConfiguration`() -> Bool { return false }
+    open func `_getConfiguration`() -> Int64 { return 0 }
 }
 open class OpenXRSpatialCapabilityConfigurationMicroQrCode: OpenXRSpatialCapabilityConfigurationBaseHeader {
     override open class var nativeClassName: String { "OpenXRSpatialCapabilityConfigurationMicroQrCode" }
@@ -2239,9 +2239,9 @@ open class OpenXRSpatialComponentBounded3DList: OpenXRSpatialComponentData {
 }
 open class OpenXRSpatialComponentData: RefCounted {
     override open class var nativeClassName: String { "OpenXRSpatialComponentData" }
-    open func `_set_capacity`(_ `capacity`: Int64) {  }
-    open func `_get_component_type`() -> Int64 { return 0 }
-    open func `_get_structure_data`(_ `next`: Int64) -> Int64 { return 0 }
+    open func `_setCapacity`(_ `capacity`: Int64) {  }
+    open func `_getComponentType`() -> Int64 { return 0 }
+    open func `_getStructureData`(_ `next`: Int64) -> Int64 { return 0 }
 }
 open class OpenXRSpatialComponentMarkerList: OpenXRSpatialComponentData {
     override open class var nativeClassName: String { "OpenXRSpatialComponentMarkerList" }
@@ -2296,7 +2296,7 @@ open class OpenXRSpatialQueryResultData: OpenXRSpatialComponentData {
 }
 open class OpenXRStructureBase: RefCounted {
     override open class var nativeClassName: String { "OpenXRStructureBase" }
-    open func `_get_header`(_ `next`: Int64) -> Int64 { return 0 }
+    open func `_getHeader`(_ `next`: Int64) -> Int64 { return 0 }
 }
 open class OpenXRVisibilityMask: VisualInstance3D {
     override open class var nativeNodeClassName: String { "OpenXRVisibilityMask" }
@@ -2329,10 +2329,10 @@ open class PacketPeerDTLS: PacketPeer {
 }
 open class PacketPeerExtension: PacketPeer {
     override open class var nativeClassName: String { "PacketPeerExtension" }
-    open func `_get_packet`(_ `r_buffer`: UnsafeMutablePointer<UnsafePointer<UInt8>?>?, _ `r_buffer_size`: UnsafeMutablePointer<Int32>?) -> Godot.Error { return 0 }
-    open func `_put_packet`(_ `buffer`: UnsafePointer<UInt8>?, _ `buffer_size`: Int64) -> Godot.Error { return 0 }
-    open func `_get_available_packet_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_max_packet_size`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPacket`(_ `r_buffer`: UnsafeMutablePointer<UnsafePointer<UInt8>?>?, _ `r_buffer_size`: UnsafeMutablePointer<Int32>?) -> Godot.Error { return 0 }
+    open func `_putPacket`(_ `buffer`: UnsafePointer<UInt8>?, _ `buffer_size`: Int64) -> Godot.Error { return 0 }
+    open func `_getAvailablePacketCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getMaxPacketSize`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class PacketPeerStream: PacketPeer {
     override open class var nativeClassName: String { "PacketPeerStream" }
@@ -2392,7 +2392,7 @@ open class PhysicalBone2D: RigidBody2D {
 open class PhysicalBone3D: PhysicsBody3D {
     override open class var nativeNodeClassName: String { "PhysicalBone3D" }
     override open class var nativeClassName: String { nativeNodeClassName }
-    open func `_integrate_forces`(_ `state`: PhysicsDirectBodyState3D) {  }
+    open func `_integrateForces`(_ `state`: PhysicsDirectBodyState3D) {  }
 }
 open class PhysicalBoneSimulator3D: SkeletonModifier3D {
     override open class var nativeNodeClassName: String { "PhysicalBoneSimulator3D" }
@@ -2426,135 +2426,135 @@ open class PhysicsDirectBodyState2D: Object {
 }
 open class PhysicsDirectBodyState2DExtension: PhysicsDirectBodyState2D {
     override open class var nativeClassName: String { "PhysicsDirectBodyState2DExtension" }
-    open func `_get_total_gravity`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_total_linear_damp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_total_angular_damp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_center_of_mass`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_center_of_mass_local`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_inverse_mass`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_inverse_inertia`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_linear_velocity`(_ `velocity`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_linear_velocity`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_angular_velocity`(_ `velocity`: Double) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_angular_velocity`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_transform`(_ `transform`: Transform2D) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_transform`() -> Transform2D { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_velocity_at_local_position`(_ `local_position`: Vector2) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_central_impulse`(_ `impulse`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_impulse`(_ `impulse`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_torque_impulse`(_ `impulse`: Double) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_central_force`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_force`(_ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_torque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_central_force`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_force`(_ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_torque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_constant_force`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_constant_force`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_constant_torque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_constant_torque`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_sleep_state`(_ `enabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_is_sleeping`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_collision_layer`(_ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_collision_layer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_collision_mask`(_ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_collision_mask`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_position`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_normal`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_shape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_velocity_at_position`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider`(_ `contact_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_position`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_id`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_object`(_ `contact_idx`: Int64) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_shape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_velocity_at_position`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_impulse`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_step`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_integrate_forces`() { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_space_state`() -> PhysicsDirectSpaceState2D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalGravity`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalLinearDamp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalAngularDamp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCenterOfMass`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCenterOfMassLocal`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getInverseMass`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getInverseInertia`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setLinearVelocity`(_ `velocity`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getLinearVelocity`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setAngularVelocity`(_ `velocity`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getAngularVelocity`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setTransform`(_ `transform`: Transform2D) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTransform`() -> Transform2D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getVelocityAtLocalPosition`(_ `local_position`: Vector2) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyCentralImpulse`(_ `impulse`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyImpulse`(_ `impulse`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyTorqueImpulse`(_ `impulse`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyCentralForce`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyForce`(_ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyTorque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantCentralForce`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantForce`(_ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantTorque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setConstantForce`(_ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getConstantForce`() -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setConstantTorque`(_ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getConstantTorque`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setSleepState`(_ `enabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isSleeping`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setCollisionLayer`(_ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCollisionLayer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setCollisionMask`(_ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCollisionMask`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalPosition`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalNormal`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalShape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalVelocityAtPosition`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactCollider`(_ `contact_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderPosition`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderId`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderObject`(_ `contact_idx`: Int64) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderShape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderVelocityAtPosition`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactImpulse`(_ `contact_idx`: Int64) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getStep`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_integrateForces`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getSpaceState`() -> PhysicsDirectSpaceState2D { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class PhysicsDirectBodyState3D: Object {
     override open class var nativeClassName: String { "PhysicsDirectBodyState3D" }
 }
 open class PhysicsDirectBodyState3DExtension: PhysicsDirectBodyState3D {
     override open class var nativeClassName: String { "PhysicsDirectBodyState3DExtension" }
-    open func `_get_total_gravity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_total_linear_damp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_total_angular_damp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_center_of_mass`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_center_of_mass_local`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_principal_inertia_axes`() -> Basis { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_inverse_mass`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_inverse_inertia`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_inverse_inertia_tensor`() -> Basis { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_linear_velocity`(_ `velocity`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_linear_velocity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_angular_velocity`(_ `velocity`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_angular_velocity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_transform`(_ `transform`: Transform3D) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_transform`() -> Transform3D { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_velocity_at_local_position`(_ `local_position`: Vector3) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_central_impulse`(_ `impulse`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_impulse`(_ `impulse`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_torque_impulse`(_ `impulse`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_central_force`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_force`(_ `force`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_apply_torque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_central_force`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_force`(_ `force`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_add_constant_torque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_constant_force`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_constant_force`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_constant_torque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_constant_torque`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_sleep_state`(_ `enabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_is_sleeping`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_collision_layer`(_ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_collision_layer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_set_collision_mask`(_ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_collision_mask`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_count`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_position`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_normal`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_impulse`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_shape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_local_velocity_at_position`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider`(_ `contact_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_position`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_id`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_object`(_ `contact_idx`: Int64) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_shape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_contact_collider_velocity_at_position`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_step`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_integrate_forces`() { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_space_state`() -> PhysicsDirectSpaceState3D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalGravity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalLinearDamp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTotalAngularDamp`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCenterOfMass`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCenterOfMassLocal`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getPrincipalInertiaAxes`() -> Basis { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getInverseMass`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getInverseInertia`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getInverseInertiaTensor`() -> Basis { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setLinearVelocity`(_ `velocity`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getLinearVelocity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setAngularVelocity`(_ `velocity`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getAngularVelocity`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setTransform`(_ `transform`: Transform3D) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getTransform`() -> Transform3D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getVelocityAtLocalPosition`(_ `local_position`: Vector3) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyCentralImpulse`(_ `impulse`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyImpulse`(_ `impulse`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyTorqueImpulse`(_ `impulse`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyCentralForce`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyForce`(_ `force`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_applyTorque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantCentralForce`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantForce`(_ `force`: Vector3, _ `position`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_addConstantTorque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setConstantForce`(_ `force`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getConstantForce`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setConstantTorque`(_ `torque`: Vector3) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getConstantTorque`() -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setSleepState`(_ `enabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isSleeping`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setCollisionLayer`(_ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCollisionLayer`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setCollisionMask`(_ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getCollisionMask`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactCount`() -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalPosition`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalNormal`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactImpulse`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalShape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactLocalVelocityAtPosition`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactCollider`(_ `contact_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderPosition`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderId`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderObject`(_ `contact_idx`: Int64) -> Object? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderShape`(_ `contact_idx`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getContactColliderVelocityAtPosition`(_ `contact_idx`: Int64) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getStep`() -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_integrateForces`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getSpaceState`() -> PhysicsDirectSpaceState3D { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class PhysicsDirectSpaceState2D: Object {
     override open class var nativeClassName: String { "PhysicsDirectSpaceState2D" }
 }
 open class PhysicsDirectSpaceState2DExtension: PhysicsDirectSpaceState2D {
     override open class var nativeClassName: String { "PhysicsDirectSpaceState2DExtension" }
-    open func `_intersect_ray`(_ `from`: Vector2, _ `to`: Vector2, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `hit_from_inside`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionRayResult>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_intersect_point`(_ `position`: Vector2, _ `canvas_instance_id`: Int64, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_intersect_shape`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_cast_motion`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_closest_safe`: UnsafeMutablePointer<Float>?, _ `r_closest_unsafe`: UnsafeMutablePointer<Float>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_collide_shape`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutableRawPointer?, _ `max_results`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_rest_info`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_rest_info`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectRay`(_ `from`: Vector2, _ `to`: Vector2, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `hit_from_inside`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionRayResult>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectPoint`(_ `position`: Vector2, _ `canvas_instance_id`: Int64, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectShape`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_castMotion`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_closest_safe`: UnsafeMutablePointer<Float>?, _ `r_closest_unsafe`: UnsafeMutablePointer<Float>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_collideShape`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutableRawPointer?, _ `max_results`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_restInfo`(_ `shape_rid`: GodotRID, _ `transform`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_rest_info`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class PhysicsDirectSpaceState3D: Object {
     override open class var nativeClassName: String { "PhysicsDirectSpaceState3D" }
 }
 open class PhysicsDirectSpaceState3DExtension: PhysicsDirectSpaceState3D {
     override open class var nativeClassName: String { "PhysicsDirectSpaceState3DExtension" }
-    open func `_intersect_ray`(_ `from`: Vector3, _ `to`: Vector3, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `hit_from_inside`: Bool, _ `hit_back_faces`: Bool, _ `pick_ray`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionRayResult>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_intersect_point`(_ `position`: Vector3, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_intersect_shape`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_result_count`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_cast_motion`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_closest_safe`: UnsafeMutablePointer<Float>?, _ `r_closest_unsafe`: UnsafeMutablePointer<Float>?, _ `r_info`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_collide_shape`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutableRawPointer?, _ `max_results`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_rest_info`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_rest_info`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
-    open func `_get_closest_point_to_object_volume`(_ `object_value`: GodotRID, _ `point`: Vector3) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectRay`(_ `from`: Vector3, _ `to`: Vector3, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `hit_from_inside`: Bool, _ `hit_back_faces`: Bool, _ `pick_ray`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionRayResult>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectPoint`(_ `position`: Vector3, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_intersectShape`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_result_count`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeResult>?, _ `max_results`: Int64) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_castMotion`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_closest_safe`: UnsafeMutablePointer<Float>?, _ `r_closest_unsafe`: UnsafeMutablePointer<Float>?, _ `r_info`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_collideShape`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_results`: UnsafeMutableRawPointer?, _ `max_results`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_restInfo`(_ `shape_rid`: GodotRID, _ `transform`: Transform3D, _ `motion`: Vector3, _ `margin`: Double, _ `collision_mask`: Int64, _ `collide_with_bodies`: Bool, _ `collide_with_areas`: Bool, _ `r_rest_info`: UnsafeMutablePointer<GSNativePhysicsServer3DExtensionShapeRestInfo>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getClosestPointToObjectVolume`(_ `object_value`: GodotRID, _ `point`: Vector3) -> Vector3 { preconditionFailure("Required engine virtual must be overridden") }
 }
 open class PhysicsGetRestInfoResult2D: RefCounted {
     override open class var nativeClassName: String { "PhysicsGetRestInfoResult2D" }
@@ -2597,4 +2597,151 @@ open class PhysicsRayQueryParameters3D: RefCounted {
 }
 open class PhysicsServer2D: Object {
     override open class var nativeClassName: String { "PhysicsServer2D" }
+}
+open class PhysicsServer2DExtension: PhysicsServer2D {
+    override open class var nativeClassName: String { "PhysicsServer2DExtension" }
+    open func `_worldBoundaryShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_separationRayShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_segmentShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_circleShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_rectangleShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_capsuleShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_convexPolygonShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_concavePolygonShapeCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeSetData`(_ `shape`: GodotRID, _ `data`: borrowing GodotVariant) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeSetCustomSolverBias`(_ `shape`: GodotRID, _ `bias`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeGetType`(_ `shape`: GodotRID) -> PhysicsServer2D.ShapeType { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeGetData`(_ `shape`: GodotRID) -> GodotVariant { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeGetCustomSolverBias`(_ `shape`: GodotRID) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_shapeCollide`(_ `shape_A`: GodotRID, _ `xform_A`: Transform2D, _ `motion_A`: Vector2, _ `shape_B`: GodotRID, _ `xform_B`: Transform2D, _ `motion_B`: Vector2, _ `r_results`: UnsafeMutableRawPointer?, _ `result_max`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceSetActive`(_ `space`: GodotRID, _ `active`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceIsActive`(_ `space`: GodotRID) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceSetParam`(_ `space`: GodotRID, _ `param`: PhysicsServer2D.SpaceParameter, _ `value`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceGetParam`(_ `space`: GodotRID, _ `param`: PhysicsServer2D.SpaceParameter) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceGetDirectState`(_ `space`: GodotRID) -> PhysicsDirectSpaceState2D? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceSetDebugContacts`(_ `space`: GodotRID, _ `max_contacts`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceGetContacts`(_ `space`: GodotRID) -> GodotPackedVector2Array { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_spaceGetContactCount`(_ `space`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetSpace`(_ `area`: GodotRID, _ `space`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetSpace`(_ `area`: GodotRID) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaAddShape`(_ `area`: GodotRID, _ `shape`: GodotRID, _ `transform`: Transform2D, _ `disabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetShape`(_ `area`: GodotRID, _ `shape_idx`: Int64, _ `shape`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetShapeTransform`(_ `area`: GodotRID, _ `shape_idx`: Int64, _ `transform`: Transform2D) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetShapeDisabled`(_ `area`: GodotRID, _ `shape_idx`: Int64, _ `disabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetShapeCount`(_ `area`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetShape`(_ `area`: GodotRID, _ `shape_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetShapeTransform`(_ `area`: GodotRID, _ `shape_idx`: Int64) -> Transform2D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaRemoveShape`(_ `area`: GodotRID, _ `shape_idx`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaClearShapes`(_ `area`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaAttachObjectInstanceId`(_ `area`: GodotRID, _ `id`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetObjectInstanceId`(_ `area`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaAttachCanvasInstanceId`(_ `area`: GodotRID, _ `id`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetCanvasInstanceId`(_ `area`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetParam`(_ `area`: GodotRID, _ `param`: PhysicsServer2D.AreaParameter, _ `value`: borrowing GodotVariant) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetTransform`(_ `area`: GodotRID, _ `transform`: Transform2D) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetParam`(_ `area`: GodotRID, _ `param`: PhysicsServer2D.AreaParameter) -> GodotVariant { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetTransform`(_ `area`: GodotRID) -> Transform2D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetCollisionLayer`(_ `area`: GodotRID, _ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetCollisionLayer`(_ `area`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetCollisionMask`(_ `area`: GodotRID, _ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaGetCollisionMask`(_ `area`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetMonitorable`(_ `area`: GodotRID, _ `monitorable`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetPickable`(_ `area`: GodotRID, _ `pickable`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetMonitorCallback`(_ `area`: GodotRID, _ `callback`: borrowing GodotCallable) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_areaSetAreaMonitorCallback`(_ `area`: GodotRID, _ `callback`: borrowing GodotCallable) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetSpace`(_ `body`: GodotRID, _ `space`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetSpace`(_ `body`: GodotRID) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetMode`(_ `body`: GodotRID, _ `mode`: PhysicsServer2D.BodyMode) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetMode`(_ `body`: GodotRID) -> PhysicsServer2D.BodyMode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAddShape`(_ `body`: GodotRID, _ `shape`: GodotRID, _ `transform`: Transform2D, _ `disabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetShape`(_ `body`: GodotRID, _ `shape_idx`: Int64, _ `shape`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetShapeTransform`(_ `body`: GodotRID, _ `shape_idx`: Int64, _ `transform`: Transform2D) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetShapeCount`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetShape`(_ `body`: GodotRID, _ `shape_idx`: Int64) -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetShapeTransform`(_ `body`: GodotRID, _ `shape_idx`: Int64) -> Transform2D { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetShapeDisabled`(_ `body`: GodotRID, _ `shape_idx`: Int64, _ `disabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetShapeAsOneWayCollision`(_ `body`: GodotRID, _ `shape_idx`: Int64, _ `enable`: Bool, _ `margin`: Double, _ `direction`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyRemoveShape`(_ `body`: GodotRID, _ `shape_idx`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyClearShapes`(_ `body`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAttachObjectInstanceId`(_ `body`: GodotRID, _ `id`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetObjectInstanceId`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAttachCanvasInstanceId`(_ `body`: GodotRID, _ `id`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetCanvasInstanceId`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetContinuousCollisionDetectionMode`(_ `body`: GodotRID, _ `mode`: PhysicsServer2D.CCDMode) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetContinuousCollisionDetectionMode`(_ `body`: GodotRID) -> PhysicsServer2D.CCDMode { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetCollisionLayer`(_ `body`: GodotRID, _ `layer`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetCollisionLayer`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetCollisionMask`(_ `body`: GodotRID, _ `mask`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetCollisionMask`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetCollisionPriority`(_ `body`: GodotRID, _ `priority`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetCollisionPriority`(_ `body`: GodotRID) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetParam`(_ `body`: GodotRID, _ `param`: PhysicsServer2D.BodyParameter, _ `value`: borrowing GodotVariant) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetParam`(_ `body`: GodotRID, _ `param`: PhysicsServer2D.BodyParameter) -> GodotVariant { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyResetMassProperties`(_ `body`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetState`(_ `body`: GodotRID, _ `state`: PhysicsServer2D.BodyState, _ `value`: borrowing GodotVariant) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetState`(_ `body`: GodotRID, _ `state`: PhysicsServer2D.BodyState) -> GodotVariant { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyCentralImpulse`(_ `body`: GodotRID, _ `impulse`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyTorqueImpulse`(_ `body`: GodotRID, _ `impulse`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyImpulse`(_ `body`: GodotRID, _ `impulse`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyCentralForce`(_ `body`: GodotRID, _ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyForce`(_ `body`: GodotRID, _ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyApplyTorque`(_ `body`: GodotRID, _ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAddConstantCentralForce`(_ `body`: GodotRID, _ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAddConstantForce`(_ `body`: GodotRID, _ `force`: Vector2, _ `position`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAddConstantTorque`(_ `body`: GodotRID, _ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetConstantForce`(_ `body`: GodotRID, _ `force`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetConstantForce`(_ `body`: GodotRID) -> Vector2 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetConstantTorque`(_ `body`: GodotRID, _ `torque`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetConstantTorque`(_ `body`: GodotRID) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetAxisVelocity`(_ `body`: GodotRID, _ `axis_velocity`: Vector2) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyAddCollisionException`(_ `body`: GodotRID, _ `excepted_body`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyRemoveCollisionException`(_ `body`: GodotRID, _ `excepted_body`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetCollisionExceptions`(_ `body`: GodotRID) -> GodotArrayOf<GodotRID> { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetMaxContactsReported`(_ `body`: GodotRID, _ `amount`: Int64) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetMaxContactsReported`(_ `body`: GodotRID) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetContactsReportedDepthThreshold`(_ `body`: GodotRID, _ `threshold`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetContactsReportedDepthThreshold`(_ `body`: GodotRID) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetOmitForceIntegration`(_ `body`: GodotRID, _ `enable`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyIsOmittingForceIntegration`(_ `body`: GodotRID) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetStateSyncCallback`(_ `body`: GodotRID, _ `callable`: borrowing GodotCallable) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetForceIntegrationCallback`(_ `body`: GodotRID, _ `callable`: borrowing GodotCallable, _ `userdata`: borrowing GodotVariant) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyCollideShape`(_ `body`: GodotRID, _ `body_shape`: Int64, _ `shape`: GodotRID, _ `shape_xform`: Transform2D, _ `motion`: Vector2, _ `r_results`: UnsafeMutableRawPointer?, _ `result_max`: Int64, _ `r_result_count`: UnsafeMutablePointer<Int32>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodySetPickable`(_ `body`: GodotRID, _ `pickable`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyGetDirectState`(_ `body`: GodotRID) -> PhysicsDirectBodyState2D? { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_bodyTestMotion`(_ `body`: GodotRID, _ `from`: Transform2D, _ `motion`: Vector2, _ `margin`: Double, _ `collide_separation_ray`: Bool, _ `recovery_as_collision`: Bool, _ `r_result`: UnsafeMutablePointer<GSNativePhysicsServer2DExtensionMotionResult>?) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointCreate`() -> GodotRID { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointClear`(_ `joint`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointSetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.JointParam, _ `value`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointGetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.JointParam) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointDisableCollisionsBetweenBodies`(_ `joint`: GodotRID, _ `disable`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointIsDisabledCollisionsBetweenBodies`(_ `joint`: GodotRID) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointMakePin`(_ `joint`: GodotRID, _ `anchor`: Vector2, _ `body_a`: GodotRID, _ `body_b`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointMakeGroove`(_ `joint`: GodotRID, _ `a_groove1`: Vector2, _ `a_groove2`: Vector2, _ `b_anchor`: Vector2, _ `body_a`: GodotRID, _ `body_b`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointMakeDampedSpring`(_ `joint`: GodotRID, _ `anchor_a`: Vector2, _ `anchor_b`: Vector2, _ `body_a`: GodotRID, _ `body_b`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_pinJointSetFlag`(_ `joint`: GodotRID, _ `flag`: PhysicsServer2D.PinJointFlag, _ `enabled`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_pinJointGetFlag`(_ `joint`: GodotRID, _ `flag`: PhysicsServer2D.PinJointFlag) -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_pinJointSetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.PinJointParam, _ `value`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_pinJointGetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.PinJointParam) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_dampedSpringJointSetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.DampedSpringParam, _ `value`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_dampedSpringJointGetParam`(_ `joint`: GodotRID, _ `param`: PhysicsServer2D.DampedSpringParam) -> Double { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_jointGetType`(_ `joint`: GodotRID) -> PhysicsServer2D.JointType { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_freeRid`(_ `rid`: GodotRID) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_setActive`(_ `active`: Bool) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_init`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_step`(_ `step`: Double) { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_sync`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_flushQueries`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_endSync`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_finish`() { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_isFlushingQueries`() -> Bool { preconditionFailure("Required engine virtual must be overridden") }
+    open func `_getProcessInfo`(_ `process_info`: PhysicsServer2D.ProcessInfo) -> Int64 { preconditionFailure("Required engine virtual must be overridden") }
+}
+open class PhysicsServer2DManager: Object {
+    override open class var nativeClassName: String { "PhysicsServer2DManager" }
+}
+open class PhysicsServer3D: Object {
+    override open class var nativeClassName: String { "PhysicsServer3D" }
 }

@@ -20,7 +20,7 @@ func generateEngineSignals(_ model: APIModel) throws -> String {
             }
             let arguments = types.isEmpty ? " " : types.joined(separator: ", ")
             output += [
-                "    public var `\(property)`: Signal<\(arguments)> {",
+                "    public var `\(swiftMemberName(property))`: Signal<\(arguments)> {",
                 "        Signal(owner: self, name: \(quote(name)))",
                 "    }",
             ]

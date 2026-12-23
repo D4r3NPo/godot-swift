@@ -5,7 +5,7 @@ open class Object {
     open class var nativeConstructionName: String { nativeConstructionClassName(nativeClassName) }
     open class func registerGodotClass() {}
     /// Binding hook for per-instance RPC configuration.
-    open func _configure_rpc() {}
+    open func _configureRpc() {}
     open class func godotVirtual(_ name: UnsafeRawPointer, _ hash: UInt32) -> GDExtensionClassCallVirtual? { nil }
     // BEGIN GENERATED VIRTUALS Object
 
@@ -24,7 +24,7 @@ open class Object {
         let userInstance = isRegisteredUserClass(name)
         let className = userInstance ? makeName(name) : nil
         let storage = bindObject(self, userInstance: userInstance, extensionClassName: className)
-        if let className { api.object_set_instance!(native, className, storage); _configure_rpc() }
+        if let className { api.object_set_instance!(native, className, storage); _configureRpc() }
         needsOwnershipHandoff = false
         synchronizeRetention()
         postinitialize(native)
@@ -142,22 +142,22 @@ open class Object {
 
 open class Node: Object {
     /// Binding hook invoked before the engine dispatches _ready.
-    open func _before_ready() {}
+    open func _beforeReady() {}
 
     override open class var nativeClassName: String { nativeNodeClassName }
     // BEGIN GENERATED VIRTUALS Node
     open func `_process`(_ `delta`: Double) { process(`delta`) }
-    open func `_physics_process`(_ `delta`: Double) {  }
-    open func `_enter_tree`() {  }
-    open func `_exit_tree`() {  }
+    open func `_physicsProcess`(_ `delta`: Double) {  }
+    open func `_enterTree`() {  }
+    open func `_exitTree`() {  }
     open func `_ready`() { ready() }
-    open func `_get_configuration_warnings`() -> GodotPackedStringArray { return GodotPackedStringArray() }
-    open func `_get_accessibility_configuration_warnings`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getConfigurationWarnings`() -> GodotPackedStringArray { return GodotPackedStringArray() }
+    open func `_getAccessibilityConfigurationWarnings`() -> GodotPackedStringArray { return GodotPackedStringArray() }
     open func `_input`(_ `event`: InputEvent) {  }
-    open func `_shortcut_input`(_ `event`: InputEvent) {  }
-    open func `_unhandled_input`(_ `event`: InputEvent) {  }
-    open func `_unhandled_key_input`(_ `event`: InputEvent) {  }
-    open func `_get_focused_accessibility_element`() -> GodotRID { return GodotRID() }
+    open func `_shortcutInput`(_ `event`: InputEvent) {  }
+    open func `_unhandledInput`(_ `event`: InputEvent) {  }
+    open func `_unhandledKeyInput`(_ `event`: InputEvent) {  }
+    open func `_getFocusedAccessibilityElement`() -> GodotRID { return GodotRID() }
     // END GENERATED VIRTUALS Node
 
     open func ready() {}
@@ -240,10 +240,10 @@ open class RefCounted: Object {
 }
 open class Resource: RefCounted {
     // BEGIN GENERATED VIRTUALS Resource
-    open func `_setup_local_to_scene`() {  }
-    open func `_get_rid`() -> GodotRID { return GodotRID() }
-    open func `_reset_state`() {  }
-    open func `_set_path_cache`(_ `path`: borrowing GodotString) {  }
+    open func `_setupLocalToScene`() {  }
+    open func `_getRid`() -> GodotRID { return GodotRID() }
+    open func `_resetState`() {  }
+    open func `_setPathCache`(_ `path`: borrowing GodotString) {  }
     // END GENERATED VIRTUALS Resource
 
     override open class var nativeClassName: String { "Resource" }

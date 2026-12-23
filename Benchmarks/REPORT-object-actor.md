@@ -13,7 +13,7 @@ Campagne distincte sur la même machine, en alternant main (0a64f56),
 le prototype cc74280 et ce dernier sans @inlinable sur requireHandle().
 Le contrôle de validité et @inline(__always) sont conservés. Le binaire
 Release remplace cinq appels indirects par des lectures directes.
-Sur main, le banc appelle intersect_ray_into directement, avec les mêmes
+Sur main, le banc appelle intersectRayInto directement, avec les mêmes
 lectures du résultat et les mêmes contrôles que le raccourci Swift.
 
 Médianes du raycast 3D réutilisé en ns, dans cet ordre de colonnes.
@@ -35,7 +35,7 @@ décrivent les campagnes antérieures.
 
 Les variables mutables des arguments et du résultat sont locales à la fonction
 qui appelle le moteur. Les handles sont résolus sur GodotMainActor. Dans le
-code machine commun à intersect_ray_into en 2D et 3D, le nombre d’appels à
+code machine commun à intersectRayInto en 2D et 3D, le nombre d’appels à
 swift_beginAccess passe de sept à quatre.
 
 Même protocole que ci-dessous, avec vérification des sommes de contrôle.

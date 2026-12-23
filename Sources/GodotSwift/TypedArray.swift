@@ -37,9 +37,9 @@ public final class GodotArrayOf<Element: GodotValue & ~Copyable>: GodotValue {
 
     private func matchesElementType() -> Bool {
         if Element.self == GodotVariant.self { return true }
-        guard is_typed(), get_typed_builtin() == Int64(Element.godotVariantType.rawValue),
-              get_typed_class_name().matchesClassName(Element.godotTypeName) else { return false }
-        let script = get_typed_script()
+        guard isTyped(), getTypedBuiltin() == Int64(Element.godotVariantType.rawValue),
+              getTypedClassName().matchesClassName(Element.godotTypeName) else { return false }
+        let script = getTypedScript()
         return script.withStorage { source in
             let kind = api.variant_get_type!(source)
             if kind == GDEXTENSION_VARIANT_TYPE_NIL { return true }
@@ -106,7 +106,7 @@ public final class GodotArrayOf<Element: GodotValue & ~Copyable>: GodotValue {
 
     public static var godotDependencies: [String] { Element.godotDependencies }
     public static var godotPropertyHint: UInt32 { Element.self == GodotVariant.self ? 0 : 31 }
-    public static var godotHintString: String { if Element.self == GodotVariant.self { return "" }; return Element.godotTypeName ?? Godot.type_string(Int64(Element.godotVariantType.rawValue)).asSwiftString() }
+    public static var godotHintString: String { if Element.self == GodotVariant.self { return "" }; return Element.godotTypeName ?? Godot.typeString(Int64(Element.godotVariantType.rawValue)).asSwiftString() }
     public static var godotVariantType: GDExtensionVariantType { GDEXTENSION_VARIANT_TYPE_ARRAY }
 
     public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Self {

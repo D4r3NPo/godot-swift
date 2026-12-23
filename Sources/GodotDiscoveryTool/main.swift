@@ -7,7 +7,7 @@ final class Discovery: SyntaxVisitor {
     var usesDiscovery = false
 
     private func checkEntry(_ name: TokenSyntax, arguments: LabeledExprListSyntax) {
-        if name.text == "initGodotExtension", arguments.dropFirst().first?.label?.text != "types" {
+        if name.text == "initGDExtension", arguments.dropFirst().first?.label?.text != "types" {
             usesDiscovery = true
         }
     }

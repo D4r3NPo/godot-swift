@@ -16,9 +16,9 @@ public macro Export<Value>(_ descriptor: ExportDescriptor<Value>, name: String? 
 @attached(accessor)
 public macro Signal(_ argumentNames: String...) = #externalMacro(module: "GodotSwiftPlugin", type: "SignalMacro")
 @freestanding(declaration, names: named(godotSwiftExtensionEntry))
-public macro initGodotExtension(_ symbol: String, exclude: [Object.Type] = []) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
+public macro initGDExtension(_ symbol: String, exclude: [Object.Type] = []) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
 @freestanding(declaration, names: named(godotSwiftExtensionEntry))
-public macro initGodotExtension(_ symbol: String, types first: Object.Type, _ rest: Object.Type...) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
+public macro initGDExtension(_ symbol: String, types first: Object.Type, _ rest: Object.Type...) = #externalMacro(module: "GodotSwiftPlugin", type: "EntryMacro")
 
 /// Resolves and caches $relative/path or %UniqueName before _ready.
 @attached(accessor)

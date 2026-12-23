@@ -16,7 +16,7 @@ import Godot
     private func attack() async throws {
         try await wait(3)
         try await animationDone.emitted
-        queue_redraw()
+        queueRedraw()
     }
 }
 ```
@@ -63,8 +63,8 @@ explicit capture in an escaping closure.
 
 ## Lazy activation
 
-The first node task or engine wait connects to `SceneTree.process_frame`
-and `physics_frame`. No host node is added. Callbacks run at the start of
+The first node task or engine wait connects to `SceneTree.processFrame`
+and `physicsFrame`. No host node is added. Callbacks run at the start of
 each phase until the root exits. A synchronous project installs neither
 callback. Per-owner state is allocated on first use and released on exit.
 

@@ -12,7 +12,7 @@ public struct OnReadyStorage<Value: Node> {
         cached = value
     }
     @GodotMainActor public mutating func resolve(on owner: Node, path: String, property: String, required: Bool) {
-        let node = owner.get_node_or_null(GodotNodePath(GodotString(path)))
+        let node = owner.getNodeOrNull(GodotNodePath(GodotString(path)))
         let value = node as? Value
         if required && value == nil {
             fatalError("@OnReady '\(property)': expected \(Value.self) at '\(path)', found \(node.map { String(describing: type(of: $0)) } ?? "no node")")

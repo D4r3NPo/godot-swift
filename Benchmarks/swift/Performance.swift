@@ -35,7 +35,7 @@
     }
 
     @Callable func ray_3d_hit(_ count: Int) -> Int {
-        guard let space = get_viewport()?.find_world_3d()?.get_direct_space_state(),
+        guard let space = getViewport()?.findWorld3d()?.getDirectSpaceState(),
               let query = PhysicsRayQueryParameters3D.create(Vector3(-4, 0, 0), Vector3(4, 0, 0)) else { return 0 }
         let result = PhysicsIntersectRayResult3D()
         var hits = 0

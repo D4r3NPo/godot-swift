@@ -294,19 +294,19 @@
       "virtuals": [
         {
           "name": "_get_packet",
-          "swift": "_get_packet"
+          "swift": "_getPacket"
         },
         {
           "name": "_put_packet",
-          "swift": "_put_packet"
+          "swift": "_putPacket"
         },
         {
           "name": "_get_available_packet_count",
-          "swift": "_get_available_packet_count"
+          "swift": "_getAvailablePacketCount"
         },
         {
           "name": "_get_max_packet_size",
-          "swift": "_get_max_packet_size"
+          "swift": "_getMaxPacketSize"
         }
       ]
     },

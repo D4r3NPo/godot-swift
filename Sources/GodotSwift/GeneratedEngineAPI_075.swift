@@ -2,5494 +2,5750 @@
 import CGodot
 extension CPUParticles3D {
     public var `emitting`: Bool {
-        get { `is_emitting`() }
-        set { `set_emitting`(newValue) }
+        get { `isEmitting`() }
+        set { `setEmitting`(newValue) }
     }
     public var `amount`: Int64 {
-        get { `get_amount`() }
-        set { `set_amount`(newValue) }
+        get { `getAmount`() }
+        set { `setAmount`(newValue) }
     }
     public var `lifetime`: Double {
-        get { `get_lifetime`() }
-        set { `set_lifetime`(newValue) }
+        get { `getLifetime`() }
+        set { `setLifetime`(newValue) }
     }
-    public var `one_shot`: Bool {
-        get { `get_one_shot`() }
-        set { `set_one_shot`(newValue) }
+    public var `oneShot`: Bool {
+        get { `getOneShot`() }
+        set { `setOneShot`(newValue) }
     }
     public var `preprocess`: Double {
-        get { `get_pre_process_time`() }
-        set { `set_pre_process_time`(newValue) }
+        get { `getPreProcessTime`() }
+        set { `setPreProcessTime`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
     public var `explosiveness`: Double {
-        get { `get_explosiveness_ratio`() }
-        set { `set_explosiveness_ratio`(newValue) }
+        get { `getExplosivenessRatio`() }
+        set { `setExplosivenessRatio`(newValue) }
     }
     public var `randomness`: Double {
-        get { `get_randomness_ratio`() }
-        set { `set_randomness_ratio`(newValue) }
+        get { `getRandomnessRatio`() }
+        set { `setRandomnessRatio`(newValue) }
     }
-    public var `use_fixed_seed`: Bool {
-        get { `get_use_fixed_seed`() }
-        set { `set_use_fixed_seed`(newValue) }
+    public var `useFixedSeed`: Bool {
+        get { `getUseFixedSeed`() }
+        set { `setUseFixedSeed`(newValue) }
     }
     public var `seed`: Int64 {
-        get { `get_seed`() }
-        set { `set_seed`(newValue) }
+        get { `getSeed`() }
+        set { `setSeed`(newValue) }
     }
-    public var `lifetime_randomness`: Double {
-        get { `get_lifetime_randomness`() }
-        set { `set_lifetime_randomness`(newValue) }
+    public var `lifetimeRandomness`: Double {
+        get { `getLifetimeRandomness`() }
+        set { `setLifetimeRandomness`(newValue) }
     }
-    public var `fixed_fps`: Int64 {
-        get { `get_fixed_fps`() }
-        set { `set_fixed_fps`(newValue) }
+    public var `fixedFps`: Int64 {
+        get { `getFixedFps`() }
+        set { `setFixedFps`(newValue) }
     }
-    public var `fract_delta`: Bool {
-        get { `get_fractional_delta`() }
-        set { `set_fractional_delta`(newValue) }
-    }
-    @inlinable
-    public var `visibility_aabb`: AABB {
-        get { `get_visibility_aabb`() }
-        set { `set_visibility_aabb`(newValue) }
-    }
-    public var `local_coords`: Bool {
-        get { `get_use_local_coordinates`() }
-        set { `set_use_local_coordinates`(newValue) }
-    }
-    public var `draw_order`: CPUParticles3D.DrawOrder {
-        get { `get_draw_order`() }
-        set { `set_draw_order`(newValue) }
-    }
-    public var `emission_shape`: CPUParticles3D.EmissionShape {
-        get { `get_emission_shape`() }
-        set { `set_emission_shape`(newValue) }
-    }
-    public var `emission_sphere_radius`: Double {
-        get { `get_emission_sphere_radius`() }
-        set { `set_emission_sphere_radius`(newValue) }
+    public var `fractDelta`: Bool {
+        get { `getFractionalDelta`() }
+        set { `setFractionalDelta`(newValue) }
     }
     @inlinable
-    public var `emission_box_extents`: Vector3 {
-        get { `get_emission_box_extents`() }
-        set { `set_emission_box_extents`(newValue) }
+    public var `visibilityAabb`: AABB {
+        get { `getVisibilityAabb`() }
+        set { `setVisibilityAabb`(newValue) }
     }
-    public var `emission_points`: GodotPackedVector3Array {
-        get { `get_emission_points`() }
-        set { `set_emission_points`(newValue) }
+    public var `localCoords`: Bool {
+        get { `getUseLocalCoordinates`() }
+        set { `setUseLocalCoordinates`(newValue) }
     }
-    public var `emission_normals`: GodotPackedVector3Array {
-        get { `get_emission_normals`() }
-        set { `set_emission_normals`(newValue) }
+    public var `drawOrder`: CPUParticles3D.DrawOrder {
+        get { `getDrawOrder`() }
+        set { `setDrawOrder`(newValue) }
     }
-    public var `emission_colors`: GodotPackedColorArray {
-        get { `get_emission_colors`() }
-        set { `set_emission_colors`(newValue) }
+    public var `emissionShape`: CPUParticles3D.EmissionShape {
+        get { `getEmissionShape`() }
+        set { `setEmissionShape`(newValue) }
+    }
+    public var `emissionSphereRadius`: Double {
+        get { `getEmissionSphereRadius`() }
+        set { `setEmissionSphereRadius`(newValue) }
     }
     @inlinable
-    public var `emission_ring_axis`: Vector3 {
-        get { `get_emission_ring_axis`() }
-        set { `set_emission_ring_axis`(newValue) }
+    public var `emissionBoxExtents`: Vector3 {
+        get { `getEmissionBoxExtents`() }
+        set { `setEmissionBoxExtents`(newValue) }
     }
-    public var `emission_ring_height`: Double {
-        get { `get_emission_ring_height`() }
-        set { `set_emission_ring_height`(newValue) }
+    public var `emissionPoints`: GodotPackedVector3Array {
+        get { `getEmissionPoints`() }
+        set { `setEmissionPoints`(newValue) }
     }
-    public var `emission_ring_radius`: Double {
-        get { `get_emission_ring_radius`() }
-        set { `set_emission_ring_radius`(newValue) }
+    public var `emissionNormals`: GodotPackedVector3Array {
+        get { `getEmissionNormals`() }
+        set { `setEmissionNormals`(newValue) }
     }
-    public var `emission_ring_inner_radius`: Double {
-        get { `get_emission_ring_inner_radius`() }
-        set { `set_emission_ring_inner_radius`(newValue) }
+    public var `emissionColors`: GodotPackedColorArray {
+        get { `getEmissionColors`() }
+        set { `setEmissionColors`(newValue) }
     }
-    public var `emission_ring_cone_angle`: Double {
-        get { `get_emission_ring_cone_angle`() }
-        set { `set_emission_ring_cone_angle`(newValue) }
+    @inlinable
+    public var `emissionRingAxis`: Vector3 {
+        get { `getEmissionRingAxis`() }
+        set { `setEmissionRingAxis`(newValue) }
     }
-    public var `particle_flag_align_y`: Bool {
-        get { `get_particle_flag`(0) }
-        set { `set_particle_flag`(0, newValue) }
+    public var `emissionRingHeight`: Double {
+        get { `getEmissionRingHeight`() }
+        set { `setEmissionRingHeight`(newValue) }
     }
-    public var `particle_flag_rotate_y`: Bool {
-        get { `get_particle_flag`(1) }
-        set { `set_particle_flag`(1, newValue) }
+    public var `emissionRingRadius`: Double {
+        get { `getEmissionRingRadius`() }
+        set { `setEmissionRingRadius`(newValue) }
     }
-    public var `particle_flag_disable_z`: Bool {
-        get { `get_particle_flag`(2) }
-        set { `set_particle_flag`(2, newValue) }
+    public var `emissionRingInnerRadius`: Double {
+        get { `getEmissionRingInnerRadius`() }
+        set { `setEmissionRingInnerRadius`(newValue) }
+    }
+    public var `emissionRingConeAngle`: Double {
+        get { `getEmissionRingConeAngle`() }
+        set { `setEmissionRingConeAngle`(newValue) }
+    }
+    public var `particleFlagAlignY`: Bool {
+        get { `getParticleFlag`(0) }
+        set { `setParticleFlag`(0, newValue) }
+    }
+    public var `particleFlagRotateY`: Bool {
+        get { `getParticleFlag`(1) }
+        set { `setParticleFlag`(1, newValue) }
+    }
+    public var `particleFlagDisableZ`: Bool {
+        get { `getParticleFlag`(2) }
+        set { `setParticleFlag`(2, newValue) }
     }
     @inlinable
     public var `direction`: Vector3 {
-        get { `get_direction`() }
-        set { `set_direction`(newValue) }
+        get { `getDirection`() }
+        set { `setDirection`(newValue) }
     }
     public var `spread`: Double {
-        get { `get_spread`() }
-        set { `set_spread`(newValue) }
+        get { `getSpread`() }
+        set { `setSpread`(newValue) }
     }
     public var `flatness`: Double {
-        get { `get_flatness`() }
-        set { `set_flatness`(newValue) }
+        get { `getFlatness`() }
+        set { `setFlatness`(newValue) }
     }
     @inlinable
     public var `gravity`: Vector3 {
-        get { `get_gravity`() }
-        set { `set_gravity`(newValue) }
+        get { `getGravity`() }
+        set { `setGravity`(newValue) }
     }
-    public var `initial_velocity_min`: Double {
-        get { `get_param_min`(0) }
-        set { `set_param_min`(0, newValue) }
+    public var `initialVelocityMin`: Double {
+        get { `getParamMin`(0) }
+        set { `setParamMin`(0, newValue) }
     }
-    public var `initial_velocity_max`: Double {
-        get { `get_param_max`(0) }
-        set { `set_param_max`(0, newValue) }
+    public var `initialVelocityMax`: Double {
+        get { `getParamMax`(0) }
+        set { `setParamMax`(0, newValue) }
     }
-    public var `angular_velocity_min`: Double {
-        get { `get_param_min`(1) }
-        set { `set_param_min`(1, newValue) }
+    public var `angularVelocityMin`: Double {
+        get { `getParamMin`(1) }
+        set { `setParamMin`(1, newValue) }
     }
-    public var `angular_velocity_max`: Double {
-        get { `get_param_max`(1) }
-        set { `set_param_max`(1, newValue) }
+    public var `angularVelocityMax`: Double {
+        get { `getParamMax`(1) }
+        set { `setParamMax`(1, newValue) }
     }
-    public var `angular_velocity_curve`: Curve? {
-        get { `get_param_curve`(1) }
-        set { `set_param_curve`(1, newValue) }
+    public var `angularVelocityCurve`: Curve? {
+        get { `getParamCurve`(1) }
+        set { `setParamCurve`(1, newValue) }
     }
-    public var `orbit_velocity_min`: Double {
-        get { `get_param_min`(2) }
-        set { `set_param_min`(2, newValue) }
+    public var `orbitVelocityMin`: Double {
+        get { `getParamMin`(2) }
+        set { `setParamMin`(2, newValue) }
     }
-    public var `orbit_velocity_max`: Double {
-        get { `get_param_max`(2) }
-        set { `set_param_max`(2, newValue) }
+    public var `orbitVelocityMax`: Double {
+        get { `getParamMax`(2) }
+        set { `setParamMax`(2, newValue) }
     }
-    public var `orbit_velocity_curve`: Curve? {
-        get { `get_param_curve`(2) }
-        set { `set_param_curve`(2, newValue) }
+    public var `orbitVelocityCurve`: Curve? {
+        get { `getParamCurve`(2) }
+        set { `setParamCurve`(2, newValue) }
     }
-    public var `linear_accel_min`: Double {
-        get { `get_param_min`(3) }
-        set { `set_param_min`(3, newValue) }
+    public var `linearAccelMin`: Double {
+        get { `getParamMin`(3) }
+        set { `setParamMin`(3, newValue) }
     }
-    public var `linear_accel_max`: Double {
-        get { `get_param_max`(3) }
-        set { `set_param_max`(3, newValue) }
+    public var `linearAccelMax`: Double {
+        get { `getParamMax`(3) }
+        set { `setParamMax`(3, newValue) }
     }
-    public var `linear_accel_curve`: Curve? {
-        get { `get_param_curve`(3) }
-        set { `set_param_curve`(3, newValue) }
+    public var `linearAccelCurve`: Curve? {
+        get { `getParamCurve`(3) }
+        set { `setParamCurve`(3, newValue) }
     }
-    public var `radial_accel_min`: Double {
-        get { `get_param_min`(4) }
-        set { `set_param_min`(4, newValue) }
+    public var `radialAccelMin`: Double {
+        get { `getParamMin`(4) }
+        set { `setParamMin`(4, newValue) }
     }
-    public var `radial_accel_max`: Double {
-        get { `get_param_max`(4) }
-        set { `set_param_max`(4, newValue) }
+    public var `radialAccelMax`: Double {
+        get { `getParamMax`(4) }
+        set { `setParamMax`(4, newValue) }
     }
-    public var `radial_accel_curve`: Curve? {
-        get { `get_param_curve`(4) }
-        set { `set_param_curve`(4, newValue) }
+    public var `radialAccelCurve`: Curve? {
+        get { `getParamCurve`(4) }
+        set { `setParamCurve`(4, newValue) }
     }
-    public var `tangential_accel_min`: Double {
-        get { `get_param_min`(5) }
-        set { `set_param_min`(5, newValue) }
+    public var `tangentialAccelMin`: Double {
+        get { `getParamMin`(5) }
+        set { `setParamMin`(5, newValue) }
     }
-    public var `tangential_accel_max`: Double {
-        get { `get_param_max`(5) }
-        set { `set_param_max`(5, newValue) }
+    public var `tangentialAccelMax`: Double {
+        get { `getParamMax`(5) }
+        set { `setParamMax`(5, newValue) }
     }
-    public var `tangential_accel_curve`: Curve? {
-        get { `get_param_curve`(5) }
-        set { `set_param_curve`(5, newValue) }
+    public var `tangentialAccelCurve`: Curve? {
+        get { `getParamCurve`(5) }
+        set { `setParamCurve`(5, newValue) }
     }
-    public var `damping_min`: Double {
-        get { `get_param_min`(6) }
-        set { `set_param_min`(6, newValue) }
+    public var `dampingMin`: Double {
+        get { `getParamMin`(6) }
+        set { `setParamMin`(6, newValue) }
     }
-    public var `damping_max`: Double {
-        get { `get_param_max`(6) }
-        set { `set_param_max`(6, newValue) }
+    public var `dampingMax`: Double {
+        get { `getParamMax`(6) }
+        set { `setParamMax`(6, newValue) }
     }
-    public var `damping_curve`: Curve? {
-        get { `get_param_curve`(6) }
-        set { `set_param_curve`(6, newValue) }
+    public var `dampingCurve`: Curve? {
+        get { `getParamCurve`(6) }
+        set { `setParamCurve`(6, newValue) }
     }
-    public var `angle_min`: Double {
-        get { `get_param_min`(7) }
-        set { `set_param_min`(7, newValue) }
+    public var `angleMin`: Double {
+        get { `getParamMin`(7) }
+        set { `setParamMin`(7, newValue) }
     }
-    public var `angle_max`: Double {
-        get { `get_param_max`(7) }
-        set { `set_param_max`(7, newValue) }
+    public var `angleMax`: Double {
+        get { `getParamMax`(7) }
+        set { `setParamMax`(7, newValue) }
     }
-    public var `angle_curve`: Curve? {
-        get { `get_param_curve`(7) }
-        set { `set_param_curve`(7, newValue) }
+    public var `angleCurve`: Curve? {
+        get { `getParamCurve`(7) }
+        set { `setParamCurve`(7, newValue) }
     }
-    public var `scale_amount_min`: Double {
-        get { `get_param_min`(8) }
-        set { `set_param_min`(8, newValue) }
+    public var `scaleAmountMin`: Double {
+        get { `getParamMin`(8) }
+        set { `setParamMin`(8, newValue) }
     }
-    public var `scale_amount_max`: Double {
-        get { `get_param_max`(8) }
-        set { `set_param_max`(8, newValue) }
+    public var `scaleAmountMax`: Double {
+        get { `getParamMax`(8) }
+        set { `setParamMax`(8, newValue) }
     }
-    public var `scale_amount_curve`: Curve? {
-        get { `get_param_curve`(8) }
-        set { `set_param_curve`(8, newValue) }
+    public var `scaleAmountCurve`: Curve? {
+        get { `getParamCurve`(8) }
+        set { `setParamCurve`(8, newValue) }
     }
-    public var `split_scale`: Bool {
-        get { `get_split_scale`() }
-        set { `set_split_scale`(newValue) }
+    public var `splitScale`: Bool {
+        get { `getSplitScale`() }
+        set { `setSplitScale`(newValue) }
     }
-    public var `scale_curve_x`: Curve? {
-        get { `get_scale_curve_x`() }
-        set { `set_scale_curve_x`(newValue) }
+    public var `scaleCurveX`: Curve? {
+        get { `getScaleCurveX`() }
+        set { `setScaleCurveX`(newValue) }
     }
-    public var `scale_curve_y`: Curve? {
-        get { `get_scale_curve_y`() }
-        set { `set_scale_curve_y`(newValue) }
+    public var `scaleCurveY`: Curve? {
+        get { `getScaleCurveY`() }
+        set { `setScaleCurveY`(newValue) }
     }
-    public var `scale_curve_z`: Curve? {
-        get { `get_scale_curve_z`() }
-        set { `set_scale_curve_z`(newValue) }
+    public var `scaleCurveZ`: Curve? {
+        get { `getScaleCurveZ`() }
+        set { `setScaleCurveZ`(newValue) }
     }
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
-    public var `color_ramp`: Gradient? {
-        get { `get_color_ramp`() }
-        set { `set_color_ramp`(newValue) }
+    public var `colorRamp`: Gradient? {
+        get { `getColorRamp`() }
+        set { `setColorRamp`(newValue) }
     }
-    public var `color_initial_ramp`: Gradient? {
-        get { `get_color_initial_ramp`() }
-        set { `set_color_initial_ramp`(newValue) }
+    public var `colorInitialRamp`: Gradient? {
+        get { `getColorInitialRamp`() }
+        set { `setColorInitialRamp`(newValue) }
     }
-    public var `hue_variation_min`: Double {
-        get { `get_param_min`(9) }
-        set { `set_param_min`(9, newValue) }
+    public var `hueVariationMin`: Double {
+        get { `getParamMin`(9) }
+        set { `setParamMin`(9, newValue) }
     }
-    public var `hue_variation_max`: Double {
-        get { `get_param_max`(9) }
-        set { `set_param_max`(9, newValue) }
+    public var `hueVariationMax`: Double {
+        get { `getParamMax`(9) }
+        set { `setParamMax`(9, newValue) }
     }
-    public var `hue_variation_curve`: Curve? {
-        get { `get_param_curve`(9) }
-        set { `set_param_curve`(9, newValue) }
+    public var `hueVariationCurve`: Curve? {
+        get { `getParamCurve`(9) }
+        set { `setParamCurve`(9, newValue) }
     }
-    public var `anim_speed_min`: Double {
-        get { `get_param_min`(10) }
-        set { `set_param_min`(10, newValue) }
+    public var `animSpeedMin`: Double {
+        get { `getParamMin`(10) }
+        set { `setParamMin`(10, newValue) }
     }
-    public var `anim_speed_max`: Double {
-        get { `get_param_max`(10) }
-        set { `set_param_max`(10, newValue) }
+    public var `animSpeedMax`: Double {
+        get { `getParamMax`(10) }
+        set { `setParamMax`(10, newValue) }
     }
-    public var `anim_speed_curve`: Curve? {
-        get { `get_param_curve`(10) }
-        set { `set_param_curve`(10, newValue) }
+    public var `animSpeedCurve`: Curve? {
+        get { `getParamCurve`(10) }
+        set { `setParamCurve`(10, newValue) }
     }
-    public var `anim_offset_min`: Double {
-        get { `get_param_min`(11) }
-        set { `set_param_min`(11, newValue) }
+    public var `animOffsetMin`: Double {
+        get { `getParamMin`(11) }
+        set { `setParamMin`(11, newValue) }
     }
-    public var `anim_offset_max`: Double {
-        get { `get_param_max`(11) }
-        set { `set_param_max`(11, newValue) }
+    public var `animOffsetMax`: Double {
+        get { `getParamMax`(11) }
+        set { `setParamMax`(11, newValue) }
     }
-    public var `anim_offset_curve`: Curve? {
-        get { `get_param_curve`(11) }
-        set { `set_param_curve`(11, newValue) }
+    public var `animOffsetCurve`: Curve? {
+        get { `getParamCurve`(11) }
+        set { `setParamCurve`(11, newValue) }
     }
 }
 extension CSGBox3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension CSGCylinder3D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
     public var `sides`: Int64 {
-        get { `get_sides`() }
-        set { `set_sides`(newValue) }
+        get { `getSides`() }
+        set { `setSides`(newValue) }
     }
     public var `cone`: Bool {
-        get { `is_cone`() }
-        set { `set_cone`(newValue) }
+        get { `isCone`() }
+        set { `setCone`(newValue) }
     }
-    public var `smooth_faces`: Bool {
-        get { `get_smooth_faces`() }
-        set { `set_smooth_faces`(newValue) }
+    public var `smoothFaces`: Bool {
+        get { `getSmoothFaces`() }
+        set { `setSmoothFaces`(newValue) }
     }
 }
 extension CSGPolygon3D {
     public var `polygon`: GodotPackedVector2Array {
-        get { `get_polygon`() }
-        set { `set_polygon`(newValue) }
+        get { `getPolygon`() }
+        set { `setPolygon`(newValue) }
     }
     public var `mode`: CSGPolygon3D.Mode {
-        get { `get_mode`() }
-        set { `set_mode`(newValue) }
+        get { `getMode`() }
+        set { `setMode`(newValue) }
     }
     public var `depth`: Double {
-        get { `get_depth`() }
-        set { `set_depth`(newValue) }
+        get { `getDepth`() }
+        set { `setDepth`(newValue) }
     }
-    public var `spin_degrees`: Double {
-        get { `get_spin_degrees`() }
-        set { `set_spin_degrees`(newValue) }
+    public var `spinDegrees`: Double {
+        get { `getSpinDegrees`() }
+        set { `setSpinDegrees`(newValue) }
     }
-    public var `spin_sides`: Int64 {
-        get { `get_spin_sides`() }
-        set { `set_spin_sides`(newValue) }
+    public var `spinSides`: Int64 {
+        get { `getSpinSides`() }
+        set { `setSpinSides`(newValue) }
     }
-    public var `path_node`: GodotNodePath {
-        get { `get_path_node`() }
-        set { `set_path_node`(newValue) }
+    public var `pathNode`: GodotNodePath {
+        get { `getPathNode`() }
+        set { `setPathNode`(newValue) }
     }
-    public var `path_interval_type`: CSGPolygon3D.PathIntervalType {
-        get { `get_path_interval_type`() }
-        set { `set_path_interval_type`(newValue) }
+    public var `pathIntervalType`: CSGPolygon3D.PathIntervalType {
+        get { `getPathIntervalType`() }
+        set { `setPathIntervalType`(newValue) }
     }
-    public var `path_interval`: Double {
-        get { `get_path_interval`() }
-        set { `set_path_interval`(newValue) }
+    public var `pathInterval`: Double {
+        get { `getPathInterval`() }
+        set { `setPathInterval`(newValue) }
     }
-    public var `path_simplify_angle`: Double {
-        get { `get_path_simplify_angle`() }
-        set { `set_path_simplify_angle`(newValue) }
+    public var `pathSimplifyAngle`: Double {
+        get { `getPathSimplifyAngle`() }
+        set { `setPathSimplifyAngle`(newValue) }
     }
-    public var `path_rotation`: CSGPolygon3D.PathRotation {
-        get { `get_path_rotation`() }
-        set { `set_path_rotation`(newValue) }
+    public var `pathRotation`: CSGPolygon3D.PathRotation {
+        get { `getPathRotation`() }
+        set { `setPathRotation`(newValue) }
     }
-    public var `path_rotation_accurate`: Bool {
-        get { `get_path_rotation_accurate`() }
-        set { `set_path_rotation_accurate`(newValue) }
+    public var `pathRotationAccurate`: Bool {
+        get { `getPathRotationAccurate`() }
+        set { `setPathRotationAccurate`(newValue) }
     }
-    public var `path_local`: Bool {
-        get { `is_path_local`() }
-        set { `set_path_local`(newValue) }
+    public var `pathLocal`: Bool {
+        get { `isPathLocal`() }
+        set { `setPathLocal`(newValue) }
     }
-    public var `path_continuous_u`: Bool {
-        get { `is_path_continuous_u`() }
-        set { `set_path_continuous_u`(newValue) }
+    public var `pathContinuousU`: Bool {
+        get { `isPathContinuousU`() }
+        set { `setPathContinuousU`(newValue) }
     }
-    public var `path_u_distance`: Double {
-        get { `get_path_u_distance`() }
-        set { `set_path_u_distance`(newValue) }
+    public var `pathUDistance`: Double {
+        get { `getPathUDistance`() }
+        set { `setPathUDistance`(newValue) }
     }
-    public var `path_joined`: Bool {
-        get { `is_path_joined`() }
-        set { `set_path_joined`(newValue) }
+    public var `pathJoined`: Bool {
+        get { `isPathJoined`() }
+        set { `setPathJoined`(newValue) }
     }
-    public var `smooth_faces`: Bool {
-        get { `get_smooth_faces`() }
-        set { `set_smooth_faces`(newValue) }
+    public var `smoothFaces`: Bool {
+        get { `getSmoothFaces`() }
+        set { `setSmoothFaces`(newValue) }
     }
 }
 extension CSGPrimitive3D {
-    public var `flip_faces`: Bool {
-        get { `get_flip_faces`() }
-        set { `set_flip_faces`(newValue) }
+    public var `flipFaces`: Bool {
+        get { `getFlipFaces`() }
+        set { `setFlipFaces`(newValue) }
     }
 }
 extension CSGShape3D {
     public var `autosmooth`: Bool {
-        get { `is_autosmooth`() }
-        set { `set_autosmooth`(newValue) }
+        get { `isAutosmooth`() }
+        set { `setAutosmooth`(newValue) }
     }
-    public var `smoothing_angle`: Double {
-        get { `get_smoothing_angle`() }
-        set { `set_smoothing_angle`(newValue) }
+    public var `smoothingAngle`: Double {
+        get { `getSmoothingAngle`() }
+        set { `setSmoothingAngle`(newValue) }
     }
     public var `operation`: CSGShape3D.Operation {
-        get { `get_operation`() }
-        set { `set_operation`(newValue) }
+        get { `getOperation`() }
+        set { `setOperation`(newValue) }
     }
     public var `snap`: Double {
-        get { `get_snap`() }
-        set { `set_snap`(newValue) }
+        get { `getSnap`() }
+        set { `setSnap`(newValue) }
     }
-    public var `calculate_tangents`: Bool {
-        get { `is_calculating_tangents`() }
-        set { `set_calculate_tangents`(newValue) }
+    public var `calculateTangents`: Bool {
+        get { `isCalculatingTangents`() }
+        set { `setCalculateTangents`(newValue) }
     }
-    public var `use_collision`: Bool {
-        get { `is_using_collision`() }
-        set { `set_use_collision`(newValue) }
+    public var `useCollision`: Bool {
+        get { `isUsingCollision`() }
+        set { `setUseCollision`(newValue) }
     }
-    public var `collision_layer`: Int64 {
-        get { `get_collision_layer`() }
-        set { `set_collision_layer`(newValue) }
+    public var `collisionLayer`: Int64 {
+        get { `getCollisionLayer`() }
+        set { `setCollisionLayer`(newValue) }
     }
-    public var `collision_mask`: Int64 {
-        get { `get_collision_mask`() }
-        set { `set_collision_mask`(newValue) }
+    public var `collisionMask`: Int64 {
+        get { `getCollisionMask`() }
+        set { `setCollisionMask`(newValue) }
     }
-    public var `collision_priority`: Double {
-        get { `get_collision_priority`() }
-        set { `set_collision_priority`(newValue) }
+    public var `collisionPriority`: Double {
+        get { `getCollisionPriority`() }
+        set { `setCollisionPriority`(newValue) }
     }
 }
 extension CSGSphere3D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
-    public var `radial_segments`: Int64 {
-        get { `get_radial_segments`() }
-        set { `set_radial_segments`(newValue) }
+    public var `radialSegments`: Int64 {
+        get { `getRadialSegments`() }
+        set { `setRadialSegments`(newValue) }
     }
     public var `rings`: Int64 {
-        get { `get_rings`() }
-        set { `set_rings`(newValue) }
+        get { `getRings`() }
+        set { `setRings`(newValue) }
     }
-    public var `smooth_faces`: Bool {
-        get { `get_smooth_faces`() }
-        set { `set_smooth_faces`(newValue) }
+    public var `smoothFaces`: Bool {
+        get { `getSmoothFaces`() }
+        set { `setSmoothFaces`(newValue) }
     }
 }
 extension CSGTorus3D {
-    public var `inner_radius`: Double {
-        get { `get_inner_radius`() }
-        set { `set_inner_radius`(newValue) }
+    public var `innerRadius`: Double {
+        get { `getInnerRadius`() }
+        set { `setInnerRadius`(newValue) }
     }
-    public var `outer_radius`: Double {
-        get { `get_outer_radius`() }
-        set { `set_outer_radius`(newValue) }
+    public var `outerRadius`: Double {
+        get { `getOuterRadius`() }
+        set { `setOuterRadius`(newValue) }
     }
     public var `sides`: Int64 {
-        get { `get_sides`() }
-        set { `set_sides`(newValue) }
+        get { `getSides`() }
+        set { `setSides`(newValue) }
     }
-    public var `ring_sides`: Int64 {
-        get { `get_ring_sides`() }
-        set { `set_ring_sides`(newValue) }
+    public var `ringSides`: Int64 {
+        get { `getRingSides`() }
+        set { `setRingSides`(newValue) }
     }
-    public var `smooth_faces`: Bool {
-        get { `get_smooth_faces`() }
-        set { `set_smooth_faces`(newValue) }
+    public var `smoothFaces`: Bool {
+        get { `getSmoothFaces`() }
+        set { `setSmoothFaces`(newValue) }
     }
 }
 extension Camera2D {
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
-    public var `anchor_mode`: Camera2D.AnchorMode {
-        get { `get_anchor_mode`() }
-        set { `set_anchor_mode`(newValue) }
+    public var `anchorMode`: Camera2D.AnchorMode {
+        get { `getAnchorMode`() }
+        set { `setAnchorMode`(newValue) }
     }
-    public var `ignore_rotation`: Bool {
-        get { `is_ignoring_rotation`() }
-        set { `set_ignore_rotation`(newValue) }
+    public var `ignoreRotation`: Bool {
+        get { `isIgnoringRotation`() }
+        set { `setIgnoreRotation`(newValue) }
     }
     public var `enabled`: Bool {
-        get { `is_enabled`() }
-        set { `set_enabled`(newValue) }
+        get { `isEnabled`() }
+        set { `setEnabled`(newValue) }
     }
     @inlinable
     public var `zoom`: Vector2 {
-        get { `get_zoom`() }
-        set { `set_zoom`(newValue) }
+        get { `getZoom`() }
+        set { `setZoom`(newValue) }
     }
-    public var `process_callback`: Camera2D.Camera2DProcessCallback {
-        get { `get_process_callback`() }
-        set { `set_process_callback`(newValue) }
+    public var `processCallback`: Camera2D.Camera2DProcessCallback {
+        get { `getProcessCallback`() }
+        set { `setProcessCallback`(newValue) }
     }
-    public var `limit_enabled`: Bool {
-        get { `is_limit_enabled`() }
-        set { `set_limit_enabled`(newValue) }
+    public var `limitEnabled`: Bool {
+        get { `isLimitEnabled`() }
+        set { `setLimitEnabled`(newValue) }
     }
-    public var `limit_left`: Int64 {
-        get { `get_limit`(0) }
-        set { `set_limit`(0, newValue) }
+    public var `limitLeft`: Int64 {
+        get { `getLimit`(0) }
+        set { `setLimit`(0, newValue) }
     }
-    public var `limit_top`: Int64 {
-        get { `get_limit`(1) }
-        set { `set_limit`(1, newValue) }
+    public var `limitTop`: Int64 {
+        get { `getLimit`(1) }
+        set { `setLimit`(1, newValue) }
     }
-    public var `limit_right`: Int64 {
-        get { `get_limit`(2) }
-        set { `set_limit`(2, newValue) }
+    public var `limitRight`: Int64 {
+        get { `getLimit`(2) }
+        set { `setLimit`(2, newValue) }
     }
-    public var `limit_bottom`: Int64 {
-        get { `get_limit`(3) }
-        set { `set_limit`(3, newValue) }
+    public var `limitBottom`: Int64 {
+        get { `getLimit`(3) }
+        set { `setLimit`(3, newValue) }
     }
-    public var `limit_smoothed`: Bool {
-        get { `is_limit_smoothing_enabled`() }
-        set { `set_limit_smoothing_enabled`(newValue) }
+    public var `limitSmoothed`: Bool {
+        get { `isLimitSmoothingEnabled`() }
+        set { `setLimitSmoothingEnabled`(newValue) }
     }
-    public var `position_smoothing_enabled`: Bool {
-        get { `is_position_smoothing_enabled`() }
-        set { `set_position_smoothing_enabled`(newValue) }
+    public var `positionSmoothingEnabled`: Bool {
+        get { `isPositionSmoothingEnabled`() }
+        set { `setPositionSmoothingEnabled`(newValue) }
     }
-    public var `position_smoothing_speed`: Double {
-        get { `get_position_smoothing_speed`() }
-        set { `set_position_smoothing_speed`(newValue) }
+    public var `positionSmoothingSpeed`: Double {
+        get { `getPositionSmoothingSpeed`() }
+        set { `setPositionSmoothingSpeed`(newValue) }
     }
-    public var `rotation_smoothing_enabled`: Bool {
-        get { `is_rotation_smoothing_enabled`() }
-        set { `set_rotation_smoothing_enabled`(newValue) }
+    public var `rotationSmoothingEnabled`: Bool {
+        get { `isRotationSmoothingEnabled`() }
+        set { `setRotationSmoothingEnabled`(newValue) }
     }
-    public var `rotation_smoothing_speed`: Double {
-        get { `get_rotation_smoothing_speed`() }
-        set { `set_rotation_smoothing_speed`(newValue) }
+    public var `rotationSmoothingSpeed`: Double {
+        get { `getRotationSmoothingSpeed`() }
+        set { `setRotationSmoothingSpeed`(newValue) }
     }
-    public var `drag_horizontal_enabled`: Bool {
-        get { `is_drag_horizontal_enabled`() }
-        set { `set_drag_horizontal_enabled`(newValue) }
+    public var `dragHorizontalEnabled`: Bool {
+        get { `isDragHorizontalEnabled`() }
+        set { `setDragHorizontalEnabled`(newValue) }
     }
-    public var `drag_vertical_enabled`: Bool {
-        get { `is_drag_vertical_enabled`() }
-        set { `set_drag_vertical_enabled`(newValue) }
+    public var `dragVerticalEnabled`: Bool {
+        get { `isDragVerticalEnabled`() }
+        set { `setDragVerticalEnabled`(newValue) }
     }
-    public var `drag_horizontal_offset`: Double {
-        get { `get_drag_horizontal_offset`() }
-        set { `set_drag_horizontal_offset`(newValue) }
+    public var `dragHorizontalOffset`: Double {
+        get { `getDragHorizontalOffset`() }
+        set { `setDragHorizontalOffset`(newValue) }
     }
-    public var `drag_vertical_offset`: Double {
-        get { `get_drag_vertical_offset`() }
-        set { `set_drag_vertical_offset`(newValue) }
+    public var `dragVerticalOffset`: Double {
+        get { `getDragVerticalOffset`() }
+        set { `setDragVerticalOffset`(newValue) }
     }
-    public var `drag_left_margin`: Double {
-        get { `get_drag_margin`(0) }
-        set { `set_drag_margin`(0, newValue) }
+    public var `dragLeftMargin`: Double {
+        get { `getDragMargin`(0) }
+        set { `setDragMargin`(0, newValue) }
     }
-    public var `drag_top_margin`: Double {
-        get { `get_drag_margin`(1) }
-        set { `set_drag_margin`(1, newValue) }
+    public var `dragTopMargin`: Double {
+        get { `getDragMargin`(1) }
+        set { `setDragMargin`(1, newValue) }
     }
-    public var `drag_right_margin`: Double {
-        get { `get_drag_margin`(2) }
-        set { `set_drag_margin`(2, newValue) }
+    public var `dragRightMargin`: Double {
+        get { `getDragMargin`(2) }
+        set { `setDragMargin`(2, newValue) }
     }
-    public var `drag_bottom_margin`: Double {
-        get { `get_drag_margin`(3) }
-        set { `set_drag_margin`(3, newValue) }
+    public var `dragBottomMargin`: Double {
+        get { `getDragMargin`(3) }
+        set { `setDragMargin`(3, newValue) }
     }
-    public var `editor_draw_screen`: Bool {
-        get { `is_screen_drawing_enabled`() }
-        set { `set_screen_drawing_enabled`(newValue) }
+    public var `editorDrawScreen`: Bool {
+        get { `isScreenDrawingEnabled`() }
+        set { `setScreenDrawingEnabled`(newValue) }
     }
-    public var `editor_draw_limits`: Bool {
-        get { `is_limit_drawing_enabled`() }
-        set { `set_limit_drawing_enabled`(newValue) }
+    public var `editorDrawLimits`: Bool {
+        get { `isLimitDrawingEnabled`() }
+        set { `setLimitDrawingEnabled`(newValue) }
     }
-    public var `editor_draw_drag_margin`: Bool {
-        get { `is_margin_drawing_enabled`() }
-        set { `set_margin_drawing_enabled`(newValue) }
+    public var `editorDrawDragMargin`: Bool {
+        get { `isMarginDrawingEnabled`() }
+        set { `setMarginDrawingEnabled`(newValue) }
     }
 }
 extension Camera3D {
-    public var `keep_aspect`: Camera3D.KeepAspect {
-        get { `get_keep_aspect_mode`() }
-        set { `set_keep_aspect_mode`(newValue) }
+    public var `keepAspect`: Camera3D.KeepAspect {
+        get { `getKeepAspectMode`() }
+        set { `setKeepAspectMode`(newValue) }
     }
-    public var `cull_mask`: Int64 {
-        get { `get_cull_mask`() }
-        set { `set_cull_mask`(newValue) }
+    public var `cullMask`: Int64 {
+        get { `getCullMask`() }
+        set { `setCullMask`(newValue) }
     }
     public var `environment`: Environment? {
-        get { `get_environment`() }
-        set { `set_environment`(newValue) }
+        get { `getEnvironment`() }
+        set { `setEnvironment`(newValue) }
     }
     public var `compositor`: Compositor? {
-        get { `get_compositor`() }
-        set { `set_compositor`(newValue) }
+        get { `getCompositor`() }
+        set { `setCompositor`(newValue) }
     }
-    public var `h_offset`: Double {
-        get { `get_h_offset`() }
-        set { `set_h_offset`(newValue) }
+    public var `hOffset`: Double {
+        get { `getHOffset`() }
+        set { `setHOffset`(newValue) }
     }
-    public var `v_offset`: Double {
-        get { `get_v_offset`() }
-        set { `set_v_offset`(newValue) }
+    public var `vOffset`: Double {
+        get { `getVOffset`() }
+        set { `setVOffset`(newValue) }
     }
-    public var `doppler_tracking`: Camera3D.DopplerTracking {
-        get { `get_doppler_tracking`() }
-        set { `set_doppler_tracking`(newValue) }
+    public var `dopplerTracking`: Camera3D.DopplerTracking {
+        get { `getDopplerTracking`() }
+        set { `setDopplerTracking`(newValue) }
     }
     public var `projection`: Camera3D.ProjectionType {
-        get { `get_projection`() }
-        set { `set_projection`(newValue) }
+        get { `getProjection`() }
+        set { `setProjection`(newValue) }
     }
     public var `current`: Bool {
-        get { `is_current`() }
-        set { `set_current`(newValue) }
+        get { `isCurrent`() }
+        set { `setCurrent`(newValue) }
     }
     public var `fov`: Double {
-        get { `get_fov`() }
-        set { `set_fov`(newValue) }
+        get { `getFov`() }
+        set { `setFov`(newValue) }
     }
     public var `size`: Double {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     @inlinable
-    public var `frustum_offset`: Vector2 {
-        get { `get_frustum_offset`() }
-        set { `set_frustum_offset`(newValue) }
+    public var `frustumOffset`: Vector2 {
+        get { `getFrustumOffset`() }
+        set { `setFrustumOffset`(newValue) }
     }
     public var `near`: Double {
-        get { `get_near`() }
-        set { `set_near`(newValue) }
+        get { `getNear`() }
+        set { `setNear`(newValue) }
     }
     public var `far`: Double {
-        get { `get_far`() }
-        set { `set_far`(newValue) }
+        get { `getFar`() }
+        set { `setFar`(newValue) }
     }
 }
 extension CameraAttributes {
-    public var `exposure_sensitivity`: Double {
-        get { `get_exposure_sensitivity`() }
-        set { `set_exposure_sensitivity`(newValue) }
+    public var `exposureSensitivity`: Double {
+        get { `getExposureSensitivity`() }
+        set { `setExposureSensitivity`(newValue) }
     }
-    public var `exposure_multiplier`: Double {
-        get { `get_exposure_multiplier`() }
-        set { `set_exposure_multiplier`(newValue) }
+    public var `exposureMultiplier`: Double {
+        get { `getExposureMultiplier`() }
+        set { `setExposureMultiplier`(newValue) }
     }
-    public var `auto_exposure_enabled`: Bool {
-        get { `is_auto_exposure_enabled`() }
-        set { `set_auto_exposure_enabled`(newValue) }
+    public var `autoExposureEnabled`: Bool {
+        get { `isAutoExposureEnabled`() }
+        set { `setAutoExposureEnabled`(newValue) }
     }
-    public var `auto_exposure_scale`: Double {
-        get { `get_auto_exposure_scale`() }
-        set { `set_auto_exposure_scale`(newValue) }
+    public var `autoExposureScale`: Double {
+        get { `getAutoExposureScale`() }
+        set { `setAutoExposureScale`(newValue) }
     }
-    public var `auto_exposure_speed`: Double {
-        get { `get_auto_exposure_speed`() }
-        set { `set_auto_exposure_speed`(newValue) }
+    public var `autoExposureSpeed`: Double {
+        get { `getAutoExposureSpeed`() }
+        set { `setAutoExposureSpeed`(newValue) }
     }
 }
 extension CameraAttributesPhysical {
-    public var `frustum_focus_distance`: Double {
-        get { `get_focus_distance`() }
-        set { `set_focus_distance`(newValue) }
+    public var `frustumFocusDistance`: Double {
+        get { `getFocusDistance`() }
+        set { `setFocusDistance`(newValue) }
     }
-    public var `frustum_focal_length`: Double {
-        get { `get_focal_length`() }
-        set { `set_focal_length`(newValue) }
+    public var `frustumFocalLength`: Double {
+        get { `getFocalLength`() }
+        set { `setFocalLength`(newValue) }
     }
-    public var `frustum_near`: Double {
-        get { `get_near`() }
-        set { `set_near`(newValue) }
+    public var `frustumNear`: Double {
+        get { `getNear`() }
+        set { `setNear`(newValue) }
     }
-    public var `frustum_far`: Double {
-        get { `get_far`() }
-        set { `set_far`(newValue) }
+    public var `frustumFar`: Double {
+        get { `getFar`() }
+        set { `setFar`(newValue) }
     }
-    public var `exposure_aperture`: Double {
-        get { `get_aperture`() }
-        set { `set_aperture`(newValue) }
+    public var `exposureAperture`: Double {
+        get { `getAperture`() }
+        set { `setAperture`(newValue) }
     }
-    public var `exposure_shutter_speed`: Double {
-        get { `get_shutter_speed`() }
-        set { `set_shutter_speed`(newValue) }
+    public var `exposureShutterSpeed`: Double {
+        get { `getShutterSpeed`() }
+        set { `setShutterSpeed`(newValue) }
     }
-    public var `auto_exposure_min_exposure_value`: Double {
-        get { `get_auto_exposure_min_exposure_value`() }
-        set { `set_auto_exposure_min_exposure_value`(newValue) }
+    public var `autoExposureMinExposureValue`: Double {
+        get { `getAutoExposureMinExposureValue`() }
+        set { `setAutoExposureMinExposureValue`(newValue) }
     }
-    public var `auto_exposure_max_exposure_value`: Double {
-        get { `get_auto_exposure_max_exposure_value`() }
-        set { `set_auto_exposure_max_exposure_value`(newValue) }
+    public var `autoExposureMaxExposureValue`: Double {
+        get { `getAutoExposureMaxExposureValue`() }
+        set { `setAutoExposureMaxExposureValue`(newValue) }
     }
 }
 extension CameraAttributesPractical {
-    public var `dof_blur_far_enabled`: Bool {
-        get { `is_dof_blur_far_enabled`() }
-        set { `set_dof_blur_far_enabled`(newValue) }
+    public var `dofBlurFarEnabled`: Bool {
+        get { `isDofBlurFarEnabled`() }
+        set { `setDofBlurFarEnabled`(newValue) }
     }
-    public var `dof_blur_far_distance`: Double {
-        get { `get_dof_blur_far_distance`() }
-        set { `set_dof_blur_far_distance`(newValue) }
+    public var `dofBlurFarDistance`: Double {
+        get { `getDofBlurFarDistance`() }
+        set { `setDofBlurFarDistance`(newValue) }
     }
-    public var `dof_blur_far_transition`: Double {
-        get { `get_dof_blur_far_transition`() }
-        set { `set_dof_blur_far_transition`(newValue) }
+    public var `dofBlurFarTransition`: Double {
+        get { `getDofBlurFarTransition`() }
+        set { `setDofBlurFarTransition`(newValue) }
     }
-    public var `dof_blur_near_enabled`: Bool {
-        get { `is_dof_blur_near_enabled`() }
-        set { `set_dof_blur_near_enabled`(newValue) }
+    public var `dofBlurNearEnabled`: Bool {
+        get { `isDofBlurNearEnabled`() }
+        set { `setDofBlurNearEnabled`(newValue) }
     }
-    public var `dof_blur_near_distance`: Double {
-        get { `get_dof_blur_near_distance`() }
-        set { `set_dof_blur_near_distance`(newValue) }
+    public var `dofBlurNearDistance`: Double {
+        get { `getDofBlurNearDistance`() }
+        set { `setDofBlurNearDistance`(newValue) }
     }
-    public var `dof_blur_near_transition`: Double {
-        get { `get_dof_blur_near_transition`() }
-        set { `set_dof_blur_near_transition`(newValue) }
+    public var `dofBlurNearTransition`: Double {
+        get { `getDofBlurNearTransition`() }
+        set { `setDofBlurNearTransition`(newValue) }
     }
-    public var `dof_blur_amount`: Double {
-        get { `get_dof_blur_amount`() }
-        set { `set_dof_blur_amount`(newValue) }
+    public var `dofBlurAmount`: Double {
+        get { `getDofBlurAmount`() }
+        set { `setDofBlurAmount`(newValue) }
     }
-    public var `auto_exposure_min_sensitivity`: Double {
-        get { `get_auto_exposure_min_sensitivity`() }
-        set { `set_auto_exposure_min_sensitivity`(newValue) }
+    public var `autoExposureMinSensitivity`: Double {
+        get { `getAutoExposureMinSensitivity`() }
+        set { `setAutoExposureMinSensitivity`(newValue) }
     }
-    public var `auto_exposure_max_sensitivity`: Double {
-        get { `get_auto_exposure_max_sensitivity`() }
-        set { `set_auto_exposure_max_sensitivity`(newValue) }
+    public var `autoExposureMaxSensitivity`: Double {
+        get { `getAutoExposureMaxSensitivity`() }
+        set { `setAutoExposureMaxSensitivity`(newValue) }
     }
 }
 extension CameraFeed {
-    public var `feed_is_active`: Bool {
-        get { `is_active`() }
-        set { `set_active`(newValue) }
+    public var `feedIsActive`: Bool {
+        get { `isActive`() }
+        set { `setActive`(newValue) }
     }
     @inlinable
-    public var `feed_transform`: Transform2D {
-        get { `get_transform`() }
-        set { `set_transform`(newValue) }
+    public var `feedTransform`: Transform2D {
+        get { `getTransform`() }
+        set { `setTransform`(newValue) }
     }
     public var `formats`: GodotArray {
-        get { `get_formats`() }
+        get { `getFormats`() }
     }
 }
 extension CameraServer {
-    public var `monitoring_feeds`: Bool {
-        get { `is_monitoring_feeds`() }
-        set { `set_monitoring_feeds`(newValue) }
+    public var `monitoringFeeds`: Bool {
+        get { `isMonitoringFeeds`() }
+        set { `setMonitoringFeeds`(newValue) }
     }
 }
 extension CameraTexture {
-    public var `camera_feed_id`: Int64 {
-        get { `get_camera_feed_id`() }
-        set { `set_camera_feed_id`(newValue) }
+    public var `cameraFeedId`: Int64 {
+        get { `getCameraFeedId`() }
+        set { `setCameraFeedId`(newValue) }
     }
-    public var `which_feed`: CameraServer.FeedImage {
-        get { `get_which_feed`() }
-        set { `set_which_feed`(newValue) }
+    public var `whichFeed`: CameraServer.FeedImage {
+        get { `getWhichFeed`() }
+        set { `setWhichFeed`(newValue) }
     }
-    public var `camera_is_active`: Bool {
-        get { `get_camera_active`() }
-        set { `set_camera_active`(newValue) }
+    public var `cameraIsActive`: Bool {
+        get { `getCameraActive`() }
+        set { `setCameraActive`(newValue) }
     }
 }
 extension CanvasGroup {
-    public var `fit_margin`: Double {
-        get { `get_fit_margin`() }
-        set { `set_fit_margin`(newValue) }
+    public var `fitMargin`: Double {
+        get { `getFitMargin`() }
+        set { `setFitMargin`(newValue) }
     }
-    public var `clear_margin`: Double {
-        get { `get_clear_margin`() }
-        set { `set_clear_margin`(newValue) }
+    public var `clearMargin`: Double {
+        get { `getClearMargin`() }
+        set { `setClearMargin`(newValue) }
     }
-    public var `use_mipmaps`: Bool {
-        get { `is_using_mipmaps`() }
-        set { `set_use_mipmaps`(newValue) }
+    public var `useMipmaps`: Bool {
+        get { `isUsingMipmaps`() }
+        set { `setUseMipmaps`(newValue) }
     }
 }
 extension CanvasItem {
     public var `visible`: Bool {
-        get { `is_visible`() }
-        set { `set_visible`(newValue) }
+        get { `isVisible`() }
+        set { `setVisible`(newValue) }
     }
     @inlinable
     public var `modulate`: Color {
-        get { `get_modulate`() }
-        set { `set_modulate`(newValue) }
+        get { `getModulate`() }
+        set { `setModulate`(newValue) }
     }
     @inlinable
-    public var `self_modulate`: Color {
-        get { `get_self_modulate`() }
-        set { `set_self_modulate`(newValue) }
+    public var `selfModulate`: Color {
+        get { `getSelfModulate`() }
+        set { `setSelfModulate`(newValue) }
     }
-    public var `show_behind_parent`: Bool {
-        get { `is_draw_behind_parent_enabled`() }
-        set { `set_draw_behind_parent`(newValue) }
+    public var `showBehindParent`: Bool {
+        get { `isDrawBehindParentEnabled`() }
+        set { `setDrawBehindParent`(newValue) }
     }
-    public var `top_level`: Bool {
-        get { `is_set_as_top_level`() }
-        set { `set_as_top_level`(newValue) }
+    public var `topLevel`: Bool {
+        get { `isSetAsTopLevel`() }
+        set { `setAsTopLevel`(newValue) }
     }
-    public var `clip_children`: CanvasItem.ClipChildrenMode {
-        get { `get_clip_children_mode`() }
-        set { `set_clip_children_mode`(newValue) }
+    public var `clipChildren`: CanvasItem.ClipChildrenMode {
+        get { `getClipChildrenMode`() }
+        set { `setClipChildrenMode`(newValue) }
     }
-    public var `oversampling_with_scale`: CanvasItem.OversamplingWithScale {
-        get { `get_oversampling_with_scale`() }
-        set { `set_oversampling_with_scale`(newValue) }
+    public var `oversamplingWithScale`: CanvasItem.OversamplingWithScale {
+        get { `getOversamplingWithScale`() }
+        set { `setOversamplingWithScale`(newValue) }
     }
-    public var `light_mask`: Int64 {
-        get { `get_light_mask`() }
-        set { `set_light_mask`(newValue) }
+    public var `lightMask`: Int64 {
+        get { `getLightMask`() }
+        set { `setLightMask`(newValue) }
     }
-    public var `visibility_layer`: Int64 {
-        get { `get_visibility_layer`() }
-        set { `set_visibility_layer`(newValue) }
+    public var `visibilityLayer`: Int64 {
+        get { `getVisibilityLayer`() }
+        set { `setVisibilityLayer`(newValue) }
     }
-    public var `z_index`: Int64 {
-        get { `get_z_index`() }
-        set { `set_z_index`(newValue) }
+    public var `zIndex`: Int64 {
+        get { `getZIndex`() }
+        set { `setZIndex`(newValue) }
     }
-    public var `z_as_relative`: Bool {
-        get { `is_z_relative`() }
-        set { `set_z_as_relative`(newValue) }
+    public var `zAsRelative`: Bool {
+        get { `isZRelative`() }
+        set { `setZAsRelative`(newValue) }
     }
-    public var `y_sort_enabled`: Bool {
-        get { `is_y_sort_enabled`() }
-        set { `set_y_sort_enabled`(newValue) }
+    public var `ySortEnabled`: Bool {
+        get { `isYSortEnabled`() }
+        set { `setYSortEnabled`(newValue) }
     }
-    public var `texture_filter`: CanvasItem.TextureFilter {
-        get { `get_texture_filter`() }
-        set { `set_texture_filter`(newValue) }
+    public var `textureFilter`: CanvasItem.TextureFilter {
+        get { `getTextureFilter`() }
+        set { `setTextureFilter`(newValue) }
     }
-    public var `texture_repeat`: CanvasItem.TextureRepeat {
-        get { `get_texture_repeat`() }
-        set { `set_texture_repeat`(newValue) }
+    public var `textureRepeat`: CanvasItem.TextureRepeat {
+        get { `getTextureRepeat`() }
+        set { `setTextureRepeat`(newValue) }
     }
-    public var `use_parent_material`: Bool {
-        get { `get_use_parent_material`() }
-        set { `set_use_parent_material`(newValue) }
+    public var `useParentMaterial`: Bool {
+        get { `getUseParentMaterial`() }
+        set { `setUseParentMaterial`(newValue) }
     }
 }
 extension CanvasItemMaterial {
-    public var `blend_mode`: CanvasItemMaterial.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: CanvasItemMaterial.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
-    public var `light_mode`: CanvasItemMaterial.LightMode {
-        get { `get_light_mode`() }
-        set { `set_light_mode`(newValue) }
+    public var `lightMode`: CanvasItemMaterial.LightMode {
+        get { `getLightMode`() }
+        set { `setLightMode`(newValue) }
     }
-    public var `particles_animation`: Bool {
-        get { `get_particles_animation`() }
-        set { `set_particles_animation`(newValue) }
+    public var `particlesAnimation`: Bool {
+        get { `getParticlesAnimation`() }
+        set { `setParticlesAnimation`(newValue) }
     }
-    public var `particles_anim_h_frames`: Int64 {
-        get { `get_particles_anim_h_frames`() }
-        set { `set_particles_anim_h_frames`(newValue) }
+    public var `particlesAnimHFrames`: Int64 {
+        get { `getParticlesAnimHFrames`() }
+        set { `setParticlesAnimHFrames`(newValue) }
     }
-    public var `particles_anim_v_frames`: Int64 {
-        get { `get_particles_anim_v_frames`() }
-        set { `set_particles_anim_v_frames`(newValue) }
+    public var `particlesAnimVFrames`: Int64 {
+        get { `getParticlesAnimVFrames`() }
+        set { `setParticlesAnimVFrames`(newValue) }
     }
-    public var `particles_anim_loop`: Bool {
-        get { `get_particles_anim_loop`() }
-        set { `set_particles_anim_loop`(newValue) }
+    public var `particlesAnimLoop`: Bool {
+        get { `getParticlesAnimLoop`() }
+        set { `setParticlesAnimLoop`(newValue) }
     }
 }
 extension CanvasLayer {
     public var `layer`: Int64 {
-        get { `get_layer`() }
-        set { `set_layer`(newValue) }
+        get { `getLayer`() }
+        set { `setLayer`(newValue) }
     }
     public var `visible`: Bool {
-        get { `is_visible`() }
-        set { `set_visible`(newValue) }
+        get { `isVisible`() }
+        set { `setVisible`(newValue) }
     }
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
     public var `rotation`: Double {
-        get { `get_rotation`() }
-        set { `set_rotation`(newValue) }
+        get { `getRotation`() }
+        set { `setRotation`(newValue) }
     }
     @inlinable
     public var `scale`: Vector2 {
-        get { `get_scale`() }
-        set { `set_scale`(newValue) }
+        get { `getScale`() }
+        set { `setScale`(newValue) }
     }
     @inlinable
     public var `transform`: Transform2D {
-        get { `get_transform`() }
-        set { `set_transform`(newValue) }
+        get { `getTransform`() }
+        set { `setTransform`(newValue) }
     }
-    public var `follow_viewport_enabled`: Bool {
-        get { `is_following_viewport`() }
-        set { `set_follow_viewport`(newValue) }
+    public var `followViewportEnabled`: Bool {
+        get { `isFollowingViewport`() }
+        set { `setFollowViewport`(newValue) }
     }
-    public var `follow_viewport_scale`: Double {
-        get { `get_follow_viewport_scale`() }
-        set { `set_follow_viewport_scale`(newValue) }
+    public var `followViewportScale`: Double {
+        get { `getFollowViewportScale`() }
+        set { `setFollowViewportScale`(newValue) }
     }
 }
 extension CanvasModulate {
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
 }
 extension CanvasTexture {
-    public var `diffuse_texture`: Texture2D? {
-        get { `get_diffuse_texture`() }
-        set { `set_diffuse_texture`(newValue) }
+    public var `diffuseTexture`: Texture2D? {
+        get { `getDiffuseTexture`() }
+        set { `setDiffuseTexture`(newValue) }
     }
-    public var `normal_texture`: Texture2D? {
-        get { `get_normal_texture`() }
-        set { `set_normal_texture`(newValue) }
+    public var `normalTexture`: Texture2D? {
+        get { `getNormalTexture`() }
+        set { `setNormalTexture`(newValue) }
     }
-    public var `specular_texture`: Texture2D? {
-        get { `get_specular_texture`() }
-        set { `set_specular_texture`(newValue) }
+    public var `specularTexture`: Texture2D? {
+        get { `getSpecularTexture`() }
+        set { `setSpecularTexture`(newValue) }
     }
     @inlinable
-    public var `specular_color`: Color {
-        get { `get_specular_color`() }
-        set { `set_specular_color`(newValue) }
+    public var `specularColor`: Color {
+        get { `getSpecularColor`() }
+        set { `setSpecularColor`(newValue) }
     }
-    public var `specular_shininess`: Double {
-        get { `get_specular_shininess`() }
-        set { `set_specular_shininess`(newValue) }
+    public var `specularShininess`: Double {
+        get { `getSpecularShininess`() }
+        set { `setSpecularShininess`(newValue) }
     }
-    public var `texture_filter`: CanvasItem.TextureFilter {
-        get { `get_texture_filter`() }
-        set { `set_texture_filter`(newValue) }
+    public var `textureFilter`: CanvasItem.TextureFilter {
+        get { `getTextureFilter`() }
+        set { `setTextureFilter`(newValue) }
     }
-    public var `texture_repeat`: CanvasItem.TextureRepeat {
-        get { `get_texture_repeat`() }
-        set { `set_texture_repeat`(newValue) }
+    public var `textureRepeat`: CanvasItem.TextureRepeat {
+        get { `getTextureRepeat`() }
+        set { `setTextureRepeat`(newValue) }
     }
 }
 extension CapsuleMesh {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `radial_segments`: Int64 {
-        get { `get_radial_segments`() }
-        set { `set_radial_segments`(newValue) }
+    public var `radialSegments`: Int64 {
+        get { `getRadialSegments`() }
+        set { `setRadialSegments`(newValue) }
     }
     public var `rings`: Int64 {
-        get { `get_rings`() }
-        set { `set_rings`(newValue) }
+        get { `getRings`() }
+        set { `setRings`(newValue) }
     }
 }
 extension CapsuleShape2D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `mid_height`: Double {
-        get { `get_mid_height`() }
-        set { `set_mid_height`(newValue) }
+    public var `midHeight`: Double {
+        get { `getMidHeight`() }
+        set { `setMidHeight`(newValue) }
     }
 }
 extension CapsuleShape3D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `mid_height`: Double {
-        get { `get_mid_height`() }
-        set { `set_mid_height`(newValue) }
+    public var `midHeight`: Double {
+        get { `getMidHeight`() }
+        set { `setMidHeight`(newValue) }
     }
 }
 extension CenterContainer {
-    public var `use_top_left`: Bool {
-        get { `is_using_top_left`() }
-        set { `set_use_top_left`(newValue) }
+    public var `useTopLeft`: Bool {
+        get { `isUsingTopLeft`() }
+        set { `setUseTopLeft`(newValue) }
     }
 }
 extension CharFXTransform {
     @inlinable
     public var `transform`: Transform2D {
-        get { `get_transform`() }
-        set { `set_transform`(newValue) }
+        get { `getTransform`() }
+        set { `setTransform`(newValue) }
     }
     @inlinable
     public var `range`: Vector2i {
-        get { `get_range`() }
-        set { `set_range`(newValue) }
+        get { `getRange`() }
+        set { `setRange`(newValue) }
     }
-    public var `elapsed_time`: Double {
-        get { `get_elapsed_time`() }
-        set { `set_elapsed_time`(newValue) }
+    public var `elapsedTime`: Double {
+        get { `getElapsedTime`() }
+        set { `setElapsedTime`(newValue) }
     }
     public var `visible`: Bool {
-        get { `is_visible`() }
-        set { `set_visibility`(newValue) }
+        get { `isVisible`() }
+        set { `setVisibility`(newValue) }
     }
     public var `outline`: Bool {
-        get { `is_outline`() }
-        set { `set_outline`(newValue) }
+        get { `isOutline`() }
+        set { `setOutline`(newValue) }
     }
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
     public var `env`: GodotDictionary {
-        get { `get_environment`() }
-        set { `set_environment`(newValue) }
+        get { `getEnvironment`() }
+        set { `setEnvironment`(newValue) }
     }
-    public var `glyph_index`: Int64 {
-        get { `get_glyph_index`() }
-        set { `set_glyph_index`(newValue) }
+    public var `glyphIndex`: Int64 {
+        get { `getGlyphIndex`() }
+        set { `setGlyphIndex`(newValue) }
     }
-    public var `glyph_count`: Int64 {
-        get { `get_glyph_count`() }
-        set { `set_glyph_count`(newValue) }
+    public var `glyphCount`: Int64 {
+        get { `getGlyphCount`() }
+        set { `setGlyphCount`(newValue) }
     }
-    public var `glyph_flags`: Int64 {
-        get { `get_glyph_flags`() }
-        set { `set_glyph_flags`(newValue) }
+    public var `glyphFlags`: Int64 {
+        get { `getGlyphFlags`() }
+        set { `setGlyphFlags`(newValue) }
     }
-    public var `relative_index`: Int64 {
-        get { `get_relative_index`() }
-        set { `set_relative_index`(newValue) }
+    public var `relativeIndex`: Int64 {
+        get { `getRelativeIndex`() }
+        set { `setRelativeIndex`(newValue) }
     }
     public var `font`: GodotRID {
-        get { `get_font`() }
-        set { `set_font`(newValue) }
+        get { `getFont`() }
+        set { `setFont`(newValue) }
     }
 }
 extension CharacterBody2D {
-    public var `motion_mode`: CharacterBody2D.MotionMode {
-        get { `get_motion_mode`() }
-        set { `set_motion_mode`(newValue) }
+    public var `motionMode`: CharacterBody2D.MotionMode {
+        get { `getMotionMode`() }
+        set { `setMotionMode`(newValue) }
     }
     @inlinable
-    public var `up_direction`: Vector2 {
-        get { `get_up_direction`() }
-        set { `set_up_direction`(newValue) }
+    public var `upDirection`: Vector2 {
+        get { `getUpDirection`() }
+        set { `setUpDirection`(newValue) }
     }
     @inlinable
     public var `velocity`: Vector2 {
-        get { `get_velocity`() }
-        set { `set_velocity`(newValue) }
+        get { `getVelocity`() }
+        set { `setVelocity`(newValue) }
     }
-    public var `slide_on_ceiling`: Bool {
-        get { `is_slide_on_ceiling_enabled`() }
-        set { `set_slide_on_ceiling_enabled`(newValue) }
+    public var `slideOnCeiling`: Bool {
+        get { `isSlideOnCeilingEnabled`() }
+        set { `setSlideOnCeilingEnabled`(newValue) }
     }
-    public var `max_slides`: Int64 {
-        get { `get_max_slides`() }
-        set { `set_max_slides`(newValue) }
+    public var `maxSlides`: Int64 {
+        get { `getMaxSlides`() }
+        set { `setMaxSlides`(newValue) }
     }
-    public var `wall_min_slide_angle`: Double {
-        get { `get_wall_min_slide_angle`() }
-        set { `set_wall_min_slide_angle`(newValue) }
+    public var `wallMinSlideAngle`: Double {
+        get { `getWallMinSlideAngle`() }
+        set { `setWallMinSlideAngle`(newValue) }
     }
-    public var `floor_stop_on_slope`: Bool {
-        get { `is_floor_stop_on_slope_enabled`() }
-        set { `set_floor_stop_on_slope_enabled`(newValue) }
+    public var `floorStopOnSlope`: Bool {
+        get { `isFloorStopOnSlopeEnabled`() }
+        set { `setFloorStopOnSlopeEnabled`(newValue) }
     }
-    public var `floor_constant_speed`: Bool {
-        get { `is_floor_constant_speed_enabled`() }
-        set { `set_floor_constant_speed_enabled`(newValue) }
+    public var `floorConstantSpeed`: Bool {
+        get { `isFloorConstantSpeedEnabled`() }
+        set { `setFloorConstantSpeedEnabled`(newValue) }
     }
-    public var `floor_block_on_wall`: Bool {
-        get { `is_floor_block_on_wall_enabled`() }
-        set { `set_floor_block_on_wall_enabled`(newValue) }
+    public var `floorBlockOnWall`: Bool {
+        get { `isFloorBlockOnWallEnabled`() }
+        set { `setFloorBlockOnWallEnabled`(newValue) }
     }
-    public var `floor_max_angle`: Double {
-        get { `get_floor_max_angle`() }
-        set { `set_floor_max_angle`(newValue) }
+    public var `floorMaxAngle`: Double {
+        get { `getFloorMaxAngle`() }
+        set { `setFloorMaxAngle`(newValue) }
     }
-    public var `floor_snap_length`: Double {
-        get { `get_floor_snap_length`() }
-        set { `set_floor_snap_length`(newValue) }
+    public var `floorSnapLength`: Double {
+        get { `getFloorSnapLength`() }
+        set { `setFloorSnapLength`(newValue) }
     }
-    public var `platform_on_leave`: CharacterBody2D.PlatformOnLeave {
-        get { `get_platform_on_leave`() }
-        set { `set_platform_on_leave`(newValue) }
+    public var `platformOnLeave`: CharacterBody2D.PlatformOnLeave {
+        get { `getPlatformOnLeave`() }
+        set { `setPlatformOnLeave`(newValue) }
     }
-    public var `platform_floor_layers`: Int64 {
-        get { `get_platform_floor_layers`() }
-        set { `set_platform_floor_layers`(newValue) }
+    public var `platformFloorLayers`: Int64 {
+        get { `getPlatformFloorLayers`() }
+        set { `setPlatformFloorLayers`(newValue) }
     }
-    public var `platform_wall_layers`: Int64 {
-        get { `get_platform_wall_layers`() }
-        set { `set_platform_wall_layers`(newValue) }
+    public var `platformWallLayers`: Int64 {
+        get { `getPlatformWallLayers`() }
+        set { `setPlatformWallLayers`(newValue) }
     }
-    public var `safe_margin`: Double {
-        get { `get_safe_margin`() }
-        set { `set_safe_margin`(newValue) }
+    public var `safeMargin`: Double {
+        get { `getSafeMargin`() }
+        set { `setSafeMargin`(newValue) }
     }
 }
 extension CharacterBody3D {
-    public var `motion_mode`: CharacterBody3D.MotionMode {
-        get { `get_motion_mode`() }
-        set { `set_motion_mode`(newValue) }
+    public var `motionMode`: CharacterBody3D.MotionMode {
+        get { `getMotionMode`() }
+        set { `setMotionMode`(newValue) }
     }
     @inlinable
-    public var `up_direction`: Vector3 {
-        get { `get_up_direction`() }
-        set { `set_up_direction`(newValue) }
+    public var `upDirection`: Vector3 {
+        get { `getUpDirection`() }
+        set { `setUpDirection`(newValue) }
     }
-    public var `slide_on_ceiling`: Bool {
-        get { `is_slide_on_ceiling_enabled`() }
-        set { `set_slide_on_ceiling_enabled`(newValue) }
+    public var `slideOnCeiling`: Bool {
+        get { `isSlideOnCeilingEnabled`() }
+        set { `setSlideOnCeilingEnabled`(newValue) }
     }
     @inlinable
     public var `velocity`: Vector3 {
-        get { `get_velocity`() }
-        set { `set_velocity`(newValue) }
+        get { `getVelocity`() }
+        set { `setVelocity`(newValue) }
     }
-    public var `max_slides`: Int64 {
-        get { `get_max_slides`() }
-        set { `set_max_slides`(newValue) }
+    public var `maxSlides`: Int64 {
+        get { `getMaxSlides`() }
+        set { `setMaxSlides`(newValue) }
     }
-    public var `wall_min_slide_angle`: Double {
-        get { `get_wall_min_slide_angle`() }
-        set { `set_wall_min_slide_angle`(newValue) }
+    public var `wallMinSlideAngle`: Double {
+        get { `getWallMinSlideAngle`() }
+        set { `setWallMinSlideAngle`(newValue) }
     }
-    public var `floor_stop_on_slope`: Bool {
-        get { `is_floor_stop_on_slope_enabled`() }
-        set { `set_floor_stop_on_slope_enabled`(newValue) }
+    public var `floorStopOnSlope`: Bool {
+        get { `isFloorStopOnSlopeEnabled`() }
+        set { `setFloorStopOnSlopeEnabled`(newValue) }
     }
-    public var `floor_constant_speed`: Bool {
-        get { `is_floor_constant_speed_enabled`() }
-        set { `set_floor_constant_speed_enabled`(newValue) }
+    public var `floorConstantSpeed`: Bool {
+        get { `isFloorConstantSpeedEnabled`() }
+        set { `setFloorConstantSpeedEnabled`(newValue) }
     }
-    public var `floor_block_on_wall`: Bool {
-        get { `is_floor_block_on_wall_enabled`() }
-        set { `set_floor_block_on_wall_enabled`(newValue) }
+    public var `floorBlockOnWall`: Bool {
+        get { `isFloorBlockOnWallEnabled`() }
+        set { `setFloorBlockOnWallEnabled`(newValue) }
     }
-    public var `floor_max_angle`: Double {
-        get { `get_floor_max_angle`() }
-        set { `set_floor_max_angle`(newValue) }
+    public var `floorMaxAngle`: Double {
+        get { `getFloorMaxAngle`() }
+        set { `setFloorMaxAngle`(newValue) }
     }
-    public var `floor_snap_length`: Double {
-        get { `get_floor_snap_length`() }
-        set { `set_floor_snap_length`(newValue) }
+    public var `floorSnapLength`: Double {
+        get { `getFloorSnapLength`() }
+        set { `setFloorSnapLength`(newValue) }
     }
-    public var `platform_on_leave`: CharacterBody3D.PlatformOnLeave {
-        get { `get_platform_on_leave`() }
-        set { `set_platform_on_leave`(newValue) }
+    public var `platformOnLeave`: CharacterBody3D.PlatformOnLeave {
+        get { `getPlatformOnLeave`() }
+        set { `setPlatformOnLeave`(newValue) }
     }
-    public var `platform_floor_layers`: Int64 {
-        get { `get_platform_floor_layers`() }
-        set { `set_platform_floor_layers`(newValue) }
+    public var `platformFloorLayers`: Int64 {
+        get { `getPlatformFloorLayers`() }
+        set { `setPlatformFloorLayers`(newValue) }
     }
-    public var `platform_wall_layers`: Int64 {
-        get { `get_platform_wall_layers`() }
-        set { `set_platform_wall_layers`(newValue) }
+    public var `platformWallLayers`: Int64 {
+        get { `getPlatformWallLayers`() }
+        set { `setPlatformWallLayers`(newValue) }
     }
-    public var `safe_margin`: Double {
-        get { `get_safe_margin`() }
-        set { `set_safe_margin`(newValue) }
+    public var `safeMargin`: Double {
+        get { `getSafeMargin`() }
+        set { `setSafeMargin`(newValue) }
     }
 }
 extension CircleShape2D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
 }
 extension CodeEdit {
-    public var `symbol_lookup_on_click`: Bool {
-        get { `is_symbol_lookup_on_click_enabled`() }
-        set { `set_symbol_lookup_on_click_enabled`(newValue) }
+    public var `symbolLookupOnClick`: Bool {
+        get { `isSymbolLookupOnClickEnabled`() }
+        set { `setSymbolLookupOnClickEnabled`(newValue) }
     }
-    public var `symbol_tooltip_on_hover`: Bool {
-        get { `is_symbol_tooltip_on_hover_enabled`() }
-        set { `set_symbol_tooltip_on_hover_enabled`(newValue) }
+    public var `symbolTooltipOnHover`: Bool {
+        get { `isSymbolTooltipOnHoverEnabled`() }
+        set { `setSymbolTooltipOnHoverEnabled`(newValue) }
     }
-    public var `line_folding`: Bool {
-        get { `is_line_folding_enabled`() }
-        set { `set_line_folding_enabled`(newValue) }
+    public var `lineFolding`: Bool {
+        get { `isLineFoldingEnabled`() }
+        set { `setLineFoldingEnabled`(newValue) }
     }
-    public var `gutters_draw_breakpoints_gutter`: Bool {
-        get { `is_drawing_breakpoints_gutter`() }
-        set { `set_draw_breakpoints_gutter`(newValue) }
+    public var `guttersDrawBreakpointsGutter`: Bool {
+        get { `isDrawingBreakpointsGutter`() }
+        set { `setDrawBreakpointsGutter`(newValue) }
     }
-    public var `gutters_draw_bookmarks`: Bool {
-        get { `is_drawing_bookmarks_gutter`() }
-        set { `set_draw_bookmarks_gutter`(newValue) }
+    public var `guttersDrawBookmarks`: Bool {
+        get { `isDrawingBookmarksGutter`() }
+        set { `setDrawBookmarksGutter`(newValue) }
     }
-    public var `gutters_draw_executing_lines`: Bool {
-        get { `is_drawing_executing_lines_gutter`() }
-        set { `set_draw_executing_lines_gutter`(newValue) }
+    public var `guttersDrawExecutingLines`: Bool {
+        get { `isDrawingExecutingLinesGutter`() }
+        set { `setDrawExecutingLinesGutter`(newValue) }
     }
-    public var `gutters_draw_line_numbers`: Bool {
-        get { `is_draw_line_numbers_enabled`() }
-        set { `set_draw_line_numbers`(newValue) }
+    public var `guttersDrawLineNumbers`: Bool {
+        get { `isDrawLineNumbersEnabled`() }
+        set { `setDrawLineNumbers`(newValue) }
     }
-    public var `gutters_zero_pad_line_numbers`: Bool {
-        get { `is_line_numbers_zero_padded`() }
-        set { `set_line_numbers_zero_padded`(newValue) }
+    public var `guttersZeroPadLineNumbers`: Bool {
+        get { `isLineNumbersZeroPadded`() }
+        set { `setLineNumbersZeroPadded`(newValue) }
     }
-    public var `gutters_line_numbers_min_digits`: Int64 {
-        get { `get_line_numbers_min_digits`() }
-        set { `set_line_numbers_min_digits`(newValue) }
+    public var `guttersLineNumbersMinDigits`: Int64 {
+        get { `getLineNumbersMinDigits`() }
+        set { `setLineNumbersMinDigits`(newValue) }
     }
-    public var `gutters_draw_fold_gutter`: Bool {
-        get { `is_drawing_fold_gutter`() }
-        set { `set_draw_fold_gutter`(newValue) }
+    public var `guttersDrawFoldGutter`: Bool {
+        get { `isDrawingFoldGutter`() }
+        set { `setDrawFoldGutter`(newValue) }
     }
-    public var `code_completion_enabled`: Bool {
-        get { `is_code_completion_enabled`() }
-        set { `set_code_completion_enabled`(newValue) }
+    public var `codeCompletionEnabled`: Bool {
+        get { `isCodeCompletionEnabled`() }
+        set { `setCodeCompletionEnabled`(newValue) }
     }
-    public var `indent_size`: Int64 {
-        get { `get_indent_size`() }
-        set { `set_indent_size`(newValue) }
+    public var `indentSize`: Int64 {
+        get { `getIndentSize`() }
+        set { `setIndentSize`(newValue) }
     }
-    public var `indent_use_spaces`: Bool {
-        get { `is_indent_using_spaces`() }
-        set { `set_indent_using_spaces`(newValue) }
+    public var `indentUseSpaces`: Bool {
+        get { `isIndentUsingSpaces`() }
+        set { `setIndentUsingSpaces`(newValue) }
     }
-    public var `indent_automatic`: Bool {
-        get { `is_auto_indent_enabled`() }
-        set { `set_auto_indent_enabled`(newValue) }
+    public var `indentAutomatic`: Bool {
+        get { `isAutoIndentEnabled`() }
+        set { `setAutoIndentEnabled`(newValue) }
     }
-    public var `auto_brace_completion_enabled`: Bool {
-        get { `is_auto_brace_completion_enabled`() }
-        set { `set_auto_brace_completion_enabled`(newValue) }
+    public var `autoBraceCompletionEnabled`: Bool {
+        get { `isAutoBraceCompletionEnabled`() }
+        set { `setAutoBraceCompletionEnabled`(newValue) }
     }
-    public var `auto_brace_completion_highlight_matching`: Bool {
-        get { `is_highlight_matching_braces_enabled`() }
-        set { `set_highlight_matching_braces_enabled`(newValue) }
+    public var `autoBraceCompletionHighlightMatching`: Bool {
+        get { `isHighlightMatchingBracesEnabled`() }
+        set { `setHighlightMatchingBracesEnabled`(newValue) }
     }
-    public var `auto_brace_completion_pairs`: GodotDictionary {
-        get { `get_auto_brace_completion_pairs`() }
-        set { `set_auto_brace_completion_pairs`(newValue) }
+    public var `autoBraceCompletionPairs`: GodotDictionary {
+        get { `getAutoBraceCompletionPairs`() }
+        set { `setAutoBraceCompletionPairs`(newValue) }
     }
 }
 extension CodeHighlighter {
     @inlinable
-    public var `number_color`: Color {
-        get { `get_number_color`() }
-        set { `set_number_color`(newValue) }
+    public var `numberColor`: Color {
+        get { `getNumberColor`() }
+        set { `setNumberColor`(newValue) }
     }
     @inlinable
-    public var `symbol_color`: Color {
-        get { `get_symbol_color`() }
-        set { `set_symbol_color`(newValue) }
+    public var `symbolColor`: Color {
+        get { `getSymbolColor`() }
+        set { `setSymbolColor`(newValue) }
     }
     @inlinable
-    public var `function_color`: Color {
-        get { `get_function_color`() }
-        set { `set_function_color`(newValue) }
+    public var `functionColor`: Color {
+        get { `getFunctionColor`() }
+        set { `setFunctionColor`(newValue) }
     }
     @inlinable
-    public var `member_variable_color`: Color {
-        get { `get_member_variable_color`() }
-        set { `set_member_variable_color`(newValue) }
+    public var `memberVariableColor`: Color {
+        get { `getMemberVariableColor`() }
+        set { `setMemberVariableColor`(newValue) }
     }
-    public var `keyword_colors`: GodotDictionary {
-        get { `get_keyword_colors`() }
-        set { `set_keyword_colors`(newValue) }
+    public var `keywordColors`: GodotDictionary {
+        get { `getKeywordColors`() }
+        set { `setKeywordColors`(newValue) }
     }
-    public var `member_keyword_colors`: GodotDictionary {
-        get { `get_member_keyword_colors`() }
-        set { `set_member_keyword_colors`(newValue) }
+    public var `memberKeywordColors`: GodotDictionary {
+        get { `getMemberKeywordColors`() }
+        set { `setMemberKeywordColors`(newValue) }
     }
-    public var `color_regions`: GodotDictionary {
-        get { `get_color_regions`() }
-        set { `set_color_regions`(newValue) }
+    public var `colorRegions`: GodotDictionary {
+        get { `getColorRegions`() }
+        set { `setColorRegions`(newValue) }
     }
 }
 extension CollisionObject2D {
-    public var `disable_mode`: CollisionObject2D.DisableMode {
-        get { `get_disable_mode`() }
-        set { `set_disable_mode`(newValue) }
+    public var `disableMode`: CollisionObject2D.DisableMode {
+        get { `getDisableMode`() }
+        set { `setDisableMode`(newValue) }
     }
-    public var `collision_layer`: Int64 {
-        get { `get_collision_layer`() }
-        set { `set_collision_layer`(newValue) }
+    public var `collisionLayer`: Int64 {
+        get { `getCollisionLayer`() }
+        set { `setCollisionLayer`(newValue) }
     }
-    public var `collision_mask`: Int64 {
-        get { `get_collision_mask`() }
-        set { `set_collision_mask`(newValue) }
+    public var `collisionMask`: Int64 {
+        get { `getCollisionMask`() }
+        set { `setCollisionMask`(newValue) }
     }
-    public var `collision_priority`: Double {
-        get { `get_collision_priority`() }
-        set { `set_collision_priority`(newValue) }
+    public var `collisionPriority`: Double {
+        get { `getCollisionPriority`() }
+        set { `setCollisionPriority`(newValue) }
     }
-    public var `input_pickable`: Bool {
-        get { `is_pickable`() }
-        set { `set_pickable`(newValue) }
+    public var `inputPickable`: Bool {
+        get { `isPickable`() }
+        set { `setPickable`(newValue) }
     }
 }
 extension CollisionObject3D {
-    public var `disable_mode`: CollisionObject3D.DisableMode {
-        get { `get_disable_mode`() }
-        set { `set_disable_mode`(newValue) }
+    public var `disableMode`: CollisionObject3D.DisableMode {
+        get { `getDisableMode`() }
+        set { `setDisableMode`(newValue) }
     }
-    public var `collision_layer`: Int64 {
-        get { `get_collision_layer`() }
-        set { `set_collision_layer`(newValue) }
+    public var `collisionLayer`: Int64 {
+        get { `getCollisionLayer`() }
+        set { `setCollisionLayer`(newValue) }
     }
-    public var `collision_mask`: Int64 {
-        get { `get_collision_mask`() }
-        set { `set_collision_mask`(newValue) }
+    public var `collisionMask`: Int64 {
+        get { `getCollisionMask`() }
+        set { `setCollisionMask`(newValue) }
     }
-    public var `collision_priority`: Double {
-        get { `get_collision_priority`() }
-        set { `set_collision_priority`(newValue) }
+    public var `collisionPriority`: Double {
+        get { `getCollisionPriority`() }
+        set { `setCollisionPriority`(newValue) }
     }
-    public var `input_ray_pickable`: Bool {
-        get { `is_ray_pickable`() }
-        set { `set_ray_pickable`(newValue) }
+    public var `inputRayPickable`: Bool {
+        get { `isRayPickable`() }
+        set { `setRayPickable`(newValue) }
     }
-    public var `input_capture_on_drag`: Bool {
-        get { `get_capture_input_on_drag`() }
-        set { `set_capture_input_on_drag`(newValue) }
+    public var `inputCaptureOnDrag`: Bool {
+        get { `getCaptureInputOnDrag`() }
+        set { `setCaptureInputOnDrag`(newValue) }
     }
 }
 extension CollisionPolygon2D {
-    public var `build_mode`: CollisionPolygon2D.BuildMode {
-        get { `get_build_mode`() }
-        set { `set_build_mode`(newValue) }
+    public var `buildMode`: CollisionPolygon2D.BuildMode {
+        get { `getBuildMode`() }
+        set { `setBuildMode`(newValue) }
     }
     public var `polygon`: GodotPackedVector2Array {
-        get { `get_polygon`() }
-        set { `set_polygon`(newValue) }
+        get { `getPolygon`() }
+        set { `setPolygon`(newValue) }
     }
     public var `disabled`: Bool {
-        get { `is_disabled`() }
-        set { `set_disabled`(newValue) }
+        get { `isDisabled`() }
+        set { `setDisabled`(newValue) }
     }
-    public var `one_way_collision`: Bool {
-        get { `is_one_way_collision_enabled`() }
-        set { `set_one_way_collision`(newValue) }
+    public var `oneWayCollision`: Bool {
+        get { `isOneWayCollisionEnabled`() }
+        set { `setOneWayCollision`(newValue) }
     }
-    public var `one_way_collision_margin`: Double {
-        get { `get_one_way_collision_margin`() }
-        set { `set_one_way_collision_margin`(newValue) }
+    public var `oneWayCollisionMargin`: Double {
+        get { `getOneWayCollisionMargin`() }
+        set { `setOneWayCollisionMargin`(newValue) }
     }
     @inlinable
-    public var `one_way_collision_direction`: Vector2 {
-        get { `get_one_way_collision_direction`() }
-        set { `set_one_way_collision_direction`(newValue) }
+    public var `oneWayCollisionDirection`: Vector2 {
+        get { `getOneWayCollisionDirection`() }
+        set { `setOneWayCollisionDirection`(newValue) }
     }
 }
 extension CollisionPolygon3D {
     public var `depth`: Double {
-        get { `get_depth`() }
-        set { `set_depth`(newValue) }
+        get { `getDepth`() }
+        set { `setDepth`(newValue) }
     }
     public var `disabled`: Bool {
-        get { `is_disabled`() }
-        set { `set_disabled`(newValue) }
+        get { `isDisabled`() }
+        set { `setDisabled`(newValue) }
     }
     public var `polygon`: GodotPackedVector2Array {
-        get { `get_polygon`() }
-        set { `set_polygon`(newValue) }
+        get { `getPolygon`() }
+        set { `setPolygon`(newValue) }
     }
     public var `margin`: Double {
-        get { `get_margin`() }
-        set { `set_margin`(newValue) }
+        get { `getMargin`() }
+        set { `setMargin`(newValue) }
     }
     @inlinable
-    public var `debug_color`: Color {
-        get { `get_debug_color`() }
-        set { `set_debug_color`(newValue) }
+    public var `debugColor`: Color {
+        get { `getDebugColor`() }
+        set { `setDebugColor`(newValue) }
     }
-    public var `debug_fill`: Bool {
-        get { `get_enable_debug_fill`() }
-        set { `set_enable_debug_fill`(newValue) }
+    public var `debugFill`: Bool {
+        get { `getEnableDebugFill`() }
+        set { `setEnableDebugFill`(newValue) }
     }
 }
 extension CollisionShape2D {
     public var `disabled`: Bool {
-        get { `is_disabled`() }
-        set { `set_disabled`(newValue) }
+        get { `isDisabled`() }
+        set { `setDisabled`(newValue) }
     }
-    public var `one_way_collision`: Bool {
-        get { `is_one_way_collision_enabled`() }
-        set { `set_one_way_collision`(newValue) }
+    public var `oneWayCollision`: Bool {
+        get { `isOneWayCollisionEnabled`() }
+        set { `setOneWayCollision`(newValue) }
     }
-    public var `one_way_collision_margin`: Double {
-        get { `get_one_way_collision_margin`() }
-        set { `set_one_way_collision_margin`(newValue) }
-    }
-    @inlinable
-    public var `one_way_collision_direction`: Vector2 {
-        get { `get_one_way_collision_direction`() }
-        set { `set_one_way_collision_direction`(newValue) }
+    public var `oneWayCollisionMargin`: Double {
+        get { `getOneWayCollisionMargin`() }
+        set { `setOneWayCollisionMargin`(newValue) }
     }
     @inlinable
-    public var `debug_color`: Color {
-        get { `get_debug_color`() }
-        set { `set_debug_color`(newValue) }
+    public var `oneWayCollisionDirection`: Vector2 {
+        get { `getOneWayCollisionDirection`() }
+        set { `setOneWayCollisionDirection`(newValue) }
+    }
+    @inlinable
+    public var `debugColor`: Color {
+        get { `getDebugColor`() }
+        set { `setDebugColor`(newValue) }
     }
 }
 extension CollisionShape3D {
     public var `disabled`: Bool {
-        get { `is_disabled`() }
-        set { `set_disabled`(newValue) }
+        get { `isDisabled`() }
+        set { `setDisabled`(newValue) }
     }
     @inlinable
-    public var `debug_color`: Color {
-        get { `get_debug_color`() }
-        set { `set_debug_color`(newValue) }
+    public var `debugColor`: Color {
+        get { `getDebugColor`() }
+        set { `setDebugColor`(newValue) }
     }
-    public var `debug_fill`: Bool {
-        get { `get_enable_debug_fill`() }
-        set { `set_enable_debug_fill`(newValue) }
+    public var `debugFill`: Bool {
+        get { `getEnableDebugFill`() }
+        set { `setEnableDebugFill`(newValue) }
     }
 }
 extension ColorPalette {
     public var `colors`: GodotPackedColorArray {
-        get { `get_colors`() }
-        set { `set_colors`(newValue) }
+        get { `getColors`() }
+        set { `setColors`(newValue) }
     }
 }
 extension ColorPicker {
     @inlinable
     public var `color`: Color {
-        get { `get_pick_color`() }
-        set { `set_pick_color`(newValue) }
+        get { `getPickColor`() }
+        set { `setPickColor`(newValue) }
     }
-    public var `edit_alpha`: Bool {
-        get { `is_editing_alpha`() }
-        set { `set_edit_alpha`(newValue) }
+    public var `editAlpha`: Bool {
+        get { `isEditingAlpha`() }
+        set { `setEditAlpha`(newValue) }
     }
-    public var `edit_intensity`: Bool {
-        get { `is_editing_intensity`() }
-        set { `set_edit_intensity`(newValue) }
+    public var `editIntensity`: Bool {
+        get { `isEditingIntensity`() }
+        set { `setEditIntensity`(newValue) }
     }
-    public var `color_mode`: ColorPicker.ColorModeType {
-        get { `get_color_mode`() }
-        set { `set_color_mode`(newValue) }
+    public var `colorMode`: ColorPicker.ColorModeType {
+        get { `getColorMode`() }
+        set { `setColorMode`(newValue) }
     }
-    public var `deferred_mode`: Bool {
-        get { `is_deferred_mode`() }
-        set { `set_deferred_mode`(newValue) }
+    public var `deferredMode`: Bool {
+        get { `isDeferredMode`() }
+        set { `setDeferredMode`(newValue) }
     }
-    public var `picker_shape`: ColorPicker.PickerShapeType {
-        get { `get_picker_shape`() }
-        set { `set_picker_shape`(newValue) }
+    public var `pickerShape`: ColorPicker.PickerShapeType {
+        get { `getPickerShape`() }
+        set { `setPickerShape`(newValue) }
     }
-    public var `can_add_swatches`: Bool {
-        get { `are_swatches_enabled`() }
-        set { `set_can_add_swatches`(newValue) }
+    public var `canAddSwatches`: Bool {
+        get { `areSwatchesEnabled`() }
+        set { `setCanAddSwatches`(newValue) }
     }
-    public var `sampler_visible`: Bool {
-        get { `is_sampler_visible`() }
-        set { `set_sampler_visible`(newValue) }
+    public var `samplerVisible`: Bool {
+        get { `isSamplerVisible`() }
+        set { `setSamplerVisible`(newValue) }
     }
-    public var `color_modes_visible`: Bool {
-        get { `are_modes_visible`() }
-        set { `set_modes_visible`(newValue) }
+    public var `colorModesVisible`: Bool {
+        get { `areModesVisible`() }
+        set { `setModesVisible`(newValue) }
     }
-    public var `sliders_visible`: Bool {
-        get { `are_sliders_visible`() }
-        set { `set_sliders_visible`(newValue) }
+    public var `slidersVisible`: Bool {
+        get { `areSlidersVisible`() }
+        set { `setSlidersVisible`(newValue) }
     }
-    public var `hex_visible`: Bool {
-        get { `is_hex_visible`() }
-        set { `set_hex_visible`(newValue) }
+    public var `hexVisible`: Bool {
+        get { `isHexVisible`() }
+        set { `setHexVisible`(newValue) }
     }
-    public var `presets_visible`: Bool {
-        get { `are_presets_visible`() }
-        set { `set_presets_visible`(newValue) }
+    public var `presetsVisible`: Bool {
+        get { `arePresetsVisible`() }
+        set { `setPresetsVisible`(newValue) }
     }
 }
 extension ColorPickerButton {
     @inlinable
     public var `color`: Color {
-        get { `get_pick_color`() }
-        set { `set_pick_color`(newValue) }
+        get { `getPickColor`() }
+        set { `setPickColor`(newValue) }
     }
-    public var `edit_alpha`: Bool {
-        get { `is_editing_alpha`() }
-        set { `set_edit_alpha`(newValue) }
+    public var `editAlpha`: Bool {
+        get { `isEditingAlpha`() }
+        set { `setEditAlpha`(newValue) }
     }
-    public var `edit_intensity`: Bool {
-        get { `is_editing_intensity`() }
-        set { `set_edit_intensity`(newValue) }
+    public var `editIntensity`: Bool {
+        get { `isEditingIntensity`() }
+        set { `setEditIntensity`(newValue) }
     }
 }
 extension ColorRect {
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
 }
 extension Compositor {
-    public var `compositor_effects`: GodotArrayOf<CompositorEffect> {
-        get { `get_compositor_effects`() }
-        set { `set_compositor_effects`(newValue) }
+    public var `compositorEffects`: GodotArrayOf<CompositorEffect> {
+        get { `getCompositorEffects`() }
+        set { `setCompositorEffects`(newValue) }
     }
 }
 extension CompositorEffect {
     public var `enabled`: Bool {
-        get { `get_enabled`() }
-        set { `set_enabled`(newValue) }
+        get { `getEnabled`() }
+        set { `setEnabled`(newValue) }
     }
-    public var `effect_callback_type`: CompositorEffect.EffectCallbackType {
-        get { `get_effect_callback_type`() }
-        set { `set_effect_callback_type`(newValue) }
+    public var `effectCallbackType`: CompositorEffect.EffectCallbackType {
+        get { `getEffectCallbackType`() }
+        set { `setEffectCallbackType`(newValue) }
     }
-    public var `access_resolved_color`: Bool {
-        get { `get_access_resolved_color`() }
-        set { `set_access_resolved_color`(newValue) }
+    public var `accessResolvedColor`: Bool {
+        get { `getAccessResolvedColor`() }
+        set { `setAccessResolvedColor`(newValue) }
     }
-    public var `access_resolved_depth`: Bool {
-        get { `get_access_resolved_depth`() }
-        set { `set_access_resolved_depth`(newValue) }
+    public var `accessResolvedDepth`: Bool {
+        get { `getAccessResolvedDepth`() }
+        set { `setAccessResolvedDepth`(newValue) }
     }
-    public var `needs_motion_vectors`: Bool {
-        get { `get_needs_motion_vectors`() }
-        set { `set_needs_motion_vectors`(newValue) }
+    public var `needsMotionVectors`: Bool {
+        get { `getNeedsMotionVectors`() }
+        set { `setNeedsMotionVectors`(newValue) }
     }
-    public var `needs_normal_roughness`: Bool {
-        get { `get_needs_normal_roughness`() }
-        set { `set_needs_normal_roughness`(newValue) }
+    public var `needsNormalRoughness`: Bool {
+        get { `getNeedsNormalRoughness`() }
+        set { `setNeedsNormalRoughness`(newValue) }
     }
-    public var `needs_separate_specular`: Bool {
-        get { `get_needs_separate_specular`() }
-        set { `set_needs_separate_specular`(newValue) }
+    public var `needsSeparateSpecular`: Bool {
+        get { `getNeedsSeparateSpecular`() }
+        set { `setNeedsSeparateSpecular`(newValue) }
     }
 }
 extension CompressedTexture2D {
-    public var `load_path`: GodotString {
-        get { `get_load_path`() }
+    public var `loadPath`: GodotString {
+        get { `getLoadPath`() }
     }
 }
 extension CompressedTexture3D {
-    public var `load_path`: GodotString {
-        get { `get_load_path`() }
+    public var `loadPath`: GodotString {
+        get { `getLoadPath`() }
     }
 }
 extension CompressedTextureLayered {
-    public var `load_path`: GodotString {
-        get { `get_load_path`() }
+    public var `loadPath`: GodotString {
+        get { `getLoadPath`() }
     }
 }
 extension ConcavePolygonShape2D {
     public var `segments`: GodotPackedVector2Array {
-        get { `get_segments`() }
-        set { `set_segments`(newValue) }
+        get { `getSegments`() }
+        set { `setSegments`(newValue) }
     }
 }
 extension ConcavePolygonShape3D {
     public var `data`: GodotPackedVector3Array {
-        get { `get_faces`() }
-        set { `set_faces`(newValue) }
+        get { `getFaces`() }
+        set { `setFaces`(newValue) }
     }
-    public var `backface_collision`: Bool {
-        get { `is_backface_collision_enabled`() }
-        set { `set_backface_collision_enabled`(newValue) }
+    public var `backfaceCollision`: Bool {
+        get { `isBackfaceCollisionEnabled`() }
+        set { `setBackfaceCollisionEnabled`(newValue) }
     }
 }
 extension ConeTwistJoint3D {
-    public var `swing_span`: Double {
-        get { `get_param`(0) }
-        set { `set_param`(0, newValue) }
+    public var `swingSpan`: Double {
+        get { `getParam`(0) }
+        set { `setParam`(0, newValue) }
     }
-    public var `twist_span`: Double {
-        get { `get_param`(1) }
-        set { `set_param`(1, newValue) }
+    public var `twistSpan`: Double {
+        get { `getParam`(1) }
+        set { `setParam`(1, newValue) }
     }
     public var `bias`: Double {
-        get { `get_param`(2) }
-        set { `set_param`(2, newValue) }
+        get { `getParam`(2) }
+        set { `setParam`(2, newValue) }
     }
     public var `softness`: Double {
-        get { `get_param`(3) }
-        set { `set_param`(3, newValue) }
+        get { `getParam`(3) }
+        set { `setParam`(3, newValue) }
     }
     public var `relaxation`: Double {
-        get { `get_param`(4) }
-        set { `set_param`(4, newValue) }
+        get { `getParam`(4) }
+        set { `setParam`(4, newValue) }
     }
 }
 extension ConfirmationDialog {
-    public var `cancel_button_text`: GodotString {
-        get { `get_cancel_button_text`() }
-        set { `set_cancel_button_text`(newValue) }
+    public var `cancelButtonText`: GodotString {
+        get { `getCancelButtonText`() }
+        set { `setCancelButtonText`(newValue) }
     }
 }
 extension Container {
-    public var `accessibility_region`: Bool {
-        get { `is_accessibility_region`() }
-        set { `set_accessibility_region`(newValue) }
+    public var `accessibilityRegion`: Bool {
+        get { `isAccessibilityRegion`() }
+        set { `setAccessibilityRegion`(newValue) }
     }
 }
 extension Control {
     @inlinable
-    public var `custom_minimum_size`: Vector2 {
-        get { `get_custom_minimum_size`() }
-        set { `set_custom_minimum_size`(newValue) }
+    public var `customMinimumSize`: Vector2 {
+        get { `getCustomMinimumSize`() }
+        set { `setCustomMinimumSize`(newValue) }
     }
     @inlinable
-    public var `custom_maximum_size`: Vector2 {
-        get { `get_custom_maximum_size`() }
-        set { `set_custom_maximum_size`(newValue) }
+    public var `customMaximumSize`: Vector2 {
+        get { `getCustomMaximumSize`() }
+        set { `setCustomMaximumSize`(newValue) }
     }
-    public var `propagate_maximum_size`: Bool {
-        get { `is_propagating_maximum_size`() }
-        set { `set_propagate_maximum_size`(newValue) }
+    public var `propagateMaximumSize`: Bool {
+        get { `isPropagatingMaximumSize`() }
+        set { `setPropagateMaximumSize`(newValue) }
     }
-    public var `clip_contents`: Bool {
-        get { `is_clipping_contents`() }
-        set { `set_clip_contents`(newValue) }
+    public var `clipContents`: Bool {
+        get { `isClippingContents`() }
+        set { `setClipContents`(newValue) }
     }
-    public var `anchor_left`: Double {
-        get { `get_anchor`(0) }
+    public var `anchorLeft`: Double {
+        get { `getAnchor`(0) }
     }
-    public var `anchor_top`: Double {
-        get { `get_anchor`(1) }
+    public var `anchorTop`: Double {
+        get { `getAnchor`(1) }
     }
-    public var `anchor_right`: Double {
-        get { `get_anchor`(2) }
+    public var `anchorRight`: Double {
+        get { `getAnchor`(2) }
     }
-    public var `anchor_bottom`: Double {
-        get { `get_anchor`(3) }
+    public var `anchorBottom`: Double {
+        get { `getAnchor`(3) }
     }
-    public var `offset_left`: Double {
-        get { `get_offset`(0) }
-        set { `set_offset`(0, newValue) }
+    public var `offsetLeft`: Double {
+        get { `getOffset`(0) }
+        set { `setOffset`(0, newValue) }
     }
-    public var `offset_top`: Double {
-        get { `get_offset`(1) }
-        set { `set_offset`(1, newValue) }
+    public var `offsetTop`: Double {
+        get { `getOffset`(1) }
+        set { `setOffset`(1, newValue) }
     }
-    public var `offset_right`: Double {
-        get { `get_offset`(2) }
-        set { `set_offset`(2, newValue) }
+    public var `offsetRight`: Double {
+        get { `getOffset`(2) }
+        set { `setOffset`(2, newValue) }
     }
-    public var `offset_bottom`: Double {
-        get { `get_offset`(3) }
-        set { `set_offset`(3, newValue) }
+    public var `offsetBottom`: Double {
+        get { `getOffset`(3) }
+        set { `setOffset`(3, newValue) }
     }
-    public var `grow_horizontal`: Control.GrowDirection {
-        get { `get_h_grow_direction`() }
-        set { `set_h_grow_direction`(newValue) }
+    public var `growHorizontal`: Control.GrowDirection {
+        get { `getHGrowDirection`() }
+        set { `setHGrowDirection`(newValue) }
     }
-    public var `grow_vertical`: Control.GrowDirection {
-        get { `get_v_grow_direction`() }
-        set { `set_v_grow_direction`(newValue) }
+    public var `growVertical`: Control.GrowDirection {
+        get { `getVGrowDirection`() }
+        set { `setVGrowDirection`(newValue) }
     }
     @inlinable
     public var `size`: Vector2 {
-        get { `get_size`() }
+        get { `getSize`() }
     }
     @inlinable
     public var `position`: Vector2 {
-        get { `get_position`() }
+        get { `getPosition`() }
     }
     @inlinable
-    public var `global_position`: Vector2 {
-        get { `get_global_position`() }
+    public var `globalPosition`: Vector2 {
+        get { `getGlobalPosition`() }
     }
     public var `rotation`: Double {
-        get { `get_rotation`() }
-        set { `set_rotation`(newValue) }
+        get { `getRotation`() }
+        set { `setRotation`(newValue) }
     }
-    public var `rotation_degrees`: Double {
-        get { `get_rotation_degrees`() }
-        set { `set_rotation_degrees`(newValue) }
+    public var `rotationDegrees`: Double {
+        get { `getRotationDegrees`() }
+        set { `setRotationDegrees`(newValue) }
     }
     @inlinable
     public var `scale`: Vector2 {
-        get { `get_scale`() }
-        set { `set_scale`(newValue) }
+        get { `getScale`() }
+        set { `setScale`(newValue) }
     }
     @inlinable
-    public var `pivot_offset`: Vector2 {
-        get { `get_pivot_offset`() }
-        set { `set_pivot_offset`(newValue) }
+    public var `pivotOffset`: Vector2 {
+        get { `getPivotOffset`() }
+        set { `setPivotOffset`(newValue) }
     }
     @inlinable
-    public var `pivot_offset_ratio`: Vector2 {
-        get { `get_pivot_offset_ratio`() }
-        set { `set_pivot_offset_ratio`(newValue) }
+    public var `pivotOffsetRatio`: Vector2 {
+        get { `getPivotOffsetRatio`() }
+        set { `setPivotOffsetRatio`(newValue) }
     }
-    public var `size_flags_horizontal`: Control.SizeFlags {
-        get { `get_h_size_flags`() }
-        set { `set_h_size_flags`(newValue) }
+    public var `sizeFlagsHorizontal`: Control.SizeFlags {
+        get { `getHSizeFlags`() }
+        set { `setHSizeFlags`(newValue) }
     }
-    public var `size_flags_vertical`: Control.SizeFlags {
-        get { `get_v_size_flags`() }
-        set { `set_v_size_flags`(newValue) }
+    public var `sizeFlagsVertical`: Control.SizeFlags {
+        get { `getVSizeFlags`() }
+        set { `setVSizeFlags`(newValue) }
     }
-    public var `size_flags_stretch_ratio`: Double {
-        get { `get_stretch_ratio`() }
-        set { `set_stretch_ratio`(newValue) }
+    public var `sizeFlagsStretchRatio`: Double {
+        get { `getStretchRatio`() }
+        set { `setStretchRatio`(newValue) }
     }
-    public var `offset_transform_enabled`: Bool {
-        get { `is_offset_transform_enabled`() }
-        set { `set_offset_transform_enabled`(newValue) }
-    }
-    @inlinable
-    public var `offset_transform_position`: Vector2 {
-        get { `get_offset_transform_position`() }
-        set { `set_offset_transform_position`(newValue) }
+    public var `offsetTransformEnabled`: Bool {
+        get { `isOffsetTransformEnabled`() }
+        set { `setOffsetTransformEnabled`(newValue) }
     }
     @inlinable
-    public var `offset_transform_position_ratio`: Vector2 {
-        get { `get_offset_transform_position_ratio`() }
-        set { `set_offset_transform_position_ratio`(newValue) }
+    public var `offsetTransformPosition`: Vector2 {
+        get { `getOffsetTransformPosition`() }
+        set { `setOffsetTransformPosition`(newValue) }
     }
     @inlinable
-    public var `offset_transform_scale`: Vector2 {
-        get { `get_offset_transform_scale`() }
-        set { `set_offset_transform_scale`(newValue) }
-    }
-    public var `offset_transform_rotation`: Double {
-        get { `get_offset_transform_rotation`() }
-        set { `set_offset_transform_rotation`(newValue) }
+    public var `offsetTransformPositionRatio`: Vector2 {
+        get { `getOffsetTransformPositionRatio`() }
+        set { `setOffsetTransformPositionRatio`(newValue) }
     }
     @inlinable
-    public var `offset_transform_pivot`: Vector2 {
-        get { `get_offset_transform_pivot`() }
-        set { `set_offset_transform_pivot`(newValue) }
+    public var `offsetTransformScale`: Vector2 {
+        get { `getOffsetTransformScale`() }
+        set { `setOffsetTransformScale`(newValue) }
+    }
+    public var `offsetTransformRotation`: Double {
+        get { `getOffsetTransformRotation`() }
+        set { `setOffsetTransformRotation`(newValue) }
     }
     @inlinable
-    public var `offset_transform_pivot_ratio`: Vector2 {
-        get { `get_offset_transform_pivot_ratio`() }
-        set { `set_offset_transform_pivot_ratio`(newValue) }
+    public var `offsetTransformPivot`: Vector2 {
+        get { `getOffsetTransformPivot`() }
+        set { `setOffsetTransformPivot`(newValue) }
     }
-    public var `offset_transform_visual_only`: Bool {
-        get { `is_offset_transform_visual_only`() }
-        set { `set_offset_transform_visual_only`(newValue) }
+    @inlinable
+    public var `offsetTransformPivotRatio`: Vector2 {
+        get { `getOffsetTransformPivotRatio`() }
+        set { `setOffsetTransformPivotRatio`(newValue) }
     }
-    public var `localize_numeral_system`: Bool {
-        get { `is_localizing_numeral_system`() }
-        set { `set_localize_numeral_system`(newValue) }
+    public var `offsetTransformVisualOnly`: Bool {
+        get { `isOffsetTransformVisualOnly`() }
+        set { `setOffsetTransformVisualOnly`(newValue) }
     }
-    public var `layout_direction`: Control.LayoutDirection {
-        get { `get_layout_direction`() }
-        set { `set_layout_direction`(newValue) }
+    public var `localizeNumeralSystem`: Bool {
+        get { `isLocalizingNumeralSystem`() }
+        set { `setLocalizeNumeralSystem`(newValue) }
     }
-    public var `translation_context`: GodotStringName {
-        get { `get_translation_context`() }
-        set { `set_translation_context`(newValue) }
+    public var `layoutDirection`: Control.LayoutDirection {
+        get { `getLayoutDirection`() }
+        set { `setLayoutDirection`(newValue) }
     }
-    public var `auto_translate`: Bool {
-        get { `is_auto_translating`() }
-        set { `set_auto_translate`(newValue) }
+    public var `translationContext`: GodotStringName {
+        get { `getTranslationContext`() }
+        set { `setTranslationContext`(newValue) }
     }
-    public var `tooltip_text`: GodotString {
-        get { `get_tooltip_text`() }
-        set { `set_tooltip_text`(newValue) }
+    public var `autoTranslate`: Bool {
+        get { `isAutoTranslating`() }
+        set { `setAutoTranslate`(newValue) }
     }
-    public var `tooltip_auto_translate_mode`: Node.AutoTranslateMode {
-        get { `get_tooltip_auto_translate_mode`() }
-        set { `set_tooltip_auto_translate_mode`(newValue) }
+    public var `tooltipText`: GodotString {
+        get { `getTooltipText`() }
+        set { `setTooltipText`(newValue) }
     }
-    public var `focus_neighbor_left`: GodotNodePath {
-        get { `get_focus_neighbor`(0) }
-        set { `set_focus_neighbor`(0, newValue) }
+    public var `tooltipAutoTranslateMode`: Node.AutoTranslateMode {
+        get { `getTooltipAutoTranslateMode`() }
+        set { `setTooltipAutoTranslateMode`(newValue) }
     }
-    public var `focus_neighbor_top`: GodotNodePath {
-        get { `get_focus_neighbor`(1) }
-        set { `set_focus_neighbor`(1, newValue) }
+    public var `focusNeighborLeft`: GodotNodePath {
+        get { `getFocusNeighbor`(0) }
+        set { `setFocusNeighbor`(0, newValue) }
     }
-    public var `focus_neighbor_right`: GodotNodePath {
-        get { `get_focus_neighbor`(2) }
-        set { `set_focus_neighbor`(2, newValue) }
+    public var `focusNeighborTop`: GodotNodePath {
+        get { `getFocusNeighbor`(1) }
+        set { `setFocusNeighbor`(1, newValue) }
     }
-    public var `focus_neighbor_bottom`: GodotNodePath {
-        get { `get_focus_neighbor`(3) }
-        set { `set_focus_neighbor`(3, newValue) }
+    public var `focusNeighborRight`: GodotNodePath {
+        get { `getFocusNeighbor`(2) }
+        set { `setFocusNeighbor`(2, newValue) }
     }
-    public var `focus_next`: GodotNodePath {
-        get { `get_focus_next`() }
-        set { `set_focus_next`(newValue) }
+    public var `focusNeighborBottom`: GodotNodePath {
+        get { `getFocusNeighbor`(3) }
+        set { `setFocusNeighbor`(3, newValue) }
     }
-    public var `focus_previous`: GodotNodePath {
-        get { `get_focus_previous`() }
-        set { `set_focus_previous`(newValue) }
+    public var `focusNext`: GodotNodePath {
+        get { `getFocusNext`() }
+        set { `setFocusNext`(newValue) }
     }
-    public var `focus_mode`: Control.FocusMode {
-        get { `get_focus_mode`() }
-        set { `set_focus_mode`(newValue) }
+    public var `focusPrevious`: GodotNodePath {
+        get { `getFocusPrevious`() }
+        set { `setFocusPrevious`(newValue) }
     }
-    public var `focus_behavior_recursive`: Control.FocusBehaviorRecursive {
-        get { `get_focus_behavior_recursive`() }
-        set { `set_focus_behavior_recursive`(newValue) }
+    public var `focusMode`: Control.FocusMode {
+        get { `getFocusMode`() }
+        set { `setFocusMode`(newValue) }
     }
-    public var `mouse_filter`: Control.MouseFilter {
-        get { `get_mouse_filter`() }
-        set { `set_mouse_filter`(newValue) }
+    public var `focusBehaviorRecursive`: Control.FocusBehaviorRecursive {
+        get { `getFocusBehaviorRecursive`() }
+        set { `setFocusBehaviorRecursive`(newValue) }
     }
-    public var `mouse_behavior_recursive`: Control.MouseBehaviorRecursive {
-        get { `get_mouse_behavior_recursive`() }
-        set { `set_mouse_behavior_recursive`(newValue) }
+    public var `mouseFilter`: Control.MouseFilter {
+        get { `getMouseFilter`() }
+        set { `setMouseFilter`(newValue) }
     }
-    public var `mouse_force_pass_scroll_events`: Bool {
-        get { `is_force_pass_scroll_events`() }
-        set { `set_force_pass_scroll_events`(newValue) }
+    public var `mouseBehaviorRecursive`: Control.MouseBehaviorRecursive {
+        get { `getMouseBehaviorRecursive`() }
+        set { `setMouseBehaviorRecursive`(newValue) }
     }
-    public var `mouse_default_cursor_shape`: Control.CursorShape {
-        get { `get_default_cursor_shape`() }
-        set { `set_default_cursor_shape`(newValue) }
+    public var `mouseForcePassScrollEvents`: Bool {
+        get { `isForcePassScrollEvents`() }
+        set { `setForcePassScrollEvents`(newValue) }
     }
-    public var `accessibility_name`: GodotString {
-        get { `get_accessibility_name`() }
-        set { `set_accessibility_name`(newValue) }
+    public var `mouseDefaultCursorShape`: Control.CursorShape {
+        get { `getDefaultCursorShape`() }
+        set { `setDefaultCursorShape`(newValue) }
     }
-    public var `accessibility_description`: GodotString {
-        get { `get_accessibility_description`() }
-        set { `set_accessibility_description`(newValue) }
+    public var `accessibilityName`: GodotString {
+        get { `getAccessibilityName`() }
+        set { `setAccessibilityName`(newValue) }
     }
-    public var `accessibility_live`: AccessibilityServer.AccessibilityLiveMode {
-        get { `get_accessibility_live`() }
-        set { `set_accessibility_live`(newValue) }
+    public var `accessibilityDescription`: GodotString {
+        get { `getAccessibilityDescription`() }
+        set { `setAccessibilityDescription`(newValue) }
     }
-    public var `accessibility_controls_nodes`: GodotArrayOf<GodotNodePath> {
-        get { `get_accessibility_controls_nodes`() }
-        set { `set_accessibility_controls_nodes`(newValue) }
+    public var `accessibilityLive`: AccessibilityServer.AccessibilityLiveMode {
+        get { `getAccessibilityLive`() }
+        set { `setAccessibilityLive`(newValue) }
     }
-    public var `accessibility_described_by_nodes`: GodotArrayOf<GodotNodePath> {
-        get { `get_accessibility_described_by_nodes`() }
-        set { `set_accessibility_described_by_nodes`(newValue) }
+    public var `accessibilityControlsNodes`: GodotArrayOf<GodotNodePath> {
+        get { `getAccessibilityControlsNodes`() }
+        set { `setAccessibilityControlsNodes`(newValue) }
     }
-    public var `accessibility_labeled_by_nodes`: GodotArrayOf<GodotNodePath> {
-        get { `get_accessibility_labeled_by_nodes`() }
-        set { `set_accessibility_labeled_by_nodes`(newValue) }
+    public var `accessibilityDescribedByNodes`: GodotArrayOf<GodotNodePath> {
+        get { `getAccessibilityDescribedByNodes`() }
+        set { `setAccessibilityDescribedByNodes`(newValue) }
     }
-    public var `accessibility_flow_to_nodes`: GodotArrayOf<GodotNodePath> {
-        get { `get_accessibility_flow_to_nodes`() }
-        set { `set_accessibility_flow_to_nodes`(newValue) }
+    public var `accessibilityLabeledByNodes`: GodotArrayOf<GodotNodePath> {
+        get { `getAccessibilityLabeledByNodes`() }
+        set { `setAccessibilityLabeledByNodes`(newValue) }
+    }
+    public var `accessibilityFlowToNodes`: GodotArrayOf<GodotNodePath> {
+        get { `getAccessibilityFlowToNodes`() }
+        set { `setAccessibilityFlowToNodes`(newValue) }
     }
     public var `theme`: Theme? {
-        get { `get_theme`() }
-        set { `set_theme`(newValue) }
+        get { `getTheme`() }
+        set { `setTheme`(newValue) }
     }
 }
 extension ConvertTransformModifier3D {
-    public var `setting_count`: Int64 {
-        get { `get_setting_count`() }
-        set { `set_setting_count`(newValue) }
+    public var `settingCount`: Int64 {
+        get { `getSettingCount`() }
+        set { `setSettingCount`(newValue) }
     }
 }
 extension ConvexPolygonShape2D {
     public var `points`: GodotPackedVector2Array {
-        get { `get_points`() }
-        set { `set_points`(newValue) }
+        get { `getPoints`() }
+        set { `setPoints`(newValue) }
     }
 }
 extension CopyTransformModifier3D {
-    public var `setting_count`: Int64 {
-        get { `get_setting_count`() }
-        set { `set_setting_count`(newValue) }
+    public var `settingCount`: Int64 {
+        get { `getSettingCount`() }
+        set { `setSettingCount`(newValue) }
     }
 }
 extension Curve {
-    public var `min_domain`: Double {
-        get { `get_min_domain`() }
-        set { `set_min_domain`(newValue) }
+    public var `minDomain`: Double {
+        get { `getMinDomain`() }
+        set { `setMinDomain`(newValue) }
     }
-    public var `max_domain`: Double {
-        get { `get_max_domain`() }
-        set { `set_max_domain`(newValue) }
+    public var `maxDomain`: Double {
+        get { `getMaxDomain`() }
+        set { `setMaxDomain`(newValue) }
     }
-    public var `min_value`: Double {
-        get { `get_min_value`() }
-        set { `set_min_value`(newValue) }
+    public var `minValue`: Double {
+        get { `getMinValue`() }
+        set { `setMinValue`(newValue) }
     }
-    public var `max_value`: Double {
-        get { `get_max_value`() }
-        set { `set_max_value`(newValue) }
+    public var `maxValue`: Double {
+        get { `getMaxValue`() }
+        set { `setMaxValue`(newValue) }
     }
-    public var `bake_resolution`: Int64 {
-        get { `get_bake_resolution`() }
-        set { `set_bake_resolution`(newValue) }
+    public var `bakeResolution`: Int64 {
+        get { `getBakeResolution`() }
+        set { `setBakeResolution`(newValue) }
     }
-    public var `point_count`: Int64 {
-        get { `get_point_count`() }
-        set { `set_point_count`(newValue) }
+    public var `pointCount`: Int64 {
+        get { `getPointCount`() }
+        set { `setPointCount`(newValue) }
     }
 }
 extension Curve2D {
-    public var `bake_interval`: Double {
-        get { `get_bake_interval`() }
-        set { `set_bake_interval`(newValue) }
+    public var `bakeInterval`: Double {
+        get { `getBakeInterval`() }
+        set { `setBakeInterval`(newValue) }
     }
-    public var `point_count`: Int64 {
-        get { `get_point_count`() }
-        set { `set_point_count`(newValue) }
+    public var `pointCount`: Int64 {
+        get { `getPointCount`() }
+        set { `setPointCount`(newValue) }
     }
 }
 extension Curve3D {
     public var `closed`: Bool {
-        get { `is_closed`() }
-        set { `set_closed`(newValue) }
+        get { `isClosed`() }
+        set { `setClosed`(newValue) }
     }
-    public var `bake_interval`: Double {
-        get { `get_bake_interval`() }
-        set { `set_bake_interval`(newValue) }
+    public var `bakeInterval`: Double {
+        get { `getBakeInterval`() }
+        set { `setBakeInterval`(newValue) }
     }
-    public var `point_count`: Int64 {
-        get { `get_point_count`() }
-        set { `set_point_count`(newValue) }
+    public var `pointCount`: Int64 {
+        get { `getPointCount`() }
+        set { `setPointCount`(newValue) }
     }
-    public var `up_vector_enabled`: Bool {
-        get { `is_up_vector_enabled`() }
-        set { `set_up_vector_enabled`(newValue) }
+    public var `upVectorEnabled`: Bool {
+        get { `isUpVectorEnabled`() }
+        set { `setUpVectorEnabled`(newValue) }
     }
 }
 extension CurveTexture {
     public var `width`: Int64 {
-        get { `get_width`() }
-        set { `set_width`(newValue) }
+        get { `getWidth`() }
+        set { `setWidth`(newValue) }
     }
-    public var `texture_mode`: CurveTexture.TextureMode {
-        get { `get_texture_mode`() }
-        set { `set_texture_mode`(newValue) }
+    public var `textureMode`: CurveTexture.TextureMode {
+        get { `getTextureMode`() }
+        set { `setTextureMode`(newValue) }
     }
     public var `curve`: Curve? {
-        get { `get_curve`() }
-        set { `set_curve`(newValue) }
+        get { `getCurve`() }
+        set { `setCurve`(newValue) }
     }
 }
 extension CurveXYZTexture {
     public var `width`: Int64 {
-        get { `get_width`() }
-        set { `set_width`(newValue) }
+        get { `getWidth`() }
+        set { `setWidth`(newValue) }
     }
-    public var `curve_x`: Curve? {
-        get { `get_curve_x`() }
-        set { `set_curve_x`(newValue) }
+    public var `curveX`: Curve? {
+        get { `getCurveX`() }
+        set { `setCurveX`(newValue) }
     }
-    public var `curve_y`: Curve? {
-        get { `get_curve_y`() }
-        set { `set_curve_y`(newValue) }
+    public var `curveY`: Curve? {
+        get { `getCurveY`() }
+        set { `setCurveY`(newValue) }
     }
-    public var `curve_z`: Curve? {
-        get { `get_curve_z`() }
-        set { `set_curve_z`(newValue) }
+    public var `curveZ`: Curve? {
+        get { `getCurveZ`() }
+        set { `setCurveZ`(newValue) }
     }
 }
 extension CylinderMesh {
-    public var `top_radius`: Double {
-        get { `get_top_radius`() }
-        set { `set_top_radius`(newValue) }
+    public var `topRadius`: Double {
+        get { `getTopRadius`() }
+        set { `setTopRadius`(newValue) }
     }
-    public var `bottom_radius`: Double {
-        get { `get_bottom_radius`() }
-        set { `set_bottom_radius`(newValue) }
+    public var `bottomRadius`: Double {
+        get { `getBottomRadius`() }
+        set { `setBottomRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `radial_segments`: Int64 {
-        get { `get_radial_segments`() }
-        set { `set_radial_segments`(newValue) }
+    public var `radialSegments`: Int64 {
+        get { `getRadialSegments`() }
+        set { `setRadialSegments`(newValue) }
     }
     public var `rings`: Int64 {
-        get { `get_rings`() }
-        set { `set_rings`(newValue) }
+        get { `getRings`() }
+        set { `setRings`(newValue) }
     }
-    public var `cap_top`: Bool {
-        get { `is_cap_top`() }
-        set { `set_cap_top`(newValue) }
+    public var `capTop`: Bool {
+        get { `isCapTop`() }
+        set { `setCapTop`(newValue) }
     }
-    public var `cap_bottom`: Bool {
-        get { `is_cap_bottom`() }
-        set { `set_cap_bottom`(newValue) }
+    public var `capBottom`: Bool {
+        get { `isCapBottom`() }
+        set { `setCapBottom`(newValue) }
     }
 }
 extension CylinderShape3D {
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
 }
 extension DPITexture {
-    public var `fix_alpha_border`: Bool {
-        get { `get_fix_alpha_border`() }
-        set { `set_fix_alpha_border`(newValue) }
+    public var `fixAlphaBorder`: Bool {
+        get { `getFixAlphaBorder`() }
+        set { `setFixAlphaBorder`(newValue) }
     }
-    public var `premult_alpha`: Bool {
-        get { `get_premult_alpha`() }
-        set { `set_premult_alpha`(newValue) }
+    public var `premultAlpha`: Bool {
+        get { `getPremultAlpha`() }
+        set { `setPremultAlpha`(newValue) }
     }
-    public var `base_scale`: Double {
-        get { `get_base_scale`() }
-        set { `set_base_scale`(newValue) }
+    public var `baseScale`: Double {
+        get { `getBaseScale`() }
+        set { `setBaseScale`(newValue) }
     }
     public var `saturation`: Double {
-        get { `get_saturation`() }
-        set { `set_saturation`(newValue) }
+        get { `getSaturation`() }
+        set { `setSaturation`(newValue) }
     }
-    public var `color_map`: GodotDictionary {
-        get { `get_color_map`() }
-        set { `set_color_map`(newValue) }
+    public var `colorMap`: GodotDictionary {
+        get { `getColorMap`() }
+        set { `setColorMap`(newValue) }
     }
 }
 extension DampedSpringJoint2D {
     public var `length`: Double {
-        get { `get_length`() }
-        set { `set_length`(newValue) }
+        get { `getLength`() }
+        set { `setLength`(newValue) }
     }
-    public var `rest_length`: Double {
-        get { `get_rest_length`() }
-        set { `set_rest_length`(newValue) }
+    public var `restLength`: Double {
+        get { `getRestLength`() }
+        set { `setRestLength`(newValue) }
     }
     public var `stiffness`: Double {
-        get { `get_stiffness`() }
-        set { `set_stiffness`(newValue) }
+        get { `getStiffness`() }
+        set { `setStiffness`(newValue) }
     }
     public var `damping`: Double {
-        get { `get_damping`() }
-        set { `set_damping`(newValue) }
+        get { `getDamping`() }
+        set { `setDamping`(newValue) }
     }
 }
 extension Decal {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
-    public var `emission_energy`: Double {
-        get { `get_emission_energy`() }
-        set { `set_emission_energy`(newValue) }
+    public var `emissionEnergy`: Double {
+        get { `getEmissionEnergy`() }
+        set { `setEmissionEnergy`(newValue) }
     }
     @inlinable
     public var `modulate`: Color {
-        get { `get_modulate`() }
-        set { `set_modulate`(newValue) }
+        get { `getModulate`() }
+        set { `setModulate`(newValue) }
     }
-    public var `albedo_mix`: Double {
-        get { `get_albedo_mix`() }
-        set { `set_albedo_mix`(newValue) }
+    public var `albedoMix`: Double {
+        get { `getAlbedoMix`() }
+        set { `setAlbedoMix`(newValue) }
     }
-    public var `normal_fade`: Double {
-        get { `get_normal_fade`() }
-        set { `set_normal_fade`(newValue) }
+    public var `normalFade`: Double {
+        get { `getNormalFade`() }
+        set { `setNormalFade`(newValue) }
     }
-    public var `upper_fade`: Double {
-        get { `get_upper_fade`() }
-        set { `set_upper_fade`(newValue) }
+    public var `upperFade`: Double {
+        get { `getUpperFade`() }
+        set { `setUpperFade`(newValue) }
     }
-    public var `lower_fade`: Double {
-        get { `get_lower_fade`() }
-        set { `set_lower_fade`(newValue) }
+    public var `lowerFade`: Double {
+        get { `getLowerFade`() }
+        set { `setLowerFade`(newValue) }
     }
-    public var `distance_fade_enabled`: Bool {
-        get { `is_distance_fade_enabled`() }
-        set { `set_enable_distance_fade`(newValue) }
+    public var `distanceFadeEnabled`: Bool {
+        get { `isDistanceFadeEnabled`() }
+        set { `setEnableDistanceFade`(newValue) }
     }
-    public var `distance_fade_begin`: Double {
-        get { `get_distance_fade_begin`() }
-        set { `set_distance_fade_begin`(newValue) }
+    public var `distanceFadeBegin`: Double {
+        get { `getDistanceFadeBegin`() }
+        set { `setDistanceFadeBegin`(newValue) }
     }
-    public var `distance_fade_length`: Double {
-        get { `get_distance_fade_length`() }
-        set { `set_distance_fade_length`(newValue) }
+    public var `distanceFadeLength`: Double {
+        get { `getDistanceFadeLength`() }
+        set { `setDistanceFadeLength`(newValue) }
     }
-    public var `cull_mask`: Int64 {
-        get { `get_cull_mask`() }
-        set { `set_cull_mask`(newValue) }
+    public var `cullMask`: Int64 {
+        get { `getCullMask`() }
+        set { `setCullMask`(newValue) }
     }
 }
 extension DirAccess {
-    public var `include_navigational`: Bool {
-        get { `get_include_navigational`() }
-        set { `set_include_navigational`(newValue) }
+    public var `includeNavigational`: Bool {
+        get { `getIncludeNavigational`() }
+        set { `setIncludeNavigational`(newValue) }
     }
-    public var `include_hidden`: Bool {
-        get { `get_include_hidden`() }
-        set { `set_include_hidden`(newValue) }
+    public var `includeHidden`: Bool {
+        get { `getIncludeHidden`() }
+        set { `setIncludeHidden`(newValue) }
     }
 }
 extension DirectionalLight2D {
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `max_distance`: Double {
-        get { `get_max_distance`() }
-        set { `set_max_distance`(newValue) }
+    public var `maxDistance`: Double {
+        get { `getMaxDistance`() }
+        set { `setMaxDistance`(newValue) }
     }
 }
 extension DirectionalLight3D {
-    public var `sky_mode`: DirectionalLight3D.SkyMode {
-        get { `get_sky_mode`() }
-        set { `set_sky_mode`(newValue) }
+    public var `skyMode`: DirectionalLight3D.SkyMode {
+        get { `getSkyMode`() }
+        set { `setSkyMode`(newValue) }
     }
-    public var `directional_shadow_mode`: DirectionalLight3D.ShadowMode {
-        get { `get_shadow_mode`() }
-        set { `set_shadow_mode`(newValue) }
+    public var `directionalShadowMode`: DirectionalLight3D.ShadowMode {
+        get { `getShadowMode`() }
+        set { `setShadowMode`(newValue) }
     }
-    public var `directional_shadow_split_1`: Double {
-        get { `get_param`(10) }
-        set { `set_param`(10, newValue) }
+    public var `directionalShadowSplit1`: Double {
+        get { `getParam`(10) }
+        set { `setParam`(10, newValue) }
     }
-    public var `directional_shadow_split_2`: Double {
-        get { `get_param`(11) }
-        set { `set_param`(11, newValue) }
+    public var `directionalShadowSplit2`: Double {
+        get { `getParam`(11) }
+        set { `setParam`(11, newValue) }
     }
-    public var `directional_shadow_split_3`: Double {
-        get { `get_param`(12) }
-        set { `set_param`(12, newValue) }
+    public var `directionalShadowSplit3`: Double {
+        get { `getParam`(12) }
+        set { `setParam`(12, newValue) }
     }
-    public var `directional_shadow_blend_splits`: Bool {
-        get { `is_blend_splits_enabled`() }
-        set { `set_blend_splits`(newValue) }
+    public var `directionalShadowBlendSplits`: Bool {
+        get { `isBlendSplitsEnabled`() }
+        set { `setBlendSplits`(newValue) }
     }
-    public var `directional_shadow_fade_start`: Double {
-        get { `get_param`(13) }
-        set { `set_param`(13, newValue) }
+    public var `directionalShadowFadeStart`: Double {
+        get { `getParam`(13) }
+        set { `setParam`(13, newValue) }
     }
-    public var `directional_shadow_max_distance`: Double {
-        get { `get_param`(9) }
-        set { `set_param`(9, newValue) }
+    public var `directionalShadowMaxDistance`: Double {
+        get { `getParam`(9) }
+        set { `setParam`(9, newValue) }
     }
-    public var `directional_shadow_pancake_size`: Double {
-        get { `get_param`(16) }
-        set { `set_param`(16, newValue) }
+    public var `directionalShadowPancakeSize`: Double {
+        get { `getParam`(16) }
+        set { `setParam`(16, newValue) }
     }
 }
 extension ENetMultiplayerPeer {
     public var `host`: ENetConnection? {
-        get { `get_host`() }
+        get { `getHost`() }
     }
 }
 extension EditorDock {
     public var `title`: GodotString {
-        get { `get_title`() }
-        set { `set_title`(newValue) }
+        get { `getTitle`() }
+        set { `setTitle`(newValue) }
     }
-    public var `layout_key`: GodotString {
-        get { `get_layout_key`() }
-        set { `set_layout_key`(newValue) }
+    public var `layoutKey`: GodotString {
+        get { `getLayoutKey`() }
+        set { `setLayoutKey`(newValue) }
     }
     public var `global`: Bool {
-        get { `is_global`() }
-        set { `set_global`(newValue) }
+        get { `isGlobal`() }
+        set { `setGlobal`(newValue) }
     }
     public var `transient`: Bool {
-        get { `is_transient`() }
-        set { `set_transient`(newValue) }
+        get { `isTransient`() }
+        set { `setTransient`(newValue) }
     }
     public var `closable`: Bool {
-        get { `is_closable`() }
-        set { `set_closable`(newValue) }
+        get { `isClosable`() }
+        set { `setClosable`(newValue) }
     }
-    public var `allow_switch_screen`: Bool {
-        get { `is_allow_switch_screen`() }
-        set { `set_allow_switch_screen`(newValue) }
+    public var `allowSwitchScreen`: Bool {
+        get { `isAllowSwitchScreen`() }
+        set { `setAllowSwitchScreen`(newValue) }
     }
-    public var `icon_name`: GodotStringName {
-        get { `get_icon_name`() }
-        set { `set_icon_name`(newValue) }
+    public var `iconName`: GodotStringName {
+        get { `getIconName`() }
+        set { `setIconName`(newValue) }
     }
-    public var `dock_icon`: Texture2D? {
-        get { `get_dock_icon`() }
-        set { `set_dock_icon`(newValue) }
+    public var `dockIcon`: Texture2D? {
+        get { `getDockIcon`() }
+        set { `setDockIcon`(newValue) }
     }
-    public var `force_show_icon`: Bool {
-        get { `get_force_show_icon`() }
-        set { `set_force_show_icon`(newValue) }
+    public var `forceShowIcon`: Bool {
+        get { `getForceShowIcon`() }
+        set { `setForceShowIcon`(newValue) }
     }
     @inlinable
-    public var `title_color`: Color {
-        get { `get_title_color`() }
-        set { `set_title_color`(newValue) }
+    public var `titleColor`: Color {
+        get { `getTitleColor`() }
+        set { `setTitleColor`(newValue) }
     }
-    public var `dock_shortcut`: Shortcut? {
-        get { `get_dock_shortcut`() }
-        set { `set_dock_shortcut`(newValue) }
+    public var `dockShortcut`: Shortcut? {
+        get { `getDockShortcut`() }
+        set { `setDockShortcut`(newValue) }
     }
-    public var `default_slot`: EditorDock.DockSlot {
-        get { `get_default_slot`() }
-        set { `set_default_slot`(newValue) }
+    public var `defaultSlot`: EditorDock.DockSlot {
+        get { `getDefaultSlot`() }
+        set { `setDefaultSlot`(newValue) }
     }
-    public var `available_layouts`: EditorDock.DockLayout {
-        get { `get_available_layouts`() }
-        set { `set_available_layouts`(newValue) }
+    public var `availableLayouts`: EditorDock.DockLayout {
+        get { `getAvailableLayouts`() }
+        set { `setAvailableLayouts`(newValue) }
     }
 }
 extension EditorFileDialog {
-    public var `disable_overwrite_warning`: Bool {
-        get { `is_overwrite_warning_disabled`() }
-        set { `set_disable_overwrite_warning`(newValue) }
+    public var `disableOverwriteWarning`: Bool {
+        get { `isOverwriteWarningDisabled`() }
+        set { `setDisableOverwriteWarning`(newValue) }
     }
 }
 extension EditorInterface {
-    public var `distraction_free_mode`: Bool {
-        get { `is_distraction_free_mode_enabled`() }
-        set { `set_distraction_free_mode`(newValue) }
+    public var `distractionFreeMode`: Bool {
+        get { `isDistractionFreeModeEnabled`() }
+        set { `setDistractionFreeMode`(newValue) }
     }
-    public var `movie_maker_enabled`: Bool {
-        get { `is_movie_maker_enabled`() }
-        set { `set_movie_maker_enabled`(newValue) }
+    public var `movieMakerEnabled`: Bool {
+        get { `isMovieMakerEnabled`() }
+        set { `setMovieMakerEnabled`(newValue) }
     }
 }
 extension EditorProperty {
     public var `label`: GodotString {
-        get { `get_label`() }
-        set { `set_label`(newValue) }
+        get { `getLabel`() }
+        set { `setLabel`(newValue) }
     }
-    public var `read_only`: Bool {
-        get { `is_read_only`() }
-        set { `set_read_only`(newValue) }
+    public var `readOnly`: Bool {
+        get { `isReadOnly`() }
+        set { `setReadOnly`(newValue) }
     }
-    public var `draw_label`: Bool {
-        get { `is_draw_label`() }
-        set { `set_draw_label`(newValue) }
+    public var `drawLabel`: Bool {
+        get { `isDrawLabel`() }
+        set { `setDrawLabel`(newValue) }
     }
-    public var `draw_background`: Bool {
-        get { `is_draw_background`() }
-        set { `set_draw_background`(newValue) }
+    public var `drawBackground`: Bool {
+        get { `isDrawBackground`() }
+        set { `setDrawBackground`(newValue) }
     }
     public var `checkable`: Bool {
-        get { `is_checkable`() }
-        set { `set_checkable`(newValue) }
+        get { `isCheckable`() }
+        set { `setCheckable`(newValue) }
     }
     public var `checked`: Bool {
-        get { `is_checked`() }
-        set { `set_checked`(newValue) }
+        get { `isChecked`() }
+        set { `setChecked`(newValue) }
     }
-    public var `draw_warning`: Bool {
-        get { `is_draw_warning`() }
-        set { `set_draw_warning`(newValue) }
+    public var `drawWarning`: Bool {
+        get { `isDrawWarning`() }
+        set { `setDrawWarning`(newValue) }
     }
     public var `keying`: Bool {
-        get { `is_keying`() }
-        set { `set_keying`(newValue) }
+        get { `isKeying`() }
+        set { `setKeying`(newValue) }
     }
     public var `deletable`: Bool {
-        get { `is_deletable`() }
-        set { `set_deletable`(newValue) }
+        get { `isDeletable`() }
+        set { `setDeletable`(newValue) }
     }
     public var `selectable`: Bool {
-        get { `is_selectable`() }
-        set { `set_selectable`(newValue) }
+        get { `isSelectable`() }
+        set { `setSelectable`(newValue) }
     }
-    public var `use_folding`: Bool {
-        get { `is_using_folding`() }
-        set { `set_use_folding`(newValue) }
+    public var `useFolding`: Bool {
+        get { `isUsingFolding`() }
+        set { `setUseFolding`(newValue) }
     }
-    public var `name_split_ratio`: Double {
-        get { `get_name_split_ratio`() }
-        set { `set_name_split_ratio`(newValue) }
+    public var `nameSplitRatio`: Double {
+        get { `getNameSplitRatio`() }
+        set { `setNameSplitRatio`(newValue) }
     }
 }
 extension EditorResourcePicker {
-    public var `base_type`: GodotString {
-        get { `get_base_type`() }
-        set { `set_base_type`(newValue) }
+    public var `baseType`: GodotString {
+        get { `getBaseType`() }
+        set { `setBaseType`(newValue) }
     }
-    public var `edited_resource`: Resource? {
-        get { `get_edited_resource`() }
-        set { `set_edited_resource`(newValue) }
+    public var `editedResource`: Resource? {
+        get { `getEditedResource`() }
+        set { `setEditedResource`(newValue) }
     }
     public var `editable`: Bool {
-        get { `is_editable`() }
-        set { `set_editable`(newValue) }
+        get { `isEditable`() }
+        set { `setEditable`(newValue) }
     }
-    public var `toggle_mode`: Bool {
-        get { `is_toggle_mode`() }
-        set { `set_toggle_mode`(newValue) }
+    public var `toggleMode`: Bool {
+        get { `isToggleMode`() }
+        set { `setToggleMode`(newValue) }
     }
 }
 extension EditorScriptPicker {
-    public var `script_owner`: Node? {
-        get { `get_script_owner`() }
-        set { `set_script_owner`(newValue) }
+    public var `scriptOwner`: Node? {
+        get { `getScriptOwner`() }
+        set { `setScriptOwner`(newValue) }
     }
 }
 extension EditorSpinSlider {
     public var `label`: GodotString {
-        get { `get_label`() }
-        set { `set_label`(newValue) }
+        get { `getLabel`() }
+        set { `setLabel`(newValue) }
     }
     public var `suffix`: GodotString {
-        get { `get_suffix`() }
-        set { `set_suffix`(newValue) }
+        get { `getSuffix`() }
+        set { `setSuffix`(newValue) }
     }
-    public var `read_only`: Bool {
-        get { `is_read_only`() }
-        set { `set_read_only`(newValue) }
+    public var `readOnly`: Bool {
+        get { `isReadOnly`() }
+        set { `setReadOnly`(newValue) }
     }
     public var `flat`: Bool {
-        get { `is_flat`() }
-        set { `set_flat`(newValue) }
+        get { `isFlat`() }
+        set { `setFlat`(newValue) }
     }
-    public var `hide_slider`: Bool {
-        get { `is_hiding_slider`() }
-        set { `set_hide_slider`(newValue) }
+    public var `hideSlider`: Bool {
+        get { `isHidingSlider`() }
+        set { `setHideSlider`(newValue) }
     }
-    public var `editing_integer`: Bool {
-        get { `is_editing_integer`() }
-        set { `set_editing_integer`(newValue) }
+    public var `editingInteger`: Bool {
+        get { `isEditingInteger`() }
+        set { `setEditingInteger`(newValue) }
     }
-    public var `deferred_drag_mode`: Bool {
-        get { `is_deferred_drag_mode_enabled`() }
-        set { `set_deferred_drag_mode_enabled`(newValue) }
+    public var `deferredDragMode`: Bool {
+        get { `isDeferredDragModeEnabled`() }
+        set { `setDeferredDragModeEnabled`(newValue) }
     }
 }
 extension EncodedObjectAsID {
-    public var `object_id`: Int64 {
-        get { `get_object_id`() }
-        set { `set_object_id`(newValue) }
+    public var `objectId`: Int64 {
+        get { `getObjectId`() }
+        set { `setObjectId`(newValue) }
     }
 }
 extension Engine {
-    public var `print_error_messages`: Bool {
-        get { `is_printing_error_messages`() }
-        set { `set_print_error_messages`(newValue) }
+    public var `printErrorMessages`: Bool {
+        get { `isPrintingErrorMessages`() }
+        set { `setPrintErrorMessages`(newValue) }
     }
-    public var `print_to_stdout`: Bool {
-        get { `is_printing_to_stdout`() }
-        set { `set_print_to_stdout`(newValue) }
+    public var `printToStdout`: Bool {
+        get { `isPrintingToStdout`() }
+        set { `setPrintToStdout`(newValue) }
     }
-    public var `physics_ticks_per_second`: Int64 {
-        get { `get_physics_ticks_per_second`() }
-        set { `set_physics_ticks_per_second`(newValue) }
+    public var `physicsTicksPerSecond`: Int64 {
+        get { `getPhysicsTicksPerSecond`() }
+        set { `setPhysicsTicksPerSecond`(newValue) }
     }
-    public var `max_physics_steps_per_frame`: Int64 {
-        get { `get_max_physics_steps_per_frame`() }
-        set { `set_max_physics_steps_per_frame`(newValue) }
+    public var `maxPhysicsStepsPerFrame`: Int64 {
+        get { `getMaxPhysicsStepsPerFrame`() }
+        set { `setMaxPhysicsStepsPerFrame`(newValue) }
     }
-    public var `max_fps`: Int64 {
-        get { `get_max_fps`() }
-        set { `set_max_fps`(newValue) }
+    public var `maxFps`: Int64 {
+        get { `getMaxFps`() }
+        set { `setMaxFps`(newValue) }
     }
-    public var `time_scale`: Double {
-        get { `get_time_scale`() }
-        set { `set_time_scale`(newValue) }
+    public var `timeScale`: Double {
+        get { `getTimeScale`() }
+        set { `setTimeScale`(newValue) }
     }
-    public var `physics_jitter_fix`: Double {
-        get { `get_physics_jitter_fix`() }
-        set { `set_physics_jitter_fix`(newValue) }
+    public var `physicsJitterFix`: Double {
+        get { `getPhysicsJitterFix`() }
+        set { `setPhysicsJitterFix`(newValue) }
     }
 }
 extension Environment {
-    public var `background_mode`: Environment.BGMode {
-        get { `get_background`() }
-        set { `set_background`(newValue) }
+    public var `backgroundMode`: Environment.BGMode {
+        get { `getBackground`() }
+        set { `setBackground`(newValue) }
     }
     @inlinable
-    public var `background_color`: Color {
-        get { `get_bg_color`() }
-        set { `set_bg_color`(newValue) }
+    public var `backgroundColor`: Color {
+        get { `getBgColor`() }
+        set { `setBgColor`(newValue) }
     }
-    public var `background_energy_multiplier`: Double {
-        get { `get_bg_energy_multiplier`() }
-        set { `set_bg_energy_multiplier`(newValue) }
+    public var `backgroundEnergyMultiplier`: Double {
+        get { `getBgEnergyMultiplier`() }
+        set { `setBgEnergyMultiplier`(newValue) }
     }
-    public var `background_intensity`: Double {
-        get { `get_bg_intensity`() }
-        set { `set_bg_intensity`(newValue) }
+    public var `backgroundIntensity`: Double {
+        get { `getBgIntensity`() }
+        set { `setBgIntensity`(newValue) }
     }
-    public var `background_canvas_max_layer`: Int64 {
-        get { `get_canvas_max_layer`() }
-        set { `set_canvas_max_layer`(newValue) }
+    public var `backgroundCanvasMaxLayer`: Int64 {
+        get { `getCanvasMaxLayer`() }
+        set { `setCanvasMaxLayer`(newValue) }
     }
-    public var `background_camera_feed_id`: Int64 {
-        get { `get_camera_feed_id`() }
-        set { `set_camera_feed_id`(newValue) }
+    public var `backgroundCameraFeedId`: Int64 {
+        get { `getCameraFeedId`() }
+        set { `setCameraFeedId`(newValue) }
     }
     public var `sky`: Sky? {
-        get { `get_sky`() }
-        set { `set_sky`(newValue) }
+        get { `getSky`() }
+        set { `setSky`(newValue) }
     }
-    public var `sky_custom_fov`: Double {
-        get { `get_sky_custom_fov`() }
-        set { `set_sky_custom_fov`(newValue) }
-    }
-    @inlinable
-    public var `sky_rotation`: Vector3 {
-        get { `get_sky_rotation`() }
-        set { `set_sky_rotation`(newValue) }
-    }
-    public var `ambient_light_source`: Environment.AmbientSource {
-        get { `get_ambient_source`() }
-        set { `set_ambient_source`(newValue) }
+    public var `skyCustomFov`: Double {
+        get { `getSkyCustomFov`() }
+        set { `setSkyCustomFov`(newValue) }
     }
     @inlinable
-    public var `ambient_light_color`: Color {
-        get { `get_ambient_light_color`() }
-        set { `set_ambient_light_color`(newValue) }
+    public var `skyRotation`: Vector3 {
+        get { `getSkyRotation`() }
+        set { `setSkyRotation`(newValue) }
     }
-    public var `ambient_light_sky_contribution`: Double {
-        get { `get_ambient_light_sky_contribution`() }
-        set { `set_ambient_light_sky_contribution`(newValue) }
-    }
-    public var `ambient_light_energy`: Double {
-        get { `get_ambient_light_energy`() }
-        set { `set_ambient_light_energy`(newValue) }
-    }
-    public var `reflected_light_source`: Environment.ReflectionSource {
-        get { `get_reflection_source`() }
-        set { `set_reflection_source`(newValue) }
-    }
-    public var `tonemap_mode`: Environment.ToneMapper {
-        get { `get_tonemapper`() }
-        set { `set_tonemapper`(newValue) }
-    }
-    public var `tonemap_exposure`: Double {
-        get { `get_tonemap_exposure`() }
-        set { `set_tonemap_exposure`(newValue) }
-    }
-    public var `tonemap_white`: Double {
-        get { `get_tonemap_white`() }
-        set { `set_tonemap_white`(newValue) }
-    }
-    public var `tonemap_agx_white`: Double {
-        get { `get_tonemap_agx_white`() }
-        set { `set_tonemap_agx_white`(newValue) }
-    }
-    public var `tonemap_agx_contrast`: Double {
-        get { `get_tonemap_agx_contrast`() }
-        set { `set_tonemap_agx_contrast`(newValue) }
-    }
-    public var `ssr_enabled`: Bool {
-        get { `is_ssr_enabled`() }
-        set { `set_ssr_enabled`(newValue) }
-    }
-    public var `ssr_max_steps`: Int64 {
-        get { `get_ssr_max_steps`() }
-        set { `set_ssr_max_steps`(newValue) }
-    }
-    public var `ssr_fade_in`: Double {
-        get { `get_ssr_fade_in`() }
-        set { `set_ssr_fade_in`(newValue) }
-    }
-    public var `ssr_fade_out`: Double {
-        get { `get_ssr_fade_out`() }
-        set { `set_ssr_fade_out`(newValue) }
-    }
-    public var `ssr_depth_tolerance`: Double {
-        get { `get_ssr_depth_tolerance`() }
-        set { `set_ssr_depth_tolerance`(newValue) }
-    }
-    public var `ssao_enabled`: Bool {
-        get { `is_ssao_enabled`() }
-        set { `set_ssao_enabled`(newValue) }
-    }
-    public var `ssao_radius`: Double {
-        get { `get_ssao_radius`() }
-        set { `set_ssao_radius`(newValue) }
-    }
-    public var `ssao_intensity`: Double {
-        get { `get_ssao_intensity`() }
-        set { `set_ssao_intensity`(newValue) }
-    }
-    public var `ssao_power`: Double {
-        get { `get_ssao_power`() }
-        set { `set_ssao_power`(newValue) }
-    }
-    public var `ssao_detail`: Double {
-        get { `get_ssao_detail`() }
-        set { `set_ssao_detail`(newValue) }
-    }
-    public var `ssao_horizon`: Double {
-        get { `get_ssao_horizon`() }
-        set { `set_ssao_horizon`(newValue) }
-    }
-    public var `ssao_sharpness`: Double {
-        get { `get_ssao_sharpness`() }
-        set { `set_ssao_sharpness`(newValue) }
-    }
-    public var `ssao_light_affect`: Double {
-        get { `get_ssao_direct_light_affect`() }
-        set { `set_ssao_direct_light_affect`(newValue) }
-    }
-    public var `ssao_ao_channel_affect`: Double {
-        get { `get_ssao_ao_channel_affect`() }
-        set { `set_ssao_ao_channel_affect`(newValue) }
-    }
-    public var `ssil_enabled`: Bool {
-        get { `is_ssil_enabled`() }
-        set { `set_ssil_enabled`(newValue) }
-    }
-    public var `ssil_radius`: Double {
-        get { `get_ssil_radius`() }
-        set { `set_ssil_radius`(newValue) }
-    }
-    public var `ssil_intensity`: Double {
-        get { `get_ssil_intensity`() }
-        set { `set_ssil_intensity`(newValue) }
-    }
-    public var `ssil_sharpness`: Double {
-        get { `get_ssil_sharpness`() }
-        set { `set_ssil_sharpness`(newValue) }
-    }
-    public var `ssil_normal_rejection`: Double {
-        get { `get_ssil_normal_rejection`() }
-        set { `set_ssil_normal_rejection`(newValue) }
-    }
-    public var `sdfgi_enabled`: Bool {
-        get { `is_sdfgi_enabled`() }
-        set { `set_sdfgi_enabled`(newValue) }
-    }
-    public var `sdfgi_use_occlusion`: Bool {
-        get { `is_sdfgi_using_occlusion`() }
-        set { `set_sdfgi_use_occlusion`(newValue) }
-    }
-    public var `sdfgi_read_sky_light`: Bool {
-        get { `is_sdfgi_reading_sky_light`() }
-        set { `set_sdfgi_read_sky_light`(newValue) }
-    }
-    public var `sdfgi_bounce_feedback`: Double {
-        get { `get_sdfgi_bounce_feedback`() }
-        set { `set_sdfgi_bounce_feedback`(newValue) }
-    }
-    public var `sdfgi_cascades`: Int64 {
-        get { `get_sdfgi_cascades`() }
-        set { `set_sdfgi_cascades`(newValue) }
-    }
-    public var `sdfgi_min_cell_size`: Double {
-        get { `get_sdfgi_min_cell_size`() }
-        set { `set_sdfgi_min_cell_size`(newValue) }
-    }
-    public var `sdfgi_cascade0_distance`: Double {
-        get { `get_sdfgi_cascade0_distance`() }
-        set { `set_sdfgi_cascade0_distance`(newValue) }
-    }
-    public var `sdfgi_max_distance`: Double {
-        get { `get_sdfgi_max_distance`() }
-        set { `set_sdfgi_max_distance`(newValue) }
-    }
-    public var `sdfgi_y_scale`: Environment.SDFGIYScale {
-        get { `get_sdfgi_y_scale`() }
-        set { `set_sdfgi_y_scale`(newValue) }
-    }
-    public var `sdfgi_energy`: Double {
-        get { `get_sdfgi_energy`() }
-        set { `set_sdfgi_energy`(newValue) }
-    }
-    public var `sdfgi_normal_bias`: Double {
-        get { `get_sdfgi_normal_bias`() }
-        set { `set_sdfgi_normal_bias`(newValue) }
-    }
-    public var `sdfgi_probe_bias`: Double {
-        get { `get_sdfgi_probe_bias`() }
-        set { `set_sdfgi_probe_bias`(newValue) }
-    }
-    public var `glow_enabled`: Bool {
-        get { `is_glow_enabled`() }
-        set { `set_glow_enabled`(newValue) }
-    }
-    public var `glow_normalized`: Bool {
-        get { `is_glow_normalized`() }
-        set { `set_glow_normalized`(newValue) }
-    }
-    public var `glow_intensity`: Double {
-        get { `get_glow_intensity`() }
-        set { `set_glow_intensity`(newValue) }
-    }
-    public var `glow_strength`: Double {
-        get { `get_glow_strength`() }
-        set { `set_glow_strength`(newValue) }
-    }
-    public var `glow_mix`: Double {
-        get { `get_glow_mix`() }
-        set { `set_glow_mix`(newValue) }
-    }
-    public var `glow_bloom`: Double {
-        get { `get_glow_bloom`() }
-        set { `set_glow_bloom`(newValue) }
-    }
-    public var `glow_blend_mode`: Environment.GlowBlendMode {
-        get { `get_glow_blend_mode`() }
-        set { `set_glow_blend_mode`(newValue) }
-    }
-    public var `glow_hdr_threshold`: Double {
-        get { `get_glow_hdr_bleed_threshold`() }
-        set { `set_glow_hdr_bleed_threshold`(newValue) }
-    }
-    public var `glow_hdr_scale`: Double {
-        get { `get_glow_hdr_bleed_scale`() }
-        set { `set_glow_hdr_bleed_scale`(newValue) }
-    }
-    public var `glow_hdr_luminance_cap`: Double {
-        get { `get_glow_hdr_luminance_cap`() }
-        set { `set_glow_hdr_luminance_cap`(newValue) }
-    }
-    public var `glow_map_strength`: Double {
-        get { `get_glow_map_strength`() }
-        set { `set_glow_map_strength`(newValue) }
-    }
-    public var `fog_enabled`: Bool {
-        get { `is_fog_enabled`() }
-        set { `set_fog_enabled`(newValue) }
-    }
-    public var `fog_mode`: Environment.FogMode {
-        get { `get_fog_mode`() }
-        set { `set_fog_mode`(newValue) }
+    public var `ambientLightSource`: Environment.AmbientSource {
+        get { `getAmbientSource`() }
+        set { `setAmbientSource`(newValue) }
     }
     @inlinable
-    public var `fog_light_color`: Color {
-        get { `get_fog_light_color`() }
-        set { `set_fog_light_color`(newValue) }
+    public var `ambientLightColor`: Color {
+        get { `getAmbientLightColor`() }
+        set { `setAmbientLightColor`(newValue) }
     }
-    public var `fog_light_energy`: Double {
-        get { `get_fog_light_energy`() }
-        set { `set_fog_light_energy`(newValue) }
+    public var `ambientLightSkyContribution`: Double {
+        get { `getAmbientLightSkyContribution`() }
+        set { `setAmbientLightSkyContribution`(newValue) }
     }
-    public var `fog_sun_scatter`: Double {
-        get { `get_fog_sun_scatter`() }
-        set { `set_fog_sun_scatter`(newValue) }
+    public var `ambientLightEnergy`: Double {
+        get { `getAmbientLightEnergy`() }
+        set { `setAmbientLightEnergy`(newValue) }
     }
-    public var `fog_density`: Double {
-        get { `get_fog_density`() }
-        set { `set_fog_density`(newValue) }
+    public var `reflectedLightSource`: Environment.ReflectionSource {
+        get { `getReflectionSource`() }
+        set { `setReflectionSource`(newValue) }
     }
-    public var `fog_aerial_perspective`: Double {
-        get { `get_fog_aerial_perspective`() }
-        set { `set_fog_aerial_perspective`(newValue) }
+    public var `tonemapMode`: Environment.ToneMapper {
+        get { `getTonemapper`() }
+        set { `setTonemapper`(newValue) }
     }
-    public var `fog_sky_affect`: Double {
-        get { `get_fog_sky_affect`() }
-        set { `set_fog_sky_affect`(newValue) }
+    public var `tonemapExposure`: Double {
+        get { `getTonemapExposure`() }
+        set { `setTonemapExposure`(newValue) }
     }
-    public var `fog_height`: Double {
-        get { `get_fog_height`() }
-        set { `set_fog_height`(newValue) }
+    public var `tonemapWhite`: Double {
+        get { `getTonemapWhite`() }
+        set { `setTonemapWhite`(newValue) }
     }
-    public var `fog_height_density`: Double {
-        get { `get_fog_height_density`() }
-        set { `set_fog_height_density`(newValue) }
+    public var `tonemapAgxWhite`: Double {
+        get { `getTonemapAgxWhite`() }
+        set { `setTonemapAgxWhite`(newValue) }
     }
-    public var `fog_depth_curve`: Double {
-        get { `get_fog_depth_curve`() }
-        set { `set_fog_depth_curve`(newValue) }
+    public var `tonemapAgxContrast`: Double {
+        get { `getTonemapAgxContrast`() }
+        set { `setTonemapAgxContrast`(newValue) }
     }
-    public var `fog_depth_begin`: Double {
-        get { `get_fog_depth_begin`() }
-        set { `set_fog_depth_begin`(newValue) }
+    public var `ssrEnabled`: Bool {
+        get { `isSsrEnabled`() }
+        set { `setSsrEnabled`(newValue) }
     }
-    public var `fog_depth_end`: Double {
-        get { `get_fog_depth_end`() }
-        set { `set_fog_depth_end`(newValue) }
+    public var `ssrMaxSteps`: Int64 {
+        get { `getSsrMaxSteps`() }
+        set { `setSsrMaxSteps`(newValue) }
     }
-    public var `volumetric_fog_enabled`: Bool {
-        get { `is_volumetric_fog_enabled`() }
-        set { `set_volumetric_fog_enabled`(newValue) }
+    public var `ssrFadeIn`: Double {
+        get { `getSsrFadeIn`() }
+        set { `setSsrFadeIn`(newValue) }
     }
-    public var `volumetric_fog_density`: Double {
-        get { `get_volumetric_fog_density`() }
-        set { `set_volumetric_fog_density`(newValue) }
+    public var `ssrFadeOut`: Double {
+        get { `getSsrFadeOut`() }
+        set { `setSsrFadeOut`(newValue) }
+    }
+    public var `ssrDepthTolerance`: Double {
+        get { `getSsrDepthTolerance`() }
+        set { `setSsrDepthTolerance`(newValue) }
+    }
+    public var `ssaoEnabled`: Bool {
+        get { `isSsaoEnabled`() }
+        set { `setSsaoEnabled`(newValue) }
+    }
+    public var `ssaoRadius`: Double {
+        get { `getSsaoRadius`() }
+        set { `setSsaoRadius`(newValue) }
+    }
+    public var `ssaoIntensity`: Double {
+        get { `getSsaoIntensity`() }
+        set { `setSsaoIntensity`(newValue) }
+    }
+    public var `ssaoPower`: Double {
+        get { `getSsaoPower`() }
+        set { `setSsaoPower`(newValue) }
+    }
+    public var `ssaoDetail`: Double {
+        get { `getSsaoDetail`() }
+        set { `setSsaoDetail`(newValue) }
+    }
+    public var `ssaoHorizon`: Double {
+        get { `getSsaoHorizon`() }
+        set { `setSsaoHorizon`(newValue) }
+    }
+    public var `ssaoSharpness`: Double {
+        get { `getSsaoSharpness`() }
+        set { `setSsaoSharpness`(newValue) }
+    }
+    public var `ssaoLightAffect`: Double {
+        get { `getSsaoDirectLightAffect`() }
+        set { `setSsaoDirectLightAffect`(newValue) }
+    }
+    public var `ssaoAoChannelAffect`: Double {
+        get { `getSsaoAoChannelAffect`() }
+        set { `setSsaoAoChannelAffect`(newValue) }
+    }
+    public var `ssilEnabled`: Bool {
+        get { `isSsilEnabled`() }
+        set { `setSsilEnabled`(newValue) }
+    }
+    public var `ssilRadius`: Double {
+        get { `getSsilRadius`() }
+        set { `setSsilRadius`(newValue) }
+    }
+    public var `ssilIntensity`: Double {
+        get { `getSsilIntensity`() }
+        set { `setSsilIntensity`(newValue) }
+    }
+    public var `ssilSharpness`: Double {
+        get { `getSsilSharpness`() }
+        set { `setSsilSharpness`(newValue) }
+    }
+    public var `ssilNormalRejection`: Double {
+        get { `getSsilNormalRejection`() }
+        set { `setSsilNormalRejection`(newValue) }
+    }
+    public var `sdfgiEnabled`: Bool {
+        get { `isSdfgiEnabled`() }
+        set { `setSdfgiEnabled`(newValue) }
+    }
+    public var `sdfgiUseOcclusion`: Bool {
+        get { `isSdfgiUsingOcclusion`() }
+        set { `setSdfgiUseOcclusion`(newValue) }
+    }
+    public var `sdfgiReadSkyLight`: Bool {
+        get { `isSdfgiReadingSkyLight`() }
+        set { `setSdfgiReadSkyLight`(newValue) }
+    }
+    public var `sdfgiBounceFeedback`: Double {
+        get { `getSdfgiBounceFeedback`() }
+        set { `setSdfgiBounceFeedback`(newValue) }
+    }
+    public var `sdfgiCascades`: Int64 {
+        get { `getSdfgiCascades`() }
+        set { `setSdfgiCascades`(newValue) }
+    }
+    public var `sdfgiMinCellSize`: Double {
+        get { `getSdfgiMinCellSize`() }
+        set { `setSdfgiMinCellSize`(newValue) }
+    }
+    public var `sdfgiCascade0Distance`: Double {
+        get { `getSdfgiCascade0Distance`() }
+        set { `setSdfgiCascade0Distance`(newValue) }
+    }
+    public var `sdfgiMaxDistance`: Double {
+        get { `getSdfgiMaxDistance`() }
+        set { `setSdfgiMaxDistance`(newValue) }
+    }
+    public var `sdfgiYScale`: Environment.SDFGIYScale {
+        get { `getSdfgiYScale`() }
+        set { `setSdfgiYScale`(newValue) }
+    }
+    public var `sdfgiEnergy`: Double {
+        get { `getSdfgiEnergy`() }
+        set { `setSdfgiEnergy`(newValue) }
+    }
+    public var `sdfgiNormalBias`: Double {
+        get { `getSdfgiNormalBias`() }
+        set { `setSdfgiNormalBias`(newValue) }
+    }
+    public var `sdfgiProbeBias`: Double {
+        get { `getSdfgiProbeBias`() }
+        set { `setSdfgiProbeBias`(newValue) }
+    }
+    public var `glowEnabled`: Bool {
+        get { `isGlowEnabled`() }
+        set { `setGlowEnabled`(newValue) }
+    }
+    public var `glowNormalized`: Bool {
+        get { `isGlowNormalized`() }
+        set { `setGlowNormalized`(newValue) }
+    }
+    public var `glowIntensity`: Double {
+        get { `getGlowIntensity`() }
+        set { `setGlowIntensity`(newValue) }
+    }
+    public var `glowStrength`: Double {
+        get { `getGlowStrength`() }
+        set { `setGlowStrength`(newValue) }
+    }
+    public var `glowMix`: Double {
+        get { `getGlowMix`() }
+        set { `setGlowMix`(newValue) }
+    }
+    public var `glowBloom`: Double {
+        get { `getGlowBloom`() }
+        set { `setGlowBloom`(newValue) }
+    }
+    public var `glowBlendMode`: Environment.GlowBlendMode {
+        get { `getGlowBlendMode`() }
+        set { `setGlowBlendMode`(newValue) }
+    }
+    public var `glowHdrThreshold`: Double {
+        get { `getGlowHdrBleedThreshold`() }
+        set { `setGlowHdrBleedThreshold`(newValue) }
+    }
+    public var `glowHdrScale`: Double {
+        get { `getGlowHdrBleedScale`() }
+        set { `setGlowHdrBleedScale`(newValue) }
+    }
+    public var `glowHdrLuminanceCap`: Double {
+        get { `getGlowHdrLuminanceCap`() }
+        set { `setGlowHdrLuminanceCap`(newValue) }
+    }
+    public var `glowMapStrength`: Double {
+        get { `getGlowMapStrength`() }
+        set { `setGlowMapStrength`(newValue) }
+    }
+    public var `fogEnabled`: Bool {
+        get { `isFogEnabled`() }
+        set { `setFogEnabled`(newValue) }
+    }
+    public var `fogMode`: Environment.FogMode {
+        get { `getFogMode`() }
+        set { `setFogMode`(newValue) }
     }
     @inlinable
-    public var `volumetric_fog_albedo`: Color {
-        get { `get_volumetric_fog_albedo`() }
-        set { `set_volumetric_fog_albedo`(newValue) }
+    public var `fogLightColor`: Color {
+        get { `getFogLightColor`() }
+        set { `setFogLightColor`(newValue) }
+    }
+    public var `fogLightEnergy`: Double {
+        get { `getFogLightEnergy`() }
+        set { `setFogLightEnergy`(newValue) }
+    }
+    public var `fogSunScatter`: Double {
+        get { `getFogSunScatter`() }
+        set { `setFogSunScatter`(newValue) }
+    }
+    public var `fogDensity`: Double {
+        get { `getFogDensity`() }
+        set { `setFogDensity`(newValue) }
+    }
+    public var `fogAerialPerspective`: Double {
+        get { `getFogAerialPerspective`() }
+        set { `setFogAerialPerspective`(newValue) }
+    }
+    public var `fogSkyAffect`: Double {
+        get { `getFogSkyAffect`() }
+        set { `setFogSkyAffect`(newValue) }
+    }
+    public var `fogHeight`: Double {
+        get { `getFogHeight`() }
+        set { `setFogHeight`(newValue) }
+    }
+    public var `fogHeightDensity`: Double {
+        get { `getFogHeightDensity`() }
+        set { `setFogHeightDensity`(newValue) }
+    }
+    public var `fogDepthCurve`: Double {
+        get { `getFogDepthCurve`() }
+        set { `setFogDepthCurve`(newValue) }
+    }
+    public var `fogDepthBegin`: Double {
+        get { `getFogDepthBegin`() }
+        set { `setFogDepthBegin`(newValue) }
+    }
+    public var `fogDepthEnd`: Double {
+        get { `getFogDepthEnd`() }
+        set { `setFogDepthEnd`(newValue) }
+    }
+    public var `volumetricFogEnabled`: Bool {
+        get { `isVolumetricFogEnabled`() }
+        set { `setVolumetricFogEnabled`(newValue) }
+    }
+    public var `volumetricFogDensity`: Double {
+        get { `getVolumetricFogDensity`() }
+        set { `setVolumetricFogDensity`(newValue) }
     }
     @inlinable
-    public var `volumetric_fog_emission`: Color {
-        get { `get_volumetric_fog_emission`() }
-        set { `set_volumetric_fog_emission`(newValue) }
+    public var `volumetricFogAlbedo`: Color {
+        get { `getVolumetricFogAlbedo`() }
+        set { `setVolumetricFogAlbedo`(newValue) }
     }
-    public var `volumetric_fog_emission_energy`: Double {
-        get { `get_volumetric_fog_emission_energy`() }
-        set { `set_volumetric_fog_emission_energy`(newValue) }
+    @inlinable
+    public var `volumetricFogEmission`: Color {
+        get { `getVolumetricFogEmission`() }
+        set { `setVolumetricFogEmission`(newValue) }
     }
-    public var `volumetric_fog_gi_inject`: Double {
-        get { `get_volumetric_fog_gi_inject`() }
-        set { `set_volumetric_fog_gi_inject`(newValue) }
+    public var `volumetricFogEmissionEnergy`: Double {
+        get { `getVolumetricFogEmissionEnergy`() }
+        set { `setVolumetricFogEmissionEnergy`(newValue) }
     }
-    public var `volumetric_fog_anisotropy`: Double {
-        get { `get_volumetric_fog_anisotropy`() }
-        set { `set_volumetric_fog_anisotropy`(newValue) }
+    public var `volumetricFogGiInject`: Double {
+        get { `getVolumetricFogGiInject`() }
+        set { `setVolumetricFogGiInject`(newValue) }
     }
-    public var `volumetric_fog_length`: Double {
-        get { `get_volumetric_fog_length`() }
-        set { `set_volumetric_fog_length`(newValue) }
+    public var `volumetricFogAnisotropy`: Double {
+        get { `getVolumetricFogAnisotropy`() }
+        set { `setVolumetricFogAnisotropy`(newValue) }
     }
-    public var `volumetric_fog_detail_spread`: Double {
-        get { `get_volumetric_fog_detail_spread`() }
-        set { `set_volumetric_fog_detail_spread`(newValue) }
+    public var `volumetricFogLength`: Double {
+        get { `getVolumetricFogLength`() }
+        set { `setVolumetricFogLength`(newValue) }
     }
-    public var `volumetric_fog_ambient_inject`: Double {
-        get { `get_volumetric_fog_ambient_inject`() }
-        set { `set_volumetric_fog_ambient_inject`(newValue) }
+    public var `volumetricFogDetailSpread`: Double {
+        get { `getVolumetricFogDetailSpread`() }
+        set { `setVolumetricFogDetailSpread`(newValue) }
     }
-    public var `volumetric_fog_sky_affect`: Double {
-        get { `get_volumetric_fog_sky_affect`() }
-        set { `set_volumetric_fog_sky_affect`(newValue) }
+    public var `volumetricFogAmbientInject`: Double {
+        get { `getVolumetricFogAmbientInject`() }
+        set { `setVolumetricFogAmbientInject`(newValue) }
     }
-    public var `volumetric_fog_temporal_reprojection_enabled`: Bool {
-        get { `is_volumetric_fog_temporal_reprojection_enabled`() }
-        set { `set_volumetric_fog_temporal_reprojection_enabled`(newValue) }
+    public var `volumetricFogSkyAffect`: Double {
+        get { `getVolumetricFogSkyAffect`() }
+        set { `setVolumetricFogSkyAffect`(newValue) }
     }
-    public var `volumetric_fog_temporal_reprojection_amount`: Double {
-        get { `get_volumetric_fog_temporal_reprojection_amount`() }
-        set { `set_volumetric_fog_temporal_reprojection_amount`(newValue) }
+    public var `volumetricFogTemporalReprojectionEnabled`: Bool {
+        get { `isVolumetricFogTemporalReprojectionEnabled`() }
+        set { `setVolumetricFogTemporalReprojectionEnabled`(newValue) }
     }
-    public var `adjustment_enabled`: Bool {
-        get { `is_adjustment_enabled`() }
-        set { `set_adjustment_enabled`(newValue) }
+    public var `volumetricFogTemporalReprojectionAmount`: Double {
+        get { `getVolumetricFogTemporalReprojectionAmount`() }
+        set { `setVolumetricFogTemporalReprojectionAmount`(newValue) }
     }
-    public var `adjustment_brightness`: Double {
-        get { `get_adjustment_brightness`() }
-        set { `set_adjustment_brightness`(newValue) }
+    public var `adjustmentEnabled`: Bool {
+        get { `isAdjustmentEnabled`() }
+        set { `setAdjustmentEnabled`(newValue) }
     }
-    public var `adjustment_contrast`: Double {
-        get { `get_adjustment_contrast`() }
-        set { `set_adjustment_contrast`(newValue) }
+    public var `adjustmentBrightness`: Double {
+        get { `getAdjustmentBrightness`() }
+        set { `setAdjustmentBrightness`(newValue) }
     }
-    public var `adjustment_saturation`: Double {
-        get { `get_adjustment_saturation`() }
-        set { `set_adjustment_saturation`(newValue) }
+    public var `adjustmentContrast`: Double {
+        get { `getAdjustmentContrast`() }
+        set { `setAdjustmentContrast`(newValue) }
+    }
+    public var `adjustmentSaturation`: Double {
+        get { `getAdjustmentSaturation`() }
+        set { `setAdjustmentSaturation`(newValue) }
     }
 }
 extension ExternalTexture {
     @inlinable
     public var `size`: Vector2 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension FBXState {
-    public var `allow_geometry_helper_nodes`: Bool {
-        get { `get_allow_geometry_helper_nodes`() }
-        set { `set_allow_geometry_helper_nodes`(newValue) }
+    public var `allowGeometryHelperNodes`: Bool {
+        get { `getAllowGeometryHelperNodes`() }
+        set { `setAllowGeometryHelperNodes`(newValue) }
     }
 }
 extension FastNoiseLite {
-    public var `noise_type`: FastNoiseLite.NoiseType {
-        get { `get_noise_type`() }
-        set { `set_noise_type`(newValue) }
+    public var `noiseType`: FastNoiseLite.NoiseType {
+        get { `getNoiseType`() }
+        set { `setNoiseType`(newValue) }
     }
     public var `seed`: Int64 {
-        get { `get_seed`() }
-        set { `set_seed`(newValue) }
+        get { `getSeed`() }
+        set { `setSeed`(newValue) }
     }
     public var `frequency`: Double {
-        get { `get_frequency`() }
-        set { `set_frequency`(newValue) }
+        get { `getFrequency`() }
+        set { `setFrequency`(newValue) }
     }
     @inlinable
     public var `offset`: Vector3 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
-    public var `fractal_type`: FastNoiseLite.FractalType {
-        get { `get_fractal_type`() }
-        set { `set_fractal_type`(newValue) }
+    public var `fractalType`: FastNoiseLite.FractalType {
+        get { `getFractalType`() }
+        set { `setFractalType`(newValue) }
     }
-    public var `fractal_octaves`: Int64 {
-        get { `get_fractal_octaves`() }
-        set { `set_fractal_octaves`(newValue) }
+    public var `fractalOctaves`: Int64 {
+        get { `getFractalOctaves`() }
+        set { `setFractalOctaves`(newValue) }
     }
-    public var `fractal_lacunarity`: Double {
-        get { `get_fractal_lacunarity`() }
-        set { `set_fractal_lacunarity`(newValue) }
+    public var `fractalLacunarity`: Double {
+        get { `getFractalLacunarity`() }
+        set { `setFractalLacunarity`(newValue) }
     }
-    public var `fractal_gain`: Double {
-        get { `get_fractal_gain`() }
-        set { `set_fractal_gain`(newValue) }
+    public var `fractalGain`: Double {
+        get { `getFractalGain`() }
+        set { `setFractalGain`(newValue) }
     }
-    public var `fractal_weighted_strength`: Double {
-        get { `get_fractal_weighted_strength`() }
-        set { `set_fractal_weighted_strength`(newValue) }
+    public var `fractalWeightedStrength`: Double {
+        get { `getFractalWeightedStrength`() }
+        set { `setFractalWeightedStrength`(newValue) }
     }
-    public var `fractal_ping_pong_strength`: Double {
-        get { `get_fractal_ping_pong_strength`() }
-        set { `set_fractal_ping_pong_strength`(newValue) }
+    public var `fractalPingPongStrength`: Double {
+        get { `getFractalPingPongStrength`() }
+        set { `setFractalPingPongStrength`(newValue) }
     }
-    public var `cellular_distance_function`: FastNoiseLite.CellularDistanceFunction {
-        get { `get_cellular_distance_function`() }
-        set { `set_cellular_distance_function`(newValue) }
+    public var `cellularDistanceFunction`: FastNoiseLite.CellularDistanceFunction {
+        get { `getCellularDistanceFunction`() }
+        set { `setCellularDistanceFunction`(newValue) }
     }
-    public var `cellular_jitter`: Double {
-        get { `get_cellular_jitter`() }
-        set { `set_cellular_jitter`(newValue) }
+    public var `cellularJitter`: Double {
+        get { `getCellularJitter`() }
+        set { `setCellularJitter`(newValue) }
     }
-    public var `cellular_return_type`: FastNoiseLite.CellularReturnType {
-        get { `get_cellular_return_type`() }
-        set { `set_cellular_return_type`(newValue) }
+    public var `cellularReturnType`: FastNoiseLite.CellularReturnType {
+        get { `getCellularReturnType`() }
+        set { `setCellularReturnType`(newValue) }
     }
-    public var `domain_warp_enabled`: Bool {
-        get { `is_domain_warp_enabled`() }
-        set { `set_domain_warp_enabled`(newValue) }
+    public var `domainWarpEnabled`: Bool {
+        get { `isDomainWarpEnabled`() }
+        set { `setDomainWarpEnabled`(newValue) }
     }
-    public var `domain_warp_type`: FastNoiseLite.DomainWarpType {
-        get { `get_domain_warp_type`() }
-        set { `set_domain_warp_type`(newValue) }
+    public var `domainWarpType`: FastNoiseLite.DomainWarpType {
+        get { `getDomainWarpType`() }
+        set { `setDomainWarpType`(newValue) }
     }
-    public var `domain_warp_amplitude`: Double {
-        get { `get_domain_warp_amplitude`() }
-        set { `set_domain_warp_amplitude`(newValue) }
+    public var `domainWarpAmplitude`: Double {
+        get { `getDomainWarpAmplitude`() }
+        set { `setDomainWarpAmplitude`(newValue) }
     }
-    public var `domain_warp_frequency`: Double {
-        get { `get_domain_warp_frequency`() }
-        set { `set_domain_warp_frequency`(newValue) }
+    public var `domainWarpFrequency`: Double {
+        get { `getDomainWarpFrequency`() }
+        set { `setDomainWarpFrequency`(newValue) }
     }
-    public var `domain_warp_fractal_type`: FastNoiseLite.DomainWarpFractalType {
-        get { `get_domain_warp_fractal_type`() }
-        set { `set_domain_warp_fractal_type`(newValue) }
+    public var `domainWarpFractalType`: FastNoiseLite.DomainWarpFractalType {
+        get { `getDomainWarpFractalType`() }
+        set { `setDomainWarpFractalType`(newValue) }
     }
-    public var `domain_warp_fractal_octaves`: Int64 {
-        get { `get_domain_warp_fractal_octaves`() }
-        set { `set_domain_warp_fractal_octaves`(newValue) }
+    public var `domainWarpFractalOctaves`: Int64 {
+        get { `getDomainWarpFractalOctaves`() }
+        set { `setDomainWarpFractalOctaves`(newValue) }
     }
-    public var `domain_warp_fractal_lacunarity`: Double {
-        get { `get_domain_warp_fractal_lacunarity`() }
-        set { `set_domain_warp_fractal_lacunarity`(newValue) }
+    public var `domainWarpFractalLacunarity`: Double {
+        get { `getDomainWarpFractalLacunarity`() }
+        set { `setDomainWarpFractalLacunarity`(newValue) }
     }
-    public var `domain_warp_fractal_gain`: Double {
-        get { `get_domain_warp_fractal_gain`() }
-        set { `set_domain_warp_fractal_gain`(newValue) }
+    public var `domainWarpFractalGain`: Double {
+        get { `getDomainWarpFractalGain`() }
+        set { `setDomainWarpFractalGain`(newValue) }
     }
 }
 extension FileAccess {
-    public var `big_endian`: Bool {
-        get { `is_big_endian`() }
-        set { `set_big_endian`(newValue) }
+    public var `bigEndian`: Bool {
+        get { `isBigEndian`() }
+        set { `setBigEndian`(newValue) }
     }
 }
 extension FileDialog {
-    public var `mode_overrides_title`: Bool {
-        get { `is_mode_overriding_title`() }
-        set { `set_mode_overrides_title`(newValue) }
+    public var `modeOverridesTitle`: Bool {
+        get { `isModeOverridingTitle`() }
+        set { `setModeOverridesTitle`(newValue) }
     }
-    public var `file_mode`: FileDialog.FileMode {
-        get { `get_file_mode`() }
-        set { `set_file_mode`(newValue) }
+    public var `fileMode`: FileDialog.FileMode {
+        get { `getFileMode`() }
+        set { `setFileMode`(newValue) }
     }
-    public var `display_mode`: FileDialog.DisplayMode {
-        get { `get_display_mode`() }
-        set { `set_display_mode`(newValue) }
+    public var `displayMode`: FileDialog.DisplayMode {
+        get { `getDisplayMode`() }
+        set { `setDisplayMode`(newValue) }
     }
     public var `access`: FileDialog.Access {
-        get { `get_access`() }
-        set { `set_access`(newValue) }
+        get { `getAccess`() }
+        set { `setAccess`(newValue) }
     }
-    public var `root_subfolder`: GodotString {
-        get { `get_root_subfolder`() }
-        set { `set_root_subfolder`(newValue) }
+    public var `rootSubfolder`: GodotString {
+        get { `getRootSubfolder`() }
+        set { `setRootSubfolder`(newValue) }
     }
     public var `filters`: GodotPackedStringArray {
-        get { `get_filters`() }
-        set { `set_filters`(newValue) }
+        get { `getFilters`() }
+        set { `setFilters`(newValue) }
     }
-    public var `filename_filter`: GodotString {
-        get { `get_filename_filter`() }
-        set { `set_filename_filter`(newValue) }
+    public var `filenameFilter`: GodotString {
+        get { `getFilenameFilter`() }
+        set { `setFilenameFilter`(newValue) }
     }
-    public var `show_hidden_files`: Bool {
-        get { `is_showing_hidden_files`() }
-        set { `set_show_hidden_files`(newValue) }
+    public var `showHiddenFiles`: Bool {
+        get { `isShowingHiddenFiles`() }
+        set { `setShowHiddenFiles`(newValue) }
     }
-    public var `use_native_dialog`: Bool {
-        get { `get_use_native_dialog`() }
-        set { `set_use_native_dialog`(newValue) }
+    public var `useNativeDialog`: Bool {
+        get { `getUseNativeDialog`() }
+        set { `setUseNativeDialog`(newValue) }
     }
-    public var `option_count`: Int64 {
-        get { `get_option_count`() }
-        set { `set_option_count`(newValue) }
+    public var `optionCount`: Int64 {
+        get { `getOptionCount`() }
+        set { `setOptionCount`(newValue) }
     }
-    public var `hidden_files_toggle_enabled`: Bool {
-        get { `is_customization_flag_enabled`(0) }
-        set { `set_customization_flag_enabled`(0, newValue) }
+    public var `hiddenFilesToggleEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(0) }
+        set { `setCustomizationFlagEnabled`(0, newValue) }
     }
-    public var `file_filter_toggle_enabled`: Bool {
-        get { `is_customization_flag_enabled`(2) }
-        set { `set_customization_flag_enabled`(2, newValue) }
+    public var `fileFilterToggleEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(2) }
+        set { `setCustomizationFlagEnabled`(2, newValue) }
     }
-    public var `file_sort_options_enabled`: Bool {
-        get { `is_customization_flag_enabled`(3) }
-        set { `set_customization_flag_enabled`(3, newValue) }
+    public var `fileSortOptionsEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(3) }
+        set { `setCustomizationFlagEnabled`(3, newValue) }
     }
-    public var `folder_creation_enabled`: Bool {
-        get { `is_customization_flag_enabled`(1) }
-        set { `set_customization_flag_enabled`(1, newValue) }
+    public var `folderCreationEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(1) }
+        set { `setCustomizationFlagEnabled`(1, newValue) }
     }
-    public var `favorites_enabled`: Bool {
-        get { `is_customization_flag_enabled`(4) }
-        set { `set_customization_flag_enabled`(4, newValue) }
+    public var `favoritesEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(4) }
+        set { `setCustomizationFlagEnabled`(4, newValue) }
     }
-    public var `recent_list_enabled`: Bool {
-        get { `is_customization_flag_enabled`(5) }
-        set { `set_customization_flag_enabled`(5, newValue) }
+    public var `recentListEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(5) }
+        set { `setCustomizationFlagEnabled`(5, newValue) }
     }
-    public var `layout_toggle_enabled`: Bool {
-        get { `is_customization_flag_enabled`(6) }
-        set { `set_customization_flag_enabled`(6, newValue) }
+    public var `layoutToggleEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(6) }
+        set { `setCustomizationFlagEnabled`(6, newValue) }
     }
-    public var `overwrite_warning_enabled`: Bool {
-        get { `is_customization_flag_enabled`(7) }
-        set { `set_customization_flag_enabled`(7, newValue) }
+    public var `overwriteWarningEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(7) }
+        set { `setCustomizationFlagEnabled`(7, newValue) }
     }
-    public var `deleting_enabled`: Bool {
-        get { `is_customization_flag_enabled`(8) }
-        set { `set_customization_flag_enabled`(8, newValue) }
+    public var `deletingEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(8) }
+        set { `setCustomizationFlagEnabled`(8, newValue) }
     }
-    public var `navigation_buttons_enabled`: Bool {
-        get { `is_customization_flag_enabled`(9) }
-        set { `set_customization_flag_enabled`(9, newValue) }
+    public var `navigationButtonsEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(9) }
+        set { `setCustomizationFlagEnabled`(9, newValue) }
     }
-    public var `drive_selector_enabled`: Bool {
-        get { `is_customization_flag_enabled`(10) }
-        set { `set_customization_flag_enabled`(10, newValue) }
+    public var `driveSelectorEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(10) }
+        set { `setCustomizationFlagEnabled`(10, newValue) }
     }
-    public var `filters_enabled`: Bool {
-        get { `is_customization_flag_enabled`(11) }
-        set { `set_customization_flag_enabled`(11, newValue) }
+    public var `filtersEnabled`: Bool {
+        get { `isCustomizationFlagEnabled`(11) }
+        set { `setCustomizationFlagEnabled`(11, newValue) }
     }
-    public var `current_dir`: GodotString {
-        get { `get_current_dir`() }
-        set { `set_current_dir`(newValue) }
+    public var `currentDir`: GodotString {
+        get { `getCurrentDir`() }
+        set { `setCurrentDir`(newValue) }
     }
-    public var `current_file`: GodotString {
-        get { `get_current_file`() }
-        set { `set_current_file`(newValue) }
+    public var `currentFile`: GodotString {
+        get { `getCurrentFile`() }
+        set { `setCurrentFile`(newValue) }
     }
-    public var `current_path`: GodotString {
-        get { `get_current_path`() }
-        set { `set_current_path`(newValue) }
+    public var `currentPath`: GodotString {
+        get { `getCurrentPath`() }
+        set { `setCurrentPath`(newValue) }
     }
 }
 extension FlowContainer {
     public var `alignment`: FlowContainer.AlignmentMode {
-        get { `get_alignment`() }
-        set { `set_alignment`(newValue) }
+        get { `getAlignment`() }
+        set { `setAlignment`(newValue) }
     }
-    public var `last_wrap_alignment`: FlowContainer.LastWrapAlignmentMode {
-        get { `get_last_wrap_alignment`() }
-        set { `set_last_wrap_alignment`(newValue) }
+    public var `lastWrapAlignment`: FlowContainer.LastWrapAlignmentMode {
+        get { `getLastWrapAlignment`() }
+        set { `setLastWrapAlignment`(newValue) }
     }
     public var `vertical`: Bool {
-        get { `is_vertical`() }
-        set { `set_vertical`(newValue) }
+        get { `isVertical`() }
+        set { `setVertical`(newValue) }
     }
-    public var `reverse_fill`: Bool {
-        get { `is_reverse_fill`() }
-        set { `set_reverse_fill`(newValue) }
+    public var `reverseFill`: Bool {
+        get { `isReverseFill`() }
+        set { `setReverseFill`(newValue) }
     }
 }
 extension FogMaterial {
     public var `density`: Double {
-        get { `get_density`() }
-        set { `set_density`(newValue) }
+        get { `getDensity`() }
+        set { `setDensity`(newValue) }
     }
     @inlinable
     public var `albedo`: Color {
-        get { `get_albedo`() }
-        set { `set_albedo`(newValue) }
+        get { `getAlbedo`() }
+        set { `setAlbedo`(newValue) }
     }
     @inlinable
     public var `emission`: Color {
-        get { `get_emission`() }
-        set { `set_emission`(newValue) }
+        get { `getEmission`() }
+        set { `setEmission`(newValue) }
     }
-    public var `height_falloff`: Double {
-        get { `get_height_falloff`() }
-        set { `set_height_falloff`(newValue) }
+    public var `heightFalloff`: Double {
+        get { `getHeightFalloff`() }
+        set { `setHeightFalloff`(newValue) }
     }
-    public var `edge_fade`: Double {
-        get { `get_edge_fade`() }
-        set { `set_edge_fade`(newValue) }
+    public var `edgeFade`: Double {
+        get { `getEdgeFade`() }
+        set { `setEdgeFade`(newValue) }
     }
-    public var `density_texture`: Texture3D? {
-        get { `get_density_texture`() }
-        set { `set_density_texture`(newValue) }
+    public var `densityTexture`: Texture3D? {
+        get { `getDensityTexture`() }
+        set { `setDensityTexture`(newValue) }
     }
 }
 extension FogVolume {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     public var `shape`: RenderingServer.FogVolumeShape {
-        get { `get_shape`() }
-        set { `set_shape`(newValue) }
+        get { `getShape`() }
+        set { `setShape`(newValue) }
     }
 }
 extension FoldableContainer {
     public var `folded`: Bool {
-        get { `is_folded`() }
-        set { `set_folded`(newValue) }
+        get { `isFolded`() }
+        set { `setFolded`(newValue) }
     }
     public var `title`: GodotString {
-        get { `get_title`() }
-        set { `set_title`(newValue) }
+        get { `getTitle`() }
+        set { `setTitle`(newValue) }
     }
-    public var `title_alignment`: Godot.HorizontalAlignment {
-        get { `get_title_alignment`() }
-        set { `set_title_alignment`(newValue) }
+    public var `titleAlignment`: Godot.HorizontalAlignment {
+        get { `getTitleAlignment`() }
+        set { `setTitleAlignment`(newValue) }
     }
-    public var `title_position`: FoldableContainer.TitlePosition {
-        get { `get_title_position`() }
-        set { `set_title_position`(newValue) }
+    public var `titlePosition`: FoldableContainer.TitlePosition {
+        get { `getTitlePosition`() }
+        set { `setTitlePosition`(newValue) }
     }
-    public var `title_text_overrun_behavior`: TextServer.OverrunBehavior {
-        get { `get_title_text_overrun_behavior`() }
-        set { `set_title_text_overrun_behavior`(newValue) }
+    public var `titleTextOverrunBehavior`: TextServer.OverrunBehavior {
+        get { `getTitleTextOverrunBehavior`() }
+        set { `setTitleTextOverrunBehavior`(newValue) }
     }
-    public var `foldable_group`: FoldableGroup? {
-        get { `get_foldable_group`() }
-        set { `set_foldable_group`(newValue) }
+    public var `foldableGroup`: FoldableGroup? {
+        get { `getFoldableGroup`() }
+        set { `setFoldableGroup`(newValue) }
     }
-    public var `title_text_direction`: Control.TextDirection {
-        get { `get_title_text_direction`() }
-        set { `set_title_text_direction`(newValue) }
+    public var `titleTextDirection`: Control.TextDirection {
+        get { `getTitleTextDirection`() }
+        set { `setTitleTextDirection`(newValue) }
     }
     public var `language`: GodotString {
-        get { `get_language`() }
-        set { `set_language`(newValue) }
+        get { `getLanguage`() }
+        set { `setLanguage`(newValue) }
     }
 }
 extension FoldableGroup {
-    public var `allow_folding_all`: Bool {
-        get { `is_allow_folding_all`() }
-        set { `set_allow_folding_all`(newValue) }
+    public var `allowFoldingAll`: Bool {
+        get { `isAllowFoldingAll`() }
+        set { `setAllowFoldingAll`(newValue) }
     }
 }
 extension Font {
     public var `fallbacks`: GodotArrayOf<Font> {
-        get { `get_fallbacks`() }
-        set { `set_fallbacks`(newValue) }
+        get { `getFallbacks`() }
+        set { `setFallbacks`(newValue) }
     }
 }
 extension FontFile {
     public var `data`: GodotPackedByteArray {
-        get { `get_data`() }
-        set { `set_data`(newValue) }
+        get { `getData`() }
+        set { `setData`(newValue) }
     }
-    public var `generate_mipmaps`: Bool {
-        get { `get_generate_mipmaps`() }
-        set { `set_generate_mipmaps`(newValue) }
+    public var `generateMipmaps`: Bool {
+        get { `getGenerateMipmaps`() }
+        set { `setGenerateMipmaps`(newValue) }
     }
-    public var `disable_embedded_bitmaps`: Bool {
-        get { `get_disable_embedded_bitmaps`() }
-        set { `set_disable_embedded_bitmaps`(newValue) }
+    public var `disableEmbeddedBitmaps`: Bool {
+        get { `getDisableEmbeddedBitmaps`() }
+        set { `setDisableEmbeddedBitmaps`(newValue) }
     }
     public var `antialiasing`: TextServer.FontAntialiasing {
-        get { `get_antialiasing`() }
-        set { `set_antialiasing`(newValue) }
+        get { `getAntialiasing`() }
+        set { `setAntialiasing`(newValue) }
     }
-    public var `font_name`: GodotString {
-        get { `get_font_name`() }
-        set { `set_font_name`(newValue) }
+    public var `fontName`: GodotString {
+        get { `getFontName`() }
+        set { `setFontName`(newValue) }
     }
-    public var `style_name`: GodotString {
-        get { `get_font_style_name`() }
-        set { `set_font_style_name`(newValue) }
+    public var `styleName`: GodotString {
+        get { `getFontStyleName`() }
+        set { `setFontStyleName`(newValue) }
     }
-    public var `font_style`: TextServer.FontStyle {
-        get { `get_font_style`() }
-        set { `set_font_style`(newValue) }
+    public var `fontStyle`: TextServer.FontStyle {
+        get { `getFontStyle`() }
+        set { `setFontStyle`(newValue) }
     }
-    public var `font_weight`: Int64 {
-        get { `get_font_weight`() }
-        set { `set_font_weight`(newValue) }
+    public var `fontWeight`: Int64 {
+        get { `getFontWeight`() }
+        set { `setFontWeight`(newValue) }
     }
-    public var `font_stretch`: Int64 {
-        get { `get_font_stretch`() }
-        set { `set_font_stretch`(newValue) }
+    public var `fontStretch`: Int64 {
+        get { `getFontStretch`() }
+        set { `setFontStretch`(newValue) }
     }
-    public var `subpixel_positioning`: TextServer.SubpixelPositioning {
-        get { `get_subpixel_positioning`() }
-        set { `set_subpixel_positioning`(newValue) }
+    public var `subpixelPositioning`: TextServer.SubpixelPositioning {
+        get { `getSubpixelPositioning`() }
+        set { `setSubpixelPositioning`(newValue) }
     }
-    public var `keep_rounding_remainders`: Bool {
-        get { `get_keep_rounding_remainders`() }
-        set { `set_keep_rounding_remainders`(newValue) }
+    public var `keepRoundingRemainders`: Bool {
+        get { `getKeepRoundingRemainders`() }
+        set { `setKeepRoundingRemainders`(newValue) }
     }
-    public var `multichannel_signed_distance_field`: Bool {
-        get { `is_multichannel_signed_distance_field`() }
-        set { `set_multichannel_signed_distance_field`(newValue) }
+    public var `multichannelSignedDistanceField`: Bool {
+        get { `isMultichannelSignedDistanceField`() }
+        set { `setMultichannelSignedDistanceField`(newValue) }
     }
-    public var `msdf_pixel_range`: Int64 {
-        get { `get_msdf_pixel_range`() }
-        set { `set_msdf_pixel_range`(newValue) }
+    public var `msdfPixelRange`: Int64 {
+        get { `getMsdfPixelRange`() }
+        set { `setMsdfPixelRange`(newValue) }
     }
-    public var `msdf_size`: Int64 {
-        get { `get_msdf_size`() }
-        set { `set_msdf_size`(newValue) }
+    public var `msdfSize`: Int64 {
+        get { `getMsdfSize`() }
+        set { `setMsdfSize`(newValue) }
     }
-    public var `allow_system_fallback`: Bool {
-        get { `is_allow_system_fallback`() }
-        set { `set_allow_system_fallback`(newValue) }
+    public var `allowSystemFallback`: Bool {
+        get { `isAllowSystemFallback`() }
+        set { `setAllowSystemFallback`(newValue) }
     }
-    public var `force_autohinter`: Bool {
-        get { `is_force_autohinter`() }
-        set { `set_force_autohinter`(newValue) }
+    public var `forceAutohinter`: Bool {
+        get { `isForceAutohinter`() }
+        set { `setForceAutohinter`(newValue) }
     }
-    public var `modulate_color_glyphs`: Bool {
-        get { `is_modulate_color_glyphs`() }
-        set { `set_modulate_color_glyphs`(newValue) }
+    public var `modulateColorGlyphs`: Bool {
+        get { `isModulateColorGlyphs`() }
+        set { `setModulateColorGlyphs`(newValue) }
     }
     public var `hinting`: TextServer.Hinting {
-        get { `get_hinting`() }
-        set { `set_hinting`(newValue) }
+        get { `getHinting`() }
+        set { `setHinting`(newValue) }
     }
-    public var `fixed_size`: Int64 {
-        get { `get_fixed_size`() }
-        set { `set_fixed_size`(newValue) }
+    public var `fixedSize`: Int64 {
+        get { `getFixedSize`() }
+        set { `setFixedSize`(newValue) }
     }
-    public var `fixed_size_scale_mode`: TextServer.FixedSizeScaleMode {
-        get { `get_fixed_size_scale_mode`() }
-        set { `set_fixed_size_scale_mode`(newValue) }
+    public var `fixedSizeScaleMode`: TextServer.FixedSizeScaleMode {
+        get { `getFixedSizeScaleMode`() }
+        set { `setFixedSizeScaleMode`(newValue) }
     }
-    public var `opentype_feature_overrides`: GodotDictionary {
-        get { `get_opentype_feature_overrides`() }
-        set { `set_opentype_feature_overrides`(newValue) }
+    public var `opentypeFeatureOverrides`: GodotDictionary {
+        get { `getOpentypeFeatureOverrides`() }
+        set { `setOpentypeFeatureOverrides`(newValue) }
     }
     public var `oversampling`: Double {
-        get { `get_oversampling`() }
-        set { `set_oversampling`(newValue) }
+        get { `getOversampling`() }
+        set { `setOversampling`(newValue) }
     }
 }
 extension FontVariation {
-    public var `base_font`: Font? {
-        get { `get_base_font`() }
-        set { `set_base_font`(newValue) }
+    public var `baseFont`: Font? {
+        get { `getBaseFont`() }
+        set { `setBaseFont`(newValue) }
     }
-    public var `variation_opentype`: GodotDictionary {
-        get { `get_variation_opentype`() }
-        set { `set_variation_opentype`(newValue) }
+    public var `variationOpentype`: GodotDictionary {
+        get { `getVariationOpentype`() }
+        set { `setVariationOpentype`(newValue) }
     }
-    public var `variation_face_index`: Int64 {
-        get { `get_variation_face_index`() }
-        set { `set_variation_face_index`(newValue) }
+    public var `variationFaceIndex`: Int64 {
+        get { `getVariationFaceIndex`() }
+        set { `setVariationFaceIndex`(newValue) }
     }
-    public var `variation_embolden`: Double {
-        get { `get_variation_embolden`() }
-        set { `set_variation_embolden`(newValue) }
+    public var `variationEmbolden`: Double {
+        get { `getVariationEmbolden`() }
+        set { `setVariationEmbolden`(newValue) }
     }
     @inlinable
-    public var `variation_transform`: Transform2D {
-        get { `get_variation_transform`() }
-        set { `set_variation_transform`(newValue) }
+    public var `variationTransform`: Transform2D {
+        get { `getVariationTransform`() }
+        set { `setVariationTransform`(newValue) }
     }
-    public var `opentype_features`: GodotDictionary {
-        get { `get_opentype_features`() }
-        set { `set_opentype_features`(newValue) }
+    public var `opentypeFeatures`: GodotDictionary {
+        get { `getOpentypeFeatures`() }
+        set { `setOpentypeFeatures`(newValue) }
     }
-    public var `spacing_glyph`: Int64 {
-        get { `get_spacing`(0) }
-        set { `set_spacing`(0, newValue) }
+    public var `spacingGlyph`: Int64 {
+        get { `getSpacing`(0) }
+        set { `setSpacing`(0, newValue) }
     }
-    public var `spacing_space`: Int64 {
-        get { `get_spacing`(1) }
-        set { `set_spacing`(1, newValue) }
+    public var `spacingSpace`: Int64 {
+        get { `getSpacing`(1) }
+        set { `setSpacing`(1, newValue) }
     }
-    public var `spacing_top`: Int64 {
-        get { `get_spacing`(2) }
-        set { `set_spacing`(2, newValue) }
+    public var `spacingTop`: Int64 {
+        get { `getSpacing`(2) }
+        set { `setSpacing`(2, newValue) }
     }
-    public var `spacing_bottom`: Int64 {
-        get { `get_spacing`(3) }
-        set { `set_spacing`(3, newValue) }
+    public var `spacingBottom`: Int64 {
+        get { `getSpacing`(3) }
+        set { `setSpacing`(3, newValue) }
     }
-    public var `baseline_offset`: Double {
-        get { `get_baseline_offset`() }
-        set { `set_baseline_offset`(newValue) }
+    public var `baselineOffset`: Double {
+        get { `getBaselineOffset`() }
+        set { `setBaselineOffset`(newValue) }
     }
-    public var `palette_index`: Int64 {
-        get { `get_palette_index`() }
-        set { `set_palette_index`(newValue) }
+    public var `paletteIndex`: Int64 {
+        get { `getPaletteIndex`() }
+        set { `setPaletteIndex`(newValue) }
     }
-    public var `palette_custom_colors`: GodotPackedColorArray {
-        get { `get_palette_custom_colors`() }
-        set { `set_palette_custom_colors`(newValue) }
+    public var `paletteCustomColors`: GodotPackedColorArray {
+        get { `getPaletteCustomColors`() }
+        set { `setPaletteCustomColors`(newValue) }
     }
 }
 extension FuzzySearch {
-    public var `start_offset`: Int64 {
-        get { `get_start_offset`() }
-        set { `set_start_offset`(newValue) }
+    public var `startOffset`: Int64 {
+        get { `getStartOffset`() }
+        set { `setStartOffset`(newValue) }
     }
-    public var `max_results`: Int64 {
-        get { `get_max_results`() }
-        set { `set_max_results`(newValue) }
+    public var `maxResults`: Int64 {
+        get { `getMaxResults`() }
+        set { `setMaxResults`(newValue) }
     }
-    public var `max_misses`: Int64 {
-        get { `get_max_misses`() }
-        set { `set_max_misses`(newValue) }
+    public var `maxMisses`: Int64 {
+        get { `getMaxMisses`() }
+        set { `setMaxMisses`(newValue) }
     }
-    public var `use_exact_tokens`: Bool {
-        get { `get_use_exact_tokens`() }
-        set { `set_use_exact_tokens`(newValue) }
+    public var `useExactTokens`: Bool {
+        get { `getUseExactTokens`() }
+        set { `setUseExactTokens`(newValue) }
     }
-    public var `case_sensitive`: Bool {
-        get { `get_case_sensitive`() }
-        set { `set_case_sensitive`(newValue) }
+    public var `caseSensitive`: Bool {
+        get { `getCaseSensitive`() }
+        set { `setCaseSensitive`(newValue) }
     }
-    public var `filter_low_scores`: Bool {
-        get { `get_filter_low_scores`() }
-        set { `set_filter_low_scores`(newValue) }
+    public var `filterLowScores`: Bool {
+        get { `getFilterLowScores`() }
+        set { `setFilterLowScores`(newValue) }
     }
-    public var `filter_factor`: Double {
-        get { `get_filter_factor`() }
-        set { `set_filter_factor`(newValue) }
+    public var `filterFactor`: Double {
+        get { `getFilterFactor`() }
+        set { `setFilterFactor`(newValue) }
     }
-    public var `filter_cutoff`: Double {
-        get { `get_filter_cutoff`() }
-        set { `set_filter_cutoff`(newValue) }
+    public var `filterCutoff`: Double {
+        get { `getFilterCutoff`() }
+        set { `setFilterCutoff`(newValue) }
     }
 }
 extension FuzzySearchMatch {
     public var `target`: GodotString {
-        get { `get_target`() }
-        set { `set_target`(newValue) }
+        get { `getTarget`() }
+        set { `setTarget`(newValue) }
     }
     public var `score`: Int64 {
-        get { `get_score`() }
-        set { `set_score`(newValue) }
+        get { `getScore`() }
+        set { `setScore`(newValue) }
     }
-    public var `original_index`: Int64 {
-        get { `get_original_index`() }
-        set { `set_original_index`(newValue) }
+    public var `originalIndex`: Int64 {
+        get { `getOriginalIndex`() }
+        set { `setOriginalIndex`(newValue) }
     }
 }
 extension GLTFAccessor {
-    public var `buffer_view`: Int64 {
-        get { `get_buffer_view`() }
-        set { `set_buffer_view`(newValue) }
+    public var `bufferView`: Int64 {
+        get { `getBufferView`() }
+        set { `setBufferView`(newValue) }
     }
-    public var `byte_offset`: Int64 {
-        get { `get_byte_offset`() }
-        set { `set_byte_offset`(newValue) }
+    public var `byteOffset`: Int64 {
+        get { `getByteOffset`() }
+        set { `setByteOffset`(newValue) }
     }
-    public var `component_type`: GLTFAccessor.GLTFComponentType {
-        get { `get_component_type`() }
-        set { `set_component_type`(newValue) }
+    public var `componentType`: GLTFAccessor.GLTFComponentType {
+        get { `getComponentType`() }
+        set { `setComponentType`(newValue) }
     }
     public var `normalized`: Bool {
-        get { `get_normalized`() }
-        set { `set_normalized`(newValue) }
+        get { `getNormalized`() }
+        set { `setNormalized`(newValue) }
     }
     public var `count`: Int64 {
-        get { `get_count`() }
-        set { `set_count`(newValue) }
+        get { `getCount`() }
+        set { `setCount`(newValue) }
     }
-    public var `accessor_type`: GLTFAccessor.GLTFAccessorType {
-        get { `get_accessor_type`() }
-        set { `set_accessor_type`(newValue) }
+    public var `accessorType`: GLTFAccessor.GLTFAccessorType {
+        get { `getAccessorType`() }
+        set { `setAccessorType`(newValue) }
     }
     public var `type`: Int64 {
-        get { `get_type`() }
-        set { `set_type`(newValue) }
+        get { `getType`() }
+        set { `setType`(newValue) }
     }
     public var `min`: GodotPackedFloat64Array {
-        get { `get_min`() }
-        set { `set_min`(newValue) }
+        get { `getMin`() }
+        set { `setMin`(newValue) }
     }
     public var `max`: GodotPackedFloat64Array {
-        get { `get_max`() }
-        set { `set_max`(newValue) }
+        get { `getMax`() }
+        set { `setMax`(newValue) }
     }
-    public var `sparse_count`: Int64 {
-        get { `get_sparse_count`() }
-        set { `set_sparse_count`(newValue) }
+    public var `sparseCount`: Int64 {
+        get { `getSparseCount`() }
+        set { `setSparseCount`(newValue) }
     }
-    public var `sparse_indices_buffer_view`: Int64 {
-        get { `get_sparse_indices_buffer_view`() }
-        set { `set_sparse_indices_buffer_view`(newValue) }
+    public var `sparseIndicesBufferView`: Int64 {
+        get { `getSparseIndicesBufferView`() }
+        set { `setSparseIndicesBufferView`(newValue) }
     }
-    public var `sparse_indices_byte_offset`: Int64 {
-        get { `get_sparse_indices_byte_offset`() }
-        set { `set_sparse_indices_byte_offset`(newValue) }
+    public var `sparseIndicesByteOffset`: Int64 {
+        get { `getSparseIndicesByteOffset`() }
+        set { `setSparseIndicesByteOffset`(newValue) }
     }
-    public var `sparse_indices_component_type`: GLTFAccessor.GLTFComponentType {
-        get { `get_sparse_indices_component_type`() }
-        set { `set_sparse_indices_component_type`(newValue) }
+    public var `sparseIndicesComponentType`: GLTFAccessor.GLTFComponentType {
+        get { `getSparseIndicesComponentType`() }
+        set { `setSparseIndicesComponentType`(newValue) }
     }
-    public var `sparse_values_buffer_view`: Int64 {
-        get { `get_sparse_values_buffer_view`() }
-        set { `set_sparse_values_buffer_view`(newValue) }
+    public var `sparseValuesBufferView`: Int64 {
+        get { `getSparseValuesBufferView`() }
+        set { `setSparseValuesBufferView`(newValue) }
     }
-    public var `sparse_values_byte_offset`: Int64 {
-        get { `get_sparse_values_byte_offset`() }
-        set { `set_sparse_values_byte_offset`(newValue) }
+    public var `sparseValuesByteOffset`: Int64 {
+        get { `getSparseValuesByteOffset`() }
+        set { `setSparseValuesByteOffset`(newValue) }
     }
 }
 extension GLTFAnimation {
-    public var `original_name`: GodotString {
-        get { `get_original_name`() }
-        set { `set_original_name`(newValue) }
+    public var `originalName`: GodotString {
+        get { `getOriginalName`() }
+        set { `setOriginalName`(newValue) }
     }
     public var `loop`: Bool {
-        get { `get_loop`() }
-        set { `set_loop`(newValue) }
+        get { `getLoop`() }
+        set { `setLoop`(newValue) }
     }
 }
 extension GLTFBufferView {
     public var `buffer`: Int64 {
-        get { `get_buffer`() }
-        set { `set_buffer`(newValue) }
+        get { `getBuffer`() }
+        set { `setBuffer`(newValue) }
     }
-    public var `byte_offset`: Int64 {
-        get { `get_byte_offset`() }
-        set { `set_byte_offset`(newValue) }
+    public var `byteOffset`: Int64 {
+        get { `getByteOffset`() }
+        set { `setByteOffset`(newValue) }
     }
-    public var `byte_length`: Int64 {
-        get { `get_byte_length`() }
-        set { `set_byte_length`(newValue) }
+    public var `byteLength`: Int64 {
+        get { `getByteLength`() }
+        set { `setByteLength`(newValue) }
     }
-    public var `byte_stride`: Int64 {
-        get { `get_byte_stride`() }
-        set { `set_byte_stride`(newValue) }
+    public var `byteStride`: Int64 {
+        get { `getByteStride`() }
+        set { `setByteStride`(newValue) }
     }
     public var `indices`: Bool {
-        get { `get_indices`() }
-        set { `set_indices`(newValue) }
+        get { `getIndices`() }
+        set { `setIndices`(newValue) }
     }
-    public var `vertex_attributes`: Bool {
-        get { `get_vertex_attributes`() }
-        set { `set_vertex_attributes`(newValue) }
+    public var `vertexAttributes`: Bool {
+        get { `getVertexAttributes`() }
+        set { `setVertexAttributes`(newValue) }
     }
 }
 extension GLTFCamera {
     public var `perspective`: Bool {
-        get { `get_perspective`() }
-        set { `set_perspective`(newValue) }
+        get { `getPerspective`() }
+        set { `setPerspective`(newValue) }
     }
     public var `fov`: Double {
-        get { `get_fov`() }
-        set { `set_fov`(newValue) }
+        get { `getFov`() }
+        set { `setFov`(newValue) }
     }
-    public var `size_mag`: Double {
-        get { `get_size_mag`() }
-        set { `set_size_mag`(newValue) }
+    public var `sizeMag`: Double {
+        get { `getSizeMag`() }
+        set { `setSizeMag`(newValue) }
     }
-    public var `depth_far`: Double {
-        get { `get_depth_far`() }
-        set { `set_depth_far`(newValue) }
+    public var `depthFar`: Double {
+        get { `getDepthFar`() }
+        set { `setDepthFar`(newValue) }
     }
-    public var `depth_near`: Double {
-        get { `get_depth_near`() }
-        set { `set_depth_near`(newValue) }
+    public var `depthNear`: Double {
+        get { `getDepthNear`() }
+        set { `setDepthNear`(newValue) }
     }
 }
 extension GLTFDocument {
-    public var `image_format`: GodotString {
-        get { `get_image_format`() }
-        set { `set_image_format`(newValue) }
+    public var `imageFormat`: GodotString {
+        get { `getImageFormat`() }
+        set { `setImageFormat`(newValue) }
     }
-    public var `lossy_quality`: Double {
-        get { `get_lossy_quality`() }
-        set { `set_lossy_quality`(newValue) }
+    public var `lossyQuality`: Double {
+        get { `getLossyQuality`() }
+        set { `setLossyQuality`(newValue) }
     }
-    public var `fallback_image_format`: GodotString {
-        get { `get_fallback_image_format`() }
-        set { `set_fallback_image_format`(newValue) }
+    public var `fallbackImageFormat`: GodotString {
+        get { `getFallbackImageFormat`() }
+        set { `setFallbackImageFormat`(newValue) }
     }
-    public var `fallback_image_quality`: Double {
-        get { `get_fallback_image_quality`() }
-        set { `set_fallback_image_quality`(newValue) }
+    public var `fallbackImageQuality`: Double {
+        get { `getFallbackImageQuality`() }
+        set { `setFallbackImageQuality`(newValue) }
     }
-    public var `root_node_mode`: GLTFDocument.RootNodeMode {
-        get { `get_root_node_mode`() }
-        set { `set_root_node_mode`(newValue) }
+    public var `rootNodeMode`: GLTFDocument.RootNodeMode {
+        get { `getRootNodeMode`() }
+        set { `setRootNodeMode`(newValue) }
     }
-    public var `texture_map_mode`: GLTFDocument.TextureMapMode {
-        get { `get_texture_map_mode`() }
-        set { `set_texture_map_mode`(newValue) }
+    public var `textureMapMode`: GLTFDocument.TextureMapMode {
+        get { `getTextureMapMode`() }
+        set { `setTextureMapMode`(newValue) }
     }
-    public var `visibility_mode`: GLTFDocument.VisibilityMode {
-        get { `get_visibility_mode`() }
-        set { `set_visibility_mode`(newValue) }
+    public var `visibilityMode`: GLTFDocument.VisibilityMode {
+        get { `getVisibilityMode`() }
+        set { `setVisibilityMode`(newValue) }
     }
 }
 extension GLTFLight {
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
     public var `intensity`: Double {
-        get { `get_intensity`() }
-        set { `set_intensity`(newValue) }
+        get { `getIntensity`() }
+        set { `setIntensity`(newValue) }
     }
-    public var `light_type`: GodotString {
-        get { `get_light_type`() }
-        set { `set_light_type`(newValue) }
+    public var `lightType`: GodotString {
+        get { `getLightType`() }
+        set { `setLightType`(newValue) }
     }
     public var `range`: Double {
-        get { `get_range`() }
-        set { `set_range`(newValue) }
+        get { `getRange`() }
+        set { `setRange`(newValue) }
     }
-    public var `inner_cone_angle`: Double {
-        get { `get_inner_cone_angle`() }
-        set { `set_inner_cone_angle`(newValue) }
+    public var `innerConeAngle`: Double {
+        get { `getInnerConeAngle`() }
+        set { `setInnerConeAngle`(newValue) }
     }
-    public var `outer_cone_angle`: Double {
-        get { `get_outer_cone_angle`() }
-        set { `set_outer_cone_angle`(newValue) }
+    public var `outerConeAngle`: Double {
+        get { `getOuterConeAngle`() }
+        set { `setOuterConeAngle`(newValue) }
     }
 }
 extension GLTFMesh {
-    public var `original_name`: GodotString {
-        get { `get_original_name`() }
-        set { `set_original_name`(newValue) }
+    public var `originalName`: GodotString {
+        get { `getOriginalName`() }
+        set { `setOriginalName`(newValue) }
     }
-    public var `blend_weights`: GodotPackedFloat32Array {
-        get { `get_blend_weights`() }
-        set { `set_blend_weights`(newValue) }
+    public var `blendWeights`: GodotPackedFloat32Array {
+        get { `getBlendWeights`() }
+        set { `setBlendWeights`(newValue) }
     }
-    public var `instance_materials`: GodotArrayOf<Material> {
-        get { `get_instance_materials`() }
-        set { `set_instance_materials`(newValue) }
+    public var `instanceMaterials`: GodotArrayOf<Material> {
+        get { `getInstanceMaterials`() }
+        set { `setInstanceMaterials`(newValue) }
     }
 }
 extension GLTFNode {
-    public var `original_name`: GodotString {
-        get { `get_original_name`() }
-        set { `set_original_name`(newValue) }
+    public var `originalName`: GodotString {
+        get { `getOriginalName`() }
+        set { `setOriginalName`(newValue) }
     }
     public var `parent`: Int64 {
-        get { `get_parent`() }
-        set { `set_parent`(newValue) }
+        get { `getParent`() }
+        set { `setParent`(newValue) }
     }
     public var `height`: Int64 {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
     @inlinable
     public var `xform`: Transform3D {
-        get { `get_xform`() }
-        set { `set_xform`(newValue) }
+        get { `getXform`() }
+        set { `setXform`(newValue) }
     }
     public var `mesh`: Int64 {
-        get { `get_mesh`() }
-        set { `set_mesh`(newValue) }
+        get { `getMesh`() }
+        set { `setMesh`(newValue) }
     }
     public var `camera`: Int64 {
-        get { `get_camera`() }
-        set { `set_camera`(newValue) }
+        get { `getCamera`() }
+        set { `setCamera`(newValue) }
     }
     public var `skin`: Int64 {
-        get { `get_skin`() }
-        set { `set_skin`(newValue) }
+        get { `getSkin`() }
+        set { `setSkin`(newValue) }
     }
     public var `skeleton`: Int64 {
-        get { `get_skeleton`() }
-        set { `set_skeleton`(newValue) }
+        get { `getSkeleton`() }
+        set { `setSkeleton`(newValue) }
     }
     @inlinable
     public var `position`: Vector3 {
-        get { `get_position`() }
-        set { `set_position`(newValue) }
+        get { `getPosition`() }
+        set { `setPosition`(newValue) }
     }
     @inlinable
     public var `rotation`: Quaternion {
-        get { `get_rotation`() }
-        set { `set_rotation`(newValue) }
+        get { `getRotation`() }
+        set { `setRotation`(newValue) }
     }
     @inlinable
     public var `scale`: Vector3 {
-        get { `get_scale`() }
-        set { `set_scale`(newValue) }
+        get { `getScale`() }
+        set { `setScale`(newValue) }
     }
     public var `children`: GodotPackedInt32Array {
-        get { `get_children`() }
-        set { `set_children`(newValue) }
+        get { `getChildren`() }
+        set { `setChildren`(newValue) }
     }
     public var `light`: Int64 {
-        get { `get_light`() }
-        set { `set_light`(newValue) }
+        get { `getLight`() }
+        set { `setLight`(newValue) }
     }
     public var `visible`: Bool {
-        get { `get_visible`() }
-        set { `set_visible`(newValue) }
+        get { `getVisible`() }
+        set { `setVisible`(newValue) }
     }
 }
 extension GLTFObjectModelProperty {
-    public var `gltf_to_godot_expression`: Expression? {
-        get { `get_gltf_to_godot_expression`() }
-        set { `set_gltf_to_godot_expression`(newValue) }
+    public var `gltfToGodotExpression`: Expression? {
+        get { `getGltfToGodotExpression`() }
+        set { `setGltfToGodotExpression`(newValue) }
     }
-    public var `godot_to_gltf_expression`: Expression? {
-        get { `get_godot_to_gltf_expression`() }
-        set { `set_godot_to_gltf_expression`(newValue) }
+    public var `godotToGltfExpression`: Expression? {
+        get { `getGodotToGltfExpression`() }
+        set { `setGodotToGltfExpression`(newValue) }
     }
-    public var `node_paths`: GodotArrayOf<GodotNodePath> {
-        get { `get_node_paths`() }
-        set { `set_node_paths`(newValue) }
+    public var `nodePaths`: GodotArrayOf<GodotNodePath> {
+        get { `getNodePaths`() }
+        set { `setNodePaths`(newValue) }
     }
-    public var `object_model_type`: GLTFObjectModelProperty.GLTFObjectModelType {
-        get { `get_object_model_type`() }
-        set { `set_object_model_type`(newValue) }
+    public var `objectModelType`: GLTFObjectModelProperty.GLTFObjectModelType {
+        get { `getObjectModelType`() }
+        set { `setObjectModelType`(newValue) }
     }
-    public var `variant_type`: GodotVariant.VariantType {
-        get { `get_variant_type`() }
-        set { `set_variant_type`(newValue) }
+    public var `variantType`: GodotVariant.VariantType {
+        get { `getVariantType`() }
+        set { `setVariantType`(newValue) }
     }
 }
 extension GLTFPhysicsBody {
-    public var `body_type`: GodotString {
-        get { `get_body_type`() }
-        set { `set_body_type`(newValue) }
+    public var `bodyType`: GodotString {
+        get { `getBodyType`() }
+        set { `setBodyType`(newValue) }
     }
     public var `mass`: Double {
-        get { `get_mass`() }
-        set { `set_mass`(newValue) }
+        get { `getMass`() }
+        set { `setMass`(newValue) }
     }
     @inlinable
-    public var `linear_velocity`: Vector3 {
-        get { `get_linear_velocity`() }
-        set { `set_linear_velocity`(newValue) }
+    public var `linearVelocity`: Vector3 {
+        get { `getLinearVelocity`() }
+        set { `setLinearVelocity`(newValue) }
     }
     @inlinable
-    public var `angular_velocity`: Vector3 {
-        get { `get_angular_velocity`() }
-        set { `set_angular_velocity`(newValue) }
+    public var `angularVelocity`: Vector3 {
+        get { `getAngularVelocity`() }
+        set { `setAngularVelocity`(newValue) }
     }
     @inlinable
-    public var `center_of_mass`: Vector3 {
-        get { `get_center_of_mass`() }
-        set { `set_center_of_mass`(newValue) }
+    public var `centerOfMass`: Vector3 {
+        get { `getCenterOfMass`() }
+        set { `setCenterOfMass`(newValue) }
     }
     @inlinable
-    public var `inertia_diagonal`: Vector3 {
-        get { `get_inertia_diagonal`() }
-        set { `set_inertia_diagonal`(newValue) }
+    public var `inertiaDiagonal`: Vector3 {
+        get { `getInertiaDiagonal`() }
+        set { `setInertiaDiagonal`(newValue) }
     }
     @inlinable
-    public var `inertia_orientation`: Quaternion {
-        get { `get_inertia_orientation`() }
-        set { `set_inertia_orientation`(newValue) }
+    public var `inertiaOrientation`: Quaternion {
+        get { `getInertiaOrientation`() }
+        set { `setInertiaOrientation`(newValue) }
     }
     @inlinable
-    public var `inertia_tensor`: Basis {
-        get { `get_inertia_tensor`() }
-        set { `set_inertia_tensor`(newValue) }
+    public var `inertiaTensor`: Basis {
+        get { `getInertiaTensor`() }
+        set { `setInertiaTensor`(newValue) }
     }
 }
 extension GLTFPhysicsShape {
-    public var `shape_type`: GodotString {
-        get { `get_shape_type`() }
-        set { `set_shape_type`(newValue) }
+    public var `shapeType`: GodotString {
+        get { `getShapeType`() }
+        set { `setShapeType`(newValue) }
     }
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
     public var `height`: Double {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `is_trigger`: Bool {
-        get { `get_is_trigger`() }
-        set { `set_is_trigger`(newValue) }
+    public var `isTrigger`: Bool {
+        get { `getIsTrigger`() }
+        set { `setIsTrigger`(newValue) }
     }
-    public var `mesh_index`: Int64 {
-        get { `get_mesh_index`() }
-        set { `set_mesh_index`(newValue) }
+    public var `meshIndex`: Int64 {
+        get { `getMeshIndex`() }
+        set { `setMeshIndex`(newValue) }
     }
-    public var `importer_mesh`: ImporterMesh? {
-        get { `get_importer_mesh`() }
-        set { `set_importer_mesh`(newValue) }
+    public var `importerMesh`: ImporterMesh? {
+        get { `getImporterMesh`() }
+        set { `setImporterMesh`(newValue) }
     }
 }
 extension GLTFSkeleton {
     public var `joints`: GodotPackedInt32Array {
-        get { `get_joints`() }
-        set { `set_joints`(newValue) }
+        get { `getJoints`() }
+        set { `setJoints`(newValue) }
     }
     public var `roots`: GodotPackedInt32Array {
-        get { `get_roots`() }
-        set { `set_roots`(newValue) }
+        get { `getRoots`() }
+        set { `setRoots`(newValue) }
     }
-    public var `unique_names`: GodotArrayOf<GodotString> {
-        get { `get_unique_names`() }
-        set { `set_unique_names`(newValue) }
+    public var `uniqueNames`: GodotArrayOf<GodotString> {
+        get { `getUniqueNames`() }
+        set { `setUniqueNames`(newValue) }
     }
-    public var `godot_bone_node`: GodotDictionary {
-        get { `get_godot_bone_node`() }
-        set { `set_godot_bone_node`(newValue) }
+    public var `godotBoneNode`: GodotDictionary {
+        get { `getGodotBoneNode`() }
+        set { `setGodotBoneNode`(newValue) }
     }
 }
 extension GLTFSkin {
-    public var `skin_root`: Int64 {
-        get { `get_skin_root`() }
-        set { `set_skin_root`(newValue) }
+    public var `skinRoot`: Int64 {
+        get { `getSkinRoot`() }
+        set { `setSkinRoot`(newValue) }
     }
-    public var `joints_original`: GodotPackedInt32Array {
-        get { `get_joints_original`() }
-        set { `set_joints_original`(newValue) }
+    public var `jointsOriginal`: GodotPackedInt32Array {
+        get { `getJointsOriginal`() }
+        set { `setJointsOriginal`(newValue) }
     }
-    public var `inverse_binds`: GodotArrayOf<Transform3D> {
-        get { `get_inverse_binds`() }
-        set { `set_inverse_binds`(newValue) }
+    public var `inverseBinds`: GodotArrayOf<Transform3D> {
+        get { `getInverseBinds`() }
+        set { `setInverseBinds`(newValue) }
     }
     public var `joints`: GodotPackedInt32Array {
-        get { `get_joints`() }
-        set { `set_joints`(newValue) }
+        get { `getJoints`() }
+        set { `setJoints`(newValue) }
     }
-    public var `non_joints`: GodotPackedInt32Array {
-        get { `get_non_joints`() }
-        set { `set_non_joints`(newValue) }
+    public var `nonJoints`: GodotPackedInt32Array {
+        get { `getNonJoints`() }
+        set { `setNonJoints`(newValue) }
     }
     public var `roots`: GodotPackedInt32Array {
-        get { `get_roots`() }
-        set { `set_roots`(newValue) }
+        get { `getRoots`() }
+        set { `setRoots`(newValue) }
     }
     public var `skeleton`: Int64 {
-        get { `get_skeleton`() }
-        set { `set_skeleton`(newValue) }
+        get { `getSkeleton`() }
+        set { `setSkeleton`(newValue) }
     }
-    public var `joint_i_to_bone_i`: GodotDictionary {
-        get { `get_joint_i_to_bone_i`() }
-        set { `set_joint_i_to_bone_i`(newValue) }
+    public var `jointIToBoneI`: GodotDictionary {
+        get { `getJointIToBoneI`() }
+        set { `setJointIToBoneI`(newValue) }
     }
-    public var `joint_i_to_name`: GodotDictionary {
-        get { `get_joint_i_to_name`() }
-        set { `set_joint_i_to_name`(newValue) }
+    public var `jointIToName`: GodotDictionary {
+        get { `getJointIToName`() }
+        set { `setJointIToName`(newValue) }
     }
-    public var `godot_skin`: Skin? {
-        get { `get_godot_skin`() }
-        set { `set_godot_skin`(newValue) }
+    public var `godotSkin`: Skin? {
+        get { `getGodotSkin`() }
+        set { `setGodotSkin`(newValue) }
     }
 }
 extension GLTFSpecGloss {
     @inlinable
-    public var `diffuse_factor`: Color {
-        get { `get_diffuse_factor`() }
-        set { `set_diffuse_factor`(newValue) }
+    public var `diffuseFactor`: Color {
+        get { `getDiffuseFactor`() }
+        set { `setDiffuseFactor`(newValue) }
     }
-    public var `gloss_factor`: Double {
-        get { `get_gloss_factor`() }
-        set { `set_gloss_factor`(newValue) }
+    public var `glossFactor`: Double {
+        get { `getGlossFactor`() }
+        set { `setGlossFactor`(newValue) }
     }
     @inlinable
-    public var `specular_factor`: Color {
-        get { `get_specular_factor`() }
-        set { `set_specular_factor`(newValue) }
+    public var `specularFactor`: Color {
+        get { `getSpecularFactor`() }
+        set { `setSpecularFactor`(newValue) }
     }
 }
 extension GLTFState {
     public var `json`: GodotDictionary {
-        get { `get_json`() }
-        set { `set_json`(newValue) }
+        get { `getJson`() }
+        set { `setJson`(newValue) }
     }
-    public var `major_version`: Int64 {
-        get { `get_major_version`() }
-        set { `set_major_version`(newValue) }
+    public var `majorVersion`: Int64 {
+        get { `getMajorVersion`() }
+        set { `setMajorVersion`(newValue) }
     }
-    public var `minor_version`: Int64 {
-        get { `get_minor_version`() }
-        set { `set_minor_version`(newValue) }
+    public var `minorVersion`: Int64 {
+        get { `getMinorVersion`() }
+        set { `setMinorVersion`(newValue) }
     }
     public var `copyright`: GodotString {
-        get { `get_copyright`() }
-        set { `set_copyright`(newValue) }
+        get { `getCopyright`() }
+        set { `setCopyright`(newValue) }
     }
-    public var `glb_data`: GodotPackedByteArray {
-        get { `get_glb_data`() }
-        set { `set_glb_data`(newValue) }
+    public var `glbData`: GodotPackedByteArray {
+        get { `getGlbData`() }
+        set { `setGlbData`(newValue) }
     }
-    public var `use_named_skin_binds`: Bool {
-        get { `get_use_named_skin_binds`() }
-        set { `set_use_named_skin_binds`(newValue) }
+    public var `useNamedSkinBinds`: Bool {
+        get { `getUseNamedSkinBinds`() }
+        set { `setUseNamedSkinBinds`(newValue) }
     }
     public var `nodes`: GodotArrayOf<GLTFNode> {
-        get { `get_nodes`() }
-        set { `set_nodes`(newValue) }
+        get { `getNodes`() }
+        set { `setNodes`(newValue) }
     }
     public var `buffers`: GodotArrayOf<GodotPackedByteArray> {
-        get { `get_buffers`() }
-        set { `set_buffers`(newValue) }
+        get { `getBuffers`() }
+        set { `setBuffers`(newValue) }
     }
-    public var `buffer_views`: GodotArrayOf<GLTFBufferView> {
-        get { `get_buffer_views`() }
-        set { `set_buffer_views`(newValue) }
+    public var `bufferViews`: GodotArrayOf<GLTFBufferView> {
+        get { `getBufferViews`() }
+        set { `setBufferViews`(newValue) }
     }
     public var `accessors`: GodotArrayOf<GLTFAccessor> {
-        get { `get_accessors`() }
-        set { `set_accessors`(newValue) }
+        get { `getAccessors`() }
+        set { `setAccessors`(newValue) }
     }
     public var `meshes`: GodotArrayOf<GLTFMesh> {
-        get { `get_meshes`() }
-        set { `set_meshes`(newValue) }
+        get { `getMeshes`() }
+        set { `setMeshes`(newValue) }
     }
     public var `materials`: GodotArrayOf<Material> {
-        get { `get_materials`() }
-        set { `set_materials`(newValue) }
+        get { `getMaterials`() }
+        set { `setMaterials`(newValue) }
     }
-    public var `scene_name`: GodotString {
-        get { `get_scene_name`() }
-        set { `set_scene_name`(newValue) }
+    public var `sceneName`: GodotString {
+        get { `getSceneName`() }
+        set { `setSceneName`(newValue) }
     }
-    public var `base_path`: GodotString {
-        get { `get_base_path`() }
-        set { `set_base_path`(newValue) }
+    public var `basePath`: GodotString {
+        get { `getBasePath`() }
+        set { `setBasePath`(newValue) }
     }
     public var `filename`: GodotString {
-        get { `get_filename`() }
-        set { `set_filename`(newValue) }
+        get { `getFilename`() }
+        set { `setFilename`(newValue) }
     }
-    public var `root_nodes`: GodotPackedInt32Array {
-        get { `get_root_nodes`() }
-        set { `set_root_nodes`(newValue) }
+    public var `rootNodes`: GodotPackedInt32Array {
+        get { `getRootNodes`() }
+        set { `setRootNodes`(newValue) }
     }
     public var `textures`: GodotArrayOf<GLTFTexture> {
-        get { `get_textures`() }
-        set { `set_textures`(newValue) }
+        get { `getTextures`() }
+        set { `setTextures`(newValue) }
     }
-    public var `texture_samplers`: GodotArrayOf<GLTFTextureSampler> {
-        get { `get_texture_samplers`() }
-        set { `set_texture_samplers`(newValue) }
+    public var `textureSamplers`: GodotArrayOf<GLTFTextureSampler> {
+        get { `getTextureSamplers`() }
+        set { `setTextureSamplers`(newValue) }
     }
     public var `images`: GodotArrayOf<Texture2D> {
-        get { `get_images`() }
-        set { `set_images`(newValue) }
+        get { `getImages`() }
+        set { `setImages`(newValue) }
     }
     public var `skins`: GodotArrayOf<GLTFSkin> {
-        get { `get_skins`() }
-        set { `set_skins`(newValue) }
+        get { `getSkins`() }
+        set { `setSkins`(newValue) }
     }
     public var `cameras`: GodotArrayOf<GLTFCamera> {
-        get { `get_cameras`() }
-        set { `set_cameras`(newValue) }
+        get { `getCameras`() }
+        set { `setCameras`(newValue) }
     }
     public var `lights`: GodotArrayOf<GLTFLight> {
-        get { `get_lights`() }
-        set { `set_lights`(newValue) }
+        get { `getLights`() }
+        set { `setLights`(newValue) }
     }
-    public var `unique_names`: GodotArrayOf<GodotString> {
-        get { `get_unique_names`() }
-        set { `set_unique_names`(newValue) }
+    public var `uniqueNames`: GodotArrayOf<GodotString> {
+        get { `getUniqueNames`() }
+        set { `setUniqueNames`(newValue) }
     }
-    public var `unique_animation_names`: GodotArrayOf<GodotString> {
-        get { `get_unique_animation_names`() }
-        set { `set_unique_animation_names`(newValue) }
+    public var `uniqueAnimationNames`: GodotArrayOf<GodotString> {
+        get { `getUniqueAnimationNames`() }
+        set { `setUniqueAnimationNames`(newValue) }
     }
     public var `skeletons`: GodotArrayOf<GLTFSkeleton> {
-        get { `get_skeletons`() }
-        set { `set_skeletons`(newValue) }
+        get { `getSkeletons`() }
+        set { `setSkeletons`(newValue) }
     }
-    public var `create_animations`: Bool {
-        get { `get_create_animations`() }
-        set { `set_create_animations`(newValue) }
+    public var `createAnimations`: Bool {
+        get { `getCreateAnimations`() }
+        set { `setCreateAnimations`(newValue) }
     }
-    public var `import_as_skeleton_bones`: Bool {
-        get { `get_import_as_skeleton_bones`() }
-        set { `set_import_as_skeleton_bones`(newValue) }
+    public var `importAsSkeletonBones`: Bool {
+        get { `getImportAsSkeletonBones`() }
+        set { `setImportAsSkeletonBones`(newValue) }
     }
     public var `animations`: GodotArrayOf<GLTFAnimation> {
-        get { `get_animations`() }
-        set { `set_animations`(newValue) }
+        get { `getAnimations`() }
+        set { `setAnimations`(newValue) }
     }
-    public var `handle_binary_image_mode`: GLTFState.HandleBinaryImageMode {
-        get { `get_handle_binary_image_mode`() }
-        set { `set_handle_binary_image_mode`(newValue) }
+    public var `handleBinaryImageMode`: GLTFState.HandleBinaryImageMode {
+        get { `getHandleBinaryImageMode`() }
+        set { `setHandleBinaryImageMode`(newValue) }
     }
-    public var `bake_fps`: Double {
-        get { `get_bake_fps`() }
-        set { `set_bake_fps`(newValue) }
+    public var `bakeFps`: Double {
+        get { `getBakeFps`() }
+        set { `setBakeFps`(newValue) }
     }
-    public var `handle_binary_image`: Int64 {
-        get { `get_handle_binary_image`() }
-        set { `set_handle_binary_image`(newValue) }
+    public var `handleBinaryImage`: Int64 {
+        get { `getHandleBinaryImage`() }
+        set { `setHandleBinaryImage`(newValue) }
     }
 }
 extension GLTFTexture {
-    public var `src_image`: Int64 {
-        get { `get_src_image`() }
-        set { `set_src_image`(newValue) }
+    public var `srcImage`: Int64 {
+        get { `getSrcImage`() }
+        set { `setSrcImage`(newValue) }
     }
     public var `sampler`: Int64 {
-        get { `get_sampler`() }
-        set { `set_sampler`(newValue) }
+        get { `getSampler`() }
+        set { `setSampler`(newValue) }
     }
 }
 extension GLTFTextureSampler {
-    public var `mag_filter`: Int64 {
-        get { `get_mag_filter`() }
-        set { `set_mag_filter`(newValue) }
+    public var `magFilter`: Int64 {
+        get { `getMagFilter`() }
+        set { `setMagFilter`(newValue) }
     }
-    public var `min_filter`: Int64 {
-        get { `get_min_filter`() }
-        set { `set_min_filter`(newValue) }
+    public var `minFilter`: Int64 {
+        get { `getMinFilter`() }
+        set { `setMinFilter`(newValue) }
     }
-    public var `wrap_s`: Int64 {
-        get { `get_wrap_s`() }
-        set { `set_wrap_s`(newValue) }
+    public var `wrapS`: Int64 {
+        get { `getWrapS`() }
+        set { `setWrapS`(newValue) }
     }
-    public var `wrap_t`: Int64 {
-        get { `get_wrap_t`() }
-        set { `set_wrap_t`(newValue) }
+    public var `wrapT`: Int64 {
+        get { `getWrapT`() }
+        set { `setWrapT`(newValue) }
     }
 }
 extension GPUParticles2D {
     public var `emitting`: Bool {
-        get { `is_emitting`() }
-        set { `set_emitting`(newValue) }
+        get { `isEmitting`() }
+        set { `setEmitting`(newValue) }
     }
     public var `amount`: Int64 {
-        get { `get_amount`() }
-        set { `set_amount`(newValue) }
+        get { `getAmount`() }
+        set { `setAmount`(newValue) }
     }
-    public var `amount_ratio`: Double {
-        get { `get_amount_ratio`() }
-        set { `set_amount_ratio`(newValue) }
+    public var `amountRatio`: Double {
+        get { `getAmountRatio`() }
+        set { `setAmountRatio`(newValue) }
     }
-    public var `sub_emitter`: GodotNodePath {
-        get { `get_sub_emitter`() }
-        set { `set_sub_emitter`(newValue) }
+    public var `subEmitter`: GodotNodePath {
+        get { `getSubEmitter`() }
+        set { `setSubEmitter`(newValue) }
     }
     public var `texture`: Texture2D? {
-        get { `get_texture`() }
-        set { `set_texture`(newValue) }
+        get { `getTexture`() }
+        set { `setTexture`(newValue) }
     }
     public var `lifetime`: Double {
-        get { `get_lifetime`() }
-        set { `set_lifetime`(newValue) }
+        get { `getLifetime`() }
+        set { `setLifetime`(newValue) }
     }
-    public var `interp_to_end`: Double {
-        get { `get_interp_to_end`() }
-        set { `set_interp_to_end`(newValue) }
+    public var `interpToEnd`: Double {
+        get { `getInterpToEnd`() }
+        set { `setInterpToEnd`(newValue) }
     }
-    public var `one_shot`: Bool {
-        get { `get_one_shot`() }
-        set { `set_one_shot`(newValue) }
+    public var `oneShot`: Bool {
+        get { `getOneShot`() }
+        set { `setOneShot`(newValue) }
     }
     public var `preprocess`: Double {
-        get { `get_pre_process_time`() }
-        set { `set_pre_process_time`(newValue) }
+        get { `getPreProcessTime`() }
+        set { `setPreProcessTime`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
     public var `explosiveness`: Double {
-        get { `get_explosiveness_ratio`() }
-        set { `set_explosiveness_ratio`(newValue) }
+        get { `getExplosivenessRatio`() }
+        set { `setExplosivenessRatio`(newValue) }
     }
     public var `randomness`: Double {
-        get { `get_randomness_ratio`() }
-        set { `set_randomness_ratio`(newValue) }
+        get { `getRandomnessRatio`() }
+        set { `setRandomnessRatio`(newValue) }
     }
-    public var `use_fixed_seed`: Bool {
-        get { `get_use_fixed_seed`() }
-        set { `set_use_fixed_seed`(newValue) }
+    public var `useFixedSeed`: Bool {
+        get { `getUseFixedSeed`() }
+        set { `setUseFixedSeed`(newValue) }
     }
     public var `seed`: Int64 {
-        get { `get_seed`() }
-        set { `set_seed`(newValue) }
+        get { `getSeed`() }
+        set { `setSeed`(newValue) }
     }
-    public var `fixed_fps`: Int64 {
-        get { `get_fixed_fps`() }
-        set { `set_fixed_fps`(newValue) }
+    public var `fixedFps`: Int64 {
+        get { `getFixedFps`() }
+        set { `setFixedFps`(newValue) }
     }
     public var `interpolate`: Bool {
-        get { `get_interpolate`() }
-        set { `set_interpolate`(newValue) }
+        get { `getInterpolate`() }
+        set { `setInterpolate`(newValue) }
     }
-    public var `fract_delta`: Bool {
-        get { `get_fractional_delta`() }
-        set { `set_fractional_delta`(newValue) }
+    public var `fractDelta`: Bool {
+        get { `getFractionalDelta`() }
+        set { `setFractionalDelta`(newValue) }
     }
-    public var `collision_base_size`: Double {
-        get { `get_collision_base_size`() }
-        set { `set_collision_base_size`(newValue) }
+    public var `collisionBaseSize`: Double {
+        get { `getCollisionBaseSize`() }
+        set { `setCollisionBaseSize`(newValue) }
     }
     @inlinable
-    public var `visibility_rect`: Rect2 {
-        get { `get_visibility_rect`() }
-        set { `set_visibility_rect`(newValue) }
+    public var `visibilityRect`: Rect2 {
+        get { `getVisibilityRect`() }
+        set { `setVisibilityRect`(newValue) }
     }
-    public var `local_coords`: Bool {
-        get { `get_use_local_coordinates`() }
-        set { `set_use_local_coordinates`(newValue) }
+    public var `localCoords`: Bool {
+        get { `getUseLocalCoordinates`() }
+        set { `setUseLocalCoordinates`(newValue) }
     }
-    public var `draw_order`: GPUParticles2D.DrawOrder {
-        get { `get_draw_order`() }
-        set { `set_draw_order`(newValue) }
+    public var `drawOrder`: GPUParticles2D.DrawOrder {
+        get { `getDrawOrder`() }
+        set { `setDrawOrder`(newValue) }
     }
-    public var `trail_enabled`: Bool {
-        get { `is_trail_enabled`() }
-        set { `set_trail_enabled`(newValue) }
+    public var `trailEnabled`: Bool {
+        get { `isTrailEnabled`() }
+        set { `setTrailEnabled`(newValue) }
     }
-    public var `trail_lifetime`: Double {
-        get { `get_trail_lifetime`() }
-        set { `set_trail_lifetime`(newValue) }
+    public var `trailLifetime`: Double {
+        get { `getTrailLifetime`() }
+        set { `setTrailLifetime`(newValue) }
     }
-    public var `trail_sections`: Int64 {
-        get { `get_trail_sections`() }
-        set { `set_trail_sections`(newValue) }
+    public var `trailSections`: Int64 {
+        get { `getTrailSections`() }
+        set { `setTrailSections`(newValue) }
     }
-    public var `trail_section_subdivisions`: Int64 {
-        get { `get_trail_section_subdivisions`() }
-        set { `set_trail_section_subdivisions`(newValue) }
+    public var `trailSectionSubdivisions`: Int64 {
+        get { `getTrailSectionSubdivisions`() }
+        set { `setTrailSectionSubdivisions`(newValue) }
     }
 }
 extension GPUParticles3D {
     public var `emitting`: Bool {
-        get { `is_emitting`() }
-        set { `set_emitting`(newValue) }
+        get { `isEmitting`() }
+        set { `setEmitting`(newValue) }
     }
     public var `amount`: Int64 {
-        get { `get_amount`() }
-        set { `set_amount`(newValue) }
+        get { `getAmount`() }
+        set { `setAmount`(newValue) }
     }
-    public var `amount_ratio`: Double {
-        get { `get_amount_ratio`() }
-        set { `set_amount_ratio`(newValue) }
+    public var `amountRatio`: Double {
+        get { `getAmountRatio`() }
+        set { `setAmountRatio`(newValue) }
     }
-    public var `sub_emitter`: GodotNodePath {
-        get { `get_sub_emitter`() }
-        set { `set_sub_emitter`(newValue) }
+    public var `subEmitter`: GodotNodePath {
+        get { `getSubEmitter`() }
+        set { `setSubEmitter`(newValue) }
     }
     public var `lifetime`: Double {
-        get { `get_lifetime`() }
-        set { `set_lifetime`(newValue) }
+        get { `getLifetime`() }
+        set { `setLifetime`(newValue) }
     }
-    public var `interp_to_end`: Double {
-        get { `get_interp_to_end`() }
-        set { `set_interp_to_end`(newValue) }
+    public var `interpToEnd`: Double {
+        get { `getInterpToEnd`() }
+        set { `setInterpToEnd`(newValue) }
     }
-    public var `one_shot`: Bool {
-        get { `get_one_shot`() }
-        set { `set_one_shot`(newValue) }
+    public var `oneShot`: Bool {
+        get { `getOneShot`() }
+        set { `setOneShot`(newValue) }
     }
     public var `preprocess`: Double {
-        get { `get_pre_process_time`() }
-        set { `set_pre_process_time`(newValue) }
+        get { `getPreProcessTime`() }
+        set { `setPreProcessTime`(newValue) }
     }
-    public var `speed_scale`: Double {
-        get { `get_speed_scale`() }
-        set { `set_speed_scale`(newValue) }
+    public var `speedScale`: Double {
+        get { `getSpeedScale`() }
+        set { `setSpeedScale`(newValue) }
     }
     public var `explosiveness`: Double {
-        get { `get_explosiveness_ratio`() }
-        set { `set_explosiveness_ratio`(newValue) }
+        get { `getExplosivenessRatio`() }
+        set { `setExplosivenessRatio`(newValue) }
     }
     public var `randomness`: Double {
-        get { `get_randomness_ratio`() }
-        set { `set_randomness_ratio`(newValue) }
+        get { `getRandomnessRatio`() }
+        set { `setRandomnessRatio`(newValue) }
     }
-    public var `use_fixed_seed`: Bool {
-        get { `get_use_fixed_seed`() }
-        set { `set_use_fixed_seed`(newValue) }
+    public var `useFixedSeed`: Bool {
+        get { `getUseFixedSeed`() }
+        set { `setUseFixedSeed`(newValue) }
     }
     public var `seed`: Int64 {
-        get { `get_seed`() }
-        set { `set_seed`(newValue) }
+        get { `getSeed`() }
+        set { `setSeed`(newValue) }
     }
-    public var `fixed_fps`: Int64 {
-        get { `get_fixed_fps`() }
-        set { `set_fixed_fps`(newValue) }
+    public var `fixedFps`: Int64 {
+        get { `getFixedFps`() }
+        set { `setFixedFps`(newValue) }
     }
     public var `interpolate`: Bool {
-        get { `get_interpolate`() }
-        set { `set_interpolate`(newValue) }
+        get { `getInterpolate`() }
+        set { `setInterpolate`(newValue) }
     }
-    public var `fract_delta`: Bool {
-        get { `get_fractional_delta`() }
-        set { `set_fractional_delta`(newValue) }
+    public var `fractDelta`: Bool {
+        get { `getFractionalDelta`() }
+        set { `setFractionalDelta`(newValue) }
     }
-    public var `collision_base_size`: Double {
-        get { `get_collision_base_size`() }
-        set { `set_collision_base_size`(newValue) }
+    public var `collisionBaseSize`: Double {
+        get { `getCollisionBaseSize`() }
+        set { `setCollisionBaseSize`(newValue) }
     }
     @inlinable
-    public var `visibility_aabb`: AABB {
-        get { `get_visibility_aabb`() }
-        set { `set_visibility_aabb`(newValue) }
+    public var `visibilityAabb`: AABB {
+        get { `getVisibilityAabb`() }
+        set { `setVisibilityAabb`(newValue) }
     }
-    public var `local_coords`: Bool {
-        get { `get_use_local_coordinates`() }
-        set { `set_use_local_coordinates`(newValue) }
+    public var `localCoords`: Bool {
+        get { `getUseLocalCoordinates`() }
+        set { `setUseLocalCoordinates`(newValue) }
     }
-    public var `draw_order`: GPUParticles3D.DrawOrder {
-        get { `get_draw_order`() }
-        set { `set_draw_order`(newValue) }
+    public var `drawOrder`: GPUParticles3D.DrawOrder {
+        get { `getDrawOrder`() }
+        set { `setDrawOrder`(newValue) }
     }
-    public var `transform_align`: GPUParticles3D.TransformAlign {
-        get { `get_transform_align`() }
-        set { `set_transform_align`(newValue) }
+    public var `transformAlign`: GPUParticles3D.TransformAlign {
+        get { `getTransformAlign`() }
+        set { `setTransformAlign`(newValue) }
     }
-    public var `transform_align_axis`: RenderingServer.ParticlesTransformAlignAxis {
-        get { `get_transform_align_axis`() }
-        set { `set_transform_align_axis`(newValue) }
+    public var `transformAlignAxis`: RenderingServer.ParticlesTransformAlignAxis {
+        get { `getTransformAlignAxis`() }
+        set { `setTransformAlignAxis`(newValue) }
     }
-    public var `transform_align_channel_filter`: RenderingServer.ParticlesTransformAlignCustomSrc {
-        get { `get_transform_align_channel_filter`() }
-        set { `set_transform_align_channel_filter`(newValue) }
+    public var `transformAlignChannelFilter`: RenderingServer.ParticlesTransformAlignCustomSrc {
+        get { `getTransformAlignChannelFilter`() }
+        set { `setTransformAlignChannelFilter`(newValue) }
     }
-    public var `trail_enabled`: Bool {
-        get { `is_trail_enabled`() }
-        set { `set_trail_enabled`(newValue) }
+    public var `trailEnabled`: Bool {
+        get { `isTrailEnabled`() }
+        set { `setTrailEnabled`(newValue) }
     }
-    public var `trail_lifetime`: Double {
-        get { `get_trail_lifetime`() }
-        set { `set_trail_lifetime`(newValue) }
+    public var `trailLifetime`: Double {
+        get { `getTrailLifetime`() }
+        set { `setTrailLifetime`(newValue) }
     }
-    public var `draw_passes`: Int64 {
-        get { `get_draw_passes`() }
-        set { `set_draw_passes`(newValue) }
+    public var `drawPasses`: Int64 {
+        get { `getDrawPasses`() }
+        set { `setDrawPasses`(newValue) }
     }
-    public var `draw_skin`: Skin? {
-        get { `get_skin`() }
-        set { `set_skin`(newValue) }
+    public var `drawSkin`: Skin? {
+        get { `getSkin`() }
+        set { `setSkin`(newValue) }
     }
 }
 extension GPUParticlesAttractor3D {
     public var `strength`: Double {
-        get { `get_strength`() }
-        set { `set_strength`(newValue) }
+        get { `getStrength`() }
+        set { `setStrength`(newValue) }
     }
     public var `attenuation`: Double {
-        get { `get_attenuation`() }
-        set { `set_attenuation`(newValue) }
+        get { `getAttenuation`() }
+        set { `setAttenuation`(newValue) }
     }
     public var `directionality`: Double {
-        get { `get_directionality`() }
-        set { `set_directionality`(newValue) }
+        get { `getDirectionality`() }
+        set { `setDirectionality`(newValue) }
     }
-    public var `cull_mask`: Int64 {
-        get { `get_cull_mask`() }
-        set { `set_cull_mask`(newValue) }
+    public var `cullMask`: Int64 {
+        get { `getCullMask`() }
+        set { `setCullMask`(newValue) }
     }
 }
 extension GPUParticlesAttractorBox3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension GPUParticlesAttractorSphere3D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
 }
 extension GPUParticlesAttractorVectorField3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     public var `texture`: Texture3D? {
-        get { `get_texture`() }
-        set { `set_texture`(newValue) }
+        get { `getTexture`() }
+        set { `setTexture`(newValue) }
     }
 }
 extension GPUParticlesCollision3D {
-    public var `cull_mask`: Int64 {
-        get { `get_cull_mask`() }
-        set { `set_cull_mask`(newValue) }
+    public var `cullMask`: Int64 {
+        get { `getCullMask`() }
+        set { `setCullMask`(newValue) }
     }
 }
 extension GPUParticlesCollisionBox3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
 }
 extension GPUParticlesCollisionHeightField3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     public var `resolution`: GPUParticlesCollisionHeightField3D.Resolution {
-        get { `get_resolution`() }
-        set { `set_resolution`(newValue) }
+        get { `getResolution`() }
+        set { `setResolution`(newValue) }
     }
-    public var `update_mode`: GPUParticlesCollisionHeightField3D.UpdateMode {
-        get { `get_update_mode`() }
-        set { `set_update_mode`(newValue) }
+    public var `updateMode`: GPUParticlesCollisionHeightField3D.UpdateMode {
+        get { `getUpdateMode`() }
+        set { `setUpdateMode`(newValue) }
     }
-    public var `follow_camera_enabled`: Bool {
-        get { `is_follow_camera_enabled`() }
-        set { `set_follow_camera_enabled`(newValue) }
+    public var `followCameraEnabled`: Bool {
+        get { `isFollowCameraEnabled`() }
+        set { `setFollowCameraEnabled`(newValue) }
     }
-    public var `heightfield_mask`: Int64 {
-        get { `get_heightfield_mask`() }
-        set { `set_heightfield_mask`(newValue) }
+    public var `heightfieldMask`: Int64 {
+        get { `getHeightfieldMask`() }
+        set { `setHeightfieldMask`(newValue) }
     }
 }
 extension GPUParticlesCollisionSDF3D {
     @inlinable
     public var `size`: Vector3 {
-        get { `get_size`() }
-        set { `set_size`(newValue) }
+        get { `getSize`() }
+        set { `setSize`(newValue) }
     }
     public var `resolution`: GPUParticlesCollisionSDF3D.Resolution {
-        get { `get_resolution`() }
-        set { `set_resolution`(newValue) }
+        get { `getResolution`() }
+        set { `setResolution`(newValue) }
     }
     public var `thickness`: Double {
-        get { `get_thickness`() }
-        set { `set_thickness`(newValue) }
+        get { `getThickness`() }
+        set { `setThickness`(newValue) }
     }
-    public var `bake_mask`: Int64 {
-        get { `get_bake_mask`() }
-        set { `set_bake_mask`(newValue) }
+    public var `bakeMask`: Int64 {
+        get { `getBakeMask`() }
+        set { `setBakeMask`(newValue) }
     }
     public var `texture`: Texture3D? {
-        get { `get_texture`() }
-        set { `set_texture`(newValue) }
+        get { `getTexture`() }
+        set { `setTexture`(newValue) }
     }
 }
 extension GPUParticlesCollisionSphere3D {
     public var `radius`: Double {
-        get { `get_radius`() }
-        set { `set_radius`(newValue) }
+        get { `getRadius`() }
+        set { `setRadius`(newValue) }
     }
 }
 extension GeometryInstance3D {
     public var `transparency`: Double {
-        get { `get_transparency`() }
-        set { `set_transparency`(newValue) }
+        get { `getTransparency`() }
+        set { `setTransparency`(newValue) }
     }
-    public var `cast_shadow`: GeometryInstance3D.ShadowCastingSetting {
-        get { `get_cast_shadows_setting`() }
-        set { `set_cast_shadows_setting`(newValue) }
+    public var `castShadow`: GeometryInstance3D.ShadowCastingSetting {
+        get { `getCastShadowsSetting`() }
+        set { `setCastShadowsSetting`(newValue) }
     }
-    public var `extra_cull_margin`: Double {
-        get { `get_extra_cull_margin`() }
-        set { `set_extra_cull_margin`(newValue) }
+    public var `extraCullMargin`: Double {
+        get { `getExtraCullMargin`() }
+        set { `setExtraCullMargin`(newValue) }
     }
     @inlinable
-    public var `custom_aabb`: AABB {
-        get { `get_custom_aabb`() }
-        set { `set_custom_aabb`(newValue) }
+    public var `customAabb`: AABB {
+        get { `getCustomAabb`() }
+        set { `setCustomAabb`(newValue) }
     }
-    public var `lod_bias`: Double {
-        get { `get_lod_bias`() }
-        set { `set_lod_bias`(newValue) }
+    public var `lodBias`: Double {
+        get { `getLodBias`() }
+        set { `setLodBias`(newValue) }
     }
-    public var `ignore_occlusion_culling`: Bool {
-        get { `is_ignoring_occlusion_culling`() }
-        set { `set_ignore_occlusion_culling`(newValue) }
+    public var `ignoreOcclusionCulling`: Bool {
+        get { `isIgnoringOcclusionCulling`() }
+        set { `setIgnoreOcclusionCulling`(newValue) }
     }
-    public var `gi_mode`: GeometryInstance3D.GIMode {
-        get { `get_gi_mode`() }
-        set { `set_gi_mode`(newValue) }
+    public var `giMode`: GeometryInstance3D.GIMode {
+        get { `getGiMode`() }
+        set { `setGiMode`(newValue) }
     }
-    public var `gi_lightmap_texel_scale`: Double {
-        get { `get_lightmap_texel_scale`() }
-        set { `set_lightmap_texel_scale`(newValue) }
+    public var `giLightmapTexelScale`: Double {
+        get { `getLightmapTexelScale`() }
+        set { `setLightmapTexelScale`(newValue) }
     }
-    public var `gi_lightmap_scale`: GeometryInstance3D.LightmapScale {
-        get { `get_lightmap_scale`() }
-        set { `set_lightmap_scale`(newValue) }
+    public var `giLightmapScale`: GeometryInstance3D.LightmapScale {
+        get { `getLightmapScale`() }
+        set { `setLightmapScale`(newValue) }
     }
-    public var `visibility_range_begin`: Double {
-        get { `get_visibility_range_begin`() }
-        set { `set_visibility_range_begin`(newValue) }
+    public var `visibilityRangeBegin`: Double {
+        get { `getVisibilityRangeBegin`() }
+        set { `setVisibilityRangeBegin`(newValue) }
     }
-    public var `visibility_range_begin_margin`: Double {
-        get { `get_visibility_range_begin_margin`() }
-        set { `set_visibility_range_begin_margin`(newValue) }
+    public var `visibilityRangeBeginMargin`: Double {
+        get { `getVisibilityRangeBeginMargin`() }
+        set { `setVisibilityRangeBeginMargin`(newValue) }
     }
-    public var `visibility_range_end`: Double {
-        get { `get_visibility_range_end`() }
-        set { `set_visibility_range_end`(newValue) }
+    public var `visibilityRangeEnd`: Double {
+        get { `getVisibilityRangeEnd`() }
+        set { `setVisibilityRangeEnd`(newValue) }
     }
-    public var `visibility_range_end_margin`: Double {
-        get { `get_visibility_range_end_margin`() }
-        set { `set_visibility_range_end_margin`(newValue) }
+    public var `visibilityRangeEndMargin`: Double {
+        get { `getVisibilityRangeEndMargin`() }
+        set { `setVisibilityRangeEndMargin`(newValue) }
     }
-    public var `visibility_range_fade_mode`: GeometryInstance3D.VisibilityRangeFadeMode {
-        get { `get_visibility_range_fade_mode`() }
-        set { `set_visibility_range_fade_mode`(newValue) }
+    public var `visibilityRangeFadeMode`: GeometryInstance3D.VisibilityRangeFadeMode {
+        get { `getVisibilityRangeFadeMode`() }
+        set { `setVisibilityRangeFadeMode`(newValue) }
     }
 }
 extension Gradient {
-    public var `interpolation_mode`: Gradient.InterpolationMode {
-        get { `get_interpolation_mode`() }
-        set { `set_interpolation_mode`(newValue) }
+    public var `interpolationMode`: Gradient.InterpolationMode {
+        get { `getInterpolationMode`() }
+        set { `setInterpolationMode`(newValue) }
     }
-    public var `interpolation_color_space`: Gradient.ColorSpace {
-        get { `get_interpolation_color_space`() }
-        set { `set_interpolation_color_space`(newValue) }
+    public var `interpolationColorSpace`: Gradient.ColorSpace {
+        get { `getInterpolationColorSpace`() }
+        set { `setInterpolationColorSpace`(newValue) }
     }
     public var `offsets`: GodotPackedFloat32Array {
-        get { `get_offsets`() }
-        set { `set_offsets`(newValue) }
+        get { `getOffsets`() }
+        set { `setOffsets`(newValue) }
     }
     public var `colors`: GodotPackedColorArray {
-        get { `get_colors`() }
-        set { `set_colors`(newValue) }
+        get { `getColors`() }
+        set { `setColors`(newValue) }
     }
 }
 extension GradientTexture1D {
     public var `gradient`: Gradient? {
-        get { `get_gradient`() }
-        set { `set_gradient`(newValue) }
+        get { `getGradient`() }
+        set { `setGradient`(newValue) }
     }
     public var `width`: Int64 {
-        get { `get_width`() }
-        set { `set_width`(newValue) }
+        get { `getWidth`() }
+        set { `setWidth`(newValue) }
     }
-    public var `use_hdr`: Bool {
-        get { `is_using_hdr`() }
-        set { `set_use_hdr`(newValue) }
+    public var `useHdr`: Bool {
+        get { `isUsingHdr`() }
+        set { `setUseHdr`(newValue) }
     }
 }
 extension GradientTexture2D {
     public var `gradient`: Gradient? {
-        get { `get_gradient`() }
-        set { `set_gradient`(newValue) }
+        get { `getGradient`() }
+        set { `setGradient`(newValue) }
     }
     public var `width`: Int64 {
-        get { `get_width`() }
-        set { `set_width`(newValue) }
+        get { `getWidth`() }
+        set { `setWidth`(newValue) }
     }
     public var `height`: Int64 {
-        get { `get_height`() }
-        set { `set_height`(newValue) }
+        get { `getHeight`() }
+        set { `setHeight`(newValue) }
     }
-    public var `use_hdr`: Bool {
-        get { `is_using_hdr`() }
-        set { `set_use_hdr`(newValue) }
+    public var `useHdr`: Bool {
+        get { `isUsingHdr`() }
+        set { `setUseHdr`(newValue) }
     }
     public var `fill`: GradientTexture2D.Fill {
-        get { `get_fill`() }
-        set { `set_fill`(newValue) }
+        get { `getFill`() }
+        set { `setFill`(newValue) }
     }
     @inlinable
-    public var `fill_from`: Vector2 {
-        get { `get_fill_from`() }
-        set { `set_fill_from`(newValue) }
+    public var `fillFrom`: Vector2 {
+        get { `getFillFrom`() }
+        set { `setFillFrom`(newValue) }
     }
     @inlinable
-    public var `fill_to`: Vector2 {
-        get { `get_fill_to`() }
-        set { `set_fill_to`(newValue) }
+    public var `fillTo`: Vector2 {
+        get { `getFillTo`() }
+        set { `setFillTo`(newValue) }
     }
     public var `repeat`: GradientTexture2D.Repeat {
-        get { `get_repeat`() }
-        set { `set_repeat`(newValue) }
+        get { `getRepeat`() }
+        set { `setRepeat`(newValue) }
     }
 }
 extension GraphEdit {
     @inlinable
-    public var `scroll_offset`: Vector2 {
-        get { `get_scroll_offset`() }
-        set { `set_scroll_offset`(newValue) }
+    public var `scrollOffset`: Vector2 {
+        get { `getScrollOffset`() }
+        set { `setScrollOffset`(newValue) }
     }
-    public var `show_grid`: Bool {
-        get { `is_showing_grid`() }
-        set { `set_show_grid`(newValue) }
+    public var `showGrid`: Bool {
+        get { `isShowingGrid`() }
+        set { `setShowGrid`(newValue) }
     }
-    public var `grid_pattern`: GraphEdit.GridPattern {
-        get { `get_grid_pattern`() }
-        set { `set_grid_pattern`(newValue) }
+    public var `gridPattern`: GraphEdit.GridPattern {
+        get { `getGridPattern`() }
+        set { `setGridPattern`(newValue) }
     }
-    public var `snapping_enabled`: Bool {
-        get { `is_snapping_enabled`() }
-        set { `set_snapping_enabled`(newValue) }
+    public var `snappingEnabled`: Bool {
+        get { `isSnappingEnabled`() }
+        set { `setSnappingEnabled`(newValue) }
     }
-    public var `snapping_distance`: Int64 {
-        get { `get_snapping_distance`() }
-        set { `set_snapping_distance`(newValue) }
+    public var `snappingDistance`: Int64 {
+        get { `getSnappingDistance`() }
+        set { `setSnappingDistance`(newValue) }
     }
-    public var `panning_scheme`: GraphEdit.PanningScheme {
-        get { `get_panning_scheme`() }
-        set { `set_panning_scheme`(newValue) }
+    public var `panningScheme`: GraphEdit.PanningScheme {
+        get { `getPanningScheme`() }
+        set { `setPanningScheme`(newValue) }
     }
-    public var `right_disconnects`: Bool {
-        get { `is_right_disconnects_enabled`() }
-        set { `set_right_disconnects`(newValue) }
+    public var `rightDisconnects`: Bool {
+        get { `isRightDisconnectsEnabled`() }
+        set { `setRightDisconnects`(newValue) }
     }
-    public var `type_names`: GodotDictionary {
-        get { `get_type_names`() }
-        set { `set_type_names`(newValue) }
+    public var `typeNames`: GodotDictionary {
+        get { `getTypeNames`() }
+        set { `setTypeNames`(newValue) }
     }
-    public var `connection_lines_curvature`: Double {
-        get { `get_connection_lines_curvature`() }
-        set { `set_connection_lines_curvature`(newValue) }
+    public var `connectionLinesCurvature`: Double {
+        get { `getConnectionLinesCurvature`() }
+        set { `setConnectionLinesCurvature`(newValue) }
     }
-    public var `connection_lines_thickness`: Double {
-        get { `get_connection_lines_thickness`() }
-        set { `set_connection_lines_thickness`(newValue) }
+    public var `connectionLinesThickness`: Double {
+        get { `getConnectionLinesThickness`() }
+        set { `setConnectionLinesThickness`(newValue) }
     }
-    public var `connection_lines_antialiased`: Bool {
-        get { `is_connection_lines_antialiased`() }
-        set { `set_connection_lines_antialiased`(newValue) }
+    public var `connectionLinesAntialiased`: Bool {
+        get { `isConnectionLinesAntialiased`() }
+        set { `setConnectionLinesAntialiased`(newValue) }
     }
     public var `connections`: GodotArrayOf<GodotDictionary> {
-        get { `get_connection_list`() }
-        set { `set_connections`(newValue) }
+        get { `getConnectionList`() }
+        set { `setConnections`(newValue) }
     }
     public var `zoom`: Double {
-        get { `get_zoom`() }
-        set { `set_zoom`(newValue) }
+        get { `getZoom`() }
+        set { `setZoom`(newValue) }
     }
-    public var `zoom_min`: Double {
-        get { `get_zoom_min`() }
-        set { `set_zoom_min`(newValue) }
+    public var `zoomMin`: Double {
+        get { `getZoomMin`() }
+        set { `setZoomMin`(newValue) }
     }
-    public var `zoom_max`: Double {
-        get { `get_zoom_max`() }
-        set { `set_zoom_max`(newValue) }
+    public var `zoomMax`: Double {
+        get { `getZoomMax`() }
+        set { `setZoomMax`(newValue) }
     }
-    public var `zoom_step`: Double {
-        get { `get_zoom_step`() }
-        set { `set_zoom_step`(newValue) }
+    public var `zoomStep`: Double {
+        get { `getZoomStep`() }
+        set { `setZoomStep`(newValue) }
     }
-    public var `minimap_enabled`: Bool {
-        get { `is_minimap_enabled`() }
-        set { `set_minimap_enabled`(newValue) }
+    public var `minimapEnabled`: Bool {
+        get { `isMinimapEnabled`() }
+        set { `setMinimapEnabled`(newValue) }
     }
     @inlinable
-    public var `minimap_size`: Vector2 {
-        get { `get_minimap_size`() }
-        set { `set_minimap_size`(newValue) }
+    public var `minimapSize`: Vector2 {
+        get { `getMinimapSize`() }
+        set { `setMinimapSize`(newValue) }
     }
-    public var `minimap_opacity`: Double {
-        get { `get_minimap_opacity`() }
-        set { `set_minimap_opacity`(newValue) }
+    public var `minimapOpacity`: Double {
+        get { `getMinimapOpacity`() }
+        set { `setMinimapOpacity`(newValue) }
     }
-    public var `show_menu`: Bool {
-        get { `is_showing_menu`() }
-        set { `set_show_menu`(newValue) }
+    public var `showMenu`: Bool {
+        get { `isShowingMenu`() }
+        set { `setShowMenu`(newValue) }
     }
-    public var `show_zoom_label`: Bool {
-        get { `is_showing_zoom_label`() }
-        set { `set_show_zoom_label`(newValue) }
+    public var `showZoomLabel`: Bool {
+        get { `isShowingZoomLabel`() }
+        set { `setShowZoomLabel`(newValue) }
     }
-    public var `show_zoom_buttons`: Bool {
-        get { `is_showing_zoom_buttons`() }
-        set { `set_show_zoom_buttons`(newValue) }
+    public var `showZoomButtons`: Bool {
+        get { `isShowingZoomButtons`() }
+        set { `setShowZoomButtons`(newValue) }
     }
-    public var `show_grid_buttons`: Bool {
-        get { `is_showing_grid_buttons`() }
-        set { `set_show_grid_buttons`(newValue) }
+    public var `showGridButtons`: Bool {
+        get { `isShowingGridButtons`() }
+        set { `setShowGridButtons`(newValue) }
     }
-    public var `show_minimap_button`: Bool {
-        get { `is_showing_minimap_button`() }
-        set { `set_show_minimap_button`(newValue) }
+    public var `showMinimapButton`: Bool {
+        get { `isShowingMinimapButton`() }
+        set { `setShowMinimapButton`(newValue) }
     }
-    public var `show_arrange_button`: Bool {
-        get { `is_showing_arrange_button`() }
-        set { `set_show_arrange_button`(newValue) }
+    public var `showArrangeButton`: Bool {
+        get { `isShowingArrangeButton`() }
+        set { `setShowArrangeButton`(newValue) }
     }
 }
 extension GraphElement {
     @inlinable
-    public var `position_offset`: Vector2 {
-        get { `get_position_offset`() }
-        set { `set_position_offset`(newValue) }
+    public var `positionOffset`: Vector2 {
+        get { `getPositionOffset`() }
+        set { `setPositionOffset`(newValue) }
     }
     public var `resizable`: Bool {
-        get { `is_resizable`() }
-        set { `set_resizable`(newValue) }
+        get { `isResizable`() }
+        set { `setResizable`(newValue) }
     }
     public var `draggable`: Bool {
-        get { `is_draggable`() }
-        set { `set_draggable`(newValue) }
+        get { `isDraggable`() }
+        set { `setDraggable`(newValue) }
     }
     public var `selectable`: Bool {
-        get { `is_selectable`() }
-        set { `set_selectable`(newValue) }
+        get { `isSelectable`() }
+        set { `setSelectable`(newValue) }
     }
     public var `selected`: Bool {
-        get { `is_selected`() }
-        set { `set_selected`(newValue) }
+        get { `isSelected`() }
+        set { `setSelected`(newValue) }
     }
-    public var `scaling_menus`: Bool {
-        get { `is_scaling_menus`() }
-        set { `set_scaling_menus`(newValue) }
+    public var `scalingMenus`: Bool {
+        get { `isScalingMenus`() }
+        set { `setScalingMenus`(newValue) }
     }
 }
 extension GraphFrame {
     public var `title`: GodotString {
-        get { `get_title`() }
-        set { `set_title`(newValue) }
+        get { `getTitle`() }
+        set { `setTitle`(newValue) }
     }
-    public var `autoshrink_enabled`: Bool {
-        get { `is_autoshrink_enabled`() }
-        set { `set_autoshrink_enabled`(newValue) }
+    public var `autoshrinkEnabled`: Bool {
+        get { `isAutoshrinkEnabled`() }
+        set { `setAutoshrinkEnabled`(newValue) }
     }
-    public var `autoshrink_margin`: Int64 {
-        get { `get_autoshrink_margin`() }
-        set { `set_autoshrink_margin`(newValue) }
+    public var `autoshrinkMargin`: Int64 {
+        get { `getAutoshrinkMargin`() }
+        set { `setAutoshrinkMargin`(newValue) }
     }
-    public var `drag_margin`: Int64 {
-        get { `get_drag_margin`() }
-        set { `set_drag_margin`(newValue) }
+    public var `dragMargin`: Int64 {
+        get { `getDragMargin`() }
+        set { `setDragMargin`(newValue) }
     }
-    public var `tint_color_enabled`: Bool {
-        get { `is_tint_color_enabled`() }
-        set { `set_tint_color_enabled`(newValue) }
+    public var `tintColorEnabled`: Bool {
+        get { `isTintColorEnabled`() }
+        set { `setTintColorEnabled`(newValue) }
     }
     @inlinable
-    public var `tint_color`: Color {
-        get { `get_tint_color`() }
-        set { `set_tint_color`(newValue) }
+    public var `tintColor`: Color {
+        get { `getTintColor`() }
+        set { `setTintColor`(newValue) }
     }
 }
 extension GraphNode {
     public var `title`: GodotString {
-        get { `get_title`() }
-        set { `set_title`(newValue) }
+        get { `getTitle`() }
+        set { `setTitle`(newValue) }
     }
-    public var `ignore_invalid_connection_type`: Bool {
-        get { `is_ignoring_valid_connection_type`() }
-        set { `set_ignore_invalid_connection_type`(newValue) }
+    public var `ignoreInvalidConnectionType`: Bool {
+        get { `isIgnoringValidConnectionType`() }
+        set { `setIgnoreInvalidConnectionType`(newValue) }
     }
-    public var `slots_focus_mode`: Control.FocusMode {
-        get { `get_slots_focus_mode`() }
-        set { `set_slots_focus_mode`(newValue) }
+    public var `slotsFocusMode`: Control.FocusMode {
+        get { `getSlotsFocusMode`() }
+        set { `setSlotsFocusMode`(newValue) }
     }
 }
 extension GridContainer {
     public var `columns`: Int64 {
-        get { `get_columns`() }
-        set { `set_columns`(newValue) }
+        get { `getColumns`() }
+        set { `setColumns`(newValue) }
     }
 }
 extension GridMap {
-    public var `mesh_library`: MeshLibrary? {
-        get { `get_mesh_library`() }
-        set { `set_mesh_library`(newValue) }
+    public var `meshLibrary`: MeshLibrary? {
+        get { `getMeshLibrary`() }
+        set { `setMeshLibrary`(newValue) }
     }
-    public var `physics_material`: PhysicsMaterial? {
-        get { `get_physics_material`() }
-        set { `set_physics_material`(newValue) }
-    }
-    @inlinable
-    public var `cell_size`: Vector3 {
-        get { `get_cell_size`() }
-        set { `set_cell_size`(newValue) }
-    }
-    public var `cell_octant_size`: Int64 {
-        get { `get_octant_size`() }
-        set { `set_octant_size`(newValue) }
-    }
-    public var `cell_center_x`: Bool {
-        get { `get_center_x`() }
-        set { `set_center_x`(newValue) }
-    }
-    public var `cell_center_y`: Bool {
-        get { `get_center_y`() }
-        set { `set_center_y`(newValue) }
-    }
-    public var `cell_center_z`: Bool {
-        get { `get_center_z`() }
-        set { `set_center_z`(newValue) }
-    }
-    public var `cell_scale`: Double {
-        get { `get_cell_scale`() }
-        set { `set_cell_scale`(newValue) }
-    }
-    public var `collision_layer`: Int64 {
-        get { `get_collision_layer`() }
-        set { `set_collision_layer`(newValue) }
-    }
-    public var `collision_mask`: Int64 {
-        get { `get_collision_mask`() }
-        set { `set_collision_mask`(newValue) }
-    }
-    public var `collision_priority`: Double {
-        get { `get_collision_priority`() }
-        set { `set_collision_priority`(newValue) }
-    }
-    public var `collision_visibility_mode`: GridMap.DebugVisibilityMode {
-        get { `get_collision_visibility_mode`() }
-        set { `set_collision_visibility_mode`(newValue) }
-    }
-    public var `bake_navigation`: Bool {
-        get { `is_baking_navigation`() }
-        set { `set_bake_navigation`(newValue) }
-    }
-    public var `debug_show_octants`: Bool {
-        get { `get_debug_show_octants`() }
-        set { `set_debug_show_octants`(newValue) }
+    public var `physicsMaterial`: PhysicsMaterial? {
+        get { `getPhysicsMaterial`() }
+        set { `setPhysicsMaterial`(newValue) }
     }
     @inlinable
-    public var `debug_octant_color`: Color {
-        get { `get_debug_octant_color`() }
-        set { `set_debug_octant_color`(newValue) }
+    public var `cellSize`: Vector3 {
+        get { `getCellSize`() }
+        set { `setCellSize`(newValue) }
+    }
+    public var `cellOctantSize`: Int64 {
+        get { `getOctantSize`() }
+        set { `setOctantSize`(newValue) }
+    }
+    public var `cellCenterX`: Bool {
+        get { `getCenterX`() }
+        set { `setCenterX`(newValue) }
+    }
+    public var `cellCenterY`: Bool {
+        get { `getCenterY`() }
+        set { `setCenterY`(newValue) }
+    }
+    public var `cellCenterZ`: Bool {
+        get { `getCenterZ`() }
+        set { `setCenterZ`(newValue) }
+    }
+    public var `cellScale`: Double {
+        get { `getCellScale`() }
+        set { `setCellScale`(newValue) }
+    }
+    public var `collisionLayer`: Int64 {
+        get { `getCollisionLayer`() }
+        set { `setCollisionLayer`(newValue) }
+    }
+    public var `collisionMask`: Int64 {
+        get { `getCollisionMask`() }
+        set { `setCollisionMask`(newValue) }
+    }
+    public var `collisionPriority`: Double {
+        get { `getCollisionPriority`() }
+        set { `setCollisionPriority`(newValue) }
+    }
+    public var `collisionVisibilityMode`: GridMap.DebugVisibilityMode {
+        get { `getCollisionVisibilityMode`() }
+        set { `setCollisionVisibilityMode`(newValue) }
+    }
+    public var `bakeNavigation`: Bool {
+        get { `isBakingNavigation`() }
+        set { `setBakeNavigation`(newValue) }
+    }
+    public var `debugShowOctants`: Bool {
+        get { `getDebugShowOctants`() }
+        set { `setDebugShowOctants`(newValue) }
+    }
+    @inlinable
+    public var `debugOctantColor`: Color {
+        get { `getDebugOctantColor`() }
+        set { `setDebugOctantColor`(newValue) }
     }
 }
 extension GrooveJoint2D {
     public var `length`: Double {
-        get { `get_length`() }
-        set { `set_length`(newValue) }
+        get { `getLength`() }
+        set { `setLength`(newValue) }
     }
-    public var `initial_offset`: Double {
-        get { `get_initial_offset`() }
-        set { `set_initial_offset`(newValue) }
+    public var `initialOffset`: Double {
+        get { `getInitialOffset`() }
+        set { `setInitialOffset`(newValue) }
     }
 }
 extension HTTPClient {
-    public var `blocking_mode_enabled`: Bool {
-        get { `is_blocking_mode_enabled`() }
-        set { `set_blocking_mode`(newValue) }
+    public var `blockingModeEnabled`: Bool {
+        get { `isBlockingModeEnabled`() }
+        set { `setBlockingMode`(newValue) }
     }
     public var `connection`: StreamPeer? {
-        get { `get_connection`() }
-        set { `set_connection`(newValue) }
+        get { `getConnection`() }
+        set { `setConnection`(newValue) }
     }
-    public var `read_chunk_size`: Int64 {
-        get { `get_read_chunk_size`() }
-        set { `set_read_chunk_size`(newValue) }
+    public var `readChunkSize`: Int64 {
+        get { `getReadChunkSize`() }
+        set { `setReadChunkSize`(newValue) }
     }
 }
 extension HTTPRequest {
-    public var `download_file`: GodotString {
-        get { `get_download_file`() }
-        set { `set_download_file`(newValue) }
+    public var `downloadFile`: GodotString {
+        get { `getDownloadFile`() }
+        set { `setDownloadFile`(newValue) }
     }
-    public var `download_chunk_size`: Int64 {
-        get { `get_download_chunk_size`() }
-        set { `set_download_chunk_size`(newValue) }
+    public var `downloadChunkSize`: Int64 {
+        get { `getDownloadChunkSize`() }
+        set { `setDownloadChunkSize`(newValue) }
     }
-    public var `keep_partial_download`: Bool {
-        get { `is_keeping_partial_download`() }
-        set { `set_keep_partial_download`(newValue) }
+    public var `keepPartialDownload`: Bool {
+        get { `isKeepingPartialDownload`() }
+        set { `setKeepPartialDownload`(newValue) }
     }
-    public var `append_to_download_file`: Bool {
-        get { `is_appending_to_download_file`() }
-        set { `set_append_to_download_file`(newValue) }
+    public var `appendToDownloadFile`: Bool {
+        get { `isAppendingToDownloadFile`() }
+        set { `setAppendToDownloadFile`(newValue) }
     }
-    public var `use_threads`: Bool {
-        get { `is_using_threads`() }
-        set { `set_use_threads`(newValue) }
+    public var `useThreads`: Bool {
+        get { `isUsingThreads`() }
+        set { `setUseThreads`(newValue) }
     }
-    public var `accept_gzip`: Bool {
-        get { `is_accepting_gzip`() }
-        set { `set_accept_gzip`(newValue) }
+    public var `acceptGzip`: Bool {
+        get { `isAcceptingGzip`() }
+        set { `setAcceptGzip`(newValue) }
     }
-    public var `body_size_limit`: Int64 {
-        get { `get_body_size_limit`() }
-        set { `set_body_size_limit`(newValue) }
+    public var `bodySizeLimit`: Int64 {
+        get { `getBodySizeLimit`() }
+        set { `setBodySizeLimit`(newValue) }
     }
-    public var `max_redirects`: Int64 {
-        get { `get_max_redirects`() }
-        set { `set_max_redirects`(newValue) }
+    public var `maxRedirects`: Int64 {
+        get { `getMaxRedirects`() }
+        set { `setMaxRedirects`(newValue) }
     }
     public var `timeout`: Double {
-        get { `get_timeout`() }
-        set { `set_timeout`(newValue) }
+        get { `getTimeout`() }
+        set { `setTimeout`(newValue) }
     }
 }
 extension HeightMapShape3D {
-    public var `map_width`: Int64 {
-        get { `get_map_width`() }
-        set { `set_map_width`(newValue) }
+    public var `mapWidth`: Int64 {
+        get { `getMapWidth`() }
+        set { `setMapWidth`(newValue) }
     }
-    public var `map_depth`: Int64 {
-        get { `get_map_depth`() }
-        set { `set_map_depth`(newValue) }
+    public var `mapDepth`: Int64 {
+        get { `getMapDepth`() }
+        set { `setMapDepth`(newValue) }
     }
-    public var `map_data`: GodotPackedFloat32Array {
-        get { `get_map_data`() }
-        set { `set_map_data`(newValue) }
+    public var `mapData`: GodotPackedFloat32Array {
+        get { `getMapData`() }
+        set { `setMapData`(newValue) }
     }
 }
 extension IKModifier3D {
-    public var `mutable_bone_axes`: Bool {
-        get { `are_bone_axes_mutable`() }
-        set { `set_mutable_bone_axes`(newValue) }
+    public var `mutableBoneAxes`: Bool {
+        get { `areBoneAxesMutable`() }
+        set { `setMutableBoneAxes`(newValue) }
     }
 }
 extension ImageTexture {
     public var `image`: Image? {
-        get { `get_image`() }
+        get { `getImage`() }
     }
 }
 extension ImporterMeshInstance3D {
     public var `mesh`: ImporterMesh? {
-        get { `get_mesh`() }
-        set { `set_mesh`(newValue) }
+        get { `getMesh`() }
+        set { `setMesh`(newValue) }
     }
     public var `skin`: Skin? {
-        get { `get_skin`() }
-        set { `set_skin`(newValue) }
+        get { `getSkin`() }
+        set { `setSkin`(newValue) }
     }
-    public var `skeleton_path`: GodotNodePath {
-        get { `get_skeleton_path`() }
-        set { `set_skeleton_path`(newValue) }
+    public var `skeletonPath`: GodotNodePath {
+        get { `getSkeletonPath`() }
+        set { `setSkeletonPath`(newValue) }
     }
-    public var `layer_mask`: Int64 {
-        get { `get_layer_mask`() }
-        set { `set_layer_mask`(newValue) }
+    public var `layerMask`: Int64 {
+        get { `getLayerMask`() }
+        set { `setLayerMask`(newValue) }
     }
-    public var `cast_shadow`: GeometryInstance3D.ShadowCastingSetting {
-        get { `get_cast_shadows_setting`() }
-        set { `set_cast_shadows_setting`(newValue) }
+    public var `castShadow`: GeometryInstance3D.ShadowCastingSetting {
+        get { `getCastShadowsSetting`() }
+        set { `setCastShadowsSetting`(newValue) }
     }
-    public var `visibility_range_begin`: Double {
-        get { `get_visibility_range_begin`() }
-        set { `set_visibility_range_begin`(newValue) }
+    public var `visibilityRangeBegin`: Double {
+        get { `getVisibilityRangeBegin`() }
+        set { `setVisibilityRangeBegin`(newValue) }
     }
-    public var `visibility_range_begin_margin`: Double {
-        get { `get_visibility_range_begin_margin`() }
-        set { `set_visibility_range_begin_margin`(newValue) }
+    public var `visibilityRangeBeginMargin`: Double {
+        get { `getVisibilityRangeBeginMargin`() }
+        set { `setVisibilityRangeBeginMargin`(newValue) }
     }
-    public var `visibility_range_end`: Double {
-        get { `get_visibility_range_end`() }
-        set { `set_visibility_range_end`(newValue) }
+    public var `visibilityRangeEnd`: Double {
+        get { `getVisibilityRangeEnd`() }
+        set { `setVisibilityRangeEnd`(newValue) }
     }
-    public var `visibility_range_end_margin`: Double {
-        get { `get_visibility_range_end_margin`() }
-        set { `set_visibility_range_end_margin`(newValue) }
+    public var `visibilityRangeEndMargin`: Double {
+        get { `getVisibilityRangeEndMargin`() }
+        set { `setVisibilityRangeEndMargin`(newValue) }
     }
-    public var `visibility_range_fade_mode`: GeometryInstance3D.VisibilityRangeFadeMode {
-        get { `get_visibility_range_fade_mode`() }
-        set { `set_visibility_range_fade_mode`(newValue) }
+    public var `visibilityRangeFadeMode`: GeometryInstance3D.VisibilityRangeFadeMode {
+        get { `getVisibilityRangeFadeMode`() }
+        set { `setVisibilityRangeFadeMode`(newValue) }
     }
 }
 extension Input {
-    public var `mouse_mode`: Input.MouseMode {
-        get { `get_mouse_mode`() }
-        set { `set_mouse_mode`(newValue) }
+    public var `mouseMode`: Input.MouseMode {
+        get { `getMouseMode`() }
+        set { `setMouseMode`(newValue) }
     }
-    public var `use_accumulated_input`: Bool {
-        get { `is_using_accumulated_input`() }
-        set { `set_use_accumulated_input`(newValue) }
+    public var `useAccumulatedInput`: Bool {
+        get { `isUsingAccumulatedInput`() }
+        set { `setUseAccumulatedInput`(newValue) }
     }
-    public var `emulate_mouse_from_touch`: Bool {
-        get { `is_emulating_mouse_from_touch`() }
-        set { `set_emulate_mouse_from_touch`(newValue) }
+    public var `emulateMouseFromTouch`: Bool {
+        get { `isEmulatingMouseFromTouch`() }
+        set { `setEmulateMouseFromTouch`(newValue) }
     }
-    public var `emulate_touch_from_mouse`: Bool {
-        get { `is_emulating_touch_from_mouse`() }
-        set { `set_emulate_touch_from_mouse`(newValue) }
+    public var `emulateTouchFromMouse`: Bool {
+        get { `isEmulatingTouchFromMouse`() }
+        set { `setEmulateTouchFromMouse`(newValue) }
     }
-    public var `ignore_joypad_on_unfocused_application`: Bool {
-        get { `is_ignoring_joypad_on_unfocused_application`() }
-        set { `set_ignore_joypad_on_unfocused_application`(newValue) }
+    public var `ignoreJoypadOnUnfocusedApplication`: Bool {
+        get { `isIgnoringJoypadOnUnfocusedApplication`() }
+        set { `setIgnoreJoypadOnUnfocusedApplication`(newValue) }
     }
 }
 extension InputEvent {
     public var `device`: Int64 {
-        get { `get_device`() }
-        set { `set_device`(newValue) }
+        get { `getDevice`() }
+        set { `setDevice`(newValue) }
     }
 }
 extension InputEventAction {
     public var `action`: GodotStringName {
-        get { `get_action`() }
-        set { `set_action`(newValue) }
+        get { `getAction`() }
+        set { `setAction`(newValue) }
     }
     public var `pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
     public var `strength`: Double {
-        get { `get_strength`() }
-        set { `set_strength`(newValue) }
+        get { `getStrength`() }
+        set { `setStrength`(newValue) }
     }
-    public var `event_index`: Int64 {
-        get { `get_event_index`() }
-        set { `set_event_index`(newValue) }
+    public var `eventIndex`: Int64 {
+        get { `getEventIndex`() }
+        set { `setEventIndex`(newValue) }
     }
 }
 extension InputEventFromWindow {
-    public var `window_id`: Int64 {
-        get { `get_window_id`() }
-        set { `set_window_id`(newValue) }
+    public var `windowId`: Int64 {
+        get { `getWindowId`() }
+        set { `setWindowId`(newValue) }
     }
 }
 extension InputEventGesture {
     @inlinable
     public var `position`: Vector2 {
-        get { `get_position`() }
-        set { `set_position`(newValue) }
+        get { `getPosition`() }
+        set { `setPosition`(newValue) }
     }
 }
 extension InputEventJoypadButton {
-    public var `button_index`: Godot.JoyButton {
-        get { `get_button_index`() }
-        set { `set_button_index`(newValue) }
+    public var `buttonIndex`: Godot.JoyButton {
+        get { `getButtonIndex`() }
+        set { `setButtonIndex`(newValue) }
     }
     public var `pressure`: Double {
-        get { `get_pressure`() }
-        set { `set_pressure`(newValue) }
+        get { `getPressure`() }
+        set { `setPressure`(newValue) }
     }
     public var `pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
 }
 extension InputEventJoypadMotion {
     public var `axis`: Godot.JoyAxis {
-        get { `get_axis`() }
-        set { `set_axis`(newValue) }
+        get { `getAxis`() }
+        set { `setAxis`(newValue) }
     }
-    public var `axis_value`: Double {
-        get { `get_axis_value`() }
-        set { `set_axis_value`(newValue) }
+    public var `axisValue`: Double {
+        get { `getAxisValue`() }
+        set { `setAxisValue`(newValue) }
     }
 }
 extension InputEventKey {
     public var `pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
     public var `keycode`: Godot.Key {
-        get { `get_keycode`() }
-        set { `set_keycode`(newValue) }
+        get { `getKeycode`() }
+        set { `setKeycode`(newValue) }
     }
-    public var `physical_keycode`: Godot.Key {
-        get { `get_physical_keycode`() }
-        set { `set_physical_keycode`(newValue) }
+    public var `physicalKeycode`: Godot.Key {
+        get { `getPhysicalKeycode`() }
+        set { `setPhysicalKeycode`(newValue) }
     }
-    public var `key_label`: Godot.Key {
-        get { `get_key_label`() }
-        set { `set_key_label`(newValue) }
+    public var `keyLabel`: Godot.Key {
+        get { `getKeyLabel`() }
+        set { `setKeyLabel`(newValue) }
     }
     public var `unicode`: Int64 {
-        get { `get_unicode`() }
-        set { `set_unicode`(newValue) }
+        get { `getUnicode`() }
+        set { `setUnicode`(newValue) }
     }
     public var `location`: Godot.KeyLocation {
-        get { `get_location`() }
-        set { `set_location`(newValue) }
+        get { `getLocation`() }
+        set { `setLocation`(newValue) }
     }
     public var `echo`: Bool {
-        get { `is_echo`() }
-        set { `set_echo`(newValue) }
+        get { `isEcho`() }
+        set { `setEcho`(newValue) }
     }
 }
 extension InputEventMIDI {
     public var `channel`: Int64 {
-        get { `get_channel`() }
-        set { `set_channel`(newValue) }
+        get { `getChannel`() }
+        set { `setChannel`(newValue) }
     }
     public var `message`: Godot.MIDIMessage {
-        get { `get_message`() }
-        set { `set_message`(newValue) }
+        get { `getMessage`() }
+        set { `setMessage`(newValue) }
     }
     public var `pitch`: Int64 {
-        get { `get_pitch`() }
-        set { `set_pitch`(newValue) }
+        get { `getPitch`() }
+        set { `setPitch`(newValue) }
     }
     public var `velocity`: Int64 {
-        get { `get_velocity`() }
-        set { `set_velocity`(newValue) }
+        get { `getVelocity`() }
+        set { `setVelocity`(newValue) }
     }
     public var `instrument`: Int64 {
-        get { `get_instrument`() }
-        set { `set_instrument`(newValue) }
+        get { `getInstrument`() }
+        set { `setInstrument`(newValue) }
     }
     public var `pressure`: Int64 {
-        get { `get_pressure`() }
-        set { `set_pressure`(newValue) }
+        get { `getPressure`() }
+        set { `setPressure`(newValue) }
     }
-    public var `controller_number`: Int64 {
-        get { `get_controller_number`() }
-        set { `set_controller_number`(newValue) }
+    public var `controllerNumber`: Int64 {
+        get { `getControllerNumber`() }
+        set { `setControllerNumber`(newValue) }
     }
-    public var `controller_value`: Int64 {
-        get { `get_controller_value`() }
-        set { `set_controller_value`(newValue) }
+    public var `controllerValue`: Int64 {
+        get { `getControllerValue`() }
+        set { `setControllerValue`(newValue) }
     }
 }
 extension InputEventMagnifyGesture {
     public var `factor`: Double {
-        get { `get_factor`() }
-        set { `set_factor`(newValue) }
+        get { `getFactor`() }
+        set { `setFactor`(newValue) }
     }
 }
 extension InputEventMouse {
-    public var `button_mask`: Godot.MouseButtonMask {
-        get { `get_button_mask`() }
-        set { `set_button_mask`(newValue) }
+    public var `buttonMask`: Godot.MouseButtonMask {
+        get { `getButtonMask`() }
+        set { `setButtonMask`(newValue) }
     }
     @inlinable
     public var `position`: Vector2 {
-        get { `get_position`() }
-        set { `set_position`(newValue) }
+        get { `getPosition`() }
+        set { `setPosition`(newValue) }
     }
     @inlinable
-    public var `global_position`: Vector2 {
-        get { `get_global_position`() }
-        set { `set_global_position`(newValue) }
+    public var `globalPosition`: Vector2 {
+        get { `getGlobalPosition`() }
+        set { `setGlobalPosition`(newValue) }
     }
 }
 extension InputEventMouseButton {
     public var `factor`: Double {
-        get { `get_factor`() }
-        set { `set_factor`(newValue) }
+        get { `getFactor`() }
+        set { `setFactor`(newValue) }
     }
-    public var `button_index`: Godot.MouseButton {
-        get { `get_button_index`() }
-        set { `set_button_index`(newValue) }
+    public var `buttonIndex`: Godot.MouseButton {
+        get { `getButtonIndex`() }
+        set { `setButtonIndex`(newValue) }
     }
     public var `canceled`: Bool {
-        get { `is_canceled`() }
-        set { `set_canceled`(newValue) }
+        get { `isCanceled`() }
+        set { `setCanceled`(newValue) }
     }
     public var `pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
-    public var `double_click`: Bool {
-        get { `is_double_click`() }
-        set { `set_double_click`(newValue) }
+    public var `doubleClick`: Bool {
+        get { `isDoubleClick`() }
+        set { `setDoubleClick`(newValue) }
     }
 }
 extension InputEventMouseMotion {
     @inlinable
     public var `tilt`: Vector2 {
-        get { `get_tilt`() }
-        set { `set_tilt`(newValue) }
+        get { `getTilt`() }
+        set { `setTilt`(newValue) }
     }
     public var `pressure`: Double {
-        get { `get_pressure`() }
-        set { `set_pressure`(newValue) }
+        get { `getPressure`() }
+        set { `setPressure`(newValue) }
     }
-    public var `pen_inverted`: Bool {
-        get { `get_pen_inverted`() }
-        set { `set_pen_inverted`(newValue) }
+    public var `penInverted`: Bool {
+        get { `getPenInverted`() }
+        set { `setPenInverted`(newValue) }
     }
     @inlinable
     public var `relative`: Vector2 {
-        get { `get_relative`() }
-        set { `set_relative`(newValue) }
+        get { `getRelative`() }
+        set { `setRelative`(newValue) }
     }
     @inlinable
-    public var `screen_relative`: Vector2 {
-        get { `get_screen_relative`() }
-        set { `set_screen_relative`(newValue) }
+    public var `screenRelative`: Vector2 {
+        get { `getScreenRelative`() }
+        set { `setScreenRelative`(newValue) }
     }
     @inlinable
     public var `velocity`: Vector2 {
-        get { `get_velocity`() }
-        set { `set_velocity`(newValue) }
+        get { `getVelocity`() }
+        set { `setVelocity`(newValue) }
     }
     @inlinable
-    public var `screen_velocity`: Vector2 {
-        get { `get_screen_velocity`() }
-        set { `set_screen_velocity`(newValue) }
+    public var `screenVelocity`: Vector2 {
+        get { `getScreenVelocity`() }
+        set { `setScreenVelocity`(newValue) }
     }
 }
 extension InputEventPanGesture {
     @inlinable
     public var `delta`: Vector2 {
-        get { `get_delta`() }
-        set { `set_delta`(newValue) }
+        get { `getDelta`() }
+        set { `setDelta`(newValue) }
     }
 }
 extension InputEventScreenDrag {
     public var `index`: Int64 {
-        get { `get_index`() }
-        set { `set_index`(newValue) }
+        get { `getIndex`() }
+        set { `setIndex`(newValue) }
     }
     @inlinable
     public var `tilt`: Vector2 {
-        get { `get_tilt`() }
-        set { `set_tilt`(newValue) }
+        get { `getTilt`() }
+        set { `setTilt`(newValue) }
     }
     public var `pressure`: Double {
-        get { `get_pressure`() }
-        set { `set_pressure`(newValue) }
+        get { `getPressure`() }
+        set { `setPressure`(newValue) }
     }
-    public var `pen_inverted`: Bool {
-        get { `get_pen_inverted`() }
-        set { `set_pen_inverted`(newValue) }
+    public var `penInverted`: Bool {
+        get { `getPenInverted`() }
+        set { `setPenInverted`(newValue) }
     }
     @inlinable
     public var `position`: Vector2 {
-        get { `get_position`() }
-        set { `set_position`(newValue) }
+        get { `getPosition`() }
+        set { `setPosition`(newValue) }
     }
     @inlinable
     public var `relative`: Vector2 {
-        get { `get_relative`() }
-        set { `set_relative`(newValue) }
+        get { `getRelative`() }
+        set { `setRelative`(newValue) }
     }
     @inlinable
-    public var `screen_relative`: Vector2 {
-        get { `get_screen_relative`() }
-        set { `set_screen_relative`(newValue) }
+    public var `screenRelative`: Vector2 {
+        get { `getScreenRelative`() }
+        set { `setScreenRelative`(newValue) }
     }
     @inlinable
     public var `velocity`: Vector2 {
-        get { `get_velocity`() }
-        set { `set_velocity`(newValue) }
+        get { `getVelocity`() }
+        set { `setVelocity`(newValue) }
     }
     @inlinable
-    public var `screen_velocity`: Vector2 {
-        get { `get_screen_velocity`() }
-        set { `set_screen_velocity`(newValue) }
+    public var `screenVelocity`: Vector2 {
+        get { `getScreenVelocity`() }
+        set { `setScreenVelocity`(newValue) }
     }
 }
 extension InputEventScreenTouch {
     public var `index`: Int64 {
-        get { `get_index`() }
-        set { `set_index`(newValue) }
+        get { `getIndex`() }
+        set { `setIndex`(newValue) }
     }
     @inlinable
     public var `position`: Vector2 {
-        get { `get_position`() }
-        set { `set_position`(newValue) }
+        get { `getPosition`() }
+        set { `setPosition`(newValue) }
     }
     public var `canceled`: Bool {
-        get { `is_canceled`() }
-        set { `set_canceled`(newValue) }
+        get { `isCanceled`() }
+        set { `setCanceled`(newValue) }
     }
     public var `pressed`: Bool {
-        get { `is_pressed`() }
-        set { `set_pressed`(newValue) }
+        get { `isPressed`() }
+        set { `setPressed`(newValue) }
     }
-    public var `double_tap`: Bool {
-        get { `is_double_tap`() }
-        set { `set_double_tap`(newValue) }
+    public var `doubleTap`: Bool {
+        get { `isDoubleTap`() }
+        set { `setDoubleTap`(newValue) }
     }
-    public var `long_press`: Bool {
-        get { `is_long_press`() }
-        set { `set_long_press`(newValue) }
+    public var `longPress`: Bool {
+        get { `isLongPress`() }
+        set { `setLongPress`(newValue) }
     }
 }
 extension InputEventShortcut {
     public var `shortcut`: Shortcut? {
-        get { `get_shortcut`() }
-        set { `set_shortcut`(newValue) }
+        get { `getShortcut`() }
+        set { `setShortcut`(newValue) }
     }
 }
 extension InputEventWithModifiers {
-    public var `command_or_control_autoremap`: Bool {
-        get { `is_command_or_control_autoremap`() }
-        set { `set_command_or_control_autoremap`(newValue) }
+    public var `commandOrControlAutoremap`: Bool {
+        get { `isCommandOrControlAutoremap`() }
+        set { `setCommandOrControlAutoremap`(newValue) }
     }
-    public var `alt_pressed`: Bool {
-        get { `is_alt_pressed`() }
-        set { `set_alt_pressed`(newValue) }
+    public var `altPressed`: Bool {
+        get { `isAltPressed`() }
+        set { `setAltPressed`(newValue) }
     }
-    public var `shift_pressed`: Bool {
-        get { `is_shift_pressed`() }
-        set { `set_shift_pressed`(newValue) }
+    public var `shiftPressed`: Bool {
+        get { `isShiftPressed`() }
+        set { `setShiftPressed`(newValue) }
     }
-    public var `ctrl_pressed`: Bool {
-        get { `is_ctrl_pressed`() }
-        set { `set_ctrl_pressed`(newValue) }
+    public var `ctrlPressed`: Bool {
+        get { `isCtrlPressed`() }
+        set { `setCtrlPressed`(newValue) }
     }
-    public var `meta_pressed`: Bool {
-        get { `is_meta_pressed`() }
-        set { `set_meta_pressed`(newValue) }
+    public var `metaPressed`: Bool {
+        get { `isMetaPressed`() }
+        set { `setMetaPressed`(newValue) }
     }
 }
 extension ItemList {
-    public var `select_mode`: ItemList.SelectMode {
-        get { `get_select_mode`() }
-        set { `set_select_mode`(newValue) }
+    public var `selectMode`: ItemList.SelectMode {
+        get { `getSelectMode`() }
+        set { `setSelectMode`(newValue) }
     }
-    public var `allow_reselect`: Bool {
-        get { `get_allow_reselect`() }
-        set { `set_allow_reselect`(newValue) }
+    public var `allowReselect`: Bool {
+        get { `getAllowReselect`() }
+        set { `setAllowReselect`(newValue) }
     }
-    public var `allow_rmb_select`: Bool {
-        get { `get_allow_rmb_select`() }
-        set { `set_allow_rmb_select`(newValue) }
+    public var `allowRmbSelect`: Bool {
+        get { `getAllowRmbSelect`() }
+        set { `setAllowRmbSelect`(newValue) }
     }
-    public var `allow_search`: Bool {
-        get { `get_allow_search`() }
-        set { `set_allow_search`(newValue) }
+    public var `allowSearch`: Bool {
+        get { `getAllowSearch`() }
+        set { `setAllowSearch`(newValue) }
     }
-    public var `max_text_lines`: Int64 {
-        get { `get_max_text_lines`() }
-        set { `set_max_text_lines`(newValue) }
+    public var `maxTextLines`: Int64 {
+        get { `getMaxTextLines`() }
+        set { `setMaxTextLines`(newValue) }
     }
-    public var `auto_width`: Bool {
-        get { `has_auto_width`() }
-        set { `set_auto_width`(newValue) }
+    public var `autoWidth`: Bool {
+        get { `hasAutoWidth`() }
+        set { `setAutoWidth`(newValue) }
     }
-    public var `auto_height`: Bool {
-        get { `has_auto_height`() }
-        set { `set_auto_height`(newValue) }
+    public var `autoHeight`: Bool {
+        get { `hasAutoHeight`() }
+        set { `setAutoHeight`(newValue) }
     }
-    public var `text_overrun_behavior`: TextServer.OverrunBehavior {
-        get { `get_text_overrun_behavior`() }
-        set { `set_text_overrun_behavior`(newValue) }
+    public var `textOverrunBehavior`: TextServer.OverrunBehavior {
+        get { `getTextOverrunBehavior`() }
+        set { `setTextOverrunBehavior`(newValue) }
     }
-    public var `wraparound_items`: Bool {
-        get { `has_wraparound_items`() }
-        set { `set_wraparound_items`(newValue) }
+    public var `wraparoundItems`: Bool {
+        get { `hasWraparoundItems`() }
+        set { `setWraparoundItems`(newValue) }
     }
-    public var `scroll_hint_mode`: ItemList.ScrollHintMode {
-        get { `get_scroll_hint_mode`() }
-        set { `set_scroll_hint_mode`(newValue) }
+    public var `scrollHintMode`: ItemList.ScrollHintMode {
+        get { `getScrollHintMode`() }
+        set { `setScrollHintMode`(newValue) }
     }
-    public var `tile_scroll_hint`: Bool {
-        get { `is_scroll_hint_tiled`() }
-        set { `set_tile_scroll_hint`(newValue) }
+    public var `tileScrollHint`: Bool {
+        get { `isScrollHintTiled`() }
+        set { `setTileScrollHint`(newValue) }
     }
-    public var `item_count`: Int64 {
-        get { `get_item_count`() }
-        set { `set_item_count`(newValue) }
+    public var `itemCount`: Int64 {
+        get { `getItemCount`() }
+        set { `setItemCount`(newValue) }
     }
-    public var `max_columns`: Int64 {
-        get { `get_max_columns`() }
-        set { `set_max_columns`(newValue) }
+    public var `maxColumns`: Int64 {
+        get { `getMaxColumns`() }
+        set { `setMaxColumns`(newValue) }
     }
-    public var `same_column_width`: Bool {
-        get { `is_same_column_width`() }
-        set { `set_same_column_width`(newValue) }
+    public var `sameColumnWidth`: Bool {
+        get { `isSameColumnWidth`() }
+        set { `setSameColumnWidth`(newValue) }
     }
-    public var `fixed_column_width`: Int64 {
-        get { `get_fixed_column_width`() }
-        set { `set_fixed_column_width`(newValue) }
+    public var `fixedColumnWidth`: Int64 {
+        get { `getFixedColumnWidth`() }
+        set { `setFixedColumnWidth`(newValue) }
     }
-    public var `icon_mode`: ItemList.IconMode {
-        get { `get_icon_mode`() }
-        set { `set_icon_mode`(newValue) }
+    public var `iconMode`: ItemList.IconMode {
+        get { `getIconMode`() }
+        set { `setIconMode`(newValue) }
     }
-    public var `icon_scale`: Double {
-        get { `get_icon_scale`() }
-        set { `set_icon_scale`(newValue) }
+    public var `iconScale`: Double {
+        get { `getIconScale`() }
+        set { `setIconScale`(newValue) }
     }
     @inlinable
-    public var `fixed_icon_size`: Vector2i {
-        get { `get_fixed_icon_size`() }
-        set { `set_fixed_icon_size`(newValue) }
+    public var `fixedIconSize`: Vector2i {
+        get { `getFixedIconSize`() }
+        set { `setFixedIconSize`(newValue) }
     }
 }
 extension IterateIK3D {
-    public var `max_iterations`: Int64 {
-        get { `get_max_iterations`() }
-        set { `set_max_iterations`(newValue) }
+    public var `maxIterations`: Int64 {
+        get { `getMaxIterations`() }
+        set { `setMaxIterations`(newValue) }
     }
-    public var `min_distance`: Double {
-        get { `get_min_distance`() }
-        set { `set_min_distance`(newValue) }
+    public var `minDistance`: Double {
+        get { `getMinDistance`() }
+        set { `setMinDistance`(newValue) }
     }
-    public var `angular_delta_limit`: Double {
-        get { `get_angular_delta_limit`() }
-        set { `set_angular_delta_limit`(newValue) }
+    public var `angularDeltaLimit`: Double {
+        get { `getAngularDeltaLimit`() }
+        set { `setAngularDeltaLimit`(newValue) }
     }
     public var `deterministic`: Bool {
-        get { `is_deterministic`() }
-        set { `set_deterministic`(newValue) }
+        get { `isDeterministic`() }
+        set { `setDeterministic`(newValue) }
     }
-    public var `setting_count`: Int64 {
-        get { `get_setting_count`() }
-        set { `set_setting_count`(newValue) }
+    public var `settingCount`: Int64 {
+        get { `getSettingCount`() }
+        set { `setSettingCount`(newValue) }
     }
 }
 extension JSON {
     public var `data`: GodotVariant {
-        get { `get_data`() }
-        set { `set_data`(newValue) }
+        get { `getData`() }
+        set { `setData`(newValue) }
     }
 }
 extension Joint2D {
-    public var `node_a`: GodotNodePath {
-        get { `get_node_a`() }
-        set { `set_node_a`(newValue) }
+    public var `nodeA`: GodotNodePath {
+        get { `getNodeA`() }
+        set { `setNodeA`(newValue) }
     }
-    public var `node_b`: GodotNodePath {
-        get { `get_node_b`() }
-        set { `set_node_b`(newValue) }
+    public var `nodeB`: GodotNodePath {
+        get { `getNodeB`() }
+        set { `setNodeB`(newValue) }
     }
     public var `bias`: Double {
-        get { `get_bias`() }
-        set { `set_bias`(newValue) }
+        get { `getBias`() }
+        set { `setBias`(newValue) }
     }
-    public var `disable_collision`: Bool {
-        get { `get_exclude_nodes_from_collision`() }
-        set { `set_exclude_nodes_from_collision`(newValue) }
+    public var `disableCollision`: Bool {
+        get { `getExcludeNodesFromCollision`() }
+        set { `setExcludeNodesFromCollision`(newValue) }
     }
 }
 extension Joint3D {
-    public var `node_a`: GodotNodePath {
-        get { `get_node_a`() }
-        set { `set_node_a`(newValue) }
+    public var `nodeA`: GodotNodePath {
+        get { `getNodeA`() }
+        set { `setNodeA`(newValue) }
     }
-    public var `node_b`: GodotNodePath {
-        get { `get_node_b`() }
-        set { `set_node_b`(newValue) }
+    public var `nodeB`: GodotNodePath {
+        get { `getNodeB`() }
+        set { `setNodeB`(newValue) }
     }
-    public var `solver_priority`: Int64 {
-        get { `get_solver_priority`() }
-        set { `set_solver_priority`(newValue) }
+    public var `solverPriority`: Int64 {
+        get { `getSolverPriority`() }
+        set { `setSolverPriority`(newValue) }
     }
-    public var `exclude_nodes_from_collision`: Bool {
-        get { `get_exclude_nodes_from_collision`() }
-        set { `set_exclude_nodes_from_collision`(newValue) }
+    public var `excludeNodesFromCollision`: Bool {
+        get { `getExcludeNodesFromCollision`() }
+        set { `setExcludeNodesFromCollision`(newValue) }
     }
 }
 extension JointLimitationCone3D {
     public var `angle`: Double {
-        get { `get_angle`() }
-        set { `set_angle`(newValue) }
+        get { `getAngle`() }
+        set { `setAngle`(newValue) }
     }
 }
 extension Label {
     public var `text`: GodotString {
-        get { `get_text`() }
-        set { `set_text`(newValue) }
+        get { `getText`() }
+        set { `setText`(newValue) }
     }
-    public var `label_settings`: LabelSettings? {
-        get { `get_label_settings`() }
-        set { `set_label_settings`(newValue) }
+    public var `labelSettings`: LabelSettings? {
+        get { `getLabelSettings`() }
+        set { `setLabelSettings`(newValue) }
     }
-    public var `horizontal_alignment`: Godot.HorizontalAlignment {
-        get { `get_horizontal_alignment`() }
-        set { `set_horizontal_alignment`(newValue) }
+    public var `horizontalAlignment`: Godot.HorizontalAlignment {
+        get { `getHorizontalAlignment`() }
+        set { `setHorizontalAlignment`(newValue) }
     }
-    public var `vertical_alignment`: Godot.VerticalAlignment {
-        get { `get_vertical_alignment`() }
-        set { `set_vertical_alignment`(newValue) }
+    public var `verticalAlignment`: Godot.VerticalAlignment {
+        get { `getVerticalAlignment`() }
+        set { `setVerticalAlignment`(newValue) }
     }
-    public var `autowrap_mode`: TextServer.AutowrapMode {
-        get { `get_autowrap_mode`() }
-        set { `set_autowrap_mode`(newValue) }
+    public var `autowrapMode`: TextServer.AutowrapMode {
+        get { `getAutowrapMode`() }
+        set { `setAutowrapMode`(newValue) }
     }
-    public var `autowrap_trim_flags`: TextServer.LineBreakFlag {
-        get { `get_autowrap_trim_flags`() }
-        set { `set_autowrap_trim_flags`(newValue) }
+    public var `autowrapTrimFlags`: TextServer.LineBreakFlag {
+        get { `getAutowrapTrimFlags`() }
+        set { `setAutowrapTrimFlags`(newValue) }
     }
-    public var `justification_flags`: TextServer.JustificationFlag {
-        get { `get_justification_flags`() }
-        set { `set_justification_flags`(newValue) }
+    public var `justificationFlags`: TextServer.JustificationFlag {
+        get { `getJustificationFlags`() }
+        set { `setJustificationFlags`(newValue) }
     }
-    public var `paragraph_separator`: GodotString {
-        get { `get_paragraph_separator`() }
-        set { `set_paragraph_separator`(newValue) }
+    public var `paragraphSeparator`: GodotString {
+        get { `getParagraphSeparator`() }
+        set { `setParagraphSeparator`(newValue) }
     }
-    public var `clip_text`: Bool {
-        get { `is_clipping_text`() }
-        set { `set_clip_text`(newValue) }
+    public var `clipText`: Bool {
+        get { `isClippingText`() }
+        set { `setClipText`(newValue) }
     }
-    public var `text_overrun_behavior`: TextServer.OverrunBehavior {
-        get { `get_text_overrun_behavior`() }
-        set { `set_text_overrun_behavior`(newValue) }
+    public var `textOverrunBehavior`: TextServer.OverrunBehavior {
+        get { `getTextOverrunBehavior`() }
+        set { `setTextOverrunBehavior`(newValue) }
     }
-    public var `ellipsis_char`: GodotString {
-        get { `get_ellipsis_char`() }
-        set { `set_ellipsis_char`(newValue) }
+    public var `ellipsisChar`: GodotString {
+        get { `getEllipsisChar`() }
+        set { `setEllipsisChar`(newValue) }
     }
     public var `uppercase`: Bool {
-        get { `is_uppercase`() }
-        set { `set_uppercase`(newValue) }
+        get { `isUppercase`() }
+        set { `setUppercase`(newValue) }
     }
-    public var `tab_stops`: GodotPackedFloat32Array {
-        get { `get_tab_stops`() }
-        set { `set_tab_stops`(newValue) }
+    public var `tabStops`: GodotPackedFloat32Array {
+        get { `getTabStops`() }
+        set { `setTabStops`(newValue) }
     }
-    public var `resize_font_to_fit`: Bool {
-        get { `is_resize_font_to_fit_enabled`() }
-        set { `set_resize_font_to_fit`(newValue) }
+    public var `resizeFontToFit`: Bool {
+        get { `isResizeFontToFitEnabled`() }
+        set { `setResizeFontToFit`(newValue) }
     }
-    public var `minimum_font_size`: Int64 {
-        get { `get_minimum_font_size`() }
-        set { `set_minimum_font_size`(newValue) }
+    public var `minimumFontSize`: Int64 {
+        get { `getMinimumFontSize`() }
+        set { `setMinimumFontSize`(newValue) }
     }
-    public var `maximum_font_size`: Int64 {
-        get { `get_maximum_font_size`() }
-        set { `set_maximum_font_size`(newValue) }
+    public var `maximumFontSize`: Int64 {
+        get { `getMaximumFontSize`() }
+        set { `setMaximumFontSize`(newValue) }
     }
-    public var `lines_skipped`: Int64 {
-        get { `get_lines_skipped`() }
-        set { `set_lines_skipped`(newValue) }
+    public var `linesSkipped`: Int64 {
+        get { `getLinesSkipped`() }
+        set { `setLinesSkipped`(newValue) }
     }
-    public var `max_lines_visible`: Int64 {
-        get { `get_max_lines_visible`() }
-        set { `set_max_lines_visible`(newValue) }
+    public var `maxLinesVisible`: Int64 {
+        get { `getMaxLinesVisible`() }
+        set { `setMaxLinesVisible`(newValue) }
     }
-    public var `visible_characters`: Int64 {
-        get { `get_visible_characters`() }
-        set { `set_visible_characters`(newValue) }
+    public var `visibleCharacters`: Int64 {
+        get { `getVisibleCharacters`() }
+        set { `setVisibleCharacters`(newValue) }
     }
-    public var `visible_characters_behavior`: TextServer.VisibleCharactersBehavior {
-        get { `get_visible_characters_behavior`() }
-        set { `set_visible_characters_behavior`(newValue) }
+    public var `visibleCharactersBehavior`: TextServer.VisibleCharactersBehavior {
+        get { `getVisibleCharactersBehavior`() }
+        set { `setVisibleCharactersBehavior`(newValue) }
     }
-    public var `visible_ratio`: Double {
-        get { `get_visible_ratio`() }
-        set { `set_visible_ratio`(newValue) }
+    public var `visibleRatio`: Double {
+        get { `getVisibleRatio`() }
+        set { `setVisibleRatio`(newValue) }
     }
-    public var `text_direction`: Control.TextDirection {
-        get { `get_text_direction`() }
-        set { `set_text_direction`(newValue) }
+    public var `textDirection`: Control.TextDirection {
+        get { `getTextDirection`() }
+        set { `setTextDirection`(newValue) }
     }
     public var `language`: GodotString {
-        get { `get_language`() }
-        set { `set_language`(newValue) }
+        get { `getLanguage`() }
+        set { `setLanguage`(newValue) }
     }
-    public var `structured_text_bidi_override`: TextServer.StructuredTextParser {
-        get { `get_structured_text_bidi_override`() }
-        set { `set_structured_text_bidi_override`(newValue) }
+    public var `structuredTextBidiOverride`: TextServer.StructuredTextParser {
+        get { `getStructuredTextBidiOverride`() }
+        set { `setStructuredTextBidiOverride`(newValue) }
     }
-    public var `structured_text_bidi_override_options`: GodotArray {
-        get { `get_structured_text_bidi_override_options`() }
-        set { `set_structured_text_bidi_override_options`(newValue) }
+    public var `structuredTextBidiOverrideOptions`: GodotArray {
+        get { `getStructuredTextBidiOverrideOptions`() }
+        set { `setStructuredTextBidiOverrideOptions`(newValue) }
     }
 }
 extension Label3D {
-    public var `pixel_size`: Double {
-        get { `get_pixel_size`() }
-        set { `set_pixel_size`(newValue) }
+    public var `pixelSize`: Double {
+        get { `getPixelSize`() }
+        set { `setPixelSize`(newValue) }
     }
     @inlinable
     public var `offset`: Vector2 {
-        get { `get_offset`() }
-        set { `set_offset`(newValue) }
+        get { `getOffset`() }
+        set { `setOffset`(newValue) }
     }
     public var `billboard`: BaseMaterial3D.BillboardMode {
-        get { `get_billboard_mode`() }
-        set { `set_billboard_mode`(newValue) }
+        get { `getBillboardMode`() }
+        set { `setBillboardMode`(newValue) }
     }
     public var `shaded`: Bool {
-        get { `get_draw_flag`(0) }
-        set { `set_draw_flag`(0, newValue) }
+        get { `getDrawFlag`(0) }
+        set { `setDrawFlag`(0, newValue) }
     }
-    public var `double_sided`: Bool {
-        get { `get_draw_flag`(1) }
-        set { `set_draw_flag`(1, newValue) }
+    public var `doubleSided`: Bool {
+        get { `getDrawFlag`(1) }
+        set { `setDrawFlag`(1, newValue) }
     }
-    public var `no_depth_test`: Bool {
-        get { `get_draw_flag`(2) }
-        set { `set_draw_flag`(2, newValue) }
+    public var `noDepthTest`: Bool {
+        get { `getDrawFlag`(2) }
+        set { `setDrawFlag`(2, newValue) }
     }
-    public var `fixed_size`: Bool {
-        get { `get_draw_flag`(3) }
-        set { `set_draw_flag`(3, newValue) }
+    public var `fixedSize`: Bool {
+        get { `getDrawFlag`(3) }
+        set { `setDrawFlag`(3, newValue) }
     }
-    public var `alpha_cut`: Label3D.AlphaCutMode {
-        get { `get_alpha_cut_mode`() }
-        set { `set_alpha_cut_mode`(newValue) }
+    public var `alphaCut`: Label3D.AlphaCutMode {
+        get { `getAlphaCutMode`() }
+        set { `setAlphaCutMode`(newValue) }
     }
-    public var `alpha_scissor_threshold`: Double {
-        get { `get_alpha_scissor_threshold`() }
-        set { `set_alpha_scissor_threshold`(newValue) }
+    public var `alphaScissorThreshold`: Double {
+        get { `getAlphaScissorThreshold`() }
+        set { `setAlphaScissorThreshold`(newValue) }
     }
-    public var `alpha_hash_scale`: Double {
-        get { `get_alpha_hash_scale`() }
-        set { `set_alpha_hash_scale`(newValue) }
+    public var `alphaHashScale`: Double {
+        get { `getAlphaHashScale`() }
+        set { `setAlphaHashScale`(newValue) }
     }
-    public var `alpha_antialiasing_mode`: BaseMaterial3D.AlphaAntiAliasing {
-        get { `get_alpha_antialiasing`() }
-        set { `set_alpha_antialiasing`(newValue) }
+    public var `alphaAntialiasingMode`: BaseMaterial3D.AlphaAntiAliasing {
+        get { `getAlphaAntialiasing`() }
+        set { `setAlphaAntialiasing`(newValue) }
     }
-    public var `alpha_antialiasing_edge`: Double {
-        get { `get_alpha_antialiasing_edge`() }
-        set { `set_alpha_antialiasing_edge`(newValue) }
+    public var `alphaAntialiasingEdge`: Double {
+        get { `getAlphaAntialiasingEdge`() }
+        set { `setAlphaAntialiasingEdge`(newValue) }
     }
-    public var `texture_filter`: BaseMaterial3D.TextureFilter {
-        get { `get_texture_filter`() }
-        set { `set_texture_filter`(newValue) }
+    public var `textureFilter`: BaseMaterial3D.TextureFilter {
+        get { `getTextureFilter`() }
+        set { `setTextureFilter`(newValue) }
     }
-    public var `render_priority`: Int64 {
-        get { `get_render_priority`() }
-        set { `set_render_priority`(newValue) }
+    public var `renderPriority`: Int64 {
+        get { `getRenderPriority`() }
+        set { `setRenderPriority`(newValue) }
     }
-    public var `outline_render_priority`: Int64 {
-        get { `get_outline_render_priority`() }
-        set { `set_outline_render_priority`(newValue) }
+    public var `outlineRenderPriority`: Int64 {
+        get { `getOutlineRenderPriority`() }
+        set { `setOutlineRenderPriority`(newValue) }
     }
     @inlinable
     public var `modulate`: Color {
-        get { `get_modulate`() }
-        set { `set_modulate`(newValue) }
+        get { `getModulate`() }
+        set { `setModulate`(newValue) }
     }
     @inlinable
-    public var `outline_modulate`: Color {
-        get { `get_outline_modulate`() }
-        set { `set_outline_modulate`(newValue) }
+    public var `outlineModulate`: Color {
+        get { `getOutlineModulate`() }
+        set { `setOutlineModulate`(newValue) }
     }
     public var `text`: GodotString {
-        get { `get_text`() }
-        set { `set_text`(newValue) }
+        get { `getText`() }
+        set { `setText`(newValue) }
     }
     public var `font`: Font? {
-        get { `get_font`() }
-        set { `set_font`(newValue) }
+        get { `getFont`() }
+        set { `setFont`(newValue) }
     }
-    public var `font_size`: Int64 {
-        get { `get_font_size`() }
-        set { `set_font_size`(newValue) }
+    public var `fontSize`: Int64 {
+        get { `getFontSize`() }
+        set { `setFontSize`(newValue) }
     }
-    public var `outline_size`: Int64 {
-        get { `get_outline_size`() }
-        set { `set_outline_size`(newValue) }
+    public var `outlineSize`: Int64 {
+        get { `getOutlineSize`() }
+        set { `setOutlineSize`(newValue) }
     }
-    public var `horizontal_alignment`: Godot.HorizontalAlignment {
-        get { `get_horizontal_alignment`() }
-        set { `set_horizontal_alignment`(newValue) }
+    public var `horizontalAlignment`: Godot.HorizontalAlignment {
+        get { `getHorizontalAlignment`() }
+        set { `setHorizontalAlignment`(newValue) }
     }
-    public var `vertical_alignment`: Godot.VerticalAlignment {
-        get { `get_vertical_alignment`() }
-        set { `set_vertical_alignment`(newValue) }
+    public var `verticalAlignment`: Godot.VerticalAlignment {
+        get { `getVerticalAlignment`() }
+        set { `setVerticalAlignment`(newValue) }
     }
     public var `uppercase`: Bool {
-        get { `is_uppercase`() }
-        set { `set_uppercase`(newValue) }
+        get { `isUppercase`() }
+        set { `setUppercase`(newValue) }
     }
-    public var `line_spacing`: Double {
-        get { `get_line_spacing`() }
-        set { `set_line_spacing`(newValue) }
+    public var `lineSpacing`: Double {
+        get { `getLineSpacing`() }
+        set { `setLineSpacing`(newValue) }
     }
-    public var `autowrap_mode`: TextServer.AutowrapMode {
-        get { `get_autowrap_mode`() }
-        set { `set_autowrap_mode`(newValue) }
+    public var `autowrapMode`: TextServer.AutowrapMode {
+        get { `getAutowrapMode`() }
+        set { `setAutowrapMode`(newValue) }
     }
-    public var `autowrap_trim_flags`: TextServer.LineBreakFlag {
-        get { `get_autowrap_trim_flags`() }
-        set { `set_autowrap_trim_flags`(newValue) }
+    public var `autowrapTrimFlags`: TextServer.LineBreakFlag {
+        get { `getAutowrapTrimFlags`() }
+        set { `setAutowrapTrimFlags`(newValue) }
     }
-    public var `justification_flags`: TextServer.JustificationFlag {
-        get { `get_justification_flags`() }
-        set { `set_justification_flags`(newValue) }
+    public var `justificationFlags`: TextServer.JustificationFlag {
+        get { `getJustificationFlags`() }
+        set { `setJustificationFlags`(newValue) }
     }
     public var `width`: Double {
-        get { `get_width`() }
-        set { `set_width`(newValue) }
+        get { `getWidth`() }
+        set { `setWidth`(newValue) }
     }
-    public var `text_direction`: TextServer.Direction {
-        get { `get_text_direction`() }
-        set { `set_text_direction`(newValue) }
+    public var `textDirection`: TextServer.Direction {
+        get { `getTextDirection`() }
+        set { `setTextDirection`(newValue) }
     }
     public var `language`: GodotString {
-        get { `get_language`() }
-        set { `set_language`(newValue) }
+        get { `getLanguage`() }
+        set { `setLanguage`(newValue) }
     }
-    public var `structured_text_bidi_override`: TextServer.StructuredTextParser {
-        get { `get_structured_text_bidi_override`() }
-        set { `set_structured_text_bidi_override`(newValue) }
+    public var `structuredTextBidiOverride`: TextServer.StructuredTextParser {
+        get { `getStructuredTextBidiOverride`() }
+        set { `setStructuredTextBidiOverride`(newValue) }
     }
-    public var `structured_text_bidi_override_options`: GodotArray {
-        get { `get_structured_text_bidi_override_options`() }
-        set { `set_structured_text_bidi_override_options`(newValue) }
+    public var `structuredTextBidiOverrideOptions`: GodotArray {
+        get { `getStructuredTextBidiOverrideOptions`() }
+        set { `setStructuredTextBidiOverrideOptions`(newValue) }
     }
 }
 extension LabelSettings {
-    public var `line_spacing`: Double {
-        get { `get_line_spacing`() }
-        set { `set_line_spacing`(newValue) }
+    public var `lineSpacing`: Double {
+        get { `getLineSpacing`() }
+        set { `setLineSpacing`(newValue) }
     }
-    public var `paragraph_spacing`: Double {
-        get { `get_paragraph_spacing`() }
-        set { `set_paragraph_spacing`(newValue) }
+    public var `paragraphSpacing`: Double {
+        get { `getParagraphSpacing`() }
+        set { `setParagraphSpacing`(newValue) }
     }
     public var `font`: Font? {
-        get { `get_font`() }
-        set { `set_font`(newValue) }
+        get { `getFont`() }
+        set { `setFont`(newValue) }
     }
-    public var `font_size`: Int64 {
-        get { `get_font_size`() }
-        set { `set_font_size`(newValue) }
-    }
-    @inlinable
-    public var `font_color`: Color {
-        get { `get_font_color`() }
-        set { `set_font_color`(newValue) }
-    }
-    public var `outline_size`: Int64 {
-        get { `get_outline_size`() }
-        set { `set_outline_size`(newValue) }
+    public var `fontSize`: Int64 {
+        get { `getFontSize`() }
+        set { `setFontSize`(newValue) }
     }
     @inlinable
-    public var `outline_color`: Color {
-        get { `get_outline_color`() }
-        set { `set_outline_color`(newValue) }
+    public var `fontColor`: Color {
+        get { `getFontColor`() }
+        set { `setFontColor`(newValue) }
     }
-    public var `shadow_size`: Int64 {
-        get { `get_shadow_size`() }
-        set { `set_shadow_size`(newValue) }
-    }
-    @inlinable
-    public var `shadow_color`: Color {
-        get { `get_shadow_color`() }
-        set { `set_shadow_color`(newValue) }
+    public var `outlineSize`: Int64 {
+        get { `getOutlineSize`() }
+        set { `setOutlineSize`(newValue) }
     }
     @inlinable
-    public var `shadow_offset`: Vector2 {
-        get { `get_shadow_offset`() }
-        set { `set_shadow_offset`(newValue) }
+    public var `outlineColor`: Color {
+        get { `getOutlineColor`() }
+        set { `setOutlineColor`(newValue) }
     }
-    public var `stacked_outline_count`: Int64 {
-        get { `get_stacked_outline_count`() }
-        set { `set_stacked_outline_count`(newValue) }
+    public var `shadowSize`: Int64 {
+        get { `getShadowSize`() }
+        set { `setShadowSize`(newValue) }
     }
-    public var `stacked_shadow_count`: Int64 {
-        get { `get_stacked_shadow_count`() }
-        set { `set_stacked_shadow_count`(newValue) }
+    @inlinable
+    public var `shadowColor`: Color {
+        get { `getShadowColor`() }
+        set { `setShadowColor`(newValue) }
+    }
+    @inlinable
+    public var `shadowOffset`: Vector2 {
+        get { `getShadowOffset`() }
+        set { `setShadowOffset`(newValue) }
+    }
+    public var `stackedOutlineCount`: Int64 {
+        get { `getStackedOutlineCount`() }
+        set { `setStackedOutlineCount`(newValue) }
+    }
+    public var `stackedShadowCount`: Int64 {
+        get { `getStackedShadowCount`() }
+        set { `setStackedShadowCount`(newValue) }
     }
 }
 extension Light2D {
     public var `enabled`: Bool {
-        get { `is_enabled`() }
-        set { `set_enabled`(newValue) }
+        get { `isEnabled`() }
+        set { `setEnabled`(newValue) }
     }
-    public var `editor_only`: Bool {
-        get { `is_editor_only`() }
-        set { `set_editor_only`(newValue) }
+    public var `editorOnly`: Bool {
+        get { `isEditorOnly`() }
+        set { `setEditorOnly`(newValue) }
     }
     @inlinable
     public var `color`: Color {
-        get { `get_color`() }
-        set { `set_color`(newValue) }
+        get { `getColor`() }
+        set { `setColor`(newValue) }
     }
     public var `energy`: Double {
-        get { `get_energy`() }
-        set { `set_energy`(newValue) }
+        get { `getEnergy`() }
+        set { `setEnergy`(newValue) }
     }
-    public var `blend_mode`: Light2D.BlendMode {
-        get { `get_blend_mode`() }
-        set { `set_blend_mode`(newValue) }
+    public var `blendMode`: Light2D.BlendMode {
+        get { `getBlendMode`() }
+        set { `setBlendMode`(newValue) }
     }
-    public var `range_z_min`: Int64 {
-        get { `get_z_range_min`() }
-        set { `set_z_range_min`(newValue) }
+    public var `rangeZMin`: Int64 {
+        get { `getZRangeMin`() }
+        set { `setZRangeMin`(newValue) }
     }
-    public var `range_z_max`: Int64 {
-        get { `get_z_range_max`() }
-        set { `set_z_range_max`(newValue) }
+    public var `rangeZMax`: Int64 {
+        get { `getZRangeMax`() }
+        set { `setZRangeMax`(newValue) }
     }
-    public var `range_layer_min`: Int64 {
-        get { `get_layer_range_min`() }
-        set { `set_layer_range_min`(newValue) }
+    public var `rangeLayerMin`: Int64 {
+        get { `getLayerRangeMin`() }
+        set { `setLayerRangeMin`(newValue) }
     }
-    public var `range_layer_max`: Int64 {
-        get { `get_layer_range_max`() }
-        set { `set_layer_range_max`(newValue) }
+    public var `rangeLayerMax`: Int64 {
+        get { `getLayerRangeMax`() }
+        set { `setLayerRangeMax`(newValue) }
     }
-    public var `range_item_cull_mask`: Int64 {
-        get { `get_item_cull_mask`() }
-        set { `set_item_cull_mask`(newValue) }
+    public var `rangeItemCullMask`: Int64 {
+        get { `getItemCullMask`() }
+        set { `setItemCullMask`(newValue) }
     }
-    public var `shadow_enabled`: Bool {
-        get { `is_shadow_enabled`() }
-        set { `set_shadow_enabled`(newValue) }
+    public var `shadowEnabled`: Bool {
+        get { `isShadowEnabled`() }
+        set { `setShadowEnabled`(newValue) }
     }
     @inlinable
-    public var `shadow_color`: Color {
-        get { `get_shadow_color`() }
-        set { `set_shadow_color`(newValue) }
+    public var `shadowColor`: Color {
+        get { `getShadowColor`() }
+        set { `setShadowColor`(newValue) }
     }
-    public var `shadow_filter`: Light2D.ShadowFilter {
-        get { `get_shadow_filter`() }
-        set { `set_shadow_filter`(newValue) }
+    public var `shadowFilter`: Light2D.ShadowFilter {
+        get { `getShadowFilter`() }
+        set { `setShadowFilter`(newValue) }
     }
-    public var `shadow_filter_smooth`: Double {
-        get { `get_shadow_smooth`() }
-        set { `set_shadow_smooth`(newValue) }
+    public var `shadowFilterSmooth`: Double {
+        get { `getShadowSmooth`() }
+        set { `setShadowSmooth`(newValue) }
     }
-    public var `shadow_item_cull_mask`: Int64 {
-        get { `get_item_shadow_cull_mask`() }
-        set { `set_item_shadow_cull_mask`(newValue) }
+    public var `shadowItemCullMask`: Int64 {
+        get { `getItemShadowCullMask`() }
+        set { `setItemShadowCullMask`(newValue) }
+    }
+}
+extension Light3D {
+    public var `lightIntensityLumens`: Double {
+        get { `getParam`(20) }
+        set { `setParam`(20, newValue) }
+    }
+    public var `lightIntensityLux`: Double {
+        get { `getParam`(20) }
+        set { `setParam`(20, newValue) }
+    }
+    public var `lightTemperature`: Double {
+        get { `getTemperature`() }
+        set { `setTemperature`(newValue) }
+    }
+    @inlinable
+    public var `lightColor`: Color {
+        get { `getColor`() }
+        set { `setColor`(newValue) }
+    }
+    public var `lightEnergy`: Double {
+        get { `getParam`(0) }
+        set { `setParam`(0, newValue) }
+    }
+    public var `lightIndirectEnergy`: Double {
+        get { `getParam`(1) }
+        set { `setParam`(1, newValue) }
+    }
+    public var `lightVolumetricFogEnergy`: Double {
+        get { `getParam`(2) }
+        set { `setParam`(2, newValue) }
+    }
+    public var `lightSize`: Double {
+        get { `getParam`(5) }
+        set { `setParam`(5, newValue) }
+    }
+    public var `lightAngularDistance`: Double {
+        get { `getParam`(5) }
+        set { `setParam`(5, newValue) }
+    }
+    public var `lightNegative`: Bool {
+        get { `isNegative`() }
+        set { `setNegative`(newValue) }
+    }
+    public var `lightSpecular`: Double {
+        get { `getParam`(3) }
+        set { `setParam`(3, newValue) }
+    }
+    public var `lightBakeMode`: Light3D.BakeMode {
+        get { `getBakeMode`() }
+        set { `setBakeMode`(newValue) }
+    }
+    public var `lightCullMask`: Int64 {
+        get { `getCullMask`() }
+        set { `setCullMask`(newValue) }
+    }
+    public var `shadowEnabled`: Bool {
+        get { `hasShadow`() }
+        set { `setShadow`(newValue) }
+    }
+    public var `shadowBias`: Double {
+        get { `getParam`(15) }
+        set { `setParam`(15, newValue) }
+    }
+    public var `shadowNormalBias`: Double {
+        get { `getParam`(14) }
+        set { `setParam`(14, newValue) }
+    }
+    public var `shadowReverseCullFace`: Bool {
+        get { `getShadowReverseCullFace`() }
+        set { `setShadowReverseCullFace`(newValue) }
+    }
+    public var `shadowTransmittanceBias`: Double {
+        get { `getParam`(19) }
+        set { `setParam`(19, newValue) }
+    }
+    public var `shadowOpacity`: Double {
+        get { `getParam`(17) }
+        set { `setParam`(17, newValue) }
+    }
+    public var `shadowBlur`: Double {
+        get { `getParam`(18) }
+        set { `setParam`(18, newValue) }
+    }
+    public var `shadowCasterMask`: Int64 {
+        get { `getShadowCasterMask`() }
+        set { `setShadowCasterMask`(newValue) }
+    }
+    public var `shadowContactShadowsAllow`: Bool {
+        get { `getAllowContactShadows`() }
+        set { `setAllowContactShadows`(newValue) }
+    }
+    public var `shadowContactShadowsOpacity`: Double {
+        get { `getParam`(21) }
+        set { `setParam`(21, newValue) }
+    }
+    public var `shadowContactShadowsBlur`: Double {
+        get { `getParam`(22) }
+        set { `setParam`(22, newValue) }
+    }
+    public var `distanceFadeEnabled`: Bool {
+        get { `isDistanceFadeEnabled`() }
+        set { `setEnableDistanceFade`(newValue) }
+    }
+    public var `distanceFadeBegin`: Double {
+        get { `getDistanceFadeBegin`() }
+        set { `setDistanceFadeBegin`(newValue) }
+    }
+    public var `distanceFadeShadow`: Double {
+        get { `getDistanceFadeShadow`() }
+        set { `setDistanceFadeShadow`(newValue) }
+    }
+    public var `distanceFadeLength`: Double {
+        get { `getDistanceFadeLength`() }
+        set { `setDistanceFadeLength`(newValue) }
+    }
+    public var `editorOnly`: Bool {
+        get { `isEditorOnly`() }
+        set { `setEditorOnly`(newValue) }
+    }
+}
+extension LightOccluder2D {
+    public var `occluder`: OccluderPolygon2D? {
+        get { `getOccluderPolygon`() }
+        set { `setOccluderPolygon`(newValue) }
+    }
+    public var `sdfCollision`: Bool {
+        get { `isSetAsSdfCollision`() }
+        set { `setAsSdfCollision`(newValue) }
+    }
+    public var `occluderLightMask`: Int64 {
+        get { `getOccluderLightMask`() }
+        set { `setOccluderLightMask`(newValue) }
+    }
+}
+extension LightmapGI {
+    public var `quality`: LightmapGI.BakeQuality {
+        get { `getBakeQuality`() }
+        set { `setBakeQuality`(newValue) }
+    }
+    public var `supersampling`: Bool {
+        get { `isSupersamplingEnabled`() }
+        set { `setSupersamplingEnabled`(newValue) }
+    }
+    public var `supersamplingFactor`: Double {
+        get { `getSupersamplingFactor`() }
+        set { `setSupersamplingFactor`(newValue) }
+    }
+    public var `bounces`: Int64 {
+        get { `getBounces`() }
+        set { `setBounces`(newValue) }
+    }
+    public var `bounceIndirectEnergy`: Double {
+        get { `getBounceIndirectEnergy`() }
+        set { `setBounceIndirectEnergy`(newValue) }
+    }
+    public var `directional`: Bool {
+        get { `isDirectional`() }
+        set { `setDirectional`(newValue) }
+    }
+    public var `specularIntensity`: Double {
+        get { `getSpecularIntensity`() }
+        set { `setSpecularIntensity`(newValue) }
+    }
+    public var `shadowmaskMode`: LightmapGIData.ShadowmaskMode {
+        get { `getShadowmaskMode`() }
+        set { `setShadowmaskMode`(newValue) }
+    }
+    public var `useTextureForBounces`: Bool {
+        get { `isUsingTextureForBounces`() }
+        set { `setUseTextureForBounces`(newValue) }
+    }
+    public var `interior`: Bool {
+        get { `isInterior`() }
+        set { `setInterior`(newValue) }
+    }
+    public var `useDenoiser`: Bool {
+        get { `isUsingDenoiser`() }
+        set { `setUseDenoiser`(newValue) }
+    }
+    public var `denoiserStrength`: Double {
+        get { `getDenoiserStrength`() }
+        set { `setDenoiserStrength`(newValue) }
+    }
+    public var `denoiserRange`: Int64 {
+        get { `getDenoiserRange`() }
+        set { `setDenoiserRange`(newValue) }
+    }
+    public var `bias`: Double {
+        get { `getBias`() }
+        set { `setBias`(newValue) }
+    }
+    public var `texelScale`: Double {
+        get { `getTexelScale`() }
+        set { `setTexelScale`(newValue) }
+    }
+    public var `maxTextureSize`: Int64 {
+        get { `getMaxTextureSize`() }
+        set { `setMaxTextureSize`(newValue) }
+    }
+    public var `environmentMode`: LightmapGI.EnvironmentMode {
+        get { `getEnvironmentMode`() }
+        set { `setEnvironmentMode`(newValue) }
+    }
+    public var `environmentCustomSky`: Sky? {
+        get { `getEnvironmentCustomSky`() }
+        set { `setEnvironmentCustomSky`(newValue) }
+    }
+    @inlinable
+    public var `environmentCustomColor`: Color {
+        get { `getEnvironmentCustomColor`() }
+        set { `setEnvironmentCustomColor`(newValue) }
+    }
+    public var `environmentCustomEnergy`: Double {
+        get { `getEnvironmentCustomEnergy`() }
+        set { `setEnvironmentCustomEnergy`(newValue) }
+    }
+    public var `generateProbesSubdiv`: LightmapGI.GenerateProbes {
+        get { `getGenerateProbes`() }
+        set { `setGenerateProbes`(newValue) }
+    }
+    public var `lightData`: LightmapGIData? {
+        get { `getLightData`() }
+        set { `setLightData`(newValue) }
+    }
+}
+extension LightmapGIData {
+    public var `lightmapTextures`: GodotArrayOf<TextureLayered> {
+        get { `getLightmapTextures`() }
+        set { `setLightmapTextures`(newValue) }
+    }
+    public var `shadowmaskTextures`: GodotArrayOf<TextureLayered> {
+        get { `getShadowmaskTextures`() }
+        set { `setShadowmaskTextures`(newValue) }
+    }
+    public var `usesSphericalHarmonics`: Bool {
+        get { `isUsingSphericalHarmonics`() }
+        set { `setUsesSphericalHarmonics`(newValue) }
+    }
+    public var `lightTexture`: TextureLayered? {
+        get { `getLightTexture`() }
+        set { `setLightTexture`(newValue) }
+    }
+}
+extension LimitAngularVelocityModifier3D {
+    public var `maxAngularVelocity`: Double {
+        get { `getMaxAngularVelocity`() }
+        set { `setMaxAngularVelocity`(newValue) }
+    }
+    public var `exclude`: Bool {
+        get { `isExclude`() }
+        set { `setExclude`(newValue) }
+    }
+    public var `chainCount`: Int64 {
+        get { `getChainCount`() }
+        set { `setChainCount`(newValue) }
     }
 }

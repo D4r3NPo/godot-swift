@@ -13,40 +13,40 @@ extension ExportDescriptor where Value: Numeric & Comparable & GodotValue {
     public static func range(_ minimum: Value, _ maximum: Value, step: Value? = nil) -> Self {
         var text = "\(minimum),\(maximum)"
         if let step { text += ",\(step)" }
-        return Self(.PROPERTY_HINT_RANGE, text)
+        return Self(.propertyHintRange, text)
     }
 }
 
 extension ExportDescriptor where Value == String {
     public static func file(extensions: [String] = []) -> Self {
-        Self(.PROPERTY_HINT_FILE, extensions.map { "*." + $0 }.joined(separator: ","))
+        Self(.propertyHintFile, extensions.map { "*." + $0 }.joined(separator: ","))
     }
-    public static var directory: Self { Self(.PROPERTY_HINT_DIR) }
-    public static var multilineText: Self { Self(.PROPERTY_HINT_MULTILINE_TEXT) }
-    public static func placeholder(_ text: String) -> Self { Self(.PROPERTY_HINT_PLACEHOLDER_TEXT, text) }
+    public static var directory: Self { Self(.propertyHintDir) }
+    public static var multilineText: Self { Self(.propertyHintMultilineText) }
+    public static func placeholder(_ text: String) -> Self { Self(.propertyHintPlaceholderText, text) }
 }
 
 extension ExportDescriptor where Value == Int {
     public static func flags(_ names: [String]) -> Self {
-        Self(.PROPERTY_HINT_FLAGS, names.joined(separator: ","))
+        Self(.propertyHintFlags, names.joined(separator: ","))
     }
 }
 
 extension ExportDescriptor where Value: CaseIterable & RawRepresentable, Value.RawValue == Int {
     public static func `enum`(_ type: Value.Type) -> Self {
-        Self(.PROPERTY_HINT_ENUM, type.allCases.map { "\($0):\($0.rawValue)" }.joined(separator: ","))
+        Self(.propertyHintEnum, type.allCases.map { "\($0):\($0.rawValue)" }.joined(separator: ","))
     }
 }
 
 extension ExportDescriptor where Value == Color {
-    public static var colorNoAlpha: Self { Self(.PROPERTY_HINT_COLOR_NO_ALPHA) }
+    public static var colorNoAlpha: Self { Self(.propertyHintColorNoAlpha) }
 }
 
 extension ExportDescriptor {
     @GodotMainActor public static func resource<T: Resource>(_ type: T.Type) -> Self where Value == T? {
-        Self(.PROPERTY_HINT_RESOURCE_TYPE, type.nativeClassName)
+        Self(.propertyHintResourceType, type.nativeClassName)
     }
     @GodotMainActor public static func node<T: Node>(_ type: T.Type) -> Self where Value == T? {
-        Self(.PROPERTY_HINT_NODE_TYPE, type.nativeClassName)
+        Self(.propertyHintNodeType, type.nativeClassName)
     }
 }

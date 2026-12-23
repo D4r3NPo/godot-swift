@@ -14,14 +14,14 @@ import Godot
     @Callable func lookup_native(_ count: Int) -> Int {
         let path = GodotNodePath(GodotString("Target"))
         var total = 0
-        for _ in 0..<count { if get_node_or_null(path) != nil { total += 1 } }
+        for _ in 0..<count { if getNodeOrNull(path) != nil { total += 1 } }
         return total
     }
 
     @Callable func lookup_missing(_ count: Int) -> Int {
         let path = GodotNodePath(GodotString("Missing"))
         var total = 0
-        for _ in 0..<count { if get_node_or_null(path) == nil { total += 1 } }
+        for _ in 0..<count { if getNodeOrNull(path) == nil { total += 1 } }
         return total
     }
 
@@ -59,49 +59,49 @@ import Godot
     }
 
     @Callable func group_native(_ count: Int) -> Int {
-        guard let tree = get_tree(), let child = get_node_or_null("Target") else { return 0 }
+        guard let tree = getTree(), let child = getNodeOrNull("Target") else { return 0 }
         let group = GodotStringName("bench")
-        child.add_to_group(group)
-        defer { child.remove_from_group(group) }
+        child.addToGroup(group)
+        defer { child.removeFromGroup(group) }
         var total = 0
-        for _ in 0..<count { total += Int(tree.get_nodes_in_group(group).count) }
+        for _ in 0..<count { total += Int(tree.getNodesInGroup(group).count) }
         return total
     }
     @Callable func lookup_native_string(_ count: Int) -> Int {
         var total = 0
-        for _ in 0..<count { if get_node_or_null("Target") != nil { total += 1 } }
+        for _ in 0..<count { if getNodeOrNull("Target") != nil { total += 1 } }
         return total
     }
 
     @Callable func lookup_missing_string(_ count: Int) -> Int {
         var total = 0
-        for _ in 0..<count { if get_node_or_null("Missing") == nil { total += 1 } }
+        for _ in 0..<count { if getNodeOrNull("Missing") == nil { total += 1 } }
         return total
     }
 
     @Callable func ray_2d_dictionary(_ count: Int) -> Int {
-        guard let space = get_viewport()?.find_world_2d()?.get_direct_space_state(),
+        guard let space = getViewport()?.findWorld2d()?.getDirectSpaceState(),
               let query = PhysicsRayQueryParameters2D.create(Vector2(-4, 0), Vector2(4, 0)) else { return 0 }
         var total = 0
         for _ in 0..<count {
-            let hit = space.intersect_ray(query)
+            let hit: GodotDictionary = space.intersectRay(query)
             let position = hit.get("position".toVariant()).asVector2()
             let normal = hit.get("normal".toVariant()).asVector2()
             let object = hit.get("collider".toVariant()).asObject()
             let id = hit.get("collider_id".toVariant()).asInt()
             let rid = hit.get("rid".toVariant()).asRID()
             let shape = hit.get("shape".toVariant()).asInt()
-            if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.get_id() != 0 && shape == 0 { total += 1 }
+            if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.getId() != 0 && shape == 0 { total += 1 }
         }
         return total
     }
 
     @Callable func ray_3d_dictionary(_ count: Int) -> Int {
-        guard let space = get_viewport()?.find_world_3d()?.get_direct_space_state(),
+        guard let space = getViewport()?.findWorld3d()?.getDirectSpaceState(),
               let query = PhysicsRayQueryParameters3D.create(Vector3(-4, 0, 0), Vector3(4, 0, 0)) else { return 0 }
         var total = 0
         for _ in 0..<count {
-            let hit = space.intersect_ray(query)
+            let hit: GodotDictionary = space.intersectRay(query)
             let position = hit.get("position".toVariant()).asVector3()
             let normal = hit.get("normal".toVariant()).asVector3()
             let object = hit.get("collider".toVariant()).asObject()
@@ -109,7 +109,7 @@ import Godot
             let rid = hit.get("rid".toVariant()).asRID()
             let shape = hit.get("shape".toVariant()).asInt()
             let face = hit.get("face_index".toVariant()).asInt()
-            if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.get_id() != 0 && shape == 0 && face == -1 { total += 1 }
+            if position.x < 0 && normal.x < 0 && object != nil && id != 0 && rid.getId() != 0 && shape == 0 && face == -1 { total += 1 }
         }
         return total
     }
@@ -124,7 +124,7 @@ import Godot
             let velocity = Vector3(Float(frame % 9) - 4, 2, -3)
             target = target + velocity * (1.0 / 64.0)
             camera = camera.lerp(target, 0.25)
-            if camera.distance_squared_to(target) < 1 && velocity.dot(velocity) >= 13 {
+            if camera.distanceSquaredTo(target) < 1 && velocity.dot(velocity) >= 13 {
                 total += 1
             }
         }

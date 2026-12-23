@@ -3,7 +3,7 @@ import SwiftSyntaxMacros
 
 // Match Godot's String.to_snake_case() at expansion time. A digit starts
 // a word, but single-letter suffixes such as 2D and 2i stay attached.
-func godotSnakeCase(_ name: String) -> String {
+func godotSnakeCase(_ name: String, virtual: Bool = false) -> String {
     let letters = Array(name)
     var result = ""
     for (i, current) in letters.enumerated() {
@@ -13,7 +13,8 @@ func godotSnakeCase(_ name: String) -> String {
             let startsWord = current.isUppercase &&
                 (previous.isLowercase || (previous.isUppercase && followsWithLowercase))
             let startsNumber = current.isNumber && previous.isLetter
-            let endsNumber = previous.isNumber && current.isLetter && followsWithLowercase
+            // Generated virtuals preserve numeric words like 6dof as a unit.
+            let endsNumber = previous.isNumber && current.isLetter && (virtual ? current.isUppercase : followsWithLowercase)
             if startsWord || startsNumber || endsNumber { result.append("_") }
         }
         result.append(current)
@@ -28,7 +29,7 @@ func callableName(_ function: FunctionDeclSyntax, virtual: Bool) throws -> Strin
     let swift = function.name.text
     guard let args = attributes.first?.arguments?.as(LabeledExprListSyntax.self), !args.isEmpty else {
         if virtual {
-            return swift == "ready" ? "_ready" : (swift == "process" ? "_process" : swift)
+            return swift == "ready" ? "_ready" : (swift == "process" ? "_process" : godotSnakeCase(swift, virtual: true))
         }
         return godotSnakeCase(String(swift.filter { $0 != "`" }))
     }

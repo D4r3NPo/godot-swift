@@ -67,7 +67,7 @@ private func callback(_ method: Method, owner: String, pointer: Bool) -> String 
             lines += ["let value\(i): \(arg.type)", "if count > \(i) { value\(i) = \(expression) } else { value\(i) = \(fallback) }"]
         } else { lines += ["let value\(i) = \(expression)"] }
     }
-    if method.virtual && method.name == "_ready" { lines.append("receiver._before_ready()") }
+    if method.virtual && method.name == "_ready" { lines.append("receiver._beforeReady()") }
     let invocation = method.isStatic ? method.invocation.replacingOccurrences(of: "receiver.", with: owner+".") : method.invocation
     if method.property != nil && !method.setter {
         lines += [encoded(method.result, invocation, pointer: pointer)]
@@ -193,7 +193,7 @@ public struct GodotMacro: MemberMacro, MemberAttributeMacro, PeerMacro {
         for member in cls.memberBlock.members {
             if let function = member.decl.as(FunctionDeclSyntax.self) {
                 let name = function.name.text
-                guard !["_before_ready","_configure_rpc"].contains(name) else { throw MacroExpansionErrorMessage("This hook is reserved for binding initialization") }
+                guard !["_beforeReady","_configureRpc"].contains(name) else { throw MacroExpansionErrorMessage("This hook is reserved for binding initialization") }
                 let isVirtual = function.modifiers.contains { $0.name.text == "override" } && (name.hasPrefix("_") || name == "ready" || name == "process")
                 let rpc = try rpcConfiguration(function)
                 guard isVirtual || marked(function.attributes, "Callable") || rpc != nil else { continue }
@@ -278,13 +278,13 @@ public struct GodotMacro: MemberMacro, MemberAttributeMacro, PeerMacro {
             "nonisolated(unsafe) private static var __godot_name: UnsafeMutableRawPointer!",
             // Both names use the registration lifetime managed by makeName.
             "nonisolated(unsafe) private static var __godot_base_name: UnsafeMutableRawPointer!",
-            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in GodotMainActor.withCallbackArguments(notify) { notify in let native = api.classdb_construct_object2!(\(owner).__godot_base_name)!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configure_rpc(); if notify != 0 { postinitialize(native) }; return native } }"
+            "nonisolated(unsafe) private static let __godot_create: GDExtensionClassCreateInstance2 = { _, notify in GodotMainActor.withCallbackArguments(notify) { notify in let native = api.classdb_construct_object2!(\(owner).__godot_base_name)!; let cell = bindObject(\(owner)(borrowing: native), userInstance: true, extensionClassName: \(owner).__godot_name); api.object_set_instance!(native, \(owner).__godot_name, cell); boundObjectIfAlive(cell)?._configureRpc(); if notify != 0 { postinitialize(native) }; return native } }"
         ]
         if !readyProperties.isEmpty {
-            members.append("override \(access)func _before_ready() { super._before_ready(); " + readyProperties.map { "\($0.storage).resolve(on: self, path: \(quoted($0.path)), property: \(quoted($0.name)), required: \(!$0.optional))" }.joined(separator:"; ") + " }")
+            members.append("override \(access)func _beforeReady() { super._beforeReady(); " + readyProperties.map { "\($0.storage).resolve(on: self, path: \(quoted($0.path)), property: \(quoted($0.name)), required: \(!$0.optional))" }.joined(separator:"; ") + " }")
         }
         if !rpcs.isEmpty {
-            members.append("override \(access)func _configure_rpc() { super._configure_rpc(); " + rpcs.map { name,config in
+            members.append("override \(access)func _configureRpc() { super._configureRpc(); " + rpcs.map { name,config in
                 "configureRpc(\(quoted(name)), mode: \(config.mode), callLocal: \(config.callLocal), transferMode: \(config.transferMode), channel: \(config.channel))"
             }.joined(separator:"; ") + " }")
         }
@@ -317,7 +317,7 @@ public struct GodotMacro: MemberMacro, MemberAttributeMacro, PeerMacro {
             } else {
                 let append = args.indices.map { "arguments.append(value\($0))" }
                 emit = (["var arguments = VariantArguments(capacity: \(args.count))"] + append +
-                    ["emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments)"]).joined(separator: "; ")
+                    ["GodotSwift.emitSignal(owner.requireHandle(), makeName(\(quoted(name))), arguments: arguments)"]).joined(separator: "; ")
             }
             members += ["private static func __godot_emit_\(name)(_ owner: Object\(params.isEmpty ? "" : ", "+params)) { \(emit) }"]
         }

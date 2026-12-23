@@ -29,7 +29,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_casecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("casecmp_to"), 2920860731)!
-    public borrowing func `casecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `casecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -38,7 +38,7 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_nocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("nocasecmp_to"), 2920860731)!
-    public borrowing func `nocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `nocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -47,7 +47,7 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_naturalcasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("naturalcasecmp_to"), 2920860731)!
-    public borrowing func `naturalcasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `naturalcasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -56,7 +56,7 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_naturalnocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("naturalnocasecmp_to"), 2920860731)!
-    public borrowing func `naturalnocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `naturalnocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -65,7 +65,7 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_filecasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("filecasecmp_to"), 2920860731)!
-    public borrowing func `filecasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `filecasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -74,7 +74,7 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_filenocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("filenocasecmp_to"), 2920860731)!
-    public borrowing func `filenocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `filenocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -104,7 +104,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slice = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_slice"), 3535100402)!
-    public borrowing func `get_slice`(_ `delimiter`: borrowing GodotString, _ `slice`: Int64) -> GodotString {
+    public borrowing func `getSlice`(_ `delimiter`: borrowing GodotString, _ `slice`: Int64) -> GodotString {
         var a1 = `slice`
         return GodotString(initializing: { result in
             `delimiter`.withStorage { p0 in
@@ -118,7 +118,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slicec = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_slicec"), 787537301)!
-    public borrowing func `get_slicec`(_ `delimiter`: Int64, _ `slice`: Int64) -> GodotString {
+    public borrowing func `getSlicec`(_ `delimiter`: Int64, _ `slice`: Int64) -> GodotString {
         var a0 = `delimiter`
         var a1 = `slice`
         return GodotString(initializing: { result in
@@ -133,7 +133,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slice_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_slice_count"), 2920860731)!
-    public borrowing func `get_slice_count`(_ `delimiter`: borrowing GodotString) -> Int64 {
+    public borrowing func `getSliceCount`(_ `delimiter`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `delimiter`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -250,7 +250,7 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_begins_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("begins_with"), 2566493496)!
-    public borrowing func `begins_with`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `beginsWith`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -259,7 +259,7 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_ends_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("ends_with"), 2566493496)!
-    public borrowing func `ends_with`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `endsWith`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -268,7 +268,7 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_subsequence_of = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_subsequence_of"), 2566493496)!
-    public borrowing func `is_subsequence_of`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `isSubsequenceOf`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -277,7 +277,7 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_subsequence_ofn = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_subsequence_ofn"), 2566493496)!
-    public borrowing func `is_subsequence_ofn`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `isSubsequenceOfn`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -340,7 +340,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_replace_char = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("replace_char"), 787537301)!
-    public borrowing func `replace_char`(_ `key`: Int64, _ `with`: Int64) -> GodotString {
+    public borrowing func `replaceChar`(_ `key`: Int64, _ `with`: Int64) -> GodotString {
         var a0 = `key`
         var a1 = `with`
         return GodotString(initializing: { result in
@@ -355,7 +355,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_replace_chars = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("replace_chars"), 3535100402)!
-    public borrowing func `replace_chars`(_ `keys`: borrowing GodotString, _ `with`: Int64) -> GodotString {
+    public borrowing func `replaceChars`(_ `keys`: borrowing GodotString, _ `with`: Int64) -> GodotString {
         var a1 = `with`
         return GodotString(initializing: { result in
             `keys`.withStorage { p0 in
@@ -369,7 +369,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_remove_char = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("remove_char"), 2162347432)!
-    public borrowing func `remove_char`(_ `what`: Int64) -> GodotString {
+    public borrowing func `removeChar`(_ `what`: Int64) -> GodotString {
         var a0 = `what`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -379,7 +379,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_remove_chars = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("remove_chars"), 3134094431)!
-    public borrowing func `remove_chars`(_ `chars`: borrowing GodotString) -> GodotString {
+    public borrowing func `removeChars`(_ `chars`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `chars`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -439,25 +439,25 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_to_camel_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_camel_case"), 3942272618)!
-    public borrowing func `to_camel_case`() -> GodotString {
+    public borrowing func `toCamelCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_camel_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_pascal_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_pascal_case"), 3942272618)!
-    public borrowing func `to_pascal_case`() -> GodotString {
+    public borrowing func `toPascalCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_pascal_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_snake_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_snake_case"), 3942272618)!
-    public borrowing func `to_snake_case`() -> GodotString {
+    public borrowing func `toSnakeCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_snake_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_kebab_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_kebab_case"), 3942272618)!
-    public borrowing func `to_kebab_case`() -> GodotString {
+    public borrowing func `toKebabCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_kebab_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -497,7 +497,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_split_floats = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("split_floats"), 2092079095)!
-    public borrowing func `split_floats`(_ `delimiter`: borrowing GodotString, _ `allow_empty`: Bool = true) -> GodotPackedFloat64Array {
+    public borrowing func `splitFloats`(_ `delimiter`: borrowing GodotString, _ `allow_empty`: Bool = true) -> GodotPackedFloat64Array {
         var a1 = `allow_empty` ? UInt8(1) : UInt8(0)
         return GodotPackedFloat64Array(initializing: { result in
             `delimiter`.withStorage { p0 in
@@ -520,13 +520,13 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_to_upper = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_upper"), 3942272618)!
-    public borrowing func `to_upper`() -> GodotString {
+    public borrowing func `toUpper`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_upper(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_lower = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_lower"), 3942272618)!
-    public borrowing func `to_lower`() -> GodotString {
+    public borrowing func `toLower`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_lower(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -552,7 +552,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_strip_edges = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("strip_edges"), 907855311)!
-    public borrowing func `strip_edges`(_ `left`: Bool = true, _ `right`: Bool = true) -> GodotString {
+    public borrowing func `stripEdges`(_ `left`: Bool = true, _ `right`: Bool = true) -> GodotString {
         var a0 = `left` ? UInt8(1) : UInt8(0)
         var a1 = `right` ? UInt8(1) : UInt8(0)
         return GodotString(initializing: { result in
@@ -567,7 +567,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_strip_escapes = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("strip_escapes"), 3942272618)!
-    public borrowing func `strip_escapes`() -> GodotString {
+    public borrowing func `stripEscapes`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_strip_escapes(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -591,19 +591,19 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_get_extension = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_extension"), 3942272618)!
-    public borrowing func `get_extension`() -> GodotString {
+    public borrowing func `getExtension`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_extension(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_basename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_basename"), 3942272618)!
-    public borrowing func `get_basename`() -> GodotString {
+    public borrowing func `getBasename`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_basename(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_path_join = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("path_join"), 3134094431)!
-    public borrowing func `path_join`(_ `path`: borrowing GodotString) -> GodotString {
+    public borrowing func `pathJoin`(_ `path`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `path`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -612,7 +612,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_unicode_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("unicode_at"), 4103005248)!
-    public borrowing func `unicode_at`(_ `at`: Int64) -> Int64 {
+    public borrowing func `unicodeAt`(_ `at`: Int64) -> Int64 {
         var a0 = `at`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -643,43 +643,43 @@ extension GodotString {
         return result
     }
     nonisolated(unsafe) private static let builtin_md5_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("md5_text"), 3942272618)!
-    public borrowing func `md5_text`() -> GodotString {
+    public borrowing func `md5Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_md5_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha1_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("sha1_text"), 3942272618)!
-    public borrowing func `sha1_text`() -> GodotString {
+    public borrowing func `sha1Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_sha1_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha256_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("sha256_text"), 3942272618)!
-    public borrowing func `sha256_text`() -> GodotString {
+    public borrowing func `sha256Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_sha256_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_md5_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("md5_buffer"), 247621236)!
-    public borrowing func `md5_buffer`() -> GodotPackedByteArray {
+    public borrowing func `md5Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_md5_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha1_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("sha1_buffer"), 247621236)!
-    public borrowing func `sha1_buffer`() -> GodotPackedByteArray {
+    public borrowing func `sha1Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_sha1_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha256_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("sha256_buffer"), 247621236)!
-    public borrowing func `sha256_buffer`() -> GodotPackedByteArray {
+    public borrowing func `sha256Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_sha256_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -703,37 +703,37 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_absolute_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_absolute_path"), 3918633141)!
-    public borrowing func `is_absolute_path`() -> Bool {
+    public borrowing func `isAbsolutePath`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_absolute_path(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_relative_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_relative_path"), 3918633141)!
-    public borrowing func `is_relative_path`() -> Bool {
+    public borrowing func `isRelativePath`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_relative_path(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_simplify_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("simplify_path"), 3942272618)!
-    public borrowing func `simplify_path`() -> GodotString {
+    public borrowing func `simplifyPath`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_simplify_path(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_base_dir = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_base_dir"), 3942272618)!
-    public borrowing func `get_base_dir`() -> GodotString {
+    public borrowing func `getBaseDir`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_base_dir(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_file = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("get_file"), 3942272618)!
-    public borrowing func `get_file`() -> GodotString {
+    public borrowing func `getFile`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_file(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_xml_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("xml_escape"), 3429816538)!
-    public borrowing func `xml_escape`(_ `escape_quotes`: Bool = false) -> GodotString {
+    public borrowing func `xmlEscape`(_ `escape_quotes`: Bool = false) -> GodotString {
         var a0 = `escape_quotes` ? UInt8(1) : UInt8(0)
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -743,91 +743,91 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_xml_unescape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("xml_unescape"), 3942272618)!
-    public borrowing func `xml_unescape`() -> GodotString {
+    public borrowing func `xmlUnescape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_xml_unescape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_encode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("uri_encode"), 3942272618)!
-    public borrowing func `uri_encode`() -> GodotString {
+    public borrowing func `uriEncode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_encode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("uri_decode"), 3942272618)!
-    public borrowing func `uri_decode`() -> GodotString {
+    public borrowing func `uriDecode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_file_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("uri_file_decode"), 3942272618)!
-    public borrowing func `uri_file_decode`() -> GodotString {
+    public borrowing func `uriFileDecode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_file_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_c_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("c_escape"), 3942272618)!
-    public borrowing func `c_escape`() -> GodotString {
+    public borrowing func `cEscape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_c_escape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_c_unescape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("c_unescape"), 3942272618)!
-    public borrowing func `c_unescape`() -> GodotString {
+    public borrowing func `cUnescape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_c_unescape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_json_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("json_escape"), 3942272618)!
-    public borrowing func `json_escape`() -> GodotString {
+    public borrowing func `jsonEscape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_json_escape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_validate_node_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("validate_node_name"), 3942272618)!
-    public borrowing func `validate_node_name`() -> GodotString {
+    public borrowing func `validateNodeName`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_validate_node_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_validate_filename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("validate_filename"), 3942272618)!
-    public borrowing func `validate_filename`() -> GodotString {
+    public borrowing func `validateFilename`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_validate_filename(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_is_valid_ascii_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_ascii_identifier"), 3918633141)!
-    public borrowing func `is_valid_ascii_identifier`() -> Bool {
+    public borrowing func `isValidAsciiIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_ascii_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_unicode_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_unicode_identifier"), 3918633141)!
-    public borrowing func `is_valid_unicode_identifier`() -> Bool {
+    public borrowing func `isValidUnicodeIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_unicode_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_identifier"), 3918633141)!
-    public borrowing func `is_valid_identifier`() -> Bool {
+    public borrowing func `isValidIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_int"), 3918633141)!
-    public borrowing func `is_valid_int`() -> Bool {
+    public borrowing func `isValidInt`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_float"), 3918633141)!
-    public borrowing func `is_valid_float`() -> Bool {
+    public borrowing func `isValidFloat`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_float(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_hex_number = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_hex_number"), 593672999)!
-    public borrowing func `is_valid_hex_number`(_ `with_prefix`: Bool = false) -> Bool {
+    public borrowing func `isValidHexNumber`(_ `with_prefix`: Bool = false) -> Bool {
         var a0 = `with_prefix` ? UInt8(1) : UInt8(0)
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -837,43 +837,43 @@ extension GodotString {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_html_color = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_html_color"), 3918633141)!
-    public borrowing func `is_valid_html_color`() -> Bool {
+    public borrowing func `isValidHtmlColor`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_html_color(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_ip_address = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_ip_address"), 3918633141)!
-    public borrowing func `is_valid_ip_address`() -> Bool {
+    public borrowing func `isValidIpAddress`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_ip_address(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_filename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("is_valid_filename"), 3918633141)!
-    public borrowing func `is_valid_filename`() -> Bool {
+    public borrowing func `isValidFilename`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_filename(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_int"), 3173160232)!
-    public borrowing func `to_int`() -> Int64 {
+    public borrowing func `toInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_float"), 466405837)!
-    public borrowing func `to_float`() -> Double {
+    public borrowing func `toFloat`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_to_float(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_hex_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("hex_to_int"), 3173160232)!
-    public borrowing func `hex_to_int`() -> Int64 {
+    public borrowing func `hexToInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_hex_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_bin_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("bin_to_int"), 3173160232)!
-    public borrowing func `bin_to_int`() -> Int64 {
+    public borrowing func `binToInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_bin_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -907,7 +907,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_pad_decimals = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("pad_decimals"), 2162347432)!
-    public borrowing func `pad_decimals`(_ `digits`: Int64) -> GodotString {
+    public borrowing func `padDecimals`(_ `digits`: Int64) -> GodotString {
         var a0 = `digits`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -917,7 +917,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_pad_zeros = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("pad_zeros"), 2162347432)!
-    public borrowing func `pad_zeros`(_ `digits`: Int64) -> GodotString {
+    public borrowing func `padZeros`(_ `digits`: Int64) -> GodotString {
         var a0 = `digits`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -927,7 +927,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_trim_prefix = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("trim_prefix"), 3134094431)!
-    public borrowing func `trim_prefix`(_ `prefix`: borrowing GodotString) -> GodotString {
+    public borrowing func `trimPrefix`(_ `prefix`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `prefix`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -936,7 +936,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_trim_suffix = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("trim_suffix"), 3134094431)!
-    public borrowing func `trim_suffix`(_ `suffix`: borrowing GodotString) -> GodotString {
+    public borrowing func `trimSuffix`(_ `suffix`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `suffix`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -945,37 +945,37 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_to_ascii_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_ascii_buffer"), 247621236)!
-    public borrowing func `to_ascii_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toAsciiBuffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_ascii_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf8_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_utf8_buffer"), 247621236)!
-    public borrowing func `to_utf8_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf8Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf8_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf16_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_utf16_buffer"), 247621236)!
-    public borrowing func `to_utf16_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf16Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf16_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf32_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_utf32_buffer"), 247621236)!
-    public borrowing func `to_utf32_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf32Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf32_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_wchar_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_wchar_buffer"), 247621236)!
-    public borrowing func `to_wchar_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toWcharBuffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_wchar_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_multibyte_char_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("to_multibyte_char_buffer"), 3055765187)!
-    public borrowing func `to_multibyte_char_buffer`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotPackedByteArray {
+    public borrowing func `toMultibyteCharBuffer`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             `encoding`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -984,13 +984,13 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_hex_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("hex_decode"), 247621236)!
-    public borrowing func `hex_decode`() -> GodotPackedByteArray {
+    public borrowing func `hexDecode`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_hex_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_num_scientific = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("num_scientific"), 2710373411)!
-    public static func `num_scientific`(_ `number`: Double) -> GodotString {
+    public static func `numScientific`(_ `number`: Double) -> GodotString {
         var a0 = `number`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1015,7 +1015,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_num_int64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("num_int64"), 2111271071)!
-    public static func `num_int64`(_ `number`: Int64, _ `base_value`: Int64 = 10, _ `capitalize_hex`: Bool = false) -> GodotString {
+    public static func `numInt64`(_ `number`: Int64, _ `base_value`: Int64 = 10, _ `capitalize_hex`: Bool = false) -> GodotString {
         var a0 = `number`
         var a1 = `base_value`
         var a2 = `capitalize_hex` ? UInt8(1) : UInt8(0)
@@ -1033,7 +1033,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_num_uint64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("num_uint64"), 2111271071)!
-    public static func `num_uint64`(_ `number`: Int64, _ `base_value`: Int64 = 10, _ `capitalize_hex`: Bool = false) -> GodotString {
+    public static func `numUint64`(_ `number`: Int64, _ `base_value`: Int64 = 10, _ `capitalize_hex`: Bool = false) -> GodotString {
         var a0 = `number`
         var a1 = `base_value`
         var a2 = `capitalize_hex` ? UInt8(1) : UInt8(0)
@@ -1061,7 +1061,7 @@ extension GodotString {
         })
     }
     nonisolated(unsafe) private static let builtin_humanize_size = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING, makeName("humanize_size"), 897497541)!
-    public static func `humanize_size`(_ `size`: Int64) -> GodotString {
+    public static func `humanizeSize`(_ `size`: Int64) -> GodotString {
         var a0 = `size`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1091,7 +1091,7 @@ extension Vector2 {
         return result
     }
     nonisolated(unsafe) private static let builtin_angle_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("angle_to"), 3819070308)!
-    public func `angle_to`(_ `to`: Vector2) -> Double {
+    public func `angleTo`(_ `to`: Vector2) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1100,7 +1100,7 @@ extension Vector2 {
         return result
     }
     nonisolated(unsafe) private static let builtin_angle_to_point = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("angle_to_point"), 3819070308)!
-    public func `angle_to_point`(_ `to`: Vector2) -> Double {
+    public func `angleToPoint`(_ `to`: Vector2) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1109,7 +1109,7 @@ extension Vector2 {
         return result
     }
     nonisolated(unsafe) private static let builtin_direction_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("direction_to"), 2026743667)!
-    public func `direction_to`(_ `to`: Vector2) -> Vector2 {
+    public func `directionTo`(_ `to`: Vector2) -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `to`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1118,20 +1118,20 @@ extension Vector2 {
             return result.baseAddress!.move()
         }
     }
-    @inlinable public func `distance_to`(_ `to`: Vector2) -> Double {
+    @inlinable public func `distanceTo`(_ `to`: Vector2) -> Double {
         return (self - `to`).length()
     }
-    @inlinable public func `distance_squared_to`(_ `to`: Vector2) -> Double {
-        return (self - `to`).length_squared()
+    @inlinable public func `distanceSquaredTo`(_ `to`: Vector2) -> Double {
+        return (self - `to`).lengthSquared()
     }
     @inlinable public func `length`() -> Double {
-        return Double(Float(length_squared()).squareRoot())
+        return Double(Float(lengthSquared()).squareRoot())
     }
-    @inlinable public func `length_squared`() -> Double {
+    @inlinable public func `lengthSquared`() -> Double {
         return dot(self)
     }
     nonisolated(unsafe) private static let builtin_limit_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("limit_length"), 2544004089)!
-    public func `limit_length`(_ `length`: Double = 1.0) -> Vector2 {
+    public func `limitLength`(_ `length`: Double = 1.0) -> Vector2 {
         var a0 = `length`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1149,13 +1149,13 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_is_normalized = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("is_normalized"), 3918633141)!
-    public func `is_normalized`() -> Bool {
+    public func `isNormalized`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_normalized(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("is_equal_approx"), 3190634762)!
-    public func `is_equal_approx`(_ `to`: Vector2) -> Bool {
+    public func `isEqualApprox`(_ `to`: Vector2) -> Bool {
         var result: UInt8 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1164,13 +1164,13 @@ extension Vector2 {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_zero_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("is_zero_approx"), 3918633141)!
-    public func `is_zero_approx`() -> Bool {
+    public func `isZeroApprox`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_zero_approx(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -1232,7 +1232,7 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("cubic_interpolate"), 193522989)!
-    public func `cubic_interpolate`(_ `b`: Vector2, _ `pre_a`: Vector2, _ `post_b`: Vector2, _ `weight`: Double) -> Vector2 {
+    public func `cubicInterpolate`(_ `b`: Vector2, _ `pre_a`: Vector2, _ `post_b`: Vector2, _ `weight`: Double) -> Vector2 {
         var a3 = `weight`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `b`.withStorage { p0 in
@@ -1251,7 +1251,7 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate_in_time = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("cubic_interpolate_in_time"), 1957055074)!
-    public func `cubic_interpolate_in_time`(_ `b`: Vector2, _ `pre_a`: Vector2, _ `post_b`: Vector2, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector2 {
+    public func `cubicInterpolateInTime`(_ `b`: Vector2, _ `pre_a`: Vector2, _ `post_b`: Vector2, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector2 {
         var a3 = `weight`
         var a4 = `b_t`
         var a5 = `pre_a_t`
@@ -1279,7 +1279,7 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_bezier_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("bezier_interpolate"), 193522989)!
-    public func `bezier_interpolate`(_ `control_1`: Vector2, _ `control_2`: Vector2, _ `end`: Vector2, _ `t`: Double) -> Vector2 {
+    public func `bezierInterpolate`(_ `control_1`: Vector2, _ `control_2`: Vector2, _ `end`: Vector2, _ `t`: Double) -> Vector2 {
         var a3 = `t`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `control_1`.withStorage { p0 in
@@ -1298,7 +1298,7 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_bezier_derivative = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("bezier_derivative"), 193522989)!
-    public func `bezier_derivative`(_ `control_1`: Vector2, _ `control_2`: Vector2, _ `end`: Vector2, _ `t`: Double) -> Vector2 {
+    public func `bezierDerivative`(_ `control_1`: Vector2, _ `control_2`: Vector2, _ `end`: Vector2, _ `t`: Double) -> Vector2 {
         var a3 = `t`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `control_1`.withStorage { p0 in
@@ -1317,19 +1317,19 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_move_toward = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("move_toward"), 4250033116)!
-    public func `move_toward`(_ `to`: Vector2, _ `delta`: Double) -> Vector2 {
+    public func `moveToward`(_ `to`: Vector2, _ `delta`: Double) -> Vector2 {
         var a1 = `delta`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `to`.withStorage { p0 in
@@ -1538,7 +1538,7 @@ extension Vector2 {
         }
     }
     nonisolated(unsafe) private static let builtin_from_angle = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2, makeName("from_angle"), 889263119)!
-    public static func `from_angle`(_ `angle`: Double) -> Vector2 {
+    public static func `fromAngle`(_ `angle`: Double) -> Vector2 {
         var a0 = `angle`
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1573,19 +1573,19 @@ extension Vector2i {
         return result
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2I, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2I, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2I, makeName("distance_to"), 707501214)!
-    public func `distance_to`(_ `to`: Vector2i) -> Double {
+    public func `distanceTo`(_ `to`: Vector2i) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1594,7 +1594,7 @@ extension Vector2i {
         return result
     }
     nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2I, makeName("distance_squared_to"), 1130029528)!
-    public func `distance_squared_to`(_ `to`: Vector2i) -> Int64 {
+    public func `distanceSquaredTo`(_ `to`: Vector2i) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1609,7 +1609,7 @@ extension Vector2i {
         return result
     }
     nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR2I, makeName("length_squared"), 3173160232)!
-    public func `length_squared`() -> Int64 {
+    public func `lengthSquared`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -1761,26 +1761,26 @@ extension Rect2 {
         })
     }
     nonisolated(unsafe) private static let builtin_get_center = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("get_center"), 2428350749)!
-    public func `get_center`() -> Vector2 {
+    public func `getCenter`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_center(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_area = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("get_area"), 466405837)!
-    public func `get_area`() -> Double {
+    public func `getArea`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_area(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_has_area = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("has_area"), 3918633141)!
-    public func `has_area`() -> Bool {
+    public func `hasArea`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_has_area(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_has_point = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("has_point"), 3190634762)!
-    public func `has_point`(_ `point`: Vector2) -> Bool {
+    public func `hasPoint`(_ `point`: Vector2) -> Bool {
         var result: UInt8 = 0
         `point`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1789,7 +1789,7 @@ extension Rect2 {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("is_equal_approx"), 1908192260)!
-    public func `is_equal_approx`(_ `rect`: Rect2) -> Bool {
+    public func `isEqualApprox`(_ `rect`: Rect2) -> Bool {
         var result: UInt8 = 0
         `rect`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1798,7 +1798,7 @@ extension Rect2 {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -1857,7 +1857,7 @@ extension Rect2 {
         }
     }
     nonisolated(unsafe) private static let builtin_get_support = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("get_support"), 2026743667)!
-    public func `get_support`(_ `direction`: Vector2) -> Vector2 {
+    public func `getSupport`(_ `direction`: Vector2) -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `direction`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1878,7 +1878,7 @@ extension Rect2 {
         }
     }
     nonisolated(unsafe) private static let builtin_grow_side = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("grow_side"), 4177736158)!
-    public func `grow_side`(_ `side`: Int64, _ `amount`: Double) -> Rect2 {
+    public func `growSide`(_ `side`: Int64, _ `amount`: Double) -> Rect2 {
         var a0 = `side`
         var a1 = `amount`
         return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -1894,7 +1894,7 @@ extension Rect2 {
         }
     }
     nonisolated(unsafe) private static let builtin_grow_individual = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2, makeName("grow_individual"), 3203390369)!
-    public func `grow_individual`(_ `left`: Double, _ `top`: Double, _ `right`: Double, _ `bottom`: Double) -> Rect2 {
+    public func `growIndividual`(_ `left`: Double, _ `top`: Double, _ `right`: Double, _ `bottom`: Double) -> Rect2 {
         var a0 = `left`
         var a1 = `top`
         var a2 = `right`
@@ -1962,26 +1962,26 @@ extension Rect2i {
         })
     }
     nonisolated(unsafe) private static let builtin_get_center = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("get_center"), 3444277866)!
-    public func `get_center`() -> Vector2i {
+    public func `getCenter`() -> Vector2i {
         return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_center(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_area = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("get_area"), 3173160232)!
-    public func `get_area`() -> Int64 {
+    public func `getArea`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_area(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_has_area = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("has_area"), 3918633141)!
-    public func `has_area`() -> Bool {
+    public func `hasArea`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_has_area(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_has_point = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("has_point"), 328189994)!
-    public func `has_point`(_ `point`: Vector2i) -> Bool {
+    public func `hasPoint`(_ `point`: Vector2i) -> Bool {
         var result: UInt8 = 0
         `point`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2049,7 +2049,7 @@ extension Rect2i {
         }
     }
     nonisolated(unsafe) private static let builtin_grow_side = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("grow_side"), 3191154199)!
-    public func `grow_side`(_ `side`: Int64, _ `amount`: Int64) -> Rect2i {
+    public func `growSide`(_ `side`: Int64, _ `amount`: Int64) -> Rect2i {
         var a0 = `side`
         var a1 = `amount`
         return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
@@ -2065,7 +2065,7 @@ extension Rect2i {
         }
     }
     nonisolated(unsafe) private static let builtin_grow_individual = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RECT2I, makeName("grow_individual"), 1893743416)!
-    public func `grow_individual`(_ `left`: Int64, _ `top`: Int64, _ `right`: Int64, _ `bottom`: Int64) -> Rect2i {
+    public func `growIndividual`(_ `left`: Int64, _ `top`: Int64, _ `right`: Int64, _ `bottom`: Int64) -> Rect2i {
         var a0 = `left`
         var a1 = `top`
         var a2 = `right`
@@ -2108,19 +2108,19 @@ extension Vector3 {
         })
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_angle_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("angle_to"), 1047977935)!
-    public func `angle_to`(_ `to`: Vector3) -> Double {
+    public func `angleTo`(_ `to`: Vector3) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2129,7 +2129,7 @@ extension Vector3 {
         return result
     }
     nonisolated(unsafe) private static let builtin_signed_angle_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("signed_angle_to"), 2781412522)!
-    public func `signed_angle_to`(_ `to`: Vector3, _ `axis`: Vector3) -> Double {
+    public func `signedAngleTo`(_ `to`: Vector3, _ `axis`: Vector3) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             `axis`.withStorage { p1 in
@@ -2142,7 +2142,7 @@ extension Vector3 {
         return result
     }
     nonisolated(unsafe) private static let builtin_direction_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("direction_to"), 2923479887)!
-    public func `direction_to`(_ `to`: Vector3) -> Vector3 {
+    public func `directionTo`(_ `to`: Vector3) -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `to`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2151,20 +2151,20 @@ extension Vector3 {
             return result.baseAddress!.move()
         }
     }
-    @inlinable public func `distance_to`(_ `to`: Vector3) -> Double {
+    @inlinable public func `distanceTo`(_ `to`: Vector3) -> Double {
         return (self - `to`).length()
     }
-    @inlinable public func `distance_squared_to`(_ `to`: Vector3) -> Double {
-        return (self - `to`).length_squared()
+    @inlinable public func `distanceSquaredTo`(_ `to`: Vector3) -> Double {
+        return (self - `to`).lengthSquared()
     }
     @inlinable public func `length`() -> Double {
-        return Double(Float(length_squared()).squareRoot())
+        return Double(Float(lengthSquared()).squareRoot())
     }
-    @inlinable public func `length_squared`() -> Double {
+    @inlinable public func `lengthSquared`() -> Double {
         return dot(self)
     }
     nonisolated(unsafe) private static let builtin_limit_length = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("limit_length"), 514930144)!
-    public func `limit_length`(_ `length`: Double = 1.0) -> Vector3 {
+    public func `limitLength`(_ `length`: Double = 1.0) -> Vector3 {
         var a0 = `length`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -2182,13 +2182,13 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_is_normalized = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("is_normalized"), 3918633141)!
-    public func `is_normalized`() -> Bool {
+    public func `isNormalized`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_normalized(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("is_equal_approx"), 1749054343)!
-    public func `is_equal_approx`(_ `to`: Vector3) -> Bool {
+    public func `isEqualApprox`(_ `to`: Vector3) -> Bool {
         var result: UInt8 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2197,13 +2197,13 @@ extension Vector3 {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_zero_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("is_zero_approx"), 3918633141)!
-    public func `is_zero_approx`() -> Bool {
+    public func `isZeroApprox`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_zero_approx(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -2300,7 +2300,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("cubic_interpolate"), 2597922253)!
-    public func `cubic_interpolate`(_ `b`: Vector3, _ `pre_a`: Vector3, _ `post_b`: Vector3, _ `weight`: Double) -> Vector3 {
+    public func `cubicInterpolate`(_ `b`: Vector3, _ `pre_a`: Vector3, _ `post_b`: Vector3, _ `weight`: Double) -> Vector3 {
         var a3 = `weight`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `b`.withStorage { p0 in
@@ -2319,7 +2319,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate_in_time = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("cubic_interpolate_in_time"), 3256682901)!
-    public func `cubic_interpolate_in_time`(_ `b`: Vector3, _ `pre_a`: Vector3, _ `post_b`: Vector3, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector3 {
+    public func `cubicInterpolateInTime`(_ `b`: Vector3, _ `pre_a`: Vector3, _ `post_b`: Vector3, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector3 {
         var a3 = `weight`
         var a4 = `b_t`
         var a5 = `pre_a_t`
@@ -2347,7 +2347,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_bezier_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("bezier_interpolate"), 2597922253)!
-    public func `bezier_interpolate`(_ `control_1`: Vector3, _ `control_2`: Vector3, _ `end`: Vector3, _ `t`: Double) -> Vector3 {
+    public func `bezierInterpolate`(_ `control_1`: Vector3, _ `control_2`: Vector3, _ `end`: Vector3, _ `t`: Double) -> Vector3 {
         var a3 = `t`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `control_1`.withStorage { p0 in
@@ -2366,7 +2366,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_bezier_derivative = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("bezier_derivative"), 2597922253)!
-    public func `bezier_derivative`(_ `control_1`: Vector3, _ `control_2`: Vector3, _ `end`: Vector3, _ `t`: Double) -> Vector3 {
+    public func `bezierDerivative`(_ `control_1`: Vector3, _ `control_2`: Vector3, _ `end`: Vector3, _ `t`: Double) -> Vector3 {
         var a3 = `t`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `control_1`.withStorage { p0 in
@@ -2385,7 +2385,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_move_toward = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("move_toward"), 1682608829)!
-    public func `move_toward`(_ `to`: Vector3, _ `delta`: Double) -> Vector3 {
+    public func `moveToward`(_ `to`: Vector3, _ `delta`: Double) -> Vector3 {
         var a1 = `delta`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `to`.withStorage { p0 in
@@ -2519,7 +2519,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_octahedron_encode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("octahedron_encode"), 2428350749)!
-    public func `octahedron_encode`() -> Vector2 {
+    public func `octahedronEncode`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_octahedron_encode(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
@@ -2568,7 +2568,7 @@ extension Vector3 {
         }
     }
     nonisolated(unsafe) private static let builtin_octahedron_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3, makeName("octahedron_decode"), 3991820552)!
-    public static func `octahedron_decode`(_ `uv`: Vector2) -> Vector3 {
+    public static func `octahedronDecode`(_ `uv`: Vector2) -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `uv`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2597,19 +2597,19 @@ extension Vector3i {
         self.`z` = Int32(truncatingIfNeeded: `z`)
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3I, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3I, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3I, makeName("distance_to"), 1975170430)!
-    public func `distance_to`(_ `to`: Vector3i) -> Double {
+    public func `distanceTo`(_ `to`: Vector3i) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2618,7 +2618,7 @@ extension Vector3i {
         return result
     }
     nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3I, makeName("distance_squared_to"), 2947717320)!
-    public func `distance_squared_to`(_ `to`: Vector3i) -> Int64 {
+    public func `distanceSquaredTo`(_ `to`: Vector3i) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2633,7 +2633,7 @@ extension Vector3i {
         return result
     }
     nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR3I, makeName("length_squared"), 3173160232)!
-    public func `length_squared`() -> Int64 {
+    public func `lengthSquared`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -2806,34 +2806,34 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_affine_inverse = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("affine_inverse"), 1420440541)!
-    public func `affine_inverse`() -> Transform2D {
+    public func `affineInverse`() -> Transform2D {
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             withStorage { base in Self.builtin_affine_inverse(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_rotation = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("get_rotation"), 466405837)!
-    public func `get_rotation`() -> Double {
+    public func `getRotation`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_rotation(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_origin = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("get_origin"), 2428350749)!
-    public func `get_origin`() -> Vector2 {
+    public func `getOrigin`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_origin(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_scale = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("get_scale"), 2428350749)!
-    public func `get_scale`() -> Vector2 {
+    public func `getScale`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_scale(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_skew = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("get_skew"), 466405837)!
-    public func `get_skew`() -> Double {
+    public func `getSkew`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_skew(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -2857,7 +2857,7 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_rotated_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("rotated_local"), 729597514)!
-    public func `rotated_local`(_ `angle`: Double) -> Transform2D {
+    public func `rotatedLocal`(_ `angle`: Double) -> Transform2D {
         var a0 = `angle`
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -2878,7 +2878,7 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_scaled_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("scaled_local"), 1446323263)!
-    public func `scaled_local`(_ `scale`: Vector2) -> Transform2D {
+    public func `scaledLocal`(_ `scale`: Vector2) -> Transform2D {
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             `scale`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2898,7 +2898,7 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_translated_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("translated_local"), 1446323263)!
-    public func `translated_local`(_ `offset`: Vector2) -> Transform2D {
+    public func `translatedLocal`(_ `offset`: Vector2) -> Transform2D {
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             `offset`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2914,7 +2914,7 @@ extension Transform2D {
         return result
     }
     nonisolated(unsafe) private static let builtin_basis_xform = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("basis_xform"), 2026743667)!
-    public func `basis_xform`(_ `v`: Vector2) -> Vector2 {
+    public func `basisXform`(_ `v`: Vector2) -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `v`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2924,7 +2924,7 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_basis_xform_inv = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("basis_xform_inv"), 2026743667)!
-    public func `basis_xform_inv`(_ `v`: Vector2) -> Vector2 {
+    public func `basisXformInv`(_ `v`: Vector2) -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             `v`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2934,7 +2934,7 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_interpolate_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("interpolate_with"), 359399686)!
-    public func `interpolate_with`(_ `xform`: Transform2D, _ `weight`: Double) -> Transform2D {
+    public func `interpolateWith`(_ `xform`: Transform2D, _ `weight`: Double) -> Transform2D {
         var a1 = `weight`
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             `xform`.withStorage { p0 in
@@ -2949,13 +2949,13 @@ extension Transform2D {
         }
     }
     nonisolated(unsafe) private static let builtin_is_conformal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("is_conformal"), 3918633141)!
-    public func `is_conformal`() -> Bool {
+    public func `isConformal`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_conformal(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("is_equal_approx"), 3837431929)!
-    public func `is_equal_approx`(_ `xform`: Transform2D) -> Bool {
+    public func `isEqualApprox`(_ `xform`: Transform2D) -> Bool {
         var result: UInt8 = 0
         `xform`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -2964,13 +2964,13 @@ extension Transform2D {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_looking_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM2D, makeName("looking_at"), 1446323263)!
-    public func `looking_at`(_ `target`: Vector2 = Vector2(0, 0)) -> Transform2D {
+    public func `lookingAt`(_ `target`: Vector2 = Vector2(0, 0)) -> Transform2D {
         return withUnsafeTemporaryAllocation(of: Transform2D.self, capacity: 1) { result in
             `target`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3000,21 +3000,21 @@ extension Vector4 {
         self.`w` = Float(`w`)
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     @inlinable public func `length`() -> Double {
-        return Double(Float(length_squared()).squareRoot())
+        return Double(Float(lengthSquared()).squareRoot())
     }
-    @inlinable public func `length_squared`() -> Double {
+    @inlinable public func `lengthSquared`() -> Double {
         return dot(self)
     }
     nonisolated(unsafe) private static let builtin_abs = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("abs"), 80860099)!
@@ -3056,7 +3056,7 @@ extension Vector4 {
         return self + (`to` - self) * `weight`
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("cubic_interpolate"), 726768410)!
-    public func `cubic_interpolate`(_ `b`: Vector4, _ `pre_a`: Vector4, _ `post_b`: Vector4, _ `weight`: Double) -> Vector4 {
+    public func `cubicInterpolate`(_ `b`: Vector4, _ `pre_a`: Vector4, _ `post_b`: Vector4, _ `weight`: Double) -> Vector4 {
         var a3 = `weight`
         return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
             `b`.withStorage { p0 in
@@ -3075,7 +3075,7 @@ extension Vector4 {
         }
     }
     nonisolated(unsafe) private static let builtin_cubic_interpolate_in_time = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("cubic_interpolate_in_time"), 681631873)!
-    public func `cubic_interpolate_in_time`(_ `b`: Vector4, _ `pre_a`: Vector4, _ `post_b`: Vector4, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector4 {
+    public func `cubicInterpolateInTime`(_ `b`: Vector4, _ `pre_a`: Vector4, _ `post_b`: Vector4, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Vector4 {
         var a3 = `weight`
         var a4 = `b_t`
         var a5 = `pre_a_t`
@@ -3182,13 +3182,13 @@ extension Vector4 {
         }
     }
     nonisolated(unsafe) private static let builtin_is_normalized = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("is_normalized"), 3918633141)!
-    public func `is_normalized`() -> Bool {
+    public func `isNormalized`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_normalized(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_direction_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("direction_to"), 2031281584)!
-    public func `direction_to`(_ `to`: Vector4) -> Vector4 {
+    public func `directionTo`(_ `to`: Vector4) -> Vector4 {
         return withUnsafeTemporaryAllocation(of: Vector4.self, capacity: 1) { result in
             `to`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3197,11 +3197,11 @@ extension Vector4 {
             return result.baseAddress!.move()
         }
     }
-    @inlinable public func `distance_to`(_ `to`: Vector4) -> Double {
+    @inlinable public func `distanceTo`(_ `to`: Vector4) -> Double {
         return (self - `to`).length()
     }
-    @inlinable public func `distance_squared_to`(_ `to`: Vector4) -> Double {
-        return (self - `to`).length_squared()
+    @inlinable public func `distanceSquaredTo`(_ `to`: Vector4) -> Double {
+        return (self - `to`).lengthSquared()
     }
     @inlinable public func `dot`(_ `with`: Vector4) -> Double {
         return Double(x * `with`.x + y * `with`.y + z * `with`.z + w * `with`.w)
@@ -3214,7 +3214,7 @@ extension Vector4 {
         }
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("is_equal_approx"), 88913544)!
-    public func `is_equal_approx`(_ `to`: Vector4) -> Bool {
+    public func `isEqualApprox`(_ `to`: Vector4) -> Bool {
         var result: UInt8 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3223,13 +3223,13 @@ extension Vector4 {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_zero_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("is_zero_approx"), 3918633141)!
-    public func `is_zero_approx`() -> Bool {
+    public func `isZeroApprox`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_zero_approx(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -3297,13 +3297,13 @@ extension Vector4i {
         self.`w` = Int32(truncatingIfNeeded: `w`)
     }
     nonisolated(unsafe) private static let builtin_min_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4I, makeName("min_axis_index"), 3173160232)!
-    public func `min_axis_index`() -> Int64 {
+    public func `minAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_min_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_max_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4I, makeName("max_axis_index"), 3173160232)!
-    public func `max_axis_index`() -> Int64 {
+    public func `maxAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_max_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -3315,7 +3315,7 @@ extension Vector4i {
         return result
     }
     nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4I, makeName("length_squared"), 3173160232)!
-    public func `length_squared`() -> Int64 {
+    public func `lengthSquared`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -3428,7 +3428,7 @@ extension Vector4i {
         }
     }
     nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4I, makeName("distance_to"), 3446086573)!
-    public func `distance_to`(_ `to`: Vector4i) -> Double {
+    public func `distanceTo`(_ `to`: Vector4i) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3437,7 +3437,7 @@ extension Vector4i {
         return result
     }
     nonisolated(unsafe) private static let builtin_distance_squared_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_VECTOR4I, makeName("distance_squared_to"), 346708794)!
-    public func `distance_squared_to`(_ `to`: Vector4i) -> Int64 {
+    public func `distanceSquaredTo`(_ `to`: Vector4i) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3530,14 +3530,14 @@ extension Plane {
         }
     }
     nonisolated(unsafe) private static let builtin_get_center = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("get_center"), 1776574132)!
-    public func `get_center`() -> Vector3 {
+    public func `getCenter`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_center(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("is_equal_approx"), 1150170233)!
-    public func `is_equal_approx`(_ `to_plane`: Plane) -> Bool {
+    public func `isEqualApprox`(_ `to_plane`: Plane) -> Bool {
         var result: UInt8 = 0
         `to_plane`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3546,13 +3546,13 @@ extension Plane {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_point_over = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("is_point_over"), 1749054343)!
-    public func `is_point_over`(_ `point`: Vector3) -> Bool {
+    public func `isPointOver`(_ `point`: Vector3) -> Bool {
         var result: UInt8 = 0
         `point`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3561,7 +3561,7 @@ extension Plane {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_distance_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("distance_to"), 1047977935)!
-    public func `distance_to`(_ `point`: Vector3) -> Double {
+    public func `distanceTo`(_ `point`: Vector3) -> Double {
         var result: Double = 0
         `point`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3570,7 +3570,7 @@ extension Plane {
         return result
     }
     nonisolated(unsafe) private static let builtin_has_point = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("has_point"), 1258189072)!
-    public func `has_point`(_ `point`: Vector3, _ `tolerance`: Double = 1e-05) -> Bool {
+    public func `hasPoint`(_ `point`: Vector3, _ `tolerance`: Double = 1e-05) -> Bool {
         var a1 = `tolerance`
         var result: UInt8 = 0
         `point`.withStorage { p0 in
@@ -3594,7 +3594,7 @@ extension Plane {
         }
     }
     nonisolated(unsafe) private static let builtin_intersect_3 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("intersect_3"), 2012052692)!
-    public func `intersect_3`(_ `b`: Plane, _ `c`: Plane) -> GodotVariant {
+    public func `intersect3`(_ `b`: Plane, _ `c`: Plane) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `b`.withStorage { p0 in
                 `c`.withStorage { p1 in
@@ -3607,7 +3607,7 @@ extension Plane {
         })
     }
     nonisolated(unsafe) private static let builtin_intersects_ray = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("intersects_ray"), 2048133369)!
-    public func `intersects_ray`(_ `from`: Vector3, _ `dir`: Vector3) -> GodotVariant {
+    public func `intersectsRay`(_ `from`: Vector3, _ `dir`: Vector3) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `from`.withStorage { p0 in
                 `dir`.withStorage { p1 in
@@ -3620,7 +3620,7 @@ extension Plane {
         })
     }
     nonisolated(unsafe) private static let builtin_intersects_segment = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PLANE, makeName("intersects_segment"), 2048133369)!
-    public func `intersects_segment`(_ `from`: Vector3, _ `to`: Vector3) -> GodotVariant {
+    public func `intersectsSegment`(_ `from`: Vector3, _ `to`: Vector3) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `from`.withStorage { p0 in
                 `to`.withStorage { p1 in
@@ -3686,7 +3686,7 @@ extension Quaternion {
         return result
     }
     nonisolated(unsafe) private static let builtin_length_squared = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("length_squared"), 466405837)!
-    public func `length_squared`() -> Double {
+    public func `lengthSquared`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_length_squared(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -3699,13 +3699,13 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_is_normalized = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("is_normalized"), 3918633141)!
-    public func `is_normalized`() -> Bool {
+    public func `isNormalized`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_normalized(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("is_equal_approx"), 1682156903)!
-    public func `is_equal_approx`(_ `to`: Quaternion) -> Bool {
+    public func `isEqualApprox`(_ `to`: Quaternion) -> Bool {
         var result: UInt8 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3714,7 +3714,7 @@ extension Quaternion {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -3741,7 +3741,7 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_angle_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("angle_to"), 3244682419)!
-    public func `angle_to`(_ `to`: Quaternion) -> Double {
+    public func `angleTo`(_ `to`: Quaternion) -> Double {
         var result: Double = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3789,7 +3789,7 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_spherical_cubic_interpolate = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("spherical_cubic_interpolate"), 2150967576)!
-    public func `spherical_cubic_interpolate`(_ `b`: Quaternion, _ `pre_a`: Quaternion, _ `post_b`: Quaternion, _ `weight`: Double) -> Quaternion {
+    public func `sphericalCubicInterpolate`(_ `b`: Quaternion, _ `pre_a`: Quaternion, _ `post_b`: Quaternion, _ `weight`: Double) -> Quaternion {
         var a3 = `weight`
         return withUnsafeTemporaryAllocation(of: Quaternion.self, capacity: 1) { result in
             `b`.withStorage { p0 in
@@ -3808,7 +3808,7 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_spherical_cubic_interpolate_in_time = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("spherical_cubic_interpolate_in_time"), 1436023539)!
-    public func `spherical_cubic_interpolate_in_time`(_ `b`: Quaternion, _ `pre_a`: Quaternion, _ `post_b`: Quaternion, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Quaternion {
+    public func `sphericalCubicInterpolateInTime`(_ `b`: Quaternion, _ `pre_a`: Quaternion, _ `post_b`: Quaternion, _ `weight`: Double, _ `b_t`: Double, _ `pre_a_t`: Double, _ `post_b_t`: Double) -> Quaternion {
         var a3 = `weight`
         var a4 = `b_t`
         var a5 = `pre_a_t`
@@ -3836,7 +3836,7 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_get_euler = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("get_euler"), 1394941017)!
-    public func `get_euler`(_ `order`: Int64 = 2) -> Vector3 {
+    public func `getEuler`(_ `order`: Int64 = 2) -> Vector3 {
         var a0 = `order`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -3847,7 +3847,7 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_from_euler = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("from_euler"), 4053467903)!
-    public static func `from_euler`(_ `euler`: Vector3) -> Quaternion {
+    public static func `fromEuler`(_ `euler`: Vector3) -> Quaternion {
         return withUnsafeTemporaryAllocation(of: Quaternion.self, capacity: 1) { result in
             `euler`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3857,14 +3857,14 @@ extension Quaternion {
         }
     }
     nonisolated(unsafe) private static let builtin_get_axis = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("get_axis"), 1776574132)!
-    public func `get_axis`() -> Vector3 {
+    public func `getAxis`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_axis(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_angle = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_QUATERNION, makeName("get_angle"), 466405837)!
-    public func `get_angle`() -> Double {
+    public func `getAngle`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_angle(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -3886,32 +3886,32 @@ extension AABB {
         }
     }
     nonisolated(unsafe) private static let builtin_get_center = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_center"), 1776574132)!
-    public func `get_center`() -> Vector3 {
+    public func `getCenter`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_center(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_volume = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_volume"), 466405837)!
-    public func `get_volume`() -> Double {
+    public func `getVolume`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_volume(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_has_volume = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("has_volume"), 3918633141)!
-    public func `has_volume`() -> Bool {
+    public func `hasVolume`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_has_volume(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_has_surface = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("has_surface"), 3918633141)!
-    public func `has_surface`() -> Bool {
+    public func `hasSurface`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_has_surface(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_has_point = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("has_point"), 1749054343)!
-    public func `has_point`(_ `point`: Vector3) -> Bool {
+    public func `hasPoint`(_ `point`: Vector3) -> Bool {
         var result: UInt8 = 0
         `point`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3920,7 +3920,7 @@ extension AABB {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("is_equal_approx"), 299946684)!
-    public func `is_equal_approx`(_ `aabb`: AABB) -> Bool {
+    public func `isEqualApprox`(_ `aabb`: AABB) -> Bool {
         var result: UInt8 = 0
         `aabb`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -3929,7 +3929,7 @@ extension AABB {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -3953,7 +3953,7 @@ extension AABB {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_intersects_plane = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("intersects_plane"), 1150170233)!
-    public func `intersects_plane`(_ `plane`: Plane) -> Bool {
+    public func `intersectsPlane`(_ `plane`: Plane) -> Bool {
         var result: UInt8 = 0
         `plane`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4003,7 +4003,7 @@ extension AABB {
         }
     }
     nonisolated(unsafe) private static let builtin_get_support = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_support"), 2923479887)!
-    public func `get_support`(_ `direction`: Vector3) -> Vector3 {
+    public func `getSupport`(_ `direction`: Vector3) -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             `direction`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4013,45 +4013,45 @@ extension AABB {
         }
     }
     nonisolated(unsafe) private static let builtin_get_longest_axis = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_longest_axis"), 1776574132)!
-    public func `get_longest_axis`() -> Vector3 {
+    public func `getLongestAxis`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_longest_axis(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_longest_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_longest_axis_index"), 3173160232)!
-    public func `get_longest_axis_index`() -> Int64 {
+    public func `getLongestAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_longest_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_longest_axis_size = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_longest_axis_size"), 466405837)!
-    public func `get_longest_axis_size`() -> Double {
+    public func `getLongestAxisSize`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_longest_axis_size(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_shortest_axis = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_shortest_axis"), 1776574132)!
-    public func `get_shortest_axis`() -> Vector3 {
+    public func `getShortestAxis`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_shortest_axis(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_shortest_axis_index = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_shortest_axis_index"), 3173160232)!
-    public func `get_shortest_axis_index`() -> Int64 {
+    public func `getShortestAxisIndex`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_shortest_axis_index(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_shortest_axis_size = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_shortest_axis_size"), 466405837)!
-    public func `get_shortest_axis_size`() -> Double {
+    public func `getShortestAxisSize`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_shortest_axis_size(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_endpoint = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("get_endpoint"), 1394941017)!
-    public func `get_endpoint`(_ `idx`: Int64) -> Vector3 {
+    public func `getEndpoint`(_ `idx`: Int64) -> Vector3 {
         var a0 = `idx`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -4062,7 +4062,7 @@ extension AABB {
         }
     }
     nonisolated(unsafe) private static let builtin_intersects_segment = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("intersects_segment"), 2048133369)!
-    public func `intersects_segment`(_ `from`: Vector3, _ `to`: Vector3) -> GodotVariant {
+    public func `intersectsSegment`(_ `from`: Vector3, _ `to`: Vector3) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `from`.withStorage { p0 in
                 `to`.withStorage { p1 in
@@ -4075,7 +4075,7 @@ extension AABB {
         })
     }
     nonisolated(unsafe) private static let builtin_intersects_ray = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_AABB, makeName("intersects_ray"), 2048133369)!
-    public func `intersects_ray`(_ `from`: Vector3, _ `dir`: Vector3) -> GodotVariant {
+    public func `intersectsRay`(_ `from`: Vector3, _ `dir`: Vector3) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `from`.withStorage { p0 in
                 `dir`.withStorage { p1 in
@@ -4183,7 +4183,7 @@ extension Basis {
         }
     }
     nonisolated(unsafe) private static let builtin_scaled_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("scaled_local"), 3934786792)!
-    public func `scaled_local`(_ `scale`: Vector3) -> Basis {
+    public func `scaledLocal`(_ `scale`: Vector3) -> Basis {
         return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
             `scale`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4193,14 +4193,14 @@ extension Basis {
         }
     }
     nonisolated(unsafe) private static let builtin_get_scale = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("get_scale"), 1776574132)!
-    public func `get_scale`() -> Vector3 {
+    public func `getScale`() -> Vector3 {
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_scale(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_euler = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("get_euler"), 1394941017)!
-    public func `get_euler`(_ `order`: Int64 = 2) -> Vector3 {
+    public func `getEuler`(_ `order`: Int64 = 2) -> Vector3 {
         var a0 = `order`
         return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -4253,13 +4253,13 @@ extension Basis {
         }
     }
     nonisolated(unsafe) private static let builtin_is_conformal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("is_conformal"), 3918633141)!
-    public func `is_conformal`() -> Bool {
+    public func `isConformal`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_conformal(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("is_equal_approx"), 3165333982)!
-    public func `is_equal_approx`(_ `b`: Basis) -> Bool {
+    public func `isEqualApprox`(_ `b`: Basis) -> Bool {
         var result: UInt8 = 0
         `b`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4268,26 +4268,26 @@ extension Basis {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_orthonormal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("is_orthonormal"), 3918633141)!
-    public func `is_orthonormal`() -> Bool {
+    public func `isOrthonormal`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_orthonormal(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_rotation_quaternion = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("get_rotation_quaternion"), 4274879941)!
-    public func `get_rotation_quaternion`() -> Quaternion {
+    public func `getRotationQuaternion`() -> Quaternion {
         return withUnsafeTemporaryAllocation(of: Quaternion.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_rotation_quaternion(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_looking_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("looking_at"), 3728732505)!
-    public static func `looking_at`(_ `target`: Vector3, _ `up`: Vector3 = Vector3(0, 1, 0), _ `use_model_front`: Bool = false) -> Basis {
+    public static func `lookingAt`(_ `target`: Vector3, _ `up`: Vector3 = Vector3(0, 1, 0), _ `use_model_front`: Bool = false) -> Basis {
         var a2 = `use_model_front` ? UInt8(1) : UInt8(0)
         return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
             `target`.withStorage { p0 in
@@ -4304,7 +4304,7 @@ extension Basis {
         }
     }
     nonisolated(unsafe) private static let builtin_from_scale = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("from_scale"), 3703240166)!
-    public static func `from_scale`(_ `scale`: Vector3) -> Basis {
+    public static func `fromScale`(_ `scale`: Vector3) -> Basis {
         return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
             `scale`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4314,7 +4314,7 @@ extension Basis {
         }
     }
     nonisolated(unsafe) private static let builtin_from_euler = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_BASIS, makeName("from_euler"), 2802321791)!
-    public static func `from_euler`(_ `euler`: Vector3, _ `order`: Int64 = 2) -> Basis {
+    public static func `fromEuler`(_ `euler`: Vector3, _ `order`: Int64 = 2) -> Basis {
         var a1 = `order`
         return withUnsafeTemporaryAllocation(of: Basis.self, capacity: 1) { result in
             `euler`.withStorage { p0 in
@@ -4371,7 +4371,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_affine_inverse = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("affine_inverse"), 3816817146)!
-    public func `affine_inverse`() -> Transform3D {
+    public func `affineInverse`() -> Transform3D {
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             withStorage { base in Self.builtin_affine_inverse(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
@@ -4400,7 +4400,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_rotated_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("rotated_local"), 1563203923)!
-    public func `rotated_local`(_ `axis`: Vector3, _ `angle`: Double) -> Transform3D {
+    public func `rotatedLocal`(_ `axis`: Vector3, _ `angle`: Double) -> Transform3D {
         var a1 = `angle`
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             `axis`.withStorage { p0 in
@@ -4425,7 +4425,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_scaled_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("scaled_local"), 1405596198)!
-    public func `scaled_local`(_ `scale`: Vector3) -> Transform3D {
+    public func `scaledLocal`(_ `scale`: Vector3) -> Transform3D {
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             `scale`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4445,7 +4445,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_translated_local = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("translated_local"), 1405596198)!
-    public func `translated_local`(_ `offset`: Vector3) -> Transform3D {
+    public func `translatedLocal`(_ `offset`: Vector3) -> Transform3D {
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             `offset`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4455,7 +4455,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_looking_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("looking_at"), 90889270)!
-    public func `looking_at`(_ `target`: Vector3, _ `up`: Vector3 = Vector3(0, 1, 0), _ `use_model_front`: Bool = false) -> Transform3D {
+    public func `lookingAt`(_ `target`: Vector3, _ `up`: Vector3 = Vector3(0, 1, 0), _ `use_model_front`: Bool = false) -> Transform3D {
         var a2 = `use_model_front` ? UInt8(1) : UInt8(0)
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             `target`.withStorage { p0 in
@@ -4472,7 +4472,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_interpolate_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("interpolate_with"), 1786453358)!
-    public func `interpolate_with`(_ `xform`: Transform3D, _ `weight`: Double) -> Transform3D {
+    public func `interpolateWith`(_ `xform`: Transform3D, _ `weight`: Double) -> Transform3D {
         var a1 = `weight`
         return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
             `xform`.withStorage { p0 in
@@ -4487,7 +4487,7 @@ extension Transform3D {
         }
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("is_equal_approx"), 696001652)!
-    public func `is_equal_approx`(_ `xform`: Transform3D) -> Bool {
+    public func `isEqualApprox`(_ `xform`: Transform3D) -> Bool {
         var result: UInt8 = 0
         `xform`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4496,7 +4496,7 @@ extension Transform3D {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_finite = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_TRANSFORM3D, makeName("is_finite"), 3918633141)!
-    public func `is_finite`() -> Bool {
+    public func `isFinite`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_finite(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -4533,7 +4533,7 @@ extension Projection {
         })
     }
     nonisolated(unsafe) private static let builtin_create_depth_correction = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_depth_correction"), 1228516048)!
-    public static func `create_depth_correction`(_ `flip_y`: Bool) -> Projection {
+    public static func `createDepthCorrection`(_ `flip_y`: Bool) -> Projection {
         var a0 = `flip_y` ? UInt8(1) : UInt8(0)
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -4544,7 +4544,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_light_atlas_rect = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_light_atlas_rect"), 2654950662)!
-    public static func `create_light_atlas_rect`(_ `rect`: Rect2) -> Projection {
+    public static func `createLightAtlasRect`(_ `rect`: Rect2) -> Projection {
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             `rect`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4554,7 +4554,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_perspective = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_perspective"), 390915442)!
-    public static func `create_perspective`(_ `fovy`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
+    public static func `createPerspective`(_ `fovy`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
         var a0 = `fovy`
         var a1 = `aspect`
         var a2 = `z_near`
@@ -4579,7 +4579,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_perspective_hmd = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_perspective_hmd"), 2857674800)!
-    public static func `create_perspective_hmd`(_ `fovy`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool, _ `eye`: Int64, _ `intraocular_dist`: Double, _ `convergence_dist`: Double) -> Projection {
+    public static func `createPerspectiveHmd`(_ `fovy`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool, _ `eye`: Int64, _ `intraocular_dist`: Double, _ `convergence_dist`: Double) -> Projection {
         var a0 = `fovy`
         var a1 = `aspect`
         var a2 = `z_near`
@@ -4613,7 +4613,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_for_hmd = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_for_hmd"), 4184144994)!
-    public static func `create_for_hmd`(_ `eye`: Int64, _ `aspect`: Double, _ `intraocular_dist`: Double, _ `display_width`: Double, _ `display_to_lens`: Double, _ `oversample`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
+    public static func `createForHmd`(_ `eye`: Int64, _ `aspect`: Double, _ `intraocular_dist`: Double, _ `display_width`: Double, _ `display_to_lens`: Double, _ `oversample`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
         var a0 = `eye`
         var a1 = `aspect`
         var a2 = `intraocular_dist`
@@ -4647,7 +4647,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_orthogonal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_orthogonal"), 3707929169)!
-    public static func `create_orthogonal`(_ `left`: Double, _ `right`: Double, _ `bottom`: Double, _ `top`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
+    public static func `createOrthogonal`(_ `left`: Double, _ `right`: Double, _ `bottom`: Double, _ `top`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
         var a0 = `left`
         var a1 = `right`
         var a2 = `bottom`
@@ -4675,7 +4675,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_orthogonal_aspect = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_orthogonal_aspect"), 390915442)!
-    public static func `create_orthogonal_aspect`(_ `size`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
+    public static func `createOrthogonalAspect`(_ `size`: Double, _ `aspect`: Double, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
         var a0 = `size`
         var a1 = `aspect`
         var a2 = `z_near`
@@ -4700,7 +4700,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_frustum = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_frustum"), 3707929169)!
-    public static func `create_frustum`(_ `left`: Double, _ `right`: Double, _ `bottom`: Double, _ `top`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
+    public static func `createFrustum`(_ `left`: Double, _ `right`: Double, _ `bottom`: Double, _ `top`: Double, _ `z_near`: Double, _ `z_far`: Double) -> Projection {
         var a0 = `left`
         var a1 = `right`
         var a2 = `bottom`
@@ -4728,7 +4728,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_frustum_aspect = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_frustum_aspect"), 1535076251)!
-    public static func `create_frustum_aspect`(_ `size`: Double, _ `aspect`: Double, _ `offset`: Vector2, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
+    public static func `createFrustumAspect`(_ `size`: Double, _ `aspect`: Double, _ `offset`: Vector2, _ `z_near`: Double, _ `z_far`: Double, _ `flip_fov`: Bool = false) -> Projection {
         var a0 = `size`
         var a1 = `aspect`
         var a3 = `z_near`
@@ -4755,7 +4755,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_create_fit_aabb = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("create_fit_aabb"), 2264694907)!
-    public static func `create_fit_aabb`(_ `aabb`: AABB) -> Projection {
+    public static func `createFitAabb`(_ `aabb`: AABB) -> Projection {
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             `aabb`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4771,7 +4771,7 @@ extension Projection {
         return result
     }
     nonisolated(unsafe) private static let builtin_perspective_znear_adjusted = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("perspective_znear_adjusted"), 3584785443)!
-    public func `perspective_znear_adjusted`(_ `new_znear`: Double) -> Projection {
+    public func `perspectiveZnearAdjusted`(_ `new_znear`: Double) -> Projection {
         var a0 = `new_znear`
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -4782,7 +4782,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_get_projection_plane = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_projection_plane"), 1551184160)!
-    public func `get_projection_plane`(_ `plane`: Int64) -> Plane {
+    public func `getProjectionPlane`(_ `plane`: Int64) -> Plane {
         var a0 = `plane`
         return withUnsafeTemporaryAllocation(of: Plane.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -4793,14 +4793,14 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_flipped_y = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("flipped_y"), 4212530932)!
-    public func `flipped_y`() -> Projection {
+    public func `flippedY`() -> Projection {
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             withStorage { base in Self.builtin_flipped_y(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_jitter_offseted = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("jitter_offseted"), 2448438599)!
-    public func `jitter_offseted`(_ `offset`: Vector2) -> Projection {
+    public func `jitterOffseted`(_ `offset`: Vector2) -> Projection {
         return withUnsafeTemporaryAllocation(of: Projection.self, capacity: 1) { result in
             `offset`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -4810,7 +4810,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_get_fovy = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_fovy"), 3514207532)!
-    public static func `get_fovy`(_ `fovx`: Double, _ `aspect`: Double) -> Double {
+    public static func `getFovy`(_ `fovx`: Double, _ `aspect`: Double) -> Double {
         var a0 = `fovx`
         var a1 = `aspect`
         var result: Double = 0
@@ -4825,44 +4825,44 @@ extension Projection {
         return result
     }
     nonisolated(unsafe) private static let builtin_get_z_far = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_z_far"), 466405837)!
-    public func `get_z_far`() -> Double {
+    public func `getZFar`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_z_far(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_z_near = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_z_near"), 466405837)!
-    public func `get_z_near`() -> Double {
+    public func `getZNear`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_z_near(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_aspect = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_aspect"), 466405837)!
-    public func `get_aspect`() -> Double {
+    public func `getAspect`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_aspect(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_fov = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_fov"), 466405837)!
-    public func `get_fov`() -> Double {
+    public func `getFov`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_fov(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_is_orthogonal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("is_orthogonal"), 3918633141)!
-    public func `is_orthogonal`() -> Bool {
+    public func `isOrthogonal`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_orthogonal(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_viewport_half_extents = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_viewport_half_extents"), 2428350749)!
-    public func `get_viewport_half_extents`() -> Vector2 {
+    public func `getViewportHalfExtents`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_viewport_half_extents(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_get_far_plane_half_extents = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_far_plane_half_extents"), 2428350749)!
-    public func `get_far_plane_half_extents`() -> Vector2 {
+    public func `getFarPlaneHalfExtents`() -> Vector2 {
         return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
             withStorage { base in Self.builtin_get_far_plane_half_extents(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
@@ -4876,7 +4876,7 @@ extension Projection {
         }
     }
     nonisolated(unsafe) private static let builtin_get_pixels_per_meter = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_pixels_per_meter"), 4103005248)!
-    public func `get_pixels_per_meter`(_ `for_pixel_width`: Int64) -> Int64 {
+    public func `getPixelsPerMeter`(_ `for_pixel_width`: Int64) -> Int64 {
         var a0 = `for_pixel_width`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -4886,7 +4886,7 @@ extension Projection {
         return result
     }
     nonisolated(unsafe) private static let builtin_get_lod_multiplier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PROJECTION, makeName("get_lod_multiplier"), 466405837)!
-    public func `get_lod_multiplier`() -> Double {
+    public func `getLodMultiplier`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_lod_multiplier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -4958,43 +4958,43 @@ extension Color {
         })
     }
     nonisolated(unsafe) private static let builtin_to_argb32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_argb32"), 3173160232)!
-    public func `to_argb32`() -> Int64 {
+    public func `toArgb32`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_argb32(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_abgr32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_abgr32"), 3173160232)!
-    public func `to_abgr32`() -> Int64 {
+    public func `toAbgr32`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_abgr32(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_rgba32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_rgba32"), 3173160232)!
-    public func `to_rgba32`() -> Int64 {
+    public func `toRgba32`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_rgba32(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_argb64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_argb64"), 3173160232)!
-    public func `to_argb64`() -> Int64 {
+    public func `toArgb64`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_argb64(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_abgr64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_abgr64"), 3173160232)!
-    public func `to_abgr64`() -> Int64 {
+    public func `toAbgr64`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_abgr64(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_rgba64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_rgba64"), 3173160232)!
-    public func `to_rgba64`() -> Int64 {
+    public func `toRgba64`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_rgba64(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_html = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("to_html"), 3429816538)!
-    public func `to_html`(_ `with_alpha`: Bool = true) -> GodotString {
+    public func `toHtml`(_ `with_alpha`: Bool = true) -> GodotString {
         var a0 = `with_alpha` ? UInt8(1) : UInt8(0)
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -5072,27 +5072,27 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_get_luminance = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("get_luminance"), 466405837)!
-    public func `get_luminance`() -> Double {
+    public func `getLuminance`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_get_luminance(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_srgb_to_linear = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("srgb_to_linear"), 3334027602)!
-    public func `srgb_to_linear`() -> Color {
+    public func `srgbToLinear`() -> Color {
         return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
             withStorage { base in Self.builtin_srgb_to_linear(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_linear_to_srgb = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("linear_to_srgb"), 3334027602)!
-    public func `linear_to_srgb`() -> Color {
+    public func `linearToSrgb`() -> Color {
         return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
             withStorage { base in Self.builtin_linear_to_srgb(UnsafeMutableRawPointer(mutating: base), nil, UnsafeMutableRawPointer(result.baseAddress!), 0) }
             return result.baseAddress!.move()
         }
     }
     nonisolated(unsafe) private static let builtin_is_equal_approx = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("is_equal_approx"), 3167426256)!
-    public func `is_equal_approx`(_ `to`: Color) -> Bool {
+    public func `isEqualApprox`(_ `to`: Color) -> Bool {
         var result: UInt8 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5133,7 +5133,7 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_html_is_valid = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("html_is_valid"), 2942997125)!
-    public static func `html_is_valid`(_ `color`: borrowing GodotString) -> Bool {
+    public static func `htmlIsValid`(_ `color`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `color`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5142,7 +5142,7 @@ extension Color {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_from_string = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("from_string"), 3755044230)!
-    public static func `from_string`(_ `str`: borrowing GodotString, _ `default`: Color) -> Color {
+    public static func `fromString`(_ `str`: borrowing GodotString, _ `default`: Color) -> Color {
         return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
             `str`.withStorage { p0 in
                 `default`.withStorage { p1 in
@@ -5156,7 +5156,7 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_from_hsv = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("from_hsv"), 1573799446)!
-    public static func `from_hsv`(_ `h`: Double, _ `s`: Double, _ `v`: Double, _ `alpha`: Double = 1.0) -> Color {
+    public static func `fromHsv`(_ `h`: Double, _ `s`: Double, _ `v`: Double, _ `alpha`: Double = 1.0) -> Color {
         var a0 = `h`
         var a1 = `s`
         var a2 = `v`
@@ -5178,7 +5178,7 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_from_ok_hsl = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("from_ok_hsl"), 1573799446)!
-    public static func `from_ok_hsl`(_ `h`: Double, _ `s`: Double, _ `l`: Double, _ `alpha`: Double = 1.0) -> Color {
+    public static func `fromOkHsl`(_ `h`: Double, _ `s`: Double, _ `l`: Double, _ `alpha`: Double = 1.0) -> Color {
         var a0 = `h`
         var a1 = `s`
         var a2 = `l`
@@ -5200,7 +5200,7 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_from_rgbe9995 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("from_rgbe9995"), 351421375)!
-    public static func `from_rgbe9995`(_ `rgbe`: Int64) -> Color {
+    public static func `fromRgbe9995`(_ `rgbe`: Int64) -> Color {
         var a0 = `rgbe`
         return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -5211,7 +5211,7 @@ extension Color {
         }
     }
     nonisolated(unsafe) private static let builtin_from_rgba8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_COLOR, makeName("from_rgba8"), 3072934735)!
-    public static func `from_rgba8`(_ `r8`: Int64, _ `g8`: Int64, _ `b8`: Int64, _ `a8_value`: Int64 = 255) -> Color {
+    public static func `fromRgba8`(_ `r8`: Int64, _ `g8`: Int64, _ `b8`: Int64, _ `a8_value`: Int64 = 255) -> Color {
         var a0 = `r8`
         var a1 = `g8`
         var a2 = `b8`
@@ -5253,7 +5253,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_casecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("casecmp_to"), 2920860731)!
-    public borrowing func `casecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `casecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5262,7 +5262,7 @@ extension GodotStringName {
         return result
     }
     nonisolated(unsafe) private static let builtin_nocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("nocasecmp_to"), 2920860731)!
-    public borrowing func `nocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `nocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5271,7 +5271,7 @@ extension GodotStringName {
         return result
     }
     nonisolated(unsafe) private static let builtin_naturalcasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("naturalcasecmp_to"), 2920860731)!
-    public borrowing func `naturalcasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `naturalcasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5280,7 +5280,7 @@ extension GodotStringName {
         return result
     }
     nonisolated(unsafe) private static let builtin_naturalnocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("naturalnocasecmp_to"), 2920860731)!
-    public borrowing func `naturalnocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `naturalnocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5289,7 +5289,7 @@ extension GodotStringName {
         return result
     }
     nonisolated(unsafe) private static let builtin_filecasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("filecasecmp_to"), 2920860731)!
-    public borrowing func `filecasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `filecasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5298,7 +5298,7 @@ extension GodotStringName {
         return result
     }
     nonisolated(unsafe) private static let builtin_filenocasecmp_to = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("filenocasecmp_to"), 2920860731)!
-    public borrowing func `filenocasecmp_to`(_ `to`: borrowing GodotString) -> Int64 {
+    public borrowing func `filenocasecmpTo`(_ `to`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `to`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5328,7 +5328,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slice = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_slice"), 3535100402)!
-    public borrowing func `get_slice`(_ `delimiter`: borrowing GodotString, _ `slice`: Int64) -> GodotString {
+    public borrowing func `getSlice`(_ `delimiter`: borrowing GodotString, _ `slice`: Int64) -> GodotString {
         var a1 = `slice`
         return GodotString(initializing: { result in
             `delimiter`.withStorage { p0 in
@@ -5342,7 +5342,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slicec = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_slicec"), 787537301)!
-    public borrowing func `get_slicec`(_ `delimiter`: Int64, _ `slice`: Int64) -> GodotString {
+    public borrowing func `getSlicec`(_ `delimiter`: Int64, _ `slice`: Int64) -> GodotString {
         var a0 = `delimiter`
         var a1 = `slice`
         return GodotString(initializing: { result in
@@ -5357,7 +5357,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_get_slice_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_slice_count"), 2920860731)!
-    public borrowing func `get_slice_count`(_ `delimiter`: borrowing GodotString) -> Int64 {
+    public borrowing func `getSliceCount`(_ `delimiter`: borrowing GodotString) -> Int64 {
         var result: Int64 = 0
         `delimiter`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5474,7 +5474,7 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_begins_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("begins_with"), 2566493496)!
-    public borrowing func `begins_with`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `beginsWith`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5483,7 +5483,7 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_ends_with = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("ends_with"), 2566493496)!
-    public borrowing func `ends_with`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `endsWith`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5492,7 +5492,7 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_subsequence_of = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_subsequence_of"), 2566493496)!
-    public borrowing func `is_subsequence_of`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `isSubsequenceOf`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5501,7 +5501,7 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_subsequence_ofn = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_subsequence_ofn"), 2566493496)!
-    public borrowing func `is_subsequence_ofn`(_ `text`: borrowing GodotString) -> Bool {
+    public borrowing func `isSubsequenceOfn`(_ `text`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `text`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5564,7 +5564,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_replace_char = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("replace_char"), 787537301)!
-    public borrowing func `replace_char`(_ `key`: Int64, _ `with`: Int64) -> GodotString {
+    public borrowing func `replaceChar`(_ `key`: Int64, _ `with`: Int64) -> GodotString {
         var a0 = `key`
         var a1 = `with`
         return GodotString(initializing: { result in
@@ -5579,7 +5579,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_replace_chars = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("replace_chars"), 3535100402)!
-    public borrowing func `replace_chars`(_ `keys`: borrowing GodotString, _ `with`: Int64) -> GodotString {
+    public borrowing func `replaceChars`(_ `keys`: borrowing GodotString, _ `with`: Int64) -> GodotString {
         var a1 = `with`
         return GodotString(initializing: { result in
             `keys`.withStorage { p0 in
@@ -5593,7 +5593,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_remove_char = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("remove_char"), 2162347432)!
-    public borrowing func `remove_char`(_ `what`: Int64) -> GodotString {
+    public borrowing func `removeChar`(_ `what`: Int64) -> GodotString {
         var a0 = `what`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -5603,7 +5603,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_remove_chars = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("remove_chars"), 3134094431)!
-    public borrowing func `remove_chars`(_ `chars`: borrowing GodotString) -> GodotString {
+    public borrowing func `removeChars`(_ `chars`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `chars`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5663,25 +5663,25 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_to_camel_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_camel_case"), 3942272618)!
-    public borrowing func `to_camel_case`() -> GodotString {
+    public borrowing func `toCamelCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_camel_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_pascal_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_pascal_case"), 3942272618)!
-    public borrowing func `to_pascal_case`() -> GodotString {
+    public borrowing func `toPascalCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_pascal_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_snake_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_snake_case"), 3942272618)!
-    public borrowing func `to_snake_case`() -> GodotString {
+    public borrowing func `toSnakeCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_snake_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_kebab_case = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_kebab_case"), 3942272618)!
-    public borrowing func `to_kebab_case`() -> GodotString {
+    public borrowing func `toKebabCase`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_kebab_case(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -5721,7 +5721,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_split_floats = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("split_floats"), 2092079095)!
-    public borrowing func `split_floats`(_ `delimiter`: borrowing GodotString, _ `allow_empty`: Bool = true) -> GodotPackedFloat64Array {
+    public borrowing func `splitFloats`(_ `delimiter`: borrowing GodotString, _ `allow_empty`: Bool = true) -> GodotPackedFloat64Array {
         var a1 = `allow_empty` ? UInt8(1) : UInt8(0)
         return GodotPackedFloat64Array(initializing: { result in
             `delimiter`.withStorage { p0 in
@@ -5744,13 +5744,13 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_to_upper = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_upper"), 3942272618)!
-    public borrowing func `to_upper`() -> GodotString {
+    public borrowing func `toUpper`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_upper(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_lower = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_lower"), 3942272618)!
-    public borrowing func `to_lower`() -> GodotString {
+    public borrowing func `toLower`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_to_lower(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -5776,7 +5776,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_strip_edges = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("strip_edges"), 907855311)!
-    public borrowing func `strip_edges`(_ `left`: Bool = true, _ `right`: Bool = true) -> GodotString {
+    public borrowing func `stripEdges`(_ `left`: Bool = true, _ `right`: Bool = true) -> GodotString {
         var a0 = `left` ? UInt8(1) : UInt8(0)
         var a1 = `right` ? UInt8(1) : UInt8(0)
         return GodotString(initializing: { result in
@@ -5791,7 +5791,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_strip_escapes = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("strip_escapes"), 3942272618)!
-    public borrowing func `strip_escapes`() -> GodotString {
+    public borrowing func `stripEscapes`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_strip_escapes(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -5815,19 +5815,19 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_get_extension = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_extension"), 3942272618)!
-    public borrowing func `get_extension`() -> GodotString {
+    public borrowing func `getExtension`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_extension(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_basename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_basename"), 3942272618)!
-    public borrowing func `get_basename`() -> GodotString {
+    public borrowing func `getBasename`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_basename(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_path_join = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("path_join"), 3134094431)!
-    public borrowing func `path_join`(_ `path`: borrowing GodotString) -> GodotString {
+    public borrowing func `pathJoin`(_ `path`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `path`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -5836,7 +5836,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_unicode_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("unicode_at"), 4103005248)!
-    public borrowing func `unicode_at`(_ `at`: Int64) -> Int64 {
+    public borrowing func `unicodeAt`(_ `at`: Int64) -> Int64 {
         var a0 = `at`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -5861,43 +5861,43 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_md5_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("md5_text"), 3942272618)!
-    public borrowing func `md5_text`() -> GodotString {
+    public borrowing func `md5Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_md5_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha1_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("sha1_text"), 3942272618)!
-    public borrowing func `sha1_text`() -> GodotString {
+    public borrowing func `sha1Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_sha1_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha256_text = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("sha256_text"), 3942272618)!
-    public borrowing func `sha256_text`() -> GodotString {
+    public borrowing func `sha256Text`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_sha256_text(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_md5_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("md5_buffer"), 247621236)!
-    public borrowing func `md5_buffer`() -> GodotPackedByteArray {
+    public borrowing func `md5Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_md5_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha1_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("sha1_buffer"), 247621236)!
-    public borrowing func `sha1_buffer`() -> GodotPackedByteArray {
+    public borrowing func `sha1Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_sha1_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_sha256_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("sha256_buffer"), 247621236)!
-    public borrowing func `sha256_buffer`() -> GodotPackedByteArray {
+    public borrowing func `sha256Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_sha256_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -5921,37 +5921,37 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_absolute_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_absolute_path"), 3918633141)!
-    public borrowing func `is_absolute_path`() -> Bool {
+    public borrowing func `isAbsolutePath`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_absolute_path(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_relative_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_relative_path"), 3918633141)!
-    public borrowing func `is_relative_path`() -> Bool {
+    public borrowing func `isRelativePath`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_relative_path(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_simplify_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("simplify_path"), 3942272618)!
-    public borrowing func `simplify_path`() -> GodotString {
+    public borrowing func `simplifyPath`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_simplify_path(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_base_dir = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_base_dir"), 3942272618)!
-    public borrowing func `get_base_dir`() -> GodotString {
+    public borrowing func `getBaseDir`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_base_dir(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_file = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("get_file"), 3942272618)!
-    public borrowing func `get_file`() -> GodotString {
+    public borrowing func `getFile`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_file(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_xml_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("xml_escape"), 3429816538)!
-    public borrowing func `xml_escape`(_ `escape_quotes`: Bool = false) -> GodotString {
+    public borrowing func `xmlEscape`(_ `escape_quotes`: Bool = false) -> GodotString {
         var a0 = `escape_quotes` ? UInt8(1) : UInt8(0)
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -5961,91 +5961,91 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_xml_unescape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("xml_unescape"), 3942272618)!
-    public borrowing func `xml_unescape`() -> GodotString {
+    public borrowing func `xmlUnescape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_xml_unescape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_encode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("uri_encode"), 3942272618)!
-    public borrowing func `uri_encode`() -> GodotString {
+    public borrowing func `uriEncode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_encode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("uri_decode"), 3942272618)!
-    public borrowing func `uri_decode`() -> GodotString {
+    public borrowing func `uriDecode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_uri_file_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("uri_file_decode"), 3942272618)!
-    public borrowing func `uri_file_decode`() -> GodotString {
+    public borrowing func `uriFileDecode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_uri_file_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_c_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("c_escape"), 3942272618)!
-    public borrowing func `c_escape`() -> GodotString {
+    public borrowing func `cEscape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_c_escape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_c_unescape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("c_unescape"), 3942272618)!
-    public borrowing func `c_unescape`() -> GodotString {
+    public borrowing func `cUnescape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_c_unescape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_json_escape = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("json_escape"), 3942272618)!
-    public borrowing func `json_escape`() -> GodotString {
+    public borrowing func `jsonEscape`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_json_escape(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_validate_node_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("validate_node_name"), 3942272618)!
-    public borrowing func `validate_node_name`() -> GodotString {
+    public borrowing func `validateNodeName`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_validate_node_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_validate_filename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("validate_filename"), 3942272618)!
-    public borrowing func `validate_filename`() -> GodotString {
+    public borrowing func `validateFilename`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_validate_filename(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_is_valid_ascii_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_ascii_identifier"), 3918633141)!
-    public borrowing func `is_valid_ascii_identifier`() -> Bool {
+    public borrowing func `isValidAsciiIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_ascii_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_unicode_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_unicode_identifier"), 3918633141)!
-    public borrowing func `is_valid_unicode_identifier`() -> Bool {
+    public borrowing func `isValidUnicodeIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_unicode_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_identifier = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_identifier"), 3918633141)!
-    public borrowing func `is_valid_identifier`() -> Bool {
+    public borrowing func `isValidIdentifier`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_identifier(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_int"), 3918633141)!
-    public borrowing func `is_valid_int`() -> Bool {
+    public borrowing func `isValidInt`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_float"), 3918633141)!
-    public borrowing func `is_valid_float`() -> Bool {
+    public borrowing func `isValidFloat`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_float(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_hex_number = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_hex_number"), 593672999)!
-    public borrowing func `is_valid_hex_number`(_ `with_prefix`: Bool = false) -> Bool {
+    public borrowing func `isValidHexNumber`(_ `with_prefix`: Bool = false) -> Bool {
         var a0 = `with_prefix` ? UInt8(1) : UInt8(0)
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -6055,43 +6055,43 @@ extension GodotStringName {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_html_color = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_html_color"), 3918633141)!
-    public borrowing func `is_valid_html_color`() -> Bool {
+    public borrowing func `isValidHtmlColor`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_html_color(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_ip_address = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_ip_address"), 3918633141)!
-    public borrowing func `is_valid_ip_address`() -> Bool {
+    public borrowing func `isValidIpAddress`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_ip_address(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid_filename = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("is_valid_filename"), 3918633141)!
-    public borrowing func `is_valid_filename`() -> Bool {
+    public borrowing func `isValidFilename`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid_filename(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_int"), 3173160232)!
-    public borrowing func `to_int`() -> Int64 {
+    public borrowing func `toInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_to_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_float"), 466405837)!
-    public borrowing func `to_float`() -> Double {
+    public borrowing func `toFloat`() -> Double {
         var result: Double = 0
         withStorage { base in Self.builtin_to_float(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_hex_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("hex_to_int"), 3173160232)!
-    public borrowing func `hex_to_int`() -> Int64 {
+    public borrowing func `hexToInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_hex_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_bin_to_int = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("bin_to_int"), 3173160232)!
-    public borrowing func `bin_to_int`() -> Int64 {
+    public borrowing func `binToInt`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_bin_to_int(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -6125,7 +6125,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_pad_decimals = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("pad_decimals"), 2162347432)!
-    public borrowing func `pad_decimals`(_ `digits`: Int64) -> GodotString {
+    public borrowing func `padDecimals`(_ `digits`: Int64) -> GodotString {
         var a0 = `digits`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6135,7 +6135,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_pad_zeros = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("pad_zeros"), 2162347432)!
-    public borrowing func `pad_zeros`(_ `digits`: Int64) -> GodotString {
+    public borrowing func `padZeros`(_ `digits`: Int64) -> GodotString {
         var a0 = `digits`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6145,7 +6145,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_trim_prefix = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("trim_prefix"), 3134094431)!
-    public borrowing func `trim_prefix`(_ `prefix`: borrowing GodotString) -> GodotString {
+    public borrowing func `trimPrefix`(_ `prefix`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `prefix`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6154,7 +6154,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_trim_suffix = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("trim_suffix"), 3134094431)!
-    public borrowing func `trim_suffix`(_ `suffix`: borrowing GodotString) -> GodotString {
+    public borrowing func `trimSuffix`(_ `suffix`: borrowing GodotString) -> GodotString {
         return GodotString(initializing: { result in
             `suffix`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6163,37 +6163,37 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_to_ascii_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_ascii_buffer"), 247621236)!
-    public borrowing func `to_ascii_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toAsciiBuffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_ascii_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf8_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_utf8_buffer"), 247621236)!
-    public borrowing func `to_utf8_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf8Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf8_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf16_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_utf16_buffer"), 247621236)!
-    public borrowing func `to_utf16_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf16Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf16_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_utf32_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_utf32_buffer"), 247621236)!
-    public borrowing func `to_utf32_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toUtf32Buffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_utf32_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_wchar_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_wchar_buffer"), 247621236)!
-    public borrowing func `to_wchar_buffer`() -> GodotPackedByteArray {
+    public borrowing func `toWcharBuffer`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_wchar_buffer(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_multibyte_char_buffer = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("to_multibyte_char_buffer"), 3055765187)!
-    public borrowing func `to_multibyte_char_buffer`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotPackedByteArray {
+    public borrowing func `toMultibyteCharBuffer`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             `encoding`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6202,7 +6202,7 @@ extension GodotStringName {
         })
     }
     nonisolated(unsafe) private static let builtin_hex_decode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_STRING_NAME, makeName("hex_decode"), 247621236)!
-    public borrowing func `hex_decode`() -> GodotPackedByteArray {
+    public borrowing func `hexDecode`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_hex_decode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -6234,19 +6234,19 @@ extension GodotNodePath {
         })
     }
     nonisolated(unsafe) private static let builtin_is_absolute = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("is_absolute"), 3918633141)!
-    public borrowing func `is_absolute`() -> Bool {
+    public borrowing func `isAbsolute`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_absolute(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_name_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_name_count"), 3173160232)!
-    public borrowing func `get_name_count`() -> Int64 {
+    public borrowing func `getNameCount`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_name_count(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_name"), 2948586938)!
-    public borrowing func `get_name`(_ `idx`: Int64) -> GodotStringName {
+    public borrowing func `getName`(_ `idx`: Int64) -> GodotStringName {
         var a0 = `idx`
         return GodotStringName(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6256,7 +6256,7 @@ extension GodotNodePath {
         })
     }
     nonisolated(unsafe) private static let builtin_get_subname_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_subname_count"), 3173160232)!
-    public borrowing func `get_subname_count`() -> Int64 {
+    public borrowing func `getSubnameCount`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_subname_count(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -6268,7 +6268,7 @@ extension GodotNodePath {
         return result
     }
     nonisolated(unsafe) private static let builtin_get_subname = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_subname"), 2948586938)!
-    public borrowing func `get_subname`(_ `idx`: Int64) -> GodotStringName {
+    public borrowing func `getSubname`(_ `idx`: Int64) -> GodotStringName {
         var a0 = `idx`
         return GodotStringName(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6278,13 +6278,13 @@ extension GodotNodePath {
         })
     }
     nonisolated(unsafe) private static let builtin_get_concatenated_names = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_concatenated_names"), 1825232092)!
-    public borrowing func `get_concatenated_names`() -> GodotStringName {
+    public borrowing func `getConcatenatedNames`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_concatenated_names(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_concatenated_subnames = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_concatenated_subnames"), 1825232092)!
-    public borrowing func `get_concatenated_subnames`() -> GodotStringName {
+    public borrowing func `getConcatenatedSubnames`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_concatenated_subnames(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -6305,13 +6305,13 @@ extension GodotNodePath {
         })
     }
     nonisolated(unsafe) private static let builtin_get_as_property_path = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("get_as_property_path"), 1598598043)!
-    public borrowing func `get_as_property_path`() -> GodotNodePath {
+    public borrowing func `getAsPropertyPath`() -> GodotNodePath {
         return GodotNodePath(initializing: { result in
             withStorage { base in Self.builtin_get_as_property_path(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_NODE_PATH, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -6328,13 +6328,13 @@ extension GodotRID {
         })
     }
     nonisolated(unsafe) private static let builtin_is_valid = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RID, makeName("is_valid"), 3918633141)!
-    public func `is_valid`() -> Bool {
+    public func `isValid`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_id = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_RID, makeName("get_id"), 3173160232)!
-    public func `get_id`() -> Int64 {
+    public func `getId`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_id(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -6388,31 +6388,31 @@ extension GodotCallable {
         })
     }
     nonisolated(unsafe) private static let builtin_is_null = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("is_null"), 3918633141)!
-    public borrowing func `is_null`() -> Bool {
+    public borrowing func `isNull`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_null(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_custom = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("is_custom"), 3918633141)!
-    public borrowing func `is_custom`() -> Bool {
+    public borrowing func `isCustom`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_custom(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_standard = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("is_standard"), 3918633141)!
-    public borrowing func `is_standard`() -> Bool {
+    public borrowing func `isStandard`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_standard(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_valid = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("is_valid"), 3918633141)!
-    public borrowing func `is_valid`() -> Bool {
+    public borrowing func `isValid`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_valid(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_object = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_object"), 4008621732)!
-    @GodotMainActor public borrowing func `get_object`() -> Object? {
+    @GodotMainActor public borrowing func `getObject`() -> Object? {
         var nativeResult: UnsafeMutableRawPointer? = nil
         withStorage { base in Self.builtin_get_object(UnsafeMutableRawPointer(mutating: base), nil, &nativeResult, 0) }
         guard let nativeResult else { return nil }
@@ -6420,37 +6420,37 @@ extension GodotCallable {
         return object as? Object
     }
     nonisolated(unsafe) private static let builtin_get_object_id = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_object_id"), 3173160232)!
-    public borrowing func `get_object_id`() -> Int64 {
+    public borrowing func `getObjectId`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_object_id(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_method = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_method"), 1825232092)!
-    public borrowing func `get_method`() -> GodotStringName {
+    public borrowing func `getMethod`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_method(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_argument_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_argument_count"), 3173160232)!
-    public borrowing func `get_argument_count`() -> Int64 {
+    public borrowing func `getArgumentCount`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_argument_count(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_bound_arguments_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_bound_arguments_count"), 3173160232)!
-    public borrowing func `get_bound_arguments_count`() -> Int64 {
+    public borrowing func `getBoundArgumentsCount`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_bound_arguments_count(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_bound_arguments = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_bound_arguments"), 4144163970)!
-    public borrowing func `get_bound_arguments`() -> GodotArray {
+    public borrowing func `getBoundArguments`() -> GodotArray {
         return GodotArray(initializing: { result in
             withStorage { base in Self.builtin_get_bound_arguments(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_unbound_arguments_count = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_CALLABLE, makeName("get_unbound_arguments_count"), 3173160232)!
-    public borrowing func `get_unbound_arguments_count`() -> Int64 {
+    public borrowing func `getUnboundArgumentsCount`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_unbound_arguments_count(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -6487,7 +6487,7 @@ extension GodotCallable {
         let returned = try receiver.call("call", arguments: all)
         return returned
     }
-    public borrowing func `call_deferred`(arguments: borrowing VariantArguments) throws {
+    public borrowing func `callDeferred`(arguments: borrowing VariantArguments) throws {
         var receiver = GodotVariant(self)
         var all = VariantArguments(capacity: arguments.count + 0)
         all.append(contentsOf: arguments)
@@ -6499,7 +6499,7 @@ extension GodotCallable {
         all.append(contentsOf: arguments)
         _ = try receiver.call("rpc", arguments: all)
     }
-    public borrowing func `rpc_id`(_ `peer_id`: Int64, arguments: borrowing VariantArguments) throws {
+    public borrowing func `rpcId`(_ `peer_id`: Int64, arguments: borrowing VariantArguments) throws {
         var receiver = GodotVariant(self)
         var all = VariantArguments(capacity: arguments.count + 1)
         all.append(GodotVariant(`peer_id`))
@@ -6540,13 +6540,13 @@ extension GodotSignal {
         })
     }
     nonisolated(unsafe) private static let builtin_is_null = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("is_null"), 3918633141)!
-    public borrowing func `is_null`() -> Bool {
+    public borrowing func `isNull`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_null(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_object = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("get_object"), 4008621732)!
-    @GodotMainActor public borrowing func `get_object`() -> Object? {
+    @GodotMainActor public borrowing func `getObject`() -> Object? {
         var nativeResult: UnsafeMutableRawPointer? = nil
         withStorage { base in Self.builtin_get_object(UnsafeMutableRawPointer(mutating: base), nil, &nativeResult, 0) }
         guard let nativeResult else { return nil }
@@ -6554,13 +6554,13 @@ extension GodotSignal {
         return object as? Object
     }
     nonisolated(unsafe) private static let builtin_get_object_id = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("get_object_id"), 3173160232)!
-    public borrowing func `get_object_id`() -> Int64 {
+    public borrowing func `getObjectId`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_object_id(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("get_name"), 1825232092)!
-    public borrowing func `get_name`() -> GodotStringName {
+    public borrowing func `getName`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -6587,7 +6587,7 @@ extension GodotSignal {
         }
     }
     nonisolated(unsafe) private static let builtin_is_connected = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("is_connected"), 4129521963)!
-    public borrowing func `is_connected`(_ `callable`: borrowing GodotCallable) -> Bool {
+    public borrowing func `isConnected`(_ `callable`: borrowing GodotCallable) -> Bool {
         var result: UInt8 = 0
         `callable`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6596,13 +6596,13 @@ extension GodotSignal {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_connections = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("get_connections"), 4144163970)!
-    public borrowing func `get_connections`() -> GodotArray {
+    public borrowing func `getConnections`() -> GodotArray {
         return GodotArray(initializing: { result in
             withStorage { base in Self.builtin_get_connections(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_has_connections = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_SIGNAL, makeName("has_connections"), 3918633141)!
-    public borrowing func `has_connections`() -> Bool {
+    public borrowing func `hasConnections`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_has_connections(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -6656,7 +6656,7 @@ extension GodotDictionary {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -6712,7 +6712,7 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_has_all = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("has_all"), 2988181878)!
-    public borrowing func `has_all`(_ `keys`: borrowing GodotArray) -> Bool {
+    public borrowing func `hasAll`(_ `keys`: borrowing GodotArray) -> Bool {
         var result: UInt8 = 0
         `keys`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6721,7 +6721,7 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_find_key = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("find_key"), 1988825835)!
-    public borrowing func `find_key`(_ `value`: borrowing GodotVariant) -> GodotVariant {
+    public borrowing func `findKey`(_ `value`: borrowing GodotVariant) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `value`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6767,7 +6767,7 @@ extension GodotDictionary {
         })
     }
     nonisolated(unsafe) private static let builtin_duplicate_deep = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("duplicate_deep"), 2160600714)!
-    public borrowing func `duplicate_deep`(_ `deep_subresources_mode`: Int64 = 1) -> GodotDictionary {
+    public borrowing func `duplicateDeep`(_ `deep_subresources_mode`: Int64 = 1) -> GodotDictionary {
         var a0 = `deep_subresources_mode`
         return GodotDictionary(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -6790,7 +6790,7 @@ extension GodotDictionary {
         })
     }
     nonisolated(unsafe) private static let builtin_get_or_add = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_or_add"), 1052551076)!
-    public mutating func `get_or_add`(_ `key`: borrowing GodotVariant, _ `default`: borrowing GodotVariant = GodotVariant()) -> GodotVariant {
+    public mutating func `getOrAdd`(_ `key`: borrowing GodotVariant, _ `default`: borrowing GodotVariant = GodotVariant()) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `key`.withStorage { p0 in
                 `default`.withStorage { p1 in
@@ -6816,25 +6816,25 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_typed = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_typed"), 3918633141)!
-    public borrowing func `is_typed`() -> Bool {
+    public borrowing func `isTyped`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_typed(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_typed_key = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_typed_key"), 3918633141)!
-    public borrowing func `is_typed_key`() -> Bool {
+    public borrowing func `isTypedKey`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_typed_key(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_typed_value = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_typed_value"), 3918633141)!
-    public borrowing func `is_typed_value`() -> Bool {
+    public borrowing func `isTypedValue`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_typed_value(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_same_typed = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_same_typed"), 3471775634)!
-    public borrowing func `is_same_typed`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
+    public borrowing func `isSameTyped`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
         var result: UInt8 = 0
         `dictionary`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6843,7 +6843,7 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_same_typed_key = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_same_typed_key"), 3471775634)!
-    public borrowing func `is_same_typed_key`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
+    public borrowing func `isSameTypedKey`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
         var result: UInt8 = 0
         `dictionary`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6852,7 +6852,7 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_is_same_typed_value = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_same_typed_value"), 3471775634)!
-    public borrowing func `is_same_typed_value`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
+    public borrowing func `isSameTypedValue`(_ `dictionary`: borrowing GodotDictionary) -> Bool {
         var result: UInt8 = 0
         `dictionary`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -6861,53 +6861,53 @@ extension GodotDictionary {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_typed_key_builtin = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_key_builtin"), 3173160232)!
-    public borrowing func `get_typed_key_builtin`() -> Int64 {
+    public borrowing func `getTypedKeyBuiltin`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_typed_key_builtin(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_typed_value_builtin = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_value_builtin"), 3173160232)!
-    public borrowing func `get_typed_value_builtin`() -> Int64 {
+    public borrowing func `getTypedValueBuiltin`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in Self.builtin_get_typed_value_builtin(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
     }
     nonisolated(unsafe) private static let builtin_get_typed_key_class_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_key_class_name"), 1825232092)!
-    public borrowing func `get_typed_key_class_name`() -> GodotStringName {
+    public borrowing func `getTypedKeyClassName`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_typed_key_class_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_typed_value_class_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_value_class_name"), 1825232092)!
-    public borrowing func `get_typed_value_class_name`() -> GodotStringName {
+    public borrowing func `getTypedValueClassName`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in Self.builtin_get_typed_value_class_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_typed_key_script = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_key_script"), 1460142086)!
-    public borrowing func `get_typed_key_script`() -> GodotVariant {
+    public borrowing func `getTypedKeyScript`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withStorage { base in Self.builtin_get_typed_key_script(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_typed_value_script = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("get_typed_value_script"), 1460142086)!
-    public borrowing func `get_typed_value_script`() -> GodotVariant {
+    public borrowing func `getTypedValueScript`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withStorage { base in Self.builtin_get_typed_value_script(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_make_read_only = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("make_read_only"), 3218959716)!
-    public mutating func `make_read_only`() {
+    public mutating func `makeReadOnly`() {
         withMutableStorage { base in Self.builtin_make_read_only(base, nil, nil, 0) }
     }
     nonisolated(unsafe) private static let builtin_is_read_only = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("is_read_only"), 3918633141)!
-    public borrowing func `is_read_only`() -> Bool {
+    public borrowing func `isReadOnly`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_read_only(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_recursive_equal = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_DICTIONARY, makeName("recursive_equal"), 1404404751)!
-    public borrowing func `recursive_equal`(_ `dictionary`: borrowing GodotDictionary, _ `recursion_count`: Int64) -> Bool {
+    public borrowing func `recursiveEqual`(_ `dictionary`: borrowing GodotDictionary, _ `recursion_count`: Int64) -> Bool {
         var a1 = `recursion_count`
         var result: UInt8 = 0
         `dictionary`.withStorage { p0 in
@@ -7046,7 +7046,7 @@ extension GodotArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -7081,21 +7081,21 @@ extension GodotArray {
         }
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("push_back"), 3316032543)!
-    public func `push_back`(_ `value`: borrowing GodotVariant) {
+    public func `pushBack`(_ `value`: borrowing GodotVariant) {
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_push_back(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_push_front = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("push_front"), 3316032543)!
-    public func `push_front`(_ `value`: borrowing GodotVariant) {
+    public func `pushFront`(_ `value`: borrowing GodotVariant) {
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_push_front(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("append_array"), 2307260970)!
-    public func `append_array`(_ `array`: borrowing GodotArray) {
+    public func `appendArray`(_ `array`: borrowing GodotArray) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
@@ -7126,7 +7126,7 @@ extension GodotArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("remove_at"), 2823966027)!
-    public func `remove_at`(_ `position`: Int64) {
+    public func `removeAt`(_ `position`: Int64) {
         var a0 = `position`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -7160,7 +7160,7 @@ extension GodotArray {
         })
     }
     nonisolated(unsafe) private static let builtin_pick_random = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("pick_random"), 1460142086)!
-    public borrowing func `pick_random`() -> GodotVariant {
+    public borrowing func `pickRandom`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withStorage { base in Self.builtin_pick_random(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -7180,7 +7180,7 @@ extension GodotArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_find_custom = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("find_custom"), 2145562546)!
-    public borrowing func `find_custom`(_ `callable`: borrowing GodotCallable, _ `from`: Int64 = 0) -> Int64 {
+    public borrowing func `findCustom`(_ `callable`: borrowing GodotCallable, _ `from`: Int64 = 0) -> Int64 {
         var a1 = `from`
         var result: Int64 = 0
         `callable`.withStorage { p0 in
@@ -7208,7 +7208,7 @@ extension GodotArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_rfind_custom = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("rfind_custom"), 2145562546)!
-    public borrowing func `rfind_custom`(_ `callable`: borrowing GodotCallable, _ `from`: Int64 = -1) -> Int64 {
+    public borrowing func `rfindCustom`(_ `callable`: borrowing GodotCallable, _ `from`: Int64 = -1) -> Int64 {
         var a1 = `from`
         var result: Int64 = 0
         `callable`.withStorage { p0 in
@@ -7240,19 +7240,19 @@ extension GodotArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_pop_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("pop_back"), 1321915136)!
-    @discardableResult public func `pop_back`() -> GodotVariant {
+    @discardableResult public func `popBack`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withMutableStorage { base in Self.builtin_pop_back(base, nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_pop_front = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("pop_front"), 1321915136)!
-    @discardableResult public func `pop_front`() -> GodotVariant {
+    @discardableResult public func `popFront`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withMutableStorage { base in Self.builtin_pop_front(base, nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_pop_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("pop_at"), 3518259424)!
-    @discardableResult public func `pop_at`(_ `position`: Int64) -> GodotVariant {
+    @discardableResult public func `popAt`(_ `position`: Int64) -> GodotVariant {
         var a0 = `position`
         return GodotVariant(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -7266,7 +7266,7 @@ extension GodotArray {
         withMutableStorage { base in Self.builtin_sort(base, nil, nil, 0) }
     }
     nonisolated(unsafe) private static let builtin_sort_custom = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("sort_custom"), 3470848906)!
-    public func `sort_custom`(_ `func`: borrowing GodotCallable) {
+    public func `sortCustom`(_ `func`: borrowing GodotCallable) {
         `func`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_sort_custom(base, &arguments, nil, 1) }
@@ -7291,7 +7291,7 @@ extension GodotArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_bsearch_custom = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("bsearch_custom"), 161317131)!
-    public borrowing func `bsearch_custom`(_ `value`: borrowing GodotVariant, _ `func`: borrowing GodotCallable, _ `before`: Bool = true) -> Int64 {
+    public borrowing func `bsearchCustom`(_ `value`: borrowing GodotVariant, _ `func`: borrowing GodotCallable, _ `before`: Bool = true) -> Int64 {
         var a2 = `before` ? UInt8(1) : UInt8(0)
         var result: Int64 = 0
         `value`.withStorage { p0 in
@@ -7321,7 +7321,7 @@ extension GodotArray {
         })
     }
     nonisolated(unsafe) private static let builtin_duplicate_deep = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("duplicate_deep"), 1949240801)!
-    public borrowing func `duplicate_deep`(_ `deep_subresources_mode`: Int64 = 1) -> GodotArray {
+    public borrowing func `duplicateDeep`(_ `deep_subresources_mode`: Int64 = 1) -> GodotArray {
         var a0 = `deep_subresources_mode`
         return GodotArray(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -7415,7 +7415,7 @@ extension GodotArray {
     nonisolated(unsafe) fileprivate static let builtin_is_typed = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("is_typed"), 3918633141)!
 }
 extension GodotArrayOf where Element: ~Copyable {
-    public borrowing func `is_typed`() -> Bool {
+    public borrowing func `isTyped`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in GodotArray.builtin_is_typed(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -7423,7 +7423,7 @@ extension GodotArrayOf where Element: ~Copyable {
 }
 extension GodotArray {
     nonisolated(unsafe) private static let builtin_is_same_typed = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("is_same_typed"), 2988181878)!
-    public borrowing func `is_same_typed`(_ `array`: borrowing GodotArray) -> Bool {
+    public borrowing func `isSameTyped`(_ `array`: borrowing GodotArray) -> Bool {
         var result: UInt8 = 0
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -7434,7 +7434,7 @@ extension GodotArray {
     nonisolated(unsafe) fileprivate static let builtin_get_typed_builtin = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("get_typed_builtin"), 3173160232)!
 }
 extension GodotArrayOf where Element: ~Copyable {
-    public borrowing func `get_typed_builtin`() -> Int64 {
+    public borrowing func `getTypedBuiltin`() -> Int64 {
         var result: Int64 = 0
         withStorage { base in GodotArray.builtin_get_typed_builtin(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result
@@ -7444,7 +7444,7 @@ extension GodotArray {
     nonisolated(unsafe) fileprivate static let builtin_get_typed_class_name = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("get_typed_class_name"), 1825232092)!
 }
 extension GodotArrayOf where Element: ~Copyable {
-    public borrowing func `get_typed_class_name`() -> GodotStringName {
+    public borrowing func `getTypedClassName`() -> GodotStringName {
         return GodotStringName(initializing: { result in
             withStorage { base in GodotArray.builtin_get_typed_class_name(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -7454,7 +7454,7 @@ extension GodotArray {
     nonisolated(unsafe) fileprivate static let builtin_get_typed_script = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("get_typed_script"), 1460142086)!
 }
 extension GodotArrayOf where Element: ~Copyable {
-    public borrowing func `get_typed_script`() -> GodotVariant {
+    public borrowing func `getTypedScript`() -> GodotVariant {
         return GodotVariant(initializing: { result in
             withStorage { base in GodotArray.builtin_get_typed_script(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -7462,11 +7462,11 @@ extension GodotArrayOf where Element: ~Copyable {
 }
 extension GodotArray {
     nonisolated(unsafe) private static let builtin_make_read_only = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("make_read_only"), 3218959716)!
-    public func `make_read_only`() {
+    public func `makeReadOnly`() {
         withMutableStorage { base in Self.builtin_make_read_only(base, nil, nil, 0) }
     }
     nonisolated(unsafe) private static let builtin_is_read_only = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_ARRAY, makeName("is_read_only"), 3918633141)!
-    public borrowing func `is_read_only`() -> Bool {
+    public borrowing func `isReadOnly`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_read_only(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
@@ -7521,13 +7521,13 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("push_back"), 694024632)!
-    public mutating func `push_back`(_ `value`: Int64) -> Bool {
+    public mutating func `pushBack`(_ `value`: Int64) -> Bool {
         var a0 = `value`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7547,14 +7547,14 @@ extension GodotPackedByteArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("append_array"), 791097111)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedByteArray) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedByteArray) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -7703,37 +7703,37 @@ extension GodotPackedByteArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_get_string_from_ascii = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_ascii"), 3942272618)!
-    public borrowing func `get_string_from_ascii`() -> GodotString {
+    public borrowing func `getStringFromAscii`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_string_from_ascii(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_string_from_utf8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_utf8"), 3942272618)!
-    public borrowing func `get_string_from_utf8`() -> GodotString {
+    public borrowing func `getStringFromUtf8`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_string_from_utf8(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_string_from_utf16 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_utf16"), 3942272618)!
-    public borrowing func `get_string_from_utf16`() -> GodotString {
+    public borrowing func `getStringFromUtf16`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_string_from_utf16(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_string_from_utf32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_utf32"), 3942272618)!
-    public borrowing func `get_string_from_utf32`() -> GodotString {
+    public borrowing func `getStringFromUtf32`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_string_from_utf32(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_string_from_wchar = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_wchar"), 3942272618)!
-    public borrowing func `get_string_from_wchar`() -> GodotString {
+    public borrowing func `getStringFromWchar`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_get_string_from_wchar(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_get_string_from_multibyte_char = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("get_string_from_multibyte_char"), 3134094431)!
-    public borrowing func `get_string_from_multibyte_char`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotString {
+    public borrowing func `getStringFromMultibyteChar`(_ `encoding`: borrowing GodotString = GodotString("")) -> GodotString {
         return GodotString(initializing: { result in
             `encoding`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -7742,7 +7742,7 @@ extension GodotPackedByteArray {
         })
     }
     nonisolated(unsafe) private static let builtin_hex_encode = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("hex_encode"), 3942272618)!
-    public borrowing func `hex_encode`() -> GodotString {
+    public borrowing func `hexEncode`() -> GodotString {
         return GodotString(initializing: { result in
             withStorage { base in Self.builtin_hex_encode(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -7773,7 +7773,7 @@ extension GodotPackedByteArray {
         })
     }
     nonisolated(unsafe) private static let builtin_decompress_dynamic = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decompress_dynamic"), 2278869132)!
-    public borrowing func `decompress_dynamic`(_ `max_output_size`: Int64, _ `compression_mode`: Int64 = 0) -> GodotPackedByteArray {
+    public borrowing func `decompressDynamic`(_ `max_output_size`: Int64, _ `compression_mode`: Int64 = 0) -> GodotPackedByteArray {
         var a0 = `max_output_size`
         var a1 = `compression_mode`
         return GodotPackedByteArray(initializing: { result in
@@ -7788,7 +7788,7 @@ extension GodotPackedByteArray {
         })
     }
     nonisolated(unsafe) private static let builtin_decode_u8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_u8"), 4103005248)!
-    public borrowing func `decode_u8`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeU8`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7798,7 +7798,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_s8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_s8"), 4103005248)!
-    public borrowing func `decode_s8`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeS8`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7808,7 +7808,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_u16 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_u16"), 4103005248)!
-    public borrowing func `decode_u16`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeU16`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7818,7 +7818,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_s16 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_s16"), 4103005248)!
-    public borrowing func `decode_s16`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeS16`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7828,7 +7828,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_u32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_u32"), 4103005248)!
-    public borrowing func `decode_u32`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeU32`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7838,7 +7838,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_s32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_s32"), 4103005248)!
-    public borrowing func `decode_s32`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeS32`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7848,7 +7848,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_u64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_u64"), 4103005248)!
-    public borrowing func `decode_u64`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeU64`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7858,7 +7858,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_s64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_s64"), 4103005248)!
-    public borrowing func `decode_s64`(_ `byte_offset`: Int64) -> Int64 {
+    public borrowing func `decodeS64`(_ `byte_offset`: Int64) -> Int64 {
         var a0 = `byte_offset`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7868,7 +7868,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_half = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_half"), 1401583798)!
-    public borrowing func `decode_half`(_ `byte_offset`: Int64) -> Double {
+    public borrowing func `decodeHalf`(_ `byte_offset`: Int64) -> Double {
         var a0 = `byte_offset`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7878,7 +7878,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_float"), 1401583798)!
-    public borrowing func `decode_float`(_ `byte_offset`: Int64) -> Double {
+    public borrowing func `decodeFloat`(_ `byte_offset`: Int64) -> Double {
         var a0 = `byte_offset`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7888,7 +7888,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_decode_double = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_double"), 1401583798)!
-    public borrowing func `decode_double`(_ `byte_offset`: Int64) -> Double {
+    public borrowing func `decodeDouble`(_ `byte_offset`: Int64) -> Double {
         var a0 = `byte_offset`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -7898,7 +7898,7 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_has_encoded_var = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("has_encoded_var"), 2914632957)!
-    public borrowing func `has_encoded_var`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> Bool {
+    public borrowing func `hasEncodedVar`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> Bool {
         var a0 = `byte_offset`
         var a1 = `allow_objects` ? UInt8(1) : UInt8(0)
         var result: UInt8 = 0
@@ -7913,7 +7913,7 @@ extension GodotPackedByteArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_decode_var = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_var"), 1740420038)!
-    public borrowing func `decode_var`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> GodotVariant {
+    public borrowing func `decodeVar`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> GodotVariant {
         var a0 = `byte_offset`
         var a1 = `allow_objects` ? UInt8(1) : UInt8(0)
         return GodotVariant(initializing: { result in
@@ -7928,7 +7928,7 @@ extension GodotPackedByteArray {
         })
     }
     nonisolated(unsafe) private static let builtin_decode_var_size = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("decode_var_size"), 954237325)!
-    public borrowing func `decode_var_size`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> Int64 {
+    public borrowing func `decodeVarSize`(_ `byte_offset`: Int64, _ `allow_objects`: Bool = false) -> Int64 {
         var a0 = `byte_offset`
         var a1 = `allow_objects` ? UInt8(1) : UInt8(0)
         var result: Int64 = 0
@@ -7943,49 +7943,49 @@ extension GodotPackedByteArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_to_int32_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_int32_array"), 3158844420)!
-    public borrowing func `to_int32_array`() -> GodotPackedInt32Array {
+    public borrowing func `toInt32Array`() -> GodotPackedInt32Array {
         return GodotPackedInt32Array(initializing: { result in
             withStorage { base in Self.builtin_to_int32_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_int64_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_int64_array"), 1961294120)!
-    public borrowing func `to_int64_array`() -> GodotPackedInt64Array {
+    public borrowing func `toInt64Array`() -> GodotPackedInt64Array {
         return GodotPackedInt64Array(initializing: { result in
             withStorage { base in Self.builtin_to_int64_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_float32_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_float32_array"), 3575107827)!
-    public borrowing func `to_float32_array`() -> GodotPackedFloat32Array {
+    public borrowing func `toFloat32Array`() -> GodotPackedFloat32Array {
         return GodotPackedFloat32Array(initializing: { result in
             withStorage { base in Self.builtin_to_float32_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_float64_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_float64_array"), 1627308337)!
-    public borrowing func `to_float64_array`() -> GodotPackedFloat64Array {
+    public borrowing func `toFloat64Array`() -> GodotPackedFloat64Array {
         return GodotPackedFloat64Array(initializing: { result in
             withStorage { base in Self.builtin_to_float64_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_vector2_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_vector2_array"), 1660374357)!
-    public borrowing func `to_vector2_array`() -> GodotPackedVector2Array {
+    public borrowing func `toVector2Array`() -> GodotPackedVector2Array {
         return GodotPackedVector2Array(initializing: { result in
             withStorage { base in Self.builtin_to_vector2_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_vector3_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_vector3_array"), 4171207452)!
-    public borrowing func `to_vector3_array`() -> GodotPackedVector3Array {
+    public borrowing func `toVector3Array`() -> GodotPackedVector3Array {
         return GodotPackedVector3Array(initializing: { result in
             withStorage { base in Self.builtin_to_vector3_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_vector4_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_vector4_array"), 146203628)!
-    public borrowing func `to_vector4_array`() -> GodotPackedVector4Array {
+    public borrowing func `toVector4Array`() -> GodotPackedVector4Array {
         return GodotPackedVector4Array(initializing: { result in
             withStorage { base in Self.builtin_to_vector4_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
     }
     nonisolated(unsafe) private static let builtin_to_color_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("to_color_array"), 3072026941)!
-    public borrowing func `to_color_array`() -> GodotPackedColorArray {
+    public borrowing func `toColorArray`() -> GodotPackedColorArray {
         return GodotPackedColorArray(initializing: { result in
             withStorage { base in Self.builtin_to_color_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -8030,7 +8030,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_u8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_u8"), 3638975848)!
-    public mutating func `encode_u8`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeU8`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8043,7 +8043,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_s8 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_s8"), 3638975848)!
-    public mutating func `encode_s8`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeS8`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8056,7 +8056,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_u16 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_u16"), 3638975848)!
-    public mutating func `encode_u16`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeU16`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8069,7 +8069,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_s16 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_s16"), 3638975848)!
-    public mutating func `encode_s16`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeS16`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8082,7 +8082,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_u32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_u32"), 3638975848)!
-    public mutating func `encode_u32`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeU32`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8095,7 +8095,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_s32 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_s32"), 3638975848)!
-    public mutating func `encode_s32`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeS32`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8108,7 +8108,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_u64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_u64"), 3638975848)!
-    public mutating func `encode_u64`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeU64`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8121,7 +8121,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_s64 = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_s64"), 3638975848)!
-    public mutating func `encode_s64`(_ `byte_offset`: Int64, _ `value`: Int64) {
+    public mutating func `encodeS64`(_ `byte_offset`: Int64, _ `value`: Int64) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8134,7 +8134,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_half = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_half"), 1113000516)!
-    public mutating func `encode_half`(_ `byte_offset`: Int64, _ `value`: Double) {
+    public mutating func `encodeHalf`(_ `byte_offset`: Int64, _ `value`: Double) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8147,7 +8147,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_float = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_float"), 1113000516)!
-    public mutating func `encode_float`(_ `byte_offset`: Int64, _ `value`: Double) {
+    public mutating func `encodeFloat`(_ `byte_offset`: Int64, _ `value`: Double) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8160,7 +8160,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_double = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_double"), 1113000516)!
-    public mutating func `encode_double`(_ `byte_offset`: Int64, _ `value`: Double) {
+    public mutating func `encodeDouble`(_ `byte_offset`: Int64, _ `value`: Double) {
         var a0 = `byte_offset`
         var a1 = `value`
         withUnsafePointer(to: &a0) { p0 in
@@ -8173,7 +8173,7 @@ extension GodotPackedByteArray {
         }
     }
     nonisolated(unsafe) private static let builtin_encode_var = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_BYTE_ARRAY, makeName("encode_var"), 2604460497)!
-    public mutating func `encode_var`(_ `byte_offset`: Int64, _ `value`: borrowing GodotVariant, _ `allow_objects`: Bool = false) -> Int64 {
+    public mutating func `encodeVar`(_ `byte_offset`: Int64, _ `value`: borrowing GodotVariant, _ `allow_objects`: Bool = false) -> Int64 {
         var a0 = `byte_offset`
         var a2 = `allow_objects` ? UInt8(1) : UInt8(0)
         var result: Int64 = 0
@@ -8239,13 +8239,13 @@ extension GodotPackedInt32Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT32_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT32_ARRAY, makeName("push_back"), 694024632)!
-    public mutating func `push_back`(_ `value`: Int64) -> Bool {
+    public mutating func `pushBack`(_ `value`: Int64) -> Bool {
         var a0 = `value`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -8265,14 +8265,14 @@ extension GodotPackedInt32Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT32_ARRAY, makeName("append_array"), 1087733270)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedInt32Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedInt32Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT32_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -8346,7 +8346,7 @@ extension GodotPackedInt32Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT32_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -8476,13 +8476,13 @@ extension GodotPackedInt64Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT64_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT64_ARRAY, makeName("push_back"), 694024632)!
-    public mutating func `push_back`(_ `value`: Int64) -> Bool {
+    public mutating func `pushBack`(_ `value`: Int64) -> Bool {
         var a0 = `value`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -8502,14 +8502,14 @@ extension GodotPackedInt64Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT64_ARRAY, makeName("append_array"), 2090311302)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedInt64Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedInt64Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT64_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -8583,7 +8583,7 @@ extension GodotPackedInt64Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_INT64_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -8713,13 +8713,13 @@ extension GodotPackedFloat32Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT32_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT32_ARRAY, makeName("push_back"), 4094791666)!
-    public mutating func `push_back`(_ `value`: Double) -> Bool {
+    public mutating func `pushBack`(_ `value`: Double) -> Bool {
         var a0 = `value`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -8739,14 +8739,14 @@ extension GodotPackedFloat32Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT32_ARRAY, makeName("append_array"), 2981316639)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedFloat32Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedFloat32Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT32_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -8820,7 +8820,7 @@ extension GodotPackedFloat32Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT32_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -8950,13 +8950,13 @@ extension GodotPackedFloat64Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT64_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT64_ARRAY, makeName("push_back"), 4094791666)!
-    public mutating func `push_back`(_ `value`: Double) -> Bool {
+    public mutating func `pushBack`(_ `value`: Double) -> Bool {
         var a0 = `value`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -8976,14 +8976,14 @@ extension GodotPackedFloat64Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT64_ARRAY, makeName("append_array"), 792078629)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedFloat64Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedFloat64Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT64_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9057,7 +9057,7 @@ extension GodotPackedFloat64Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_FLOAT64_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -9186,13 +9186,13 @@ extension GodotPackedStringArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_STRING_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_STRING_ARRAY, makeName("push_back"), 816187996)!
-    public mutating func `push_back`(_ `value`: borrowing GodotString) -> Bool {
+    public mutating func `pushBack`(_ `value`: borrowing GodotString) -> Bool {
         var result: UInt8 = 0
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9210,14 +9210,14 @@ extension GodotPackedStringArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_STRING_ARRAY, makeName("append_array"), 1120103966)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedStringArray) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedStringArray) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_STRING_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9288,7 +9288,7 @@ extension GodotPackedStringArray {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_STRING_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -9413,13 +9413,13 @@ extension GodotPackedVector2Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR2_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR2_ARRAY, makeName("push_back"), 4188891560)!
-    public mutating func `push_back`(_ `value`: Vector2) -> Bool {
+    public mutating func `pushBack`(_ `value`: Vector2) -> Bool {
         var result: UInt8 = 0
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9437,14 +9437,14 @@ extension GodotPackedVector2Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR2_ARRAY, makeName("append_array"), 3887534835)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedVector2Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedVector2Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR2_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9515,7 +9515,7 @@ extension GodotPackedVector2Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR2_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -9640,13 +9640,13 @@ extension GodotPackedVector3Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR3_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR3_ARRAY, makeName("push_back"), 3295363524)!
-    public mutating func `push_back`(_ `value`: Vector3) -> Bool {
+    public mutating func `pushBack`(_ `value`: Vector3) -> Bool {
         var result: UInt8 = 0
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9664,14 +9664,14 @@ extension GodotPackedVector3Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR3_ARRAY, makeName("append_array"), 203538016)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedVector3Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedVector3Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR3_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9742,7 +9742,7 @@ extension GodotPackedVector3Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR3_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -9867,13 +9867,13 @@ extension GodotPackedColorArray {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_COLOR_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_COLOR_ARRAY, makeName("push_back"), 1007858200)!
-    public mutating func `push_back`(_ `value`: Color) -> Bool {
+    public mutating func `pushBack`(_ `value`: Color) -> Bool {
         var result: UInt8 = 0
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9891,14 +9891,14 @@ extension GodotPackedColorArray {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_COLOR_ARRAY, makeName("append_array"), 798822497)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedColorArray) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedColorArray) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_COLOR_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -9969,7 +9969,7 @@ extension GodotPackedColorArray {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_COLOR_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })
@@ -10094,13 +10094,13 @@ extension GodotPackedVector4Array {
         return result
     }
     nonisolated(unsafe) private static let builtin_is_empty = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, makeName("is_empty"), 3918633141)!
-    public borrowing func `is_empty`() -> Bool {
+    public borrowing func `isEmpty`() -> Bool {
         var result: UInt8 = 0
         withStorage { base in Self.builtin_is_empty(UnsafeMutableRawPointer(mutating: base), nil, &result, 0) }
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_push_back = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, makeName("push_back"), 3289167688)!
-    public mutating func `push_back`(_ `value`: Vector4) -> Bool {
+    public mutating func `pushBack`(_ `value`: Vector4) -> Bool {
         var result: UInt8 = 0
         `value`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -10118,14 +10118,14 @@ extension GodotPackedVector4Array {
         return result != 0
     }
     nonisolated(unsafe) private static let builtin_append_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, makeName("append_array"), 537428395)!
-    public mutating func `append_array`(_ `array`: borrowing GodotPackedVector4Array) {
+    public mutating func `appendArray`(_ `array`: borrowing GodotPackedVector4Array) {
         `array`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
             withMutableStorage { base in Self.builtin_append_array(base, &arguments, nil, 1) }
         }
     }
     nonisolated(unsafe) private static let builtin_remove_at = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, makeName("remove_at"), 2823966027)!
-    public mutating func `remove_at`(_ `index`: Int64) {
+    public mutating func `removeAt`(_ `index`: Int64) {
         var a0 = `index`
         withUnsafePointer(to: &a0) { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -10196,7 +10196,7 @@ extension GodotPackedVector4Array {
         })
     }
     nonisolated(unsafe) private static let builtin_to_byte_array = api.variant_get_ptr_builtin_method!(GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, makeName("to_byte_array"), 247621236)!
-    public borrowing func `to_byte_array`() -> GodotPackedByteArray {
+    public borrowing func `toByteArray`() -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             withStorage { base in Self.builtin_to_byte_array(UnsafeMutableRawPointer(mutating: base), nil, result, 0) }
         })

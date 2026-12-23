@@ -59,13 +59,13 @@ private struct SleepHeap {
     }
 
     @Callable func begin(_ mode: String, _ count: Int) {
-        add_child(GodotConcurrencyHost())
-        set_process(mode == "heap")
-        let ownerID = get_instance_id()
+        addChild(GodotConcurrencyHost())
+        setProcess(mode == "heap")
+        let ownerID = getInstanceId()
         GodotMainActor.assumeIsolated {
             for index in 0..<count {
                 Task { @GodotMainActor in
-                    guard let owner = Godot.instance_from_id(ownerID) as? BenchSleep else { return }
+                    guard let owner = Godot.instanceFromId(ownerID) as? BenchSleep else { return }
                     await owner.wait(mode, index, count)
                 }
             }
@@ -76,7 +76,7 @@ private struct SleepHeap {
         // Vary insertion order and spread deadlines across 31 fixed idle frames.
         let delayFrames = Int64(120 + ((index * 17) % 31))
         let seconds = (Double(delayFrames) - 0.5) / 60
-        let start = Engine.get_process_frames()
+        let start = Engine.getProcessFrames()
         if registered == 0 { firstFrame = start }
         registered += 1
         do {
@@ -84,15 +84,15 @@ private struct SleepHeap {
             case "production":
                 try await GodotFrames.sleep(for: seconds)
             case "timer":
-                guard let tree = get_tree() else { failed = true; return }
-                let timer = tree.create_timer(seconds, false)
+                guard let tree = getTree() else { failed = true; return }
+                let timer = tree.createTimer(seconds, false)
                 let error: Godot.Error = await withCheckedContinuation { continuation in
-                    let error = timer.timeout.connect(flags: [.CONNECT_ONE_SHOT]) {
-                        continuation.resume(returning: .OK)
+                    let error = timer.timeout.connect(flags: [.connectOneShot]) {
+                        continuation.resume(returning: .ok)
                     }
-                    if error != .OK { continuation.resume(returning: error) }
+                    if error != .ok { continuation.resume(returning: error) }
                 }
-                guard error == .OK else { failed = true; return }
+                guard error == .ok else { failed = true; return }
             case "heap":
                 await withCheckedContinuation { continuation in
                     heap.insert(.init(deadline: simulationTime + seconds, sequence: index, continuation: continuation))
@@ -106,19 +106,19 @@ private struct SleepHeap {
             return
         }
 
-        let elapsed = Engine.get_process_frames() - start
+        let elapsed = Engine.getProcessFrames() - start
         if elapsed < delayFrames - 1 { failed = true }
         maxLateFrames = max(maxLateFrames, elapsed - delayFrames)
         completed += 1
         if completed == count {
-            print("SLEEP,\(mode),\(count),\(Engine.get_process_frames() - firstFrame),\(maxLateFrames)")
+            print("SLEEP,\(mode),\(count),\(Engine.getProcessFrames() - firstFrame),\(maxLateFrames)")
         }
     }
 
     override func _process(_ delta: Double) {
-        let ownerID = get_instance_id()
+        let ownerID = getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let owner = Godot.instance_from_id(ownerID) as? BenchSleep else { return }
+            guard let owner = Godot.instanceFromId(ownerID) as? BenchSleep else { return }
             owner.simulationTime += delta
             while let next = owner.heap.first, next.deadline <= owner.simulationTime {
                 owner.heap.removeFirst().continuation.resume()

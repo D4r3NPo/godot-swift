@@ -415,7 +415,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_is_nan = api.variant_get_ptr_utility_function!(makeName("is_nan"), 3569215213)!
-    public static func `is_nan`(_ `x`: Double) -> Bool {
+    public static func `isNan`(_ `x`: Double) -> Bool {
         var a0 = `x`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -425,7 +425,7 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_is_inf = api.variant_get_ptr_utility_function!(makeName("is_inf"), 3569215213)!
-    public static func `is_inf`(_ `x`: Double) -> Bool {
+    public static func `isInf`(_ `x`: Double) -> Bool {
         var a0 = `x`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -435,7 +435,7 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_is_equal_approx = api.variant_get_ptr_utility_function!(makeName("is_equal_approx"), 1400789633)!
-    public static func `is_equal_approx`(_ `a`: Double, _ `b`: Double) -> Bool {
+    public static func `isEqualApprox`(_ `a`: Double, _ `b`: Double) -> Bool {
         var a0 = `a`
         var a1 = `b`
         var result: UInt8 = 0
@@ -450,7 +450,7 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_is_zero_approx = api.variant_get_ptr_utility_function!(makeName("is_zero_approx"), 3569215213)!
-    public static func `is_zero_approx`(_ `x`: Double) -> Bool {
+    public static func `isZeroApprox`(_ `x`: Double) -> Bool {
         var a0 = `x`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -460,7 +460,7 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_is_finite = api.variant_get_ptr_utility_function!(makeName("is_finite"), 3569215213)!
-    public static func `is_finite`(_ `x`: Double) -> Bool {
+    public static func `isFinite`(_ `x`: Double) -> Bool {
         var a0 = `x`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -485,7 +485,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_step_decimals = api.variant_get_ptr_utility_function!(makeName("step_decimals"), 2780425386)!
-    public static func `step_decimals`(_ `x`: Double) -> Int64 {
+    public static func `stepDecimals`(_ `x`: Double) -> Int64 {
         var a0 = `x`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -528,7 +528,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_cubic_interpolate = api.variant_get_ptr_utility_function!(makeName("cubic_interpolate"), 1090965791)!
-    public static func `cubic_interpolate`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double) -> Double {
+    public static func `cubicInterpolate`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `pre`
@@ -552,7 +552,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_cubic_interpolate_angle = api.variant_get_ptr_utility_function!(makeName("cubic_interpolate_angle"), 1090965791)!
-    public static func `cubic_interpolate_angle`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double) -> Double {
+    public static func `cubicInterpolateAngle`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `pre`
@@ -576,7 +576,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_cubic_interpolate_in_time = api.variant_get_ptr_utility_function!(makeName("cubic_interpolate_in_time"), 388121036)!
-    public static func `cubic_interpolate_in_time`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double, _ `to_t`: Double, _ `pre_t`: Double, _ `post_t`: Double) -> Double {
+    public static func `cubicInterpolateInTime`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double, _ `to_t`: Double, _ `pre_t`: Double, _ `post_t`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `pre`
@@ -609,7 +609,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_cubic_interpolate_angle_in_time = api.variant_get_ptr_utility_function!(makeName("cubic_interpolate_angle_in_time"), 388121036)!
-    public static func `cubic_interpolate_angle_in_time`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double, _ `to_t`: Double, _ `pre_t`: Double, _ `post_t`: Double) -> Double {
+    public static func `cubicInterpolateAngleInTime`(_ `from`: Double, _ `to`: Double, _ `pre`: Double, _ `post`: Double, _ `weight`: Double, _ `to_t`: Double, _ `pre_t`: Double, _ `post_t`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `pre`
@@ -642,7 +642,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_bezier_interpolate = api.variant_get_ptr_utility_function!(makeName("bezier_interpolate"), 1090965791)!
-    public static func `bezier_interpolate`(_ `start`: Double, _ `control_1`: Double, _ `control_2`: Double, _ `end`: Double, _ `t`: Double) -> Double {
+    public static func `bezierInterpolate`(_ `start`: Double, _ `control_1`: Double, _ `control_2`: Double, _ `end`: Double, _ `t`: Double) -> Double {
         var a0 = `start`
         var a1 = `control_1`
         var a2 = `control_2`
@@ -666,7 +666,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_bezier_derivative = api.variant_get_ptr_utility_function!(makeName("bezier_derivative"), 1090965791)!
-    public static func `bezier_derivative`(_ `start`: Double, _ `control_1`: Double, _ `control_2`: Double, _ `end`: Double, _ `t`: Double) -> Double {
+    public static func `bezierDerivative`(_ `start`: Double, _ `control_1`: Double, _ `control_2`: Double, _ `end`: Double, _ `t`: Double) -> Double {
         var a0 = `start`
         var a1 = `control_1`
         var a2 = `control_2`
@@ -690,7 +690,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_angle_difference = api.variant_get_ptr_utility_function!(makeName("angle_difference"), 92296394)!
-    public static func `angle_difference`(_ `from`: Double, _ `to`: Double) -> Double {
+    public static func `angleDifference`(_ `from`: Double, _ `to`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var result: Double = 0
@@ -705,7 +705,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_lerp_angle = api.variant_get_ptr_utility_function!(makeName("lerp_angle"), 998901048)!
-    public static func `lerp_angle`(_ `from`: Double, _ `to`: Double, _ `weight`: Double) -> Double {
+    public static func `lerpAngle`(_ `from`: Double, _ `to`: Double, _ `weight`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `weight`
@@ -723,7 +723,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_inverse_lerp = api.variant_get_ptr_utility_function!(makeName("inverse_lerp"), 998901048)!
-    public static func `inverse_lerp`(_ `from`: Double, _ `to`: Double, _ `weight`: Double) -> Double {
+    public static func `inverseLerp`(_ `from`: Double, _ `to`: Double, _ `weight`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `weight`
@@ -783,7 +783,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_move_toward = api.variant_get_ptr_utility_function!(makeName("move_toward"), 998901048)!
-    public static func `move_toward`(_ `from`: Double, _ `to`: Double, _ `delta`: Double) -> Double {
+    public static func `moveToward`(_ `from`: Double, _ `to`: Double, _ `delta`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `delta`
@@ -801,7 +801,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_rotate_toward = api.variant_get_ptr_utility_function!(makeName("rotate_toward"), 998901048)!
-    public static func `rotate_toward`(_ `from`: Double, _ `to`: Double, _ `delta`: Double) -> Double {
+    public static func `rotateToward`(_ `from`: Double, _ `to`: Double, _ `delta`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var a2 = `delta`
@@ -819,7 +819,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_deg_to_rad = api.variant_get_ptr_utility_function!(makeName("deg_to_rad"), 2140049587)!
-    public static func `deg_to_rad`(_ `deg`: Double) -> Double {
+    public static func `degToRad`(_ `deg`: Double) -> Double {
         var a0 = `deg`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -829,7 +829,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_rad_to_deg = api.variant_get_ptr_utility_function!(makeName("rad_to_deg"), 2140049587)!
-    public static func `rad_to_deg`(_ `rad`: Double) -> Double {
+    public static func `radToDeg`(_ `rad`: Double) -> Double {
         var a0 = `rad`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -839,7 +839,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_linear_to_db = api.variant_get_ptr_utility_function!(makeName("linear_to_db"), 2140049587)!
-    public static func `linear_to_db`(_ `lin`: Double) -> Double {
+    public static func `linearToDb`(_ `lin`: Double) -> Double {
         var a0 = `lin`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -849,7 +849,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_db_to_linear = api.variant_get_ptr_utility_function!(makeName("db_to_linear"), 2140049587)!
-    public static func `db_to_linear`(_ `db`: Double) -> Double {
+    public static func `dbToLinear`(_ `db`: Double) -> Double {
         var a0 = `db`
         var result: Double = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -1033,7 +1033,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_nearest_po2 = api.variant_get_ptr_utility_function!(makeName("nearest_po2"), 2157319888)!
-    public static func `nearest_po2`(_ `value`: Int64) -> Int64 {
+    public static func `nearestPo2`(_ `value`: Int64) -> Int64 {
         var a0 = `value`
         var result: Int64 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -1074,7 +1074,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_randi_range = api.variant_get_ptr_utility_function!(makeName("randi_range"), 3133453818)!
-    public static func `randi_range`(_ `from`: Int64, _ `to`: Int64) -> Int64 {
+    public static func `randiRange`(_ `from`: Int64, _ `to`: Int64) -> Int64 {
         var a0 = `from`
         var a1 = `to`
         var result: Int64 = 0
@@ -1089,7 +1089,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_randf_range = api.variant_get_ptr_utility_function!(makeName("randf_range"), 92296394)!
-    public static func `randf_range`(_ `from`: Double, _ `to`: Double) -> Double {
+    public static func `randfRange`(_ `from`: Double, _ `to`: Double) -> Double {
         var a0 = `from`
         var a1 = `to`
         var result: Double = 0
@@ -1127,7 +1127,7 @@ public enum Godot {
         }
     }
     nonisolated(unsafe) private static let utility_rand_from_seed = api.variant_get_ptr_utility_function!(makeName("rand_from_seed"), 1391063685)!
-    public static func `rand_from_seed`(_ `seed`: Int64) -> GodotPackedInt64Array {
+    public static func `randFromSeed`(_ `seed`: Int64) -> GodotPackedInt64Array {
         var a0 = `seed`
         return GodotPackedInt64Array(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1155,7 +1155,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_type_convert = api.variant_get_ptr_utility_function!(makeName("type_convert"), 2453062746)!
-    public static func `type_convert`(_ `variant`: borrowing GodotVariant, _ `type`: Int64) -> GodotVariant {
+    public static func `typeConvert`(_ `variant`: borrowing GodotVariant, _ `type`: Int64) -> GodotVariant {
         var a1 = `type`
         return GodotVariant(initializing: { result in
             `variant`.withStorage { p0 in
@@ -1175,7 +1175,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_error_string = api.variant_get_ptr_utility_function!(makeName("error_string"), 942708242)!
-    public static func `error_string`(_ `error`: Int64) -> GodotString {
+    public static func `errorString`(_ `error`: Int64) -> GodotString {
         var a0 = `error`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1185,7 +1185,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_type_string = api.variant_get_ptr_utility_function!(makeName("type_string"), 942708242)!
-    public static func `type_string`(_ `type`: Int64) -> GodotString {
+    public static func `typeString`(_ `type`: Int64) -> GodotString {
         var a0 = `type`
         return GodotString(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1199,7 +1199,7 @@ public enum Godot {
         arguments.withPointers { pointers, count in utility_print(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_print_rich = api.variant_get_ptr_utility_function!(makeName("print_rich"), 2648703342)!
-    public static func `print_rich`(arguments: borrowing VariantArguments) {
+    public static func `printRich`(arguments: borrowing VariantArguments) {
         arguments.withPointers { pointers, count in utility_print_rich(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_printerr = api.variant_get_ptr_utility_function!(makeName("printerr"), 2648703342)!
@@ -1219,19 +1219,19 @@ public enum Godot {
         arguments.withPointers { pointers, count in utility_printraw(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_print_verbose = api.variant_get_ptr_utility_function!(makeName("print_verbose"), 2648703342)!
-    public static func `print_verbose`(arguments: borrowing VariantArguments) {
+    public static func `printVerbose`(arguments: borrowing VariantArguments) {
         arguments.withPointers { pointers, count in utility_print_verbose(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_push_error = api.variant_get_ptr_utility_function!(makeName("push_error"), 2648703342)!
-    public static func `push_error`(arguments: borrowing VariantArguments) {
+    public static func `pushError`(arguments: borrowing VariantArguments) {
         arguments.withPointers { pointers, count in utility_push_error(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_push_warning = api.variant_get_ptr_utility_function!(makeName("push_warning"), 2648703342)!
-    public static func `push_warning`(arguments: borrowing VariantArguments) {
+    public static func `pushWarning`(arguments: borrowing VariantArguments) {
         arguments.withPointers { pointers, count in utility_push_warning(nil, pointers, Int32(count)) }
     }
     nonisolated(unsafe) private static let utility_var_to_str = api.variant_get_ptr_utility_function!(makeName("var_to_str"), 866625479)!
-    public static func `var_to_str`(_ `variable`: borrowing GodotVariant) -> GodotString {
+    public static func `varToStr`(_ `variable`: borrowing GodotVariant) -> GodotString {
         return GodotString(initializing: { result in
             `variable`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1240,7 +1240,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_str_to_var = api.variant_get_ptr_utility_function!(makeName("str_to_var"), 1891498491)!
-    public static func `str_to_var`(_ `string`: borrowing GodotString) -> GodotVariant {
+    public static func `strToVar`(_ `string`: borrowing GodotString) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `string`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1249,7 +1249,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_var_to_bytes = api.variant_get_ptr_utility_function!(makeName("var_to_bytes"), 2947269930)!
-    public static func `var_to_bytes`(_ `variable`: borrowing GodotVariant) -> GodotPackedByteArray {
+    public static func `varToBytes`(_ `variable`: borrowing GodotVariant) -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             `variable`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1258,7 +1258,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_bytes_to_var = api.variant_get_ptr_utility_function!(makeName("bytes_to_var"), 4249819452)!
-    public static func `bytes_to_var`(_ `bytes`: borrowing GodotPackedByteArray) -> GodotVariant {
+    public static func `bytesToVar`(_ `bytes`: borrowing GodotPackedByteArray) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `bytes`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1267,7 +1267,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_var_to_bytes_with_objects = api.variant_get_ptr_utility_function!(makeName("var_to_bytes_with_objects"), 2947269930)!
-    public static func `var_to_bytes_with_objects`(_ `variable`: borrowing GodotVariant) -> GodotPackedByteArray {
+    public static func `varToBytesWithObjects`(_ `variable`: borrowing GodotVariant) -> GodotPackedByteArray {
         return GodotPackedByteArray(initializing: { result in
             `variable`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1276,7 +1276,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_bytes_to_var_with_objects = api.variant_get_ptr_utility_function!(makeName("bytes_to_var_with_objects"), 4249819452)!
-    public static func `bytes_to_var_with_objects`(_ `bytes`: borrowing GodotPackedByteArray) -> GodotVariant {
+    public static func `bytesToVarWithObjects`(_ `bytes`: borrowing GodotPackedByteArray) -> GodotVariant {
         return GodotVariant(initializing: { result in
             `bytes`.withStorage { p0 in
                 var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1294,7 +1294,7 @@ public enum Godot {
         return result
     }
     nonisolated(unsafe) private static let utility_instance_from_id = api.variant_get_ptr_utility_function!(makeName("instance_from_id"), 1156694636)!
-    @GodotMainActor public static func `instance_from_id`(_ `instance_id`: Int64) -> Object? {
+    @GodotMainActor public static func `instanceFromId`(_ `instance_id`: Int64) -> Object? {
         var a0 = `instance_id`
         var nativeResult: UnsafeMutableRawPointer? = nil
         withUnsafePointer(to: &a0) { p0 in
@@ -1306,7 +1306,7 @@ public enum Godot {
         return object as? Object
     }
     nonisolated(unsafe) private static let utility_is_instance_id_valid = api.variant_get_ptr_utility_function!(makeName("is_instance_id_valid"), 2232439758)!
-    public static func `is_instance_id_valid`(_ `id`: Int64) -> Bool {
+    public static func `isInstanceIdValid`(_ `id`: Int64) -> Bool {
         var a0 = `id`
         var result: UInt8 = 0
         withUnsafePointer(to: &a0) { p0 in
@@ -1316,7 +1316,7 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_is_instance_valid = api.variant_get_ptr_utility_function!(makeName("is_instance_valid"), 996128841)!
-    public static func `is_instance_valid`(_ `instance`: borrowing GodotVariant) -> Bool {
+    public static func `isInstanceValid`(_ `instance`: borrowing GodotVariant) -> Bool {
         var result: UInt8 = 0
         `instance`.withStorage { p0 in
             var arguments: UnsafeRawPointer? = UnsafeRawPointer(p0)
@@ -1325,13 +1325,13 @@ public enum Godot {
         return result != 0
     }
     nonisolated(unsafe) private static let utility_rid_allocate_id = api.variant_get_ptr_utility_function!(makeName("rid_allocate_id"), 701202648)!
-    public static func `rid_allocate_id`() -> Int64 {
+    public static func `ridAllocateId`() -> Int64 {
         var result: Int64 = 0
         utility_rid_allocate_id(&result, nil, 0)
         return result
     }
     nonisolated(unsafe) private static let utility_rid_from_int64 = api.variant_get_ptr_utility_function!(makeName("rid_from_int64"), 3426892196)!
-    public static func `rid_from_int64`(_ `base_value`: Int64) -> GodotRID {
+    public static func `ridFromInt64`(_ `base_value`: Int64) -> GodotRID {
         var a0 = `base_value`
         return GodotRID(initializing: { result in
             withUnsafePointer(to: &a0) { p0 in
@@ -1341,7 +1341,7 @@ public enum Godot {
         })
     }
     nonisolated(unsafe) private static let utility_is_same = api.variant_get_ptr_utility_function!(makeName("is_same"), 1409423524)!
-    public static func `is_same`(_ `a`: borrowing GodotVariant, _ `b`: borrowing GodotVariant) -> Bool {
+    public static func `isSame`(_ `a`: borrowing GodotVariant, _ `b`: borrowing GodotVariant) -> Bool {
         var result: UInt8 = 0
         `a`.withStorage { p0 in
             `b`.withStorage { p1 in

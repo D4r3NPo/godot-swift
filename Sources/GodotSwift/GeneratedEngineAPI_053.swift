@@ -2,7 +2,7 @@
 import CGodot
 extension RenderingServer {
     nonisolated(unsafe) private static let mb_texture_2d_create = lookupMethod("RenderingServer", "texture_2d_create", 2010018390)
-    public func `texture_2d_create`(_ `image`: Image?) -> GodotRID {
+    public func `texture2dCreate`(_ `image`: Image?) -> GodotRID {
         defer { withExtendedLifetime((self, `image`)) { @Sendable in } }
         let __handle0 = `image`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
@@ -17,7 +17,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_2d_layered_create = lookupMethod("RenderingServer", "texture_2d_layered_create", 913689023)
-    public func `texture_2d_layered_create`(_ `layers`: borrowing GodotArrayOf<Image>, _ `layered_type`: RenderingServer.TextureLayeredType) -> GodotRID {
+    public func `texture2dLayeredCreate`(_ `layers`: borrowing GodotArrayOf<Image>, _ `layered_type`: RenderingServer.TextureLayeredType) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `layered_type`.rawValue
@@ -35,7 +35,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_3d_create = lookupMethod("RenderingServer", "texture_3d_create", 4036838706)
-    public func `texture_3d_create`(_ `format`: Image.Format, _ `width`: Int64, _ `height`: Int64, _ `depth`: Int64, _ `mipmaps`: Bool, _ `data`: borrowing GodotArrayOf<Image>) -> GodotRID {
+    public func `texture3dCreate`(_ `format`: Image.Format, _ `width`: Int64, _ `height`: Int64, _ `depth`: Int64, _ `mipmaps`: Bool, _ `data`: borrowing GodotArrayOf<Image>) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `format`.rawValue
@@ -65,7 +65,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_proxy_create = lookupMethod("RenderingServer", "texture_proxy_create", 41030802)
-    public func `texture_proxy_create`(_ `base_value`: GodotRID) -> GodotRID {
+    public func `textureProxyCreate`(_ `base_value`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -78,7 +78,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_create_from_native_handle = lookupMethod("RenderingServer", "texture_create_from_native_handle", 1682977582)
-    public func `texture_create_from_native_handle`(_ `type`: RenderingServer.TextureType, _ `format`: Image.Format, _ `native_handle`: Int64, _ `width`: Int64, _ `height`: Int64, _ `depth`: Int64, _ `layers`: Int64 = 1, _ `layered_type`: RenderingServer.TextureLayeredType = RenderingServer.TextureLayeredType(rawValue: 0)) -> GodotRID {
+    public func `textureCreateFromNativeHandle`(_ `type`: RenderingServer.TextureType, _ `format`: Image.Format, _ `native_handle`: Int64, _ `width`: Int64, _ `height`: Int64, _ `depth`: Int64, _ `layers`: Int64 = 1, _ `layered_type`: RenderingServer.TextureLayeredType = RenderingServer.TextureLayeredType(rawValue: 0)) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `type`.rawValue
@@ -115,7 +115,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_drawable_create = lookupMethod("RenderingServer", "texture_drawable_create", 1993613667)
-    public func `texture_drawable_create`(_ `width`: Int64, _ `height`: Int64, _ `format`: RenderingServer.TextureDrawableFormat, _ `color`: Color = Color(1, 1, 1, 1), _ `with_mipmaps`: Bool = false) -> GodotRID {
+    public func `textureDrawableCreate`(_ `width`: Int64, _ `height`: Int64, _ `format`: RenderingServer.TextureDrawableFormat, _ `color`: Color = Color(1, 1, 1, 1), _ `with_mipmaps`: Bool = false) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `width`
@@ -142,7 +142,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_2d_update = lookupMethod("RenderingServer", "texture_2d_update", 999539803)
-    public func `texture_2d_update`(_ `texture`: GodotRID, _ `image`: Image?, _ `layer`: Int64) {
+    public func `texture2dUpdate`(_ `texture`: GodotRID, _ `image`: Image?, _ `layer`: Int64) {
         defer { withExtendedLifetime((self, `image`)) { @Sendable in } }
         let __handle1 = `image`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -162,7 +162,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_3d_update = lookupMethod("RenderingServer", "texture_3d_update", 684822712)
-    public func `texture_3d_update`(_ `texture`: GodotRID, _ `data`: borrowing GodotArrayOf<Image>) {
+    public func `texture3dUpdate`(_ `texture`: GodotRID, _ `data`: borrowing GodotArrayOf<Image>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -177,7 +177,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_proxy_update = lookupMethod("RenderingServer", "texture_proxy_update", 395945892)
-    public func `texture_proxy_update`(_ `texture`: GodotRID, _ `proxy_to`: GodotRID) {
+    public func `textureProxyUpdate`(_ `texture`: GodotRID, _ `proxy_to`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -192,7 +192,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_drawable_blit_rect = lookupMethod("RenderingServer", "texture_drawable_blit_rect", 4077763890)
-    public func `texture_drawable_blit_rect`(_ `textures`: borrowing GodotArrayOf<GodotRID>, _ `rect`: Rect2i, _ `material`: GodotRID, _ `modulate`: Color, _ `source_textures`: borrowing GodotArrayOf<GodotRID>, _ `to_mipmap`: Int64 = 0) {
+    public func `textureDrawableBlitRect`(_ `textures`: borrowing GodotArrayOf<GodotRID>, _ `rect`: Rect2i, _ `material`: GodotRID, _ `modulate`: Color, _ `source_textures`: borrowing GodotArrayOf<GodotRID>, _ `to_mipmap`: Int64 = 0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a5 = `to_mipmap`
@@ -216,7 +216,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_2d_placeholder_create = lookupMethod("RenderingServer", "texture_2d_placeholder_create", 529393457)
-    public func `texture_2d_placeholder_create`() -> GodotRID {
+    public func `texture2dPlaceholderCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -226,7 +226,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_2d_layered_placeholder_create = lookupMethod("RenderingServer", "texture_2d_layered_placeholder_create", 1394585590)
-    public func `texture_2d_layered_placeholder_create`(_ `layered_type`: RenderingServer.TextureLayeredType) -> GodotRID {
+    public func `texture2dLayeredPlaceholderCreate`(_ `layered_type`: RenderingServer.TextureLayeredType) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `layered_type`.rawValue
@@ -240,7 +240,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_3d_placeholder_create = lookupMethod("RenderingServer", "texture_3d_placeholder_create", 529393457)
-    public func `texture_3d_placeholder_create`() -> GodotRID {
+    public func `texture3dPlaceholderCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -250,7 +250,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_2d_get = lookupMethod("RenderingServer", "texture_2d_get", 4206205781)
-    public func `texture_2d_get`(_ `texture`: GodotRID) -> Image? {
+    public func `texture2dGet`(_ `texture`: GodotRID) -> Image? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -267,7 +267,7 @@ extension RenderingServer {
         return object as? Image
 }
     nonisolated(unsafe) private static let mb_texture_2d_layer_get = lookupMethod("RenderingServer", "texture_2d_layer_get", 2705440895)
-    public func `texture_2d_layer_get`(_ `texture`: GodotRID, _ `layer`: Int64) -> Image? {
+    public func `texture2dLayerGet`(_ `texture`: GodotRID, _ `layer`: Int64) -> Image? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a1 = `layer`
@@ -289,7 +289,7 @@ extension RenderingServer {
         return object as? Image
 }
     nonisolated(unsafe) private static let mb_texture_3d_get = lookupMethod("RenderingServer", "texture_3d_get", 2684255073)
-    public func `texture_3d_get`(_ `texture`: GodotRID) -> GodotArrayOf<Image> {
+    public func `texture3dGet`(_ `texture`: GodotRID) -> GodotArrayOf<Image> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Image> {
             return GodotArrayOf<Image>(initializing: { result in
@@ -302,7 +302,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_drawable_generate_mipmaps = lookupMethod("RenderingServer", "texture_drawable_generate_mipmaps", 2722037293)
-    public func `texture_drawable_generate_mipmaps`(_ `texture`: GodotRID) {
+    public func `textureDrawableGenerateMipmaps`(_ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -313,7 +313,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_drawable_get_default_material = lookupMethod("RenderingServer", "texture_drawable_get_default_material", 2944877500)
-    public func `texture_drawable_get_default_material`() -> GodotRID {
+    public func `textureDrawableGetDefaultMaterial`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -323,7 +323,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_replace = lookupMethod("RenderingServer", "texture_replace", 395945892)
-    public func `texture_replace`(_ `texture`: GodotRID, _ `by_texture`: GodotRID) {
+    public func `textureReplace`(_ `texture`: GodotRID, _ `by_texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -338,7 +338,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_replace_compatible = lookupMethod("RenderingServer", "texture_replace_compatible", 395945892)
-    public func `texture_replace_compatible`(_ `texture`: GodotRID, _ `by_texture`: GodotRID) {
+    public func `textureReplaceCompatible`(_ `texture`: GodotRID, _ `by_texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -353,7 +353,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_set_size_override = lookupMethod("RenderingServer", "texture_set_size_override", 4288446313)
-    public func `texture_set_size_override`(_ `texture`: GodotRID, _ `width`: Int64, _ `height`: Int64) {
+    public func `textureSetSizeOverride`(_ `texture`: GodotRID, _ `width`: Int64, _ `height`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `width`
@@ -372,7 +372,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_set_path = lookupMethod("RenderingServer", "texture_set_path", 2726140452)
-    public func `texture_set_path`(_ `texture`: GodotRID, _ `path`: borrowing GodotString) {
+    public func `textureSetPath`(_ `texture`: GodotRID, _ `path`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture`.withStorage { p0 in
@@ -387,7 +387,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_get_path = lookupMethod("RenderingServer", "texture_get_path", 642473191)
-    public func `texture_get_path`(_ `texture`: GodotRID) -> GodotString {
+    public func `textureGetPath`(_ `texture`: GodotRID) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -400,7 +400,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_get_format = lookupMethod("RenderingServer", "texture_get_format", 1932918979)
-    public func `texture_get_format`(_ `texture`: GodotRID) -> Image.Format {
+    public func `textureGetFormat`(_ `texture`: GodotRID) -> Image.Format {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Image.Format {
             var result: Int64 = 0
@@ -413,7 +413,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_set_force_redraw_if_visible = lookupMethod("RenderingServer", "texture_set_force_redraw_if_visible", 1265174801)
-    public func `texture_set_force_redraw_if_visible`(_ `texture`: GodotRID, _ `enable`: Bool) {
+    public func `textureSetForceRedrawIfVisible`(_ `texture`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -429,7 +429,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_rd_create = lookupMethod("RenderingServer", "texture_rd_create", 1434128712)
-    public func `texture_rd_create`(_ `rd_texture`: GodotRID, _ `layer_type`: RenderingServer.TextureLayeredType = RenderingServer.TextureLayeredType(rawValue: 0)) -> GodotRID {
+    public func `textureRdCreate`(_ `rd_texture`: GodotRID, _ `layer_type`: RenderingServer.TextureLayeredType = RenderingServer.TextureLayeredType(rawValue: 0)) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `layer_type`.rawValue
@@ -447,7 +447,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_get_rd_texture = lookupMethod("RenderingServer", "texture_get_rd_texture", 2790148051)
-    public func `texture_get_rd_texture`(_ `texture`: GodotRID, _ `srgb`: Bool = false) -> GodotRID {
+    public func `textureGetRdTexture`(_ `texture`: GodotRID, _ `srgb`: Bool = false) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `srgb` ? UInt8(1) : UInt8(0)
@@ -465,7 +465,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_texture_get_native_handle = lookupMethod("RenderingServer", "texture_get_native_handle", 1834114100)
-    public func `texture_get_native_handle`(_ `texture`: GodotRID, _ `srgb`: Bool = false) -> Int64 {
+    public func `textureGetNativeHandle`(_ `texture`: GodotRID, _ `srgb`: Bool = false) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a1 = `srgb` ? UInt8(1) : UInt8(0)
@@ -483,7 +483,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_create = lookupMethod("RenderingServer", "shader_create", 529393457)
-    public func `shader_create`() -> GodotRID {
+    public func `shaderCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -493,7 +493,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_set_code = lookupMethod("RenderingServer", "shader_set_code", 2726140452)
-    public func `shader_set_code`(_ `shader`: GodotRID, _ `code`: borrowing GodotString) {
+    public func `shaderSetCode`(_ `shader`: GodotRID, _ `code`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `shader`.withStorage { p0 in
@@ -508,7 +508,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_set_path_hint = lookupMethod("RenderingServer", "shader_set_path_hint", 2726140452)
-    public func `shader_set_path_hint`(_ `shader`: GodotRID, _ `path`: borrowing GodotString) {
+    public func `shaderSetPathHint`(_ `shader`: GodotRID, _ `path`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `shader`.withStorage { p0 in
@@ -523,7 +523,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_get_code = lookupMethod("RenderingServer", "shader_get_code", 642473191)
-    public func `shader_get_code`(_ `shader`: GodotRID) -> GodotString {
+    public func `shaderGetCode`(_ `shader`: GodotRID) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -536,7 +536,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_shader_parameter_list = lookupMethod("RenderingServer", "get_shader_parameter_list", 2684255073)
-    public func `get_shader_parameter_list`(_ `shader`: GodotRID) -> GodotArrayOf<GodotDictionary> {
+    public func `getShaderParameterList`(_ `shader`: GodotRID) -> GodotArrayOf<GodotDictionary> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotDictionary> {
             return GodotArrayOf<GodotDictionary>(initializing: { result in
@@ -549,7 +549,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_get_parameter_default = lookupMethod("RenderingServer", "shader_get_parameter_default", 2621281810)
-    public func `shader_get_parameter_default`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName) -> GodotVariant {
+    public func `shaderGetParameterDefault`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -566,7 +566,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_set_default_texture_parameter = lookupMethod("RenderingServer", "shader_set_default_texture_parameter", 4094001817)
-    public func `shader_set_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
+    public func `shaderSetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `index`
@@ -586,7 +586,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_shader_get_default_texture_parameter = lookupMethod("RenderingServer", "shader_get_default_texture_parameter", 1464608890)
-    public func `shader_get_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName, _ `index`: Int64 = 0) -> GodotRID {
+    public func `shaderGetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: borrowing GodotStringName, _ `index`: Int64 = 0) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a2 = `index`
@@ -606,7 +606,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_create = lookupMethod("RenderingServer", "material_create", 529393457)
-    public func `material_create`() -> GodotRID {
+    public func `materialCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -616,7 +616,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_set_shader = lookupMethod("RenderingServer", "material_set_shader", 395945892)
-    public func `material_set_shader`(_ `shader_material`: GodotRID, _ `shader`: GodotRID) {
+    public func `materialSetShader`(_ `shader_material`: GodotRID, _ `shader`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `shader_material`.withStorage { p0 in
@@ -631,7 +631,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_set_param = lookupMethod("RenderingServer", "material_set_param", 3477296213)
-    public func `material_set_param`(_ `material`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `materialSetParam`(_ `material`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `material`.withStorage { p0 in
@@ -648,7 +648,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_get_param = lookupMethod("RenderingServer", "material_get_param", 2621281810)
-    public func `material_get_param`(_ `material`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
+    public func `materialGetParam`(_ `material`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -665,7 +665,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_set_render_priority = lookupMethod("RenderingServer", "material_set_render_priority", 3411492887)
-    public func `material_set_render_priority`(_ `material`: GodotRID, _ `priority`: Int64) {
+    public func `materialSetRenderPriority`(_ `material`: GodotRID, _ `priority`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `priority`
@@ -681,7 +681,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_material_set_next_pass = lookupMethod("RenderingServer", "material_set_next_pass", 395945892)
-    public func `material_set_next_pass`(_ `material`: GodotRID, _ `next_material`: GodotRID) {
+    public func `materialSetNextPass`(_ `material`: GodotRID, _ `next_material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `material`.withStorage { p0 in
@@ -696,7 +696,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_material_set_use_debanding = lookupMethod("RenderingServer", "material_set_use_debanding", 2586408642)
-    @inlinable @inline(__always) public func `material_set_use_debanding`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `materialSetUseDebanding`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -708,7 +708,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_create_from_surfaces = lookupMethod("RenderingServer", "mesh_create_from_surfaces", 4291747531)
-    public func `mesh_create_from_surfaces`(_ `surfaces`: borrowing GodotArrayOf<GodotDictionary>, _ `blend_shape_count`: Int64 = 0) -> GodotRID {
+    public func `meshCreateFromSurfaces`(_ `surfaces`: borrowing GodotArrayOf<GodotDictionary>, _ `blend_shape_count`: Int64 = 0) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `blend_shape_count`
@@ -726,7 +726,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_create = lookupMethod("RenderingServer", "mesh_create", 529393457)
-    public func `mesh_create`() -> GodotRID {
+    public func `meshCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -736,7 +736,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_offset = lookupMethod("RenderingServer", "mesh_surface_get_format_offset", 2981368685)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_offset`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64, _ `array_index`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatOffset`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64, _ `array_index`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -758,7 +758,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_vertex_stride = lookupMethod("RenderingServer", "mesh_surface_get_format_vertex_stride", 3188363337)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_vertex_stride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatVertexStride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -777,7 +777,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_normal_tangent_stride = lookupMethod("RenderingServer", "mesh_surface_get_format_normal_tangent_stride", 3188363337)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_normal_tangent_stride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatNormalTangentStride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -796,7 +796,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_attribute_stride = lookupMethod("RenderingServer", "mesh_surface_get_format_attribute_stride", 3188363337)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_attribute_stride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatAttributeStride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -815,7 +815,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_skin_stride = lookupMethod("RenderingServer", "mesh_surface_get_format_skin_stride", 3188363337)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_skin_stride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatSkinStride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -834,7 +834,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_mesh_surface_get_format_index_stride = lookupMethod("RenderingServer", "mesh_surface_get_format_index_stride", 3188363337)
-    @inlinable @inline(__always) public func `mesh_surface_get_format_index_stride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `meshSurfaceGetFormatIndexStride`(_ `format`: RenderingServer.ArrayFormat, _ `vertex_count`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `format`.rawValue
@@ -853,7 +853,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_add_surface = lookupMethod("RenderingServer", "mesh_add_surface", 1217542888)
-    public func `mesh_add_surface`(_ `mesh`: GodotRID, _ `surface`: borrowing GodotDictionary) {
+    public func `meshAddSurface`(_ `mesh`: GodotRID, _ `surface`: borrowing GodotDictionary) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mesh`.withStorage { p0 in
@@ -868,7 +868,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_add_surface_from_arrays = lookupMethod("RenderingServer", "mesh_add_surface_from_arrays", 2342446560)
-    public func `mesh_add_surface_from_arrays`(_ `mesh`: GodotRID, _ `primitive`: RenderingServer.PrimitiveType, _ `arrays`: borrowing GodotArray, _ `blend_shapes`: borrowing GodotArray = GodotArray(), _ `lods`: borrowing GodotDictionary = GodotDictionary(), _ `compress_format`: RenderingServer.ArrayFormat = RenderingServer.ArrayFormat(rawValue: 0)) {
+    public func `meshAddSurfaceFromArrays`(_ `mesh`: GodotRID, _ `primitive`: RenderingServer.PrimitiveType, _ `arrays`: borrowing GodotArray, _ `blend_shapes`: borrowing GodotArray = GodotArray(), _ `lods`: borrowing GodotDictionary = GodotDictionary(), _ `compress_format`: RenderingServer.ArrayFormat = RenderingServer.ArrayFormat(rawValue: 0)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `primitive`.rawValue
@@ -893,7 +893,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_get_blend_shape_count = lookupMethod("RenderingServer", "mesh_get_blend_shape_count", 2198884583)
-    public func `mesh_get_blend_shape_count`(_ `mesh`: GodotRID) -> Int64 {
+    public func `meshGetBlendShapeCount`(_ `mesh`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -906,7 +906,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_set_blend_shape_mode = lookupMethod("RenderingServer", "mesh_set_blend_shape_mode", 1294662092)
-    public func `mesh_set_blend_shape_mode`(_ `mesh`: GodotRID, _ `mode`: RenderingServer.BlendShapeMode) {
+    public func `meshSetBlendShapeMode`(_ `mesh`: GodotRID, _ `mode`: RenderingServer.BlendShapeMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -922,7 +922,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_get_blend_shape_mode = lookupMethod("RenderingServer", "mesh_get_blend_shape_mode", 4282291819)
-    public func `mesh_get_blend_shape_mode`(_ `mesh`: GodotRID) -> RenderingServer.BlendShapeMode {
+    public func `meshGetBlendShapeMode`(_ `mesh`: GodotRID) -> RenderingServer.BlendShapeMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> RenderingServer.BlendShapeMode {
             var result: Int64 = 0
@@ -935,7 +935,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_set_material = lookupMethod("RenderingServer", "mesh_surface_set_material", 2310537182)
-    public func `mesh_surface_set_material`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `material`: GodotRID) {
+    public func `meshSurfaceSetMaterial`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -953,7 +953,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_material = lookupMethod("RenderingServer", "mesh_surface_get_material", 1066463050)
-    public func `mesh_surface_get_material`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
+    public func `meshSurfaceGetMaterial`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `surface`
@@ -971,7 +971,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_get_surface = lookupMethod("RenderingServer", "mesh_get_surface", 186674697)
-    public func `mesh_get_surface`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotDictionary {
+    public func `meshGetSurface`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotDictionary {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotDictionary {
             var a1 = `surface`
@@ -989,7 +989,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_arrays = lookupMethod("RenderingServer", "mesh_surface_get_arrays", 1778388067)
-    public func `mesh_surface_get_arrays`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotArray {
+    public func `meshSurfaceGetArrays`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArray {
             var a1 = `surface`
@@ -1007,7 +1007,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_blend_shape_arrays = lookupMethod("RenderingServer", "mesh_surface_get_blend_shape_arrays", 1778388067)
-    public func `mesh_surface_get_blend_shape_arrays`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotArrayOf<GodotArray> {
+    public func `meshSurfaceGetBlendShapeArrays`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotArrayOf<GodotArray> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotArray> {
             var a1 = `surface`
@@ -1025,7 +1025,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_get_surface_count = lookupMethod("RenderingServer", "mesh_get_surface_count", 2198884583)
-    public func `mesh_get_surface_count`(_ `mesh`: GodotRID) -> Int64 {
+    public func `meshGetSurfaceCount`(_ `mesh`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1038,7 +1038,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_set_custom_aabb = lookupMethod("RenderingServer", "mesh_set_custom_aabb", 3696536120)
-    public func `mesh_set_custom_aabb`(_ `mesh`: GodotRID, _ `aabb`: AABB) {
+    public func `meshSetCustomAabb`(_ `mesh`: GodotRID, _ `aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mesh`.withStorage { p0 in
@@ -1053,7 +1053,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_get_custom_aabb = lookupMethod("RenderingServer", "mesh_get_custom_aabb", 974181306)
-    public func `mesh_get_custom_aabb`(_ `mesh`: GodotRID) -> AABB {
+    public func `meshGetCustomAabb`(_ `mesh`: GodotRID) -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -1067,7 +1067,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_remove = lookupMethod("RenderingServer", "mesh_surface_remove", 3411492887)
-    public func `mesh_surface_remove`(_ `mesh`: GodotRID, _ `surface`: Int64) {
+    public func `meshSurfaceRemove`(_ `mesh`: GodotRID, _ `surface`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -1083,7 +1083,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_clear = lookupMethod("RenderingServer", "mesh_clear", 2722037293)
-    public func `mesh_clear`(_ `mesh`: GodotRID) {
+    public func `meshClear`(_ `mesh`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mesh`.withStorage { p0 in
@@ -1094,7 +1094,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_update_vertex_region = lookupMethod("RenderingServer", "mesh_surface_update_vertex_region", 2900195149)
-    public func `mesh_surface_update_vertex_region`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
+    public func `meshSurfaceUpdateVertexRegion`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -1115,7 +1115,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_update_attribute_region = lookupMethod("RenderingServer", "mesh_surface_update_attribute_region", 2900195149)
-    public func `mesh_surface_update_attribute_region`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
+    public func `meshSurfaceUpdateAttributeRegion`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -1136,7 +1136,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_update_skin_region = lookupMethod("RenderingServer", "mesh_surface_update_skin_region", 2900195149)
-    public func `mesh_surface_update_skin_region`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
+    public func `meshSurfaceUpdateSkinRegion`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -1157,7 +1157,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_update_index_region = lookupMethod("RenderingServer", "mesh_surface_update_index_region", 2900195149)
-    public func `mesh_surface_update_index_region`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
+    public func `meshSurfaceUpdateIndexRegion`(_ `mesh`: GodotRID, _ `surface`: Int64, _ `offset`: Int64, _ `data`: borrowing GodotPackedByteArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -1178,7 +1178,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_vertex_buffer_rd_rid = lookupMethod("RenderingServer", "mesh_surface_get_vertex_buffer_rd_rid", 1066463050)
-    public func `mesh_surface_get_vertex_buffer_rd_rid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
+    public func `meshSurfaceGetVertexBufferRdRid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `surface`
@@ -1196,7 +1196,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_attribute_buffer_rd_rid = lookupMethod("RenderingServer", "mesh_surface_get_attribute_buffer_rd_rid", 1066463050)
-    public func `mesh_surface_get_attribute_buffer_rd_rid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
+    public func `meshSurfaceGetAttributeBufferRdRid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `surface`
@@ -1214,7 +1214,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_skin_buffer_rd_rid = lookupMethod("RenderingServer", "mesh_surface_get_skin_buffer_rd_rid", 1066463050)
-    public func `mesh_surface_get_skin_buffer_rd_rid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
+    public func `meshSurfaceGetSkinBufferRdRid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `surface`
@@ -1232,7 +1232,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_surface_get_index_buffer_rd_rid = lookupMethod("RenderingServer", "mesh_surface_get_index_buffer_rd_rid", 1066463050)
-    public func `mesh_surface_get_index_buffer_rd_rid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
+    public func `meshSurfaceGetIndexBufferRdRid`(_ `mesh`: GodotRID, _ `surface`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a1 = `surface`
@@ -1250,7 +1250,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_mesh_set_shadow_mesh = lookupMethod("RenderingServer", "mesh_set_shadow_mesh", 395945892)
-    public func `mesh_set_shadow_mesh`(_ `mesh`: GodotRID, _ `shadow_mesh`: GodotRID) {
+    public func `meshSetShadowMesh`(_ `mesh`: GodotRID, _ `shadow_mesh`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `mesh`.withStorage { p0 in
@@ -1265,7 +1265,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_create = lookupMethod("RenderingServer", "multimesh_create", 529393457)
-    public func `multimesh_create`() -> GodotRID {
+    public func `multimeshCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1275,7 +1275,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_allocate_data = lookupMethod("RenderingServer", "multimesh_allocate_data", 557240154)
-    public func `multimesh_allocate_data`(_ `multimesh`: GodotRID, _ `instances`: Int64, _ `transform_format`: RenderingServer.MultimeshTransformFormat, _ `color_format`: Bool = false, _ `custom_data_format`: Bool = false, _ `use_indirect`: Bool = false) {
+    public func `multimeshAllocateData`(_ `multimesh`: GodotRID, _ `instances`: Int64, _ `transform_format`: RenderingServer.MultimeshTransformFormat, _ `color_format`: Bool = false, _ `custom_data_format`: Bool = false, _ `use_indirect`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `instances`
@@ -1303,7 +1303,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_instance_count = lookupMethod("RenderingServer", "multimesh_get_instance_count", 2198884583)
-    public func `multimesh_get_instance_count`(_ `multimesh`: GodotRID) -> Int64 {
+    public func `multimeshGetInstanceCount`(_ `multimesh`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1316,7 +1316,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_mesh = lookupMethod("RenderingServer", "multimesh_set_mesh", 395945892)
-    public func `multimesh_set_mesh`(_ `multimesh`: GodotRID, _ `mesh`: GodotRID) {
+    public func `multimeshSetMesh`(_ `multimesh`: GodotRID, _ `mesh`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `multimesh`.withStorage { p0 in
@@ -1331,7 +1331,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_set_transform = lookupMethod("RenderingServer", "multimesh_instance_set_transform", 675327471)
-    public func `multimesh_instance_set_transform`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `transform`: Transform3D) {
+    public func `multimeshInstanceSetTransform`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -1349,7 +1349,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_set_transform_2d = lookupMethod("RenderingServer", "multimesh_instance_set_transform_2d", 736082694)
-    public func `multimesh_instance_set_transform_2d`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `transform`: Transform2D) {
+    public func `multimeshInstanceSetTransform2d`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -1367,7 +1367,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_set_color = lookupMethod("RenderingServer", "multimesh_instance_set_color", 176975443)
-    public func `multimesh_instance_set_color`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `color`: Color) {
+    public func `multimeshInstanceSetColor`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -1385,7 +1385,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_set_custom_data = lookupMethod("RenderingServer", "multimesh_instance_set_custom_data", 176975443)
-    public func `multimesh_instance_set_custom_data`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `custom_data`: Color) {
+    public func `multimeshInstanceSetCustomData`(_ `multimesh`: GodotRID, _ `index`: Int64, _ `custom_data`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -1403,7 +1403,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_mesh = lookupMethod("RenderingServer", "multimesh_get_mesh", 3814569979)
-    public func `multimesh_get_mesh`(_ `multimesh`: GodotRID) -> GodotRID {
+    public func `multimeshGetMesh`(_ `multimesh`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1416,7 +1416,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_aabb = lookupMethod("RenderingServer", "multimesh_get_aabb", 974181306)
-    public func `multimesh_get_aabb`(_ `multimesh`: GodotRID) -> AABB {
+    public func `multimeshGetAabb`(_ `multimesh`: GodotRID) -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -1430,7 +1430,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_custom_aabb = lookupMethod("RenderingServer", "multimesh_set_custom_aabb", 3696536120)
-    public func `multimesh_set_custom_aabb`(_ `multimesh`: GodotRID, _ `aabb`: AABB) {
+    public func `multimeshSetCustomAabb`(_ `multimesh`: GodotRID, _ `aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `multimesh`.withStorage { p0 in
@@ -1445,7 +1445,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_custom_aabb = lookupMethod("RenderingServer", "multimesh_get_custom_aabb", 974181306)
-    public func `multimesh_get_custom_aabb`(_ `multimesh`: GodotRID) -> AABB {
+    public func `multimeshGetCustomAabb`(_ `multimesh`: GodotRID) -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -1459,7 +1459,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_get_transform = lookupMethod("RenderingServer", "multimesh_instance_get_transform", 1050775521)
-    public func `multimesh_instance_get_transform`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Transform3D {
+    public func `multimeshInstanceGetTransform`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             var a1 = `index`
@@ -1478,7 +1478,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_get_transform_2d = lookupMethod("RenderingServer", "multimesh_instance_get_transform_2d", 1324854622)
-    public func `multimesh_instance_get_transform_2d`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Transform2D {
+    public func `multimeshInstanceGetTransform2d`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Transform2D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform2D {
             var a1 = `index`
@@ -1497,7 +1497,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_get_color = lookupMethod("RenderingServer", "multimesh_instance_get_color", 2946315076)
-    public func `multimesh_instance_get_color`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Color {
+    public func `multimeshInstanceGetColor`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             var a1 = `index`
@@ -1516,7 +1516,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_get_custom_data = lookupMethod("RenderingServer", "multimesh_instance_get_custom_data", 2946315076)
-    public func `multimesh_instance_get_custom_data`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Color {
+    public func `multimeshInstanceGetCustomData`(_ `multimesh`: GodotRID, _ `index`: Int64) -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             var a1 = `index`
@@ -1535,7 +1535,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_visible_instances = lookupMethod("RenderingServer", "multimesh_set_visible_instances", 3411492887)
-    public func `multimesh_set_visible_instances`(_ `multimesh`: GodotRID, _ `visible`: Int64) {
+    public func `multimeshSetVisibleInstances`(_ `multimesh`: GodotRID, _ `visible`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `visible`
@@ -1551,7 +1551,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_visible_instances = lookupMethod("RenderingServer", "multimesh_get_visible_instances", 2198884583)
-    public func `multimesh_get_visible_instances`(_ `multimesh`: GodotRID) -> Int64 {
+    public func `multimeshGetVisibleInstances`(_ `multimesh`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1564,7 +1564,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_buffer = lookupMethod("RenderingServer", "multimesh_set_buffer", 2960552364)
-    public func `multimesh_set_buffer`(_ `multimesh`: GodotRID, _ `buffer`: borrowing GodotPackedFloat32Array) {
+    public func `multimeshSetBuffer`(_ `multimesh`: GodotRID, _ `buffer`: borrowing GodotPackedFloat32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `multimesh`.withStorage { p0 in
@@ -1579,7 +1579,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_command_buffer_rd_rid = lookupMethod("RenderingServer", "multimesh_get_command_buffer_rd_rid", 3814569979)
-    public func `multimesh_get_command_buffer_rd_rid`(_ `multimesh`: GodotRID) -> GodotRID {
+    public func `multimeshGetCommandBufferRdRid`(_ `multimesh`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1592,7 +1592,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_buffer_rd_rid = lookupMethod("RenderingServer", "multimesh_get_buffer_rd_rid", 3814569979)
-    public func `multimesh_get_buffer_rd_rid`(_ `multimesh`: GodotRID) -> GodotRID {
+    public func `multimeshGetBufferRdRid`(_ `multimesh`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1605,7 +1605,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_get_buffer = lookupMethod("RenderingServer", "multimesh_get_buffer", 3964669176)
-    public func `multimesh_get_buffer`(_ `multimesh`: GodotRID) -> GodotPackedFloat32Array {
+    public func `multimeshGetBuffer`(_ `multimesh`: GodotRID) -> GodotPackedFloat32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedFloat32Array {
             return GodotPackedFloat32Array(initializing: { result in
@@ -1618,7 +1618,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_buffer_interpolated = lookupMethod("RenderingServer", "multimesh_set_buffer_interpolated", 659844711)
-    public func `multimesh_set_buffer_interpolated`(_ `multimesh`: GodotRID, _ `buffer`: borrowing GodotPackedFloat32Array, _ `buffer_previous`: borrowing GodotPackedFloat32Array) {
+    public func `multimeshSetBufferInterpolated`(_ `multimesh`: GodotRID, _ `buffer`: borrowing GodotPackedFloat32Array, _ `buffer_previous`: borrowing GodotPackedFloat32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `multimesh`.withStorage { p0 in
@@ -1635,7 +1635,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_physics_interpolated = lookupMethod("RenderingServer", "multimesh_set_physics_interpolated", 1265174801)
-    public func `multimesh_set_physics_interpolated`(_ `multimesh`: GodotRID, _ `interpolated`: Bool) {
+    public func `multimeshSetPhysicsInterpolated`(_ `multimesh`: GodotRID, _ `interpolated`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `interpolated` ? UInt8(1) : UInt8(0)
@@ -1651,7 +1651,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_set_physics_interpolation_quality = lookupMethod("RenderingServer", "multimesh_set_physics_interpolation_quality", 3934808223)
-    public func `multimesh_set_physics_interpolation_quality`(_ `multimesh`: GodotRID, _ `quality`: RenderingServer.MultimeshPhysicsInterpolationQuality) {
+    public func `multimeshSetPhysicsInterpolationQuality`(_ `multimesh`: GodotRID, _ `quality`: RenderingServer.MultimeshPhysicsInterpolationQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `quality`.rawValue
@@ -1667,7 +1667,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instance_reset_physics_interpolation = lookupMethod("RenderingServer", "multimesh_instance_reset_physics_interpolation", 3411492887)
-    public func `multimesh_instance_reset_physics_interpolation`(_ `multimesh`: GodotRID, _ `index`: Int64) {
+    public func `multimeshInstanceResetPhysicsInterpolation`(_ `multimesh`: GodotRID, _ `index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -1683,7 +1683,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_multimesh_instances_reset_physics_interpolation = lookupMethod("RenderingServer", "multimesh_instances_reset_physics_interpolation", 2722037293)
-    public func `multimesh_instances_reset_physics_interpolation`(_ `multimesh`: GodotRID) {
+    public func `multimeshInstancesResetPhysicsInterpolation`(_ `multimesh`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `multimesh`.withStorage { p0 in
@@ -1694,7 +1694,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_create = lookupMethod("RenderingServer", "skeleton_create", 529393457)
-    public func `skeleton_create`() -> GodotRID {
+    public func `skeletonCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1704,7 +1704,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_allocate_data = lookupMethod("RenderingServer", "skeleton_allocate_data", 1904426712)
-    public func `skeleton_allocate_data`(_ `skeleton`: GodotRID, _ `bones`: Int64, _ `is_2d_skeleton`: Bool = false) {
+    public func `skeletonAllocateData`(_ `skeleton`: GodotRID, _ `bones`: Int64, _ `is_2d_skeleton`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bones`
@@ -1723,7 +1723,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_get_bone_count = lookupMethod("RenderingServer", "skeleton_get_bone_count", 2198884583)
-    public func `skeleton_get_bone_count`(_ `skeleton`: GodotRID) -> Int64 {
+    public func `skeletonGetBoneCount`(_ `skeleton`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1736,7 +1736,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_bone_set_transform = lookupMethod("RenderingServer", "skeleton_bone_set_transform", 675327471)
-    public func `skeleton_bone_set_transform`(_ `skeleton`: GodotRID, _ `bone`: Int64, _ `transform`: Transform3D) {
+    public func `skeletonBoneSetTransform`(_ `skeleton`: GodotRID, _ `bone`: Int64, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bone`
@@ -1754,7 +1754,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_bone_get_transform = lookupMethod("RenderingServer", "skeleton_bone_get_transform", 1050775521)
-    public func `skeleton_bone_get_transform`(_ `skeleton`: GodotRID, _ `bone`: Int64) -> Transform3D {
+    public func `skeletonBoneGetTransform`(_ `skeleton`: GodotRID, _ `bone`: Int64) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             var a1 = `bone`
@@ -1773,7 +1773,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_bone_set_transform_2d = lookupMethod("RenderingServer", "skeleton_bone_set_transform_2d", 736082694)
-    public func `skeleton_bone_set_transform_2d`(_ `skeleton`: GodotRID, _ `bone`: Int64, _ `transform`: Transform2D) {
+    public func `skeletonBoneSetTransform2d`(_ `skeleton`: GodotRID, _ `bone`: Int64, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bone`
@@ -1791,7 +1791,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_bone_get_transform_2d = lookupMethod("RenderingServer", "skeleton_bone_get_transform_2d", 1324854622)
-    public func `skeleton_bone_get_transform_2d`(_ `skeleton`: GodotRID, _ `bone`: Int64) -> Transform2D {
+    public func `skeletonBoneGetTransform2d`(_ `skeleton`: GodotRID, _ `bone`: Int64) -> Transform2D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform2D {
             var a1 = `bone`
@@ -1810,7 +1810,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_skeleton_set_base_transform_2d = lookupMethod("RenderingServer", "skeleton_set_base_transform_2d", 1246044741)
-    public func `skeleton_set_base_transform_2d`(_ `skeleton`: GodotRID, _ `base_transform`: Transform2D) {
+    public func `skeletonSetBaseTransform2d`(_ `skeleton`: GodotRID, _ `base_transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `skeleton`.withStorage { p0 in
@@ -1825,7 +1825,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_directional_light_create = lookupMethod("RenderingServer", "directional_light_create", 529393457)
-    public func `directional_light_create`() -> GodotRID {
+    public func `directionalLightCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1835,7 +1835,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_omni_light_create = lookupMethod("RenderingServer", "omni_light_create", 529393457)
-    public func `omni_light_create`() -> GodotRID {
+    public func `omniLightCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1845,7 +1845,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_spot_light_create = lookupMethod("RenderingServer", "spot_light_create", 529393457)
-    public func `spot_light_create`() -> GodotRID {
+    public func `spotLightCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1855,7 +1855,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_area_light_create = lookupMethod("RenderingServer", "area_light_create", 529393457)
-    public func `area_light_create`() -> GodotRID {
+    public func `areaLightCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1865,7 +1865,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_color = lookupMethod("RenderingServer", "light_set_color", 2948539648)
-    public func `light_set_color`(_ `light`: GodotRID, _ `color`: Color) {
+    public func `lightSetColor`(_ `light`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -1880,7 +1880,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_param = lookupMethod("RenderingServer", "light_set_param", 501936875)
-    public func `light_set_param`(_ `light`: GodotRID, _ `param`: RenderingServer.LightParam, _ `value`: Double) {
+    public func `lightSetParam`(_ `light`: GodotRID, _ `param`: RenderingServer.LightParam, _ `value`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `param`.rawValue
@@ -1899,7 +1899,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_shadow = lookupMethod("RenderingServer", "light_set_shadow", 1265174801)
-    public func `light_set_shadow`(_ `light`: GodotRID, _ `enabled`: Bool) {
+    public func `lightSetShadow`(_ `light`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1915,7 +1915,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_projector = lookupMethod("RenderingServer", "light_set_projector", 395945892)
-    public func `light_set_projector`(_ `light`: GodotRID, _ `texture`: GodotRID) {
+    public func `lightSetProjector`(_ `light`: GodotRID, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -1930,7 +1930,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_negative = lookupMethod("RenderingServer", "light_set_negative", 1265174801)
-    public func `light_set_negative`(_ `light`: GodotRID, _ `enable`: Bool) {
+    public func `lightSetNegative`(_ `light`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -1946,7 +1946,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_cull_mask = lookupMethod("RenderingServer", "light_set_cull_mask", 3411492887)
-    public func `light_set_cull_mask`(_ `light`: GodotRID, _ `mask`: Int64) {
+    public func `lightSetCullMask`(_ `light`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -1962,7 +1962,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_distance_fade = lookupMethod("RenderingServer", "light_set_distance_fade", 1622292572)
-    public func `light_set_distance_fade`(_ `decal`: GodotRID, _ `enabled`: Bool, _ `begin`: Double, _ `shadow`: Double, _ `length`: Double) {
+    public func `lightSetDistanceFade`(_ `decal`: GodotRID, _ `enabled`: Bool, _ `begin`: Double, _ `shadow`: Double, _ `length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1987,7 +1987,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_reverse_cull_face_mode = lookupMethod("RenderingServer", "light_set_reverse_cull_face_mode", 1265174801)
-    public func `light_set_reverse_cull_face_mode`(_ `light`: GodotRID, _ `enabled`: Bool) {
+    public func `lightSetReverseCullFaceMode`(_ `light`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2003,7 +2003,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_shadow_caster_mask = lookupMethod("RenderingServer", "light_set_shadow_caster_mask", 3411492887)
-    public func `light_set_shadow_caster_mask`(_ `light`: GodotRID, _ `mask`: Int64) {
+    public func `lightSetShadowCasterMask`(_ `light`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -2019,7 +2019,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_bake_mode = lookupMethod("RenderingServer", "light_set_bake_mode", 1048525260)
-    public func `light_set_bake_mode`(_ `light`: GodotRID, _ `bake_mode`: RenderingServer.LightBakeMode) {
+    public func `lightSetBakeMode`(_ `light`: GodotRID, _ `bake_mode`: RenderingServer.LightBakeMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bake_mode`.rawValue
@@ -2035,7 +2035,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_max_sdfgi_cascade = lookupMethod("RenderingServer", "light_set_max_sdfgi_cascade", 3411492887)
-    public func `light_set_max_sdfgi_cascade`(_ `light`: GodotRID, _ `cascade`: Int64) {
+    public func `lightSetMaxSdfgiCascade`(_ `light`: GodotRID, _ `cascade`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `cascade`
@@ -2051,7 +2051,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_set_allow_contact_shadows = lookupMethod("RenderingServer", "light_set_allow_contact_shadows", 1265174801)
-    public func `light_set_allow_contact_shadows`(_ `light`: GodotRID, _ `enable`: Bool) {
+    public func `lightSetAllowContactShadows`(_ `light`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2067,7 +2067,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_omni_set_shadow_mode = lookupMethod("RenderingServer", "light_omni_set_shadow_mode", 2552677200)
-    public func `light_omni_set_shadow_mode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightOmniShadowMode) {
+    public func `lightOmniSetShadowMode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightOmniShadowMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -2083,7 +2083,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_directional_set_shadow_mode = lookupMethod("RenderingServer", "light_directional_set_shadow_mode", 380462970)
-    public func `light_directional_set_shadow_mode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightDirectionalShadowMode) {
+    public func `lightDirectionalSetShadowMode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightDirectionalShadowMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -2099,7 +2099,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_directional_set_blend_splits = lookupMethod("RenderingServer", "light_directional_set_blend_splits", 1265174801)
-    public func `light_directional_set_blend_splits`(_ `light`: GodotRID, _ `enable`: Bool) {
+    public func `lightDirectionalSetBlendSplits`(_ `light`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2115,7 +2115,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_directional_set_sky_mode = lookupMethod("RenderingServer", "light_directional_set_sky_mode", 2559740754)
-    public func `light_directional_set_sky_mode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightDirectionalSkyMode) {
+    public func `lightDirectionalSetSkyMode`(_ `light`: GodotRID, _ `mode`: RenderingServer.LightDirectionalSkyMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -2131,7 +2131,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_area_set_size = lookupMethod("RenderingServer", "light_area_set_size", 3201125042)
-    public func `light_area_set_size`(_ `light`: GodotRID, _ `size`: Vector2) {
+    public func `lightAreaSetSize`(_ `light`: GodotRID, _ `size`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -2146,7 +2146,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_light_area_set_normalize_energy = lookupMethod("RenderingServer", "light_area_set_normalize_energy", 1265174801)
-    public func `light_area_set_normalize_energy`(_ `light`: GodotRID, _ `enable`: Bool) {
+    public func `lightAreaSetNormalizeEnergy`(_ `light`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2162,7 +2162,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_light_projectors_set_filter = lookupMethod("RenderingServer", "light_projectors_set_filter", 43944325)
-    @inlinable @inline(__always) public func `light_projectors_set_filter`(_ `filter`: RenderingServer.LightProjectorFilter) {
+    @inlinable @inline(__always) public func `lightProjectorsSetFilter`(_ `filter`: RenderingServer.LightProjectorFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `filter`.rawValue
@@ -2174,7 +2174,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_lightmaps_set_bicubic_filter = lookupMethod("RenderingServer", "lightmaps_set_bicubic_filter", 2586408642)
-    @inlinable @inline(__always) public func `lightmaps_set_bicubic_filter`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `lightmapsSetBicubicFilter`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -2186,7 +2186,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_positional_soft_shadow_filter_set_quality = lookupMethod("RenderingServer", "positional_soft_shadow_filter_set_quality", 3613045266)
-    @inlinable @inline(__always) public func `positional_soft_shadow_filter_set_quality`(_ `quality`: RenderingServer.ShadowQuality) {
+    @inlinable @inline(__always) public func `positionalSoftShadowFilterSetQuality`(_ `quality`: RenderingServer.ShadowQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -2198,7 +2198,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_directional_soft_shadow_filter_set_quality = lookupMethod("RenderingServer", "directional_soft_shadow_filter_set_quality", 3613045266)
-    @inlinable @inline(__always) public func `directional_soft_shadow_filter_set_quality`(_ `quality`: RenderingServer.ShadowQuality) {
+    @inlinable @inline(__always) public func `directionalSoftShadowFilterSetQuality`(_ `quality`: RenderingServer.ShadowQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -2210,7 +2210,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_directional_shadow_atlas_set_size = lookupMethod("RenderingServer", "directional_shadow_atlas_set_size", 300928843)
-    @inlinable @inline(__always) public func `directional_shadow_atlas_set_size`(_ `size`: Int64, _ `is_16bits`: Bool) {
+    @inlinable @inline(__always) public func `directionalShadowAtlasSetSize`(_ `size`: Int64, _ `is_16bits`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -2227,7 +2227,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_create = lookupMethod("RenderingServer", "reflection_probe_create", 529393457)
-    public func `reflection_probe_create`() -> GodotRID {
+    public func `reflectionProbeCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2237,7 +2237,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_update_mode = lookupMethod("RenderingServer", "reflection_probe_set_update_mode", 3853670147)
-    public func `reflection_probe_set_update_mode`(_ `probe`: GodotRID, _ `mode`: RenderingServer.ReflectionProbeUpdateMode) {
+    public func `reflectionProbeSetUpdateMode`(_ `probe`: GodotRID, _ `mode`: RenderingServer.ReflectionProbeUpdateMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -2253,7 +2253,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_intensity = lookupMethod("RenderingServer", "reflection_probe_set_intensity", 1794382983)
-    public func `reflection_probe_set_intensity`(_ `probe`: GodotRID, _ `intensity`: Double) {
+    public func `reflectionProbeSetIntensity`(_ `probe`: GodotRID, _ `intensity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `intensity`
@@ -2269,7 +2269,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_blend_distance = lookupMethod("RenderingServer", "reflection_probe_set_blend_distance", 1794382983)
-    public func `reflection_probe_set_blend_distance`(_ `probe`: GodotRID, _ `blend_distance`: Double) {
+    public func `reflectionProbeSetBlendDistance`(_ `probe`: GodotRID, _ `blend_distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `blend_distance`
@@ -2285,7 +2285,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_ambient_mode = lookupMethod("RenderingServer", "reflection_probe_set_ambient_mode", 184163074)
-    public func `reflection_probe_set_ambient_mode`(_ `probe`: GodotRID, _ `mode`: RenderingServer.ReflectionProbeAmbientMode) {
+    public func `reflectionProbeSetAmbientMode`(_ `probe`: GodotRID, _ `mode`: RenderingServer.ReflectionProbeAmbientMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -2301,7 +2301,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_ambient_color = lookupMethod("RenderingServer", "reflection_probe_set_ambient_color", 2948539648)
-    public func `reflection_probe_set_ambient_color`(_ `probe`: GodotRID, _ `color`: Color) {
+    public func `reflectionProbeSetAmbientColor`(_ `probe`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `probe`.withStorage { p0 in
@@ -2316,7 +2316,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_ambient_energy = lookupMethod("RenderingServer", "reflection_probe_set_ambient_energy", 1794382983)
-    public func `reflection_probe_set_ambient_energy`(_ `probe`: GodotRID, _ `energy`: Double) {
+    public func `reflectionProbeSetAmbientEnergy`(_ `probe`: GodotRID, _ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `energy`
@@ -2332,7 +2332,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_max_distance = lookupMethod("RenderingServer", "reflection_probe_set_max_distance", 1794382983)
-    public func `reflection_probe_set_max_distance`(_ `probe`: GodotRID, _ `distance`: Double) {
+    public func `reflectionProbeSetMaxDistance`(_ `probe`: GodotRID, _ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `distance`
@@ -2348,7 +2348,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_size = lookupMethod("RenderingServer", "reflection_probe_set_size", 3227306858)
-    public func `reflection_probe_set_size`(_ `probe`: GodotRID, _ `size`: Vector3) {
+    public func `reflectionProbeSetSize`(_ `probe`: GodotRID, _ `size`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `probe`.withStorage { p0 in
@@ -2363,7 +2363,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_origin_offset = lookupMethod("RenderingServer", "reflection_probe_set_origin_offset", 3227306858)
-    public func `reflection_probe_set_origin_offset`(_ `probe`: GodotRID, _ `offset`: Vector3) {
+    public func `reflectionProbeSetOriginOffset`(_ `probe`: GodotRID, _ `offset`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `probe`.withStorage { p0 in
@@ -2378,7 +2378,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_as_interior = lookupMethod("RenderingServer", "reflection_probe_set_as_interior", 1265174801)
-    public func `reflection_probe_set_as_interior`(_ `probe`: GodotRID, _ `enable`: Bool) {
+    public func `reflectionProbeSetAsInterior`(_ `probe`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2394,7 +2394,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_enable_box_projection = lookupMethod("RenderingServer", "reflection_probe_set_enable_box_projection", 1265174801)
-    public func `reflection_probe_set_enable_box_projection`(_ `probe`: GodotRID, _ `enable`: Bool) {
+    public func `reflectionProbeSetEnableBoxProjection`(_ `probe`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2410,7 +2410,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_enable_shadows = lookupMethod("RenderingServer", "reflection_probe_set_enable_shadows", 1265174801)
-    public func `reflection_probe_set_enable_shadows`(_ `probe`: GodotRID, _ `enable`: Bool) {
+    public func `reflectionProbeSetEnableShadows`(_ `probe`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2426,7 +2426,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_cull_mask = lookupMethod("RenderingServer", "reflection_probe_set_cull_mask", 3411492887)
-    public func `reflection_probe_set_cull_mask`(_ `probe`: GodotRID, _ `layers`: Int64) {
+    public func `reflectionProbeSetCullMask`(_ `probe`: GodotRID, _ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `layers`
@@ -2442,7 +2442,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_reflection_mask = lookupMethod("RenderingServer", "reflection_probe_set_reflection_mask", 3411492887)
-    public func `reflection_probe_set_reflection_mask`(_ `probe`: GodotRID, _ `layers`: Int64) {
+    public func `reflectionProbeSetReflectionMask`(_ `probe`: GodotRID, _ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `layers`
@@ -2458,7 +2458,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_resolution = lookupMethod("RenderingServer", "reflection_probe_set_resolution", 3411492887)
-    public func `reflection_probe_set_resolution`(_ `probe`: GodotRID, _ `resolution`: Int64) {
+    public func `reflectionProbeSetResolution`(_ `probe`: GodotRID, _ `resolution`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `resolution`
@@ -2474,7 +2474,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_reflection_probe_set_mesh_lod_threshold = lookupMethod("RenderingServer", "reflection_probe_set_mesh_lod_threshold", 1794382983)
-    public func `reflection_probe_set_mesh_lod_threshold`(_ `probe`: GodotRID, _ `pixels`: Double) {
+    public func `reflectionProbeSetMeshLodThreshold`(_ `probe`: GodotRID, _ `pixels`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `pixels`
@@ -2490,7 +2490,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_create = lookupMethod("RenderingServer", "decal_create", 529393457)
-    public func `decal_create`() -> GodotRID {
+    public func `decalCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2500,7 +2500,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_size = lookupMethod("RenderingServer", "decal_set_size", 3227306858)
-    public func `decal_set_size`(_ `decal`: GodotRID, _ `size`: Vector3) {
+    public func `decalSetSize`(_ `decal`: GodotRID, _ `size`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `decal`.withStorage { p0 in
@@ -2515,7 +2515,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_texture = lookupMethod("RenderingServer", "decal_set_texture", 3953344054)
-    public func `decal_set_texture`(_ `decal`: GodotRID, _ `type`: RenderingServer.DecalTexture, _ `texture`: GodotRID) {
+    public func `decalSetTexture`(_ `decal`: GodotRID, _ `type`: RenderingServer.DecalTexture, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `type`.rawValue
@@ -2533,7 +2533,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_emission_energy = lookupMethod("RenderingServer", "decal_set_emission_energy", 1794382983)
-    public func `decal_set_emission_energy`(_ `decal`: GodotRID, _ `energy`: Double) {
+    public func `decalSetEmissionEnergy`(_ `decal`: GodotRID, _ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `energy`
@@ -2549,7 +2549,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_albedo_mix = lookupMethod("RenderingServer", "decal_set_albedo_mix", 1794382983)
-    public func `decal_set_albedo_mix`(_ `decal`: GodotRID, _ `albedo_mix`: Double) {
+    public func `decalSetAlbedoMix`(_ `decal`: GodotRID, _ `albedo_mix`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `albedo_mix`
@@ -2565,7 +2565,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_modulate = lookupMethod("RenderingServer", "decal_set_modulate", 2948539648)
-    public func `decal_set_modulate`(_ `decal`: GodotRID, _ `color`: Color) {
+    public func `decalSetModulate`(_ `decal`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `decal`.withStorage { p0 in
@@ -2580,7 +2580,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_cull_mask = lookupMethod("RenderingServer", "decal_set_cull_mask", 3411492887)
-    public func `decal_set_cull_mask`(_ `decal`: GodotRID, _ `mask`: Int64) {
+    public func `decalSetCullMask`(_ `decal`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -2596,7 +2596,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_distance_fade = lookupMethod("RenderingServer", "decal_set_distance_fade", 2972769666)
-    public func `decal_set_distance_fade`(_ `decal`: GodotRID, _ `enabled`: Bool, _ `begin`: Double, _ `length`: Double) {
+    public func `decalSetDistanceFade`(_ `decal`: GodotRID, _ `enabled`: Bool, _ `begin`: Double, _ `length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2618,7 +2618,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_fade = lookupMethod("RenderingServer", "decal_set_fade", 2513314492)
-    public func `decal_set_fade`(_ `decal`: GodotRID, _ `above`: Double, _ `below`: Double) {
+    public func `decalSetFade`(_ `decal`: GodotRID, _ `above`: Double, _ `below`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `above`
@@ -2637,7 +2637,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_decal_set_normal_fade = lookupMethod("RenderingServer", "decal_set_normal_fade", 1794382983)
-    public func `decal_set_normal_fade`(_ `decal`: GodotRID, _ `fade`: Double) {
+    public func `decalSetNormalFade`(_ `decal`: GodotRID, _ `fade`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `fade`
@@ -2653,7 +2653,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_decals_set_filter = lookupMethod("RenderingServer", "decals_set_filter", 3519875702)
-    @inlinable @inline(__always) public func `decals_set_filter`(_ `filter`: RenderingServer.DecalFilter) {
+    @inlinable @inline(__always) public func `decalsSetFilter`(_ `filter`: RenderingServer.DecalFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `filter`.rawValue
@@ -2665,7 +2665,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_gi_set_use_half_resolution = lookupMethod("RenderingServer", "gi_set_use_half_resolution", 2586408642)
-    @inlinable @inline(__always) public func `gi_set_use_half_resolution`(_ `half_resolution`: Bool) {
+    @inlinable @inline(__always) public func `giSetUseHalfResolution`(_ `half_resolution`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `half_resolution` ? UInt8(1) : UInt8(0)
@@ -2677,7 +2677,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_create = lookupMethod("RenderingServer", "voxel_gi_create", 529393457)
-    public func `voxel_gi_create`() -> GodotRID {
+    public func `voxelGiCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2687,7 +2687,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_allocate_data = lookupMethod("RenderingServer", "voxel_gi_allocate_data", 4108223027)
-    public func `voxel_gi_allocate_data`(_ `voxel_gi`: GodotRID, _ `to_cell_xform`: Transform3D, _ `aabb`: AABB, _ `octree_size`: Vector3i, _ `octree_cells`: borrowing GodotPackedByteArray, _ `data_cells`: borrowing GodotPackedByteArray, _ `distance_field`: borrowing GodotPackedByteArray, _ `level_counts`: borrowing GodotPackedInt32Array) {
+    public func `voxelGiAllocateData`(_ `voxel_gi`: GodotRID, _ `to_cell_xform`: Transform3D, _ `aabb`: AABB, _ `octree_size`: Vector3i, _ `octree_cells`: borrowing GodotPackedByteArray, _ `data_cells`: borrowing GodotPackedByteArray, _ `distance_field`: borrowing GodotPackedByteArray, _ `level_counts`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `voxel_gi`.withStorage { p0 in
@@ -2714,7 +2714,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_octree_size = lookupMethod("RenderingServer", "voxel_gi_get_octree_size", 2607699645)
-    public func `voxel_gi_get_octree_size`(_ `voxel_gi`: GodotRID) -> Vector3i {
+    public func `voxelGiGetOctreeSize`(_ `voxel_gi`: GodotRID) -> Vector3i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3i {
             return withUnsafeTemporaryAllocation(of: Vector3i.self, capacity: 1) { result in
@@ -2728,7 +2728,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_octree_cells = lookupMethod("RenderingServer", "voxel_gi_get_octree_cells", 3348040486)
-    public func `voxel_gi_get_octree_cells`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
+    public func `voxelGiGetOctreeCells`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
             return GodotPackedByteArray(initializing: { result in
@@ -2741,7 +2741,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_data_cells = lookupMethod("RenderingServer", "voxel_gi_get_data_cells", 3348040486)
-    public func `voxel_gi_get_data_cells`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
+    public func `voxelGiGetDataCells`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
             return GodotPackedByteArray(initializing: { result in
@@ -2754,7 +2754,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_distance_field = lookupMethod("RenderingServer", "voxel_gi_get_distance_field", 3348040486)
-    public func `voxel_gi_get_distance_field`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
+    public func `voxelGiGetDistanceField`(_ `voxel_gi`: GodotRID) -> GodotPackedByteArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
             return GodotPackedByteArray(initializing: { result in
@@ -2767,7 +2767,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_level_counts = lookupMethod("RenderingServer", "voxel_gi_get_level_counts", 788230395)
-    public func `voxel_gi_get_level_counts`(_ `voxel_gi`: GodotRID) -> GodotPackedInt32Array {
+    public func `voxelGiGetLevelCounts`(_ `voxel_gi`: GodotRID) -> GodotPackedInt32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt32Array {
             return GodotPackedInt32Array(initializing: { result in
@@ -2780,7 +2780,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_get_to_cell_xform = lookupMethod("RenderingServer", "voxel_gi_get_to_cell_xform", 1128465797)
-    public func `voxel_gi_get_to_cell_xform`(_ `voxel_gi`: GodotRID) -> Transform3D {
+    public func `voxelGiGetToCellXform`(_ `voxel_gi`: GodotRID) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -2794,7 +2794,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_dynamic_range = lookupMethod("RenderingServer", "voxel_gi_set_dynamic_range", 1794382983)
-    public func `voxel_gi_set_dynamic_range`(_ `voxel_gi`: GodotRID, _ `range`: Double) {
+    public func `voxelGiSetDynamicRange`(_ `voxel_gi`: GodotRID, _ `range`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `range`
@@ -2810,7 +2810,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_propagation = lookupMethod("RenderingServer", "voxel_gi_set_propagation", 1794382983)
-    public func `voxel_gi_set_propagation`(_ `voxel_gi`: GodotRID, _ `amount`: Double) {
+    public func `voxelGiSetPropagation`(_ `voxel_gi`: GodotRID, _ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `amount`
@@ -2826,7 +2826,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_energy = lookupMethod("RenderingServer", "voxel_gi_set_energy", 1794382983)
-    public func `voxel_gi_set_energy`(_ `voxel_gi`: GodotRID, _ `energy`: Double) {
+    public func `voxelGiSetEnergy`(_ `voxel_gi`: GodotRID, _ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `energy`
@@ -2842,7 +2842,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_baked_exposure_normalization = lookupMethod("RenderingServer", "voxel_gi_set_baked_exposure_normalization", 1794382983)
-    public func `voxel_gi_set_baked_exposure_normalization`(_ `voxel_gi`: GodotRID, _ `baked_exposure`: Double) {
+    public func `voxelGiSetBakedExposureNormalization`(_ `voxel_gi`: GodotRID, _ `baked_exposure`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `baked_exposure`
@@ -2858,7 +2858,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_bias = lookupMethod("RenderingServer", "voxel_gi_set_bias", 1794382983)
-    public func `voxel_gi_set_bias`(_ `voxel_gi`: GodotRID, _ `bias`: Double) {
+    public func `voxelGiSetBias`(_ `voxel_gi`: GodotRID, _ `bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bias`
@@ -2874,7 +2874,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_normal_bias = lookupMethod("RenderingServer", "voxel_gi_set_normal_bias", 1794382983)
-    public func `voxel_gi_set_normal_bias`(_ `voxel_gi`: GodotRID, _ `bias`: Double) {
+    public func `voxelGiSetNormalBias`(_ `voxel_gi`: GodotRID, _ `bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bias`
@@ -2890,7 +2890,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_interior = lookupMethod("RenderingServer", "voxel_gi_set_interior", 1265174801)
-    public func `voxel_gi_set_interior`(_ `voxel_gi`: GodotRID, _ `enable`: Bool) {
+    public func `voxelGiSetInterior`(_ `voxel_gi`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2906,7 +2906,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_voxel_gi_set_use_two_bounces = lookupMethod("RenderingServer", "voxel_gi_set_use_two_bounces", 1265174801)
-    public func `voxel_gi_set_use_two_bounces`(_ `voxel_gi`: GodotRID, _ `enable`: Bool) {
+    public func `voxelGiSetUseTwoBounces`(_ `voxel_gi`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -2922,7 +2922,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_voxel_gi_set_quality = lookupMethod("RenderingServer", "voxel_gi_set_quality", 1538689978)
-    @inlinable @inline(__always) public func `voxel_gi_set_quality`(_ `quality`: RenderingServer.VoxelGIQuality) {
+    @inlinable @inline(__always) public func `voxelGiSetQuality`(_ `quality`: RenderingServer.VoxelGIQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -2934,7 +2934,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_create = lookupMethod("RenderingServer", "lightmap_create", 529393457)
-    public func `lightmap_create`() -> GodotRID {
+    public func `lightmapCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2944,7 +2944,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_set_textures = lookupMethod("RenderingServer", "lightmap_set_textures", 2646464759)
-    public func `lightmap_set_textures`(_ `lightmap`: GodotRID, _ `light`: GodotRID, _ `uses_sh`: Bool) {
+    public func `lightmapSetTextures`(_ `lightmap`: GodotRID, _ `light`: GodotRID, _ `uses_sh`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `uses_sh` ? UInt8(1) : UInt8(0)
@@ -2962,7 +2962,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_set_probe_bounds = lookupMethod("RenderingServer", "lightmap_set_probe_bounds", 3696536120)
-    public func `lightmap_set_probe_bounds`(_ `lightmap`: GodotRID, _ `bounds`: AABB) {
+    public func `lightmapSetProbeBounds`(_ `lightmap`: GodotRID, _ `bounds`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `lightmap`.withStorage { p0 in
@@ -2977,7 +2977,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_set_probe_interior = lookupMethod("RenderingServer", "lightmap_set_probe_interior", 1265174801)
-    public func `lightmap_set_probe_interior`(_ `lightmap`: GodotRID, _ `interior`: Bool) {
+    public func `lightmapSetProbeInterior`(_ `lightmap`: GodotRID, _ `interior`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `interior` ? UInt8(1) : UInt8(0)
@@ -2993,7 +2993,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_set_probe_capture_data = lookupMethod("RenderingServer", "lightmap_set_probe_capture_data", 3217845880)
-    public func `lightmap_set_probe_capture_data`(_ `lightmap`: GodotRID, _ `points`: borrowing GodotPackedVector3Array, _ `point_sh`: borrowing GodotPackedColorArray, _ `tetrahedra`: borrowing GodotPackedInt32Array, _ `bsp_tree`: borrowing GodotPackedInt32Array) {
+    public func `lightmapSetProbeCaptureData`(_ `lightmap`: GodotRID, _ `points`: borrowing GodotPackedVector3Array, _ `point_sh`: borrowing GodotPackedColorArray, _ `tetrahedra`: borrowing GodotPackedInt32Array, _ `bsp_tree`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `lightmap`.withStorage { p0 in
@@ -3014,7 +3014,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_get_probe_capture_points = lookupMethod("RenderingServer", "lightmap_get_probe_capture_points", 808965560)
-    public func `lightmap_get_probe_capture_points`(_ `lightmap`: GodotRID) -> GodotPackedVector3Array {
+    public func `lightmapGetProbeCapturePoints`(_ `lightmap`: GodotRID) -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -3027,7 +3027,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_get_probe_capture_sh = lookupMethod("RenderingServer", "lightmap_get_probe_capture_sh", 1569415609)
-    public func `lightmap_get_probe_capture_sh`(_ `lightmap`: GodotRID) -> GodotPackedColorArray {
+    public func `lightmapGetProbeCaptureSh`(_ `lightmap`: GodotRID) -> GodotPackedColorArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedColorArray {
             return GodotPackedColorArray(initializing: { result in
@@ -3040,7 +3040,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_get_probe_capture_tetrahedra = lookupMethod("RenderingServer", "lightmap_get_probe_capture_tetrahedra", 788230395)
-    public func `lightmap_get_probe_capture_tetrahedra`(_ `lightmap`: GodotRID) -> GodotPackedInt32Array {
+    public func `lightmapGetProbeCaptureTetrahedra`(_ `lightmap`: GodotRID) -> GodotPackedInt32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt32Array {
             return GodotPackedInt32Array(initializing: { result in
@@ -3053,7 +3053,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_get_probe_capture_bsp_tree = lookupMethod("RenderingServer", "lightmap_get_probe_capture_bsp_tree", 788230395)
-    public func `lightmap_get_probe_capture_bsp_tree`(_ `lightmap`: GodotRID) -> GodotPackedInt32Array {
+    public func `lightmapGetProbeCaptureBspTree`(_ `lightmap`: GodotRID) -> GodotPackedInt32Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt32Array {
             return GodotPackedInt32Array(initializing: { result in
@@ -3066,7 +3066,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_lightmap_set_baked_exposure_normalization = lookupMethod("RenderingServer", "lightmap_set_baked_exposure_normalization", 1794382983)
-    public func `lightmap_set_baked_exposure_normalization`(_ `lightmap`: GodotRID, _ `baked_exposure`: Double) {
+    public func `lightmapSetBakedExposureNormalization`(_ `lightmap`: GodotRID, _ `baked_exposure`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `baked_exposure`
@@ -3082,7 +3082,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_lightmap_set_probe_capture_update_speed = lookupMethod("RenderingServer", "lightmap_set_probe_capture_update_speed", 373806689)
-    @inlinable @inline(__always) public func `lightmap_set_probe_capture_update_speed`(_ `speed`: Double) {
+    @inlinable @inline(__always) public func `lightmapSetProbeCaptureUpdateSpeed`(_ `speed`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `speed`
@@ -3094,7 +3094,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_create = lookupMethod("RenderingServer", "particles_create", 529393457)
-    public func `particles_create`() -> GodotRID {
+    public func `particlesCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3104,7 +3104,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_mode = lookupMethod("RenderingServer", "particles_set_mode", 3492270028)
-    public func `particles_set_mode`(_ `particles`: GodotRID, _ `mode`: RenderingServer.ParticlesMode) {
+    public func `particlesSetMode`(_ `particles`: GodotRID, _ `mode`: RenderingServer.ParticlesMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -3120,7 +3120,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_emitting = lookupMethod("RenderingServer", "particles_set_emitting", 1265174801)
-    public func `particles_set_emitting`(_ `particles`: GodotRID, _ `emitting`: Bool) {
+    public func `particlesSetEmitting`(_ `particles`: GodotRID, _ `emitting`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `emitting` ? UInt8(1) : UInt8(0)
@@ -3136,7 +3136,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_get_emitting = lookupMethod("RenderingServer", "particles_get_emitting", 3521089500)
-    public func `particles_get_emitting`(_ `particles`: GodotRID) -> Bool {
+    public func `particlesGetEmitting`(_ `particles`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -3149,7 +3149,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_amount = lookupMethod("RenderingServer", "particles_set_amount", 3411492887)
-    public func `particles_set_amount`(_ `particles`: GodotRID, _ `amount`: Int64) {
+    public func `particlesSetAmount`(_ `particles`: GodotRID, _ `amount`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `amount`
@@ -3165,7 +3165,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_amount_ratio = lookupMethod("RenderingServer", "particles_set_amount_ratio", 1794382983)
-    public func `particles_set_amount_ratio`(_ `particles`: GodotRID, _ `ratio`: Double) {
+    public func `particlesSetAmountRatio`(_ `particles`: GodotRID, _ `ratio`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `ratio`
@@ -3181,7 +3181,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_lifetime = lookupMethod("RenderingServer", "particles_set_lifetime", 1794382983)
-    public func `particles_set_lifetime`(_ `particles`: GodotRID, _ `lifetime`: Double) {
+    public func `particlesSetLifetime`(_ `particles`: GodotRID, _ `lifetime`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `lifetime`
@@ -3197,7 +3197,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_one_shot = lookupMethod("RenderingServer", "particles_set_one_shot", 1265174801)
-    public func `particles_set_one_shot`(_ `particles`: GodotRID, _ `one_shot`: Bool) {
+    public func `particlesSetOneShot`(_ `particles`: GodotRID, _ `one_shot`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `one_shot` ? UInt8(1) : UInt8(0)
@@ -3213,7 +3213,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_pre_process_time = lookupMethod("RenderingServer", "particles_set_pre_process_time", 1794382983)
-    public func `particles_set_pre_process_time`(_ `particles`: GodotRID, _ `time`: Double) {
+    public func `particlesSetPreProcessTime`(_ `particles`: GodotRID, _ `time`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `time`
@@ -3229,7 +3229,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_request_process_time = lookupMethod("RenderingServer", "particles_request_process_time", 1515254041)
-    public func `particles_request_process_time`(_ `particles`: GodotRID, _ `process_time`: Double, _ `process_time_residual`: Double = 0.0) {
+    public func `particlesRequestProcessTime`(_ `particles`: GodotRID, _ `process_time`: Double, _ `process_time_residual`: Double = 0.0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `process_time`
@@ -3248,7 +3248,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_explosiveness_ratio = lookupMethod("RenderingServer", "particles_set_explosiveness_ratio", 1794382983)
-    public func `particles_set_explosiveness_ratio`(_ `particles`: GodotRID, _ `ratio`: Double) {
+    public func `particlesSetExplosivenessRatio`(_ `particles`: GodotRID, _ `ratio`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `ratio`
@@ -3264,7 +3264,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_randomness_ratio = lookupMethod("RenderingServer", "particles_set_randomness_ratio", 1794382983)
-    public func `particles_set_randomness_ratio`(_ `particles`: GodotRID, _ `ratio`: Double) {
+    public func `particlesSetRandomnessRatio`(_ `particles`: GodotRID, _ `ratio`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `ratio`
@@ -3280,7 +3280,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_interp_to_end = lookupMethod("RenderingServer", "particles_set_interp_to_end", 1794382983)
-    public func `particles_set_interp_to_end`(_ `particles`: GodotRID, _ `factor`: Double) {
+    public func `particlesSetInterpToEnd`(_ `particles`: GodotRID, _ `factor`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `factor`
@@ -3296,7 +3296,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_emitter_velocity = lookupMethod("RenderingServer", "particles_set_emitter_velocity", 3227306858)
-    public func `particles_set_emitter_velocity`(_ `particles`: GodotRID, _ `velocity`: Vector3) {
+    public func `particlesSetEmitterVelocity`(_ `particles`: GodotRID, _ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3311,7 +3311,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_custom_aabb = lookupMethod("RenderingServer", "particles_set_custom_aabb", 3696536120)
-    public func `particles_set_custom_aabb`(_ `particles`: GodotRID, _ `aabb`: AABB) {
+    public func `particlesSetCustomAabb`(_ `particles`: GodotRID, _ `aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3326,7 +3326,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_speed_scale = lookupMethod("RenderingServer", "particles_set_speed_scale", 1794382983)
-    public func `particles_set_speed_scale`(_ `particles`: GodotRID, _ `scale`: Double) {
+    public func `particlesSetSpeedScale`(_ `particles`: GodotRID, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scale`
@@ -3342,7 +3342,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_use_local_coordinates = lookupMethod("RenderingServer", "particles_set_use_local_coordinates", 1265174801)
-    public func `particles_set_use_local_coordinates`(_ `particles`: GodotRID, _ `enable`: Bool) {
+    public func `particlesSetUseLocalCoordinates`(_ `particles`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -3358,7 +3358,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_process_material = lookupMethod("RenderingServer", "particles_set_process_material", 395945892)
-    public func `particles_set_process_material`(_ `particles`: GodotRID, _ `material`: GodotRID) {
+    public func `particlesSetProcessMaterial`(_ `particles`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3373,7 +3373,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_fixed_fps = lookupMethod("RenderingServer", "particles_set_fixed_fps", 3411492887)
-    public func `particles_set_fixed_fps`(_ `particles`: GodotRID, _ `fps`: Int64) {
+    public func `particlesSetFixedFps`(_ `particles`: GodotRID, _ `fps`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `fps`
@@ -3389,7 +3389,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_interpolate = lookupMethod("RenderingServer", "particles_set_interpolate", 1265174801)
-    public func `particles_set_interpolate`(_ `particles`: GodotRID, _ `enable`: Bool) {
+    public func `particlesSetInterpolate`(_ `particles`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -3405,7 +3405,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_fractional_delta = lookupMethod("RenderingServer", "particles_set_fractional_delta", 1265174801)
-    public func `particles_set_fractional_delta`(_ `particles`: GodotRID, _ `enable`: Bool) {
+    public func `particlesSetFractionalDelta`(_ `particles`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -3421,7 +3421,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_collision_base_size = lookupMethod("RenderingServer", "particles_set_collision_base_size", 1794382983)
-    public func `particles_set_collision_base_size`(_ `particles`: GodotRID, _ `size`: Double) {
+    public func `particlesSetCollisionBaseSize`(_ `particles`: GodotRID, _ `size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `size`
@@ -3437,7 +3437,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_transform_align = lookupMethod("RenderingServer", "particles_set_transform_align", 3264971368)
-    public func `particles_set_transform_align`(_ `particles`: GodotRID, _ `align`: RenderingServer.ParticlesTransformAlign) {
+    public func `particlesSetTransformAlign`(_ `particles`: GodotRID, _ `align`: RenderingServer.ParticlesTransformAlign) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `align`.rawValue
@@ -3453,7 +3453,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_transform_align_channel_filter = lookupMethod("RenderingServer", "particles_set_transform_align_channel_filter", 1303285813)
-    public func `particles_set_transform_align_channel_filter`(_ `particles`: GodotRID, _ `channel_filter`: RenderingServer.ParticlesTransformAlignCustomSrc) {
+    public func `particlesSetTransformAlignChannelFilter`(_ `particles`: GodotRID, _ `channel_filter`: RenderingServer.ParticlesTransformAlignCustomSrc) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `channel_filter`.rawValue
@@ -3469,7 +3469,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_transform_align_axis = lookupMethod("RenderingServer", "particles_set_transform_align_axis", 3065310065)
-    public func `particles_set_transform_align_axis`(_ `particles`: GodotRID, _ `rotation_axis`: RenderingServer.ParticlesTransformAlignAxis) {
+    public func `particlesSetTransformAlignAxis`(_ `particles`: GodotRID, _ `rotation_axis`: RenderingServer.ParticlesTransformAlignAxis) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `rotation_axis`.rawValue
@@ -3485,7 +3485,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_trails = lookupMethod("RenderingServer", "particles_set_trails", 2010054925)
-    public func `particles_set_trails`(_ `particles`: GodotRID, _ `enable`: Bool, _ `length_sec`: Double) {
+    public func `particlesSetTrails`(_ `particles`: GodotRID, _ `enable`: Bool, _ `length_sec`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -3504,7 +3504,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_trail_bind_poses = lookupMethod("RenderingServer", "particles_set_trail_bind_poses", 684822712)
-    public func `particles_set_trail_bind_poses`(_ `particles`: GodotRID, _ `bind_poses`: borrowing GodotArrayOf<Transform3D>) {
+    public func `particlesSetTrailBindPoses`(_ `particles`: GodotRID, _ `bind_poses`: borrowing GodotArrayOf<Transform3D>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3519,7 +3519,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_is_inactive = lookupMethod("RenderingServer", "particles_is_inactive", 3521089500)
-    public func `particles_is_inactive`(_ `particles`: GodotRID) -> Bool {
+    public func `particlesIsInactive`(_ `particles`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -3532,7 +3532,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_request_process = lookupMethod("RenderingServer", "particles_request_process", 2722037293)
-    public func `particles_request_process`(_ `particles`: GodotRID) {
+    public func `particlesRequestProcess`(_ `particles`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3543,7 +3543,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_restart = lookupMethod("RenderingServer", "particles_restart", 2722037293)
-    public func `particles_restart`(_ `particles`: GodotRID) {
+    public func `particlesRestart`(_ `particles`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3554,7 +3554,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_subemitter = lookupMethod("RenderingServer", "particles_set_subemitter", 395945892)
-    public func `particles_set_subemitter`(_ `particles`: GodotRID, _ `subemitter_particles`: GodotRID) {
+    public func `particlesSetSubemitter`(_ `particles`: GodotRID, _ `subemitter_particles`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3569,7 +3569,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_emit = lookupMethod("RenderingServer", "particles_emit", 4043136117)
-    public func `particles_emit`(_ `particles`: GodotRID, _ `transform`: Transform3D, _ `velocity`: Vector3, _ `color`: Color, _ `custom`: Color, _ `emit_flags`: Int64) {
+    public func `particlesEmit`(_ `particles`: GodotRID, _ `transform`: Transform3D, _ `velocity`: Vector3, _ `color`: Color, _ `custom`: Color, _ `emit_flags`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a5 = `emit_flags`
@@ -3593,7 +3593,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_draw_order = lookupMethod("RenderingServer", "particles_set_draw_order", 935028487)
-    public func `particles_set_draw_order`(_ `particles`: GodotRID, _ `order`: RenderingServer.ParticlesDrawOrder) {
+    public func `particlesSetDrawOrder`(_ `particles`: GodotRID, _ `order`: RenderingServer.ParticlesDrawOrder) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `order`.rawValue
@@ -3609,7 +3609,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_draw_passes = lookupMethod("RenderingServer", "particles_set_draw_passes", 3411492887)
-    public func `particles_set_draw_passes`(_ `particles`: GodotRID, _ `count`: Int64) {
+    public func `particlesSetDrawPasses`(_ `particles`: GodotRID, _ `count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `count`
@@ -3625,7 +3625,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_draw_pass_mesh = lookupMethod("RenderingServer", "particles_set_draw_pass_mesh", 2310537182)
-    public func `particles_set_draw_pass_mesh`(_ `particles`: GodotRID, _ `pass`: Int64, _ `mesh`: GodotRID) {
+    public func `particlesSetDrawPassMesh`(_ `particles`: GodotRID, _ `pass`: Int64, _ `mesh`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `pass`
@@ -3643,7 +3643,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_get_current_aabb = lookupMethod("RenderingServer", "particles_get_current_aabb", 3952830260)
-    public func `particles_get_current_aabb`(_ `particles`: GodotRID) -> AABB {
+    public func `particlesGetCurrentAabb`(_ `particles`: GodotRID) -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -3657,7 +3657,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_set_emission_transform = lookupMethod("RenderingServer", "particles_set_emission_transform", 3935195649)
-    public func `particles_set_emission_transform`(_ `particles`: GodotRID, _ `transform`: Transform3D) {
+    public func `particlesSetEmissionTransform`(_ `particles`: GodotRID, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles`.withStorage { p0 in
@@ -3672,7 +3672,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_create = lookupMethod("RenderingServer", "particles_collision_create", 529393457)
-    public func `particles_collision_create`() -> GodotRID {
+    public func `particlesCollisionCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3682,7 +3682,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_collision_type = lookupMethod("RenderingServer", "particles_collision_set_collision_type", 1497044930)
-    public func `particles_collision_set_collision_type`(_ `particles_collision`: GodotRID, _ `type`: RenderingServer.ParticlesCollisionType) {
+    public func `particlesCollisionSetCollisionType`(_ `particles_collision`: GodotRID, _ `type`: RenderingServer.ParticlesCollisionType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `type`.rawValue
@@ -3698,7 +3698,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_cull_mask = lookupMethod("RenderingServer", "particles_collision_set_cull_mask", 3411492887)
-    public func `particles_collision_set_cull_mask`(_ `particles_collision`: GodotRID, _ `mask`: Int64) {
+    public func `particlesCollisionSetCullMask`(_ `particles_collision`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -3714,7 +3714,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_sphere_radius = lookupMethod("RenderingServer", "particles_collision_set_sphere_radius", 1794382983)
-    public func `particles_collision_set_sphere_radius`(_ `particles_collision`: GodotRID, _ `radius`: Double) {
+    public func `particlesCollisionSetSphereRadius`(_ `particles_collision`: GodotRID, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `radius`
@@ -3730,7 +3730,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_box_extents = lookupMethod("RenderingServer", "particles_collision_set_box_extents", 3227306858)
-    public func `particles_collision_set_box_extents`(_ `particles_collision`: GodotRID, _ `extents`: Vector3) {
+    public func `particlesCollisionSetBoxExtents`(_ `particles_collision`: GodotRID, _ `extents`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles_collision`.withStorage { p0 in
@@ -3745,7 +3745,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_attractor_strength = lookupMethod("RenderingServer", "particles_collision_set_attractor_strength", 1794382983)
-    public func `particles_collision_set_attractor_strength`(_ `particles_collision`: GodotRID, _ `strength`: Double) {
+    public func `particlesCollisionSetAttractorStrength`(_ `particles_collision`: GodotRID, _ `strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `strength`
@@ -3761,7 +3761,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_attractor_directionality = lookupMethod("RenderingServer", "particles_collision_set_attractor_directionality", 1794382983)
-    public func `particles_collision_set_attractor_directionality`(_ `particles_collision`: GodotRID, _ `amount`: Double) {
+    public func `particlesCollisionSetAttractorDirectionality`(_ `particles_collision`: GodotRID, _ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `amount`
@@ -3777,7 +3777,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_attractor_attenuation = lookupMethod("RenderingServer", "particles_collision_set_attractor_attenuation", 1794382983)
-    public func `particles_collision_set_attractor_attenuation`(_ `particles_collision`: GodotRID, _ `curve`: Double) {
+    public func `particlesCollisionSetAttractorAttenuation`(_ `particles_collision`: GodotRID, _ `curve`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `curve`
@@ -3793,7 +3793,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_field_texture = lookupMethod("RenderingServer", "particles_collision_set_field_texture", 395945892)
-    public func `particles_collision_set_field_texture`(_ `particles_collision`: GodotRID, _ `texture`: GodotRID) {
+    public func `particlesCollisionSetFieldTexture`(_ `particles_collision`: GodotRID, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles_collision`.withStorage { p0 in
@@ -3808,7 +3808,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_height_field_update = lookupMethod("RenderingServer", "particles_collision_height_field_update", 2722037293)
-    public func `particles_collision_height_field_update`(_ `particles_collision`: GodotRID) {
+    public func `particlesCollisionHeightFieldUpdate`(_ `particles_collision`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `particles_collision`.withStorage { p0 in
@@ -3819,7 +3819,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_height_field_resolution = lookupMethod("RenderingServer", "particles_collision_set_height_field_resolution", 962977297)
-    public func `particles_collision_set_height_field_resolution`(_ `particles_collision`: GodotRID, _ `resolution`: RenderingServer.ParticlesCollisionHeightfieldResolution) {
+    public func `particlesCollisionSetHeightFieldResolution`(_ `particles_collision`: GodotRID, _ `resolution`: RenderingServer.ParticlesCollisionHeightfieldResolution) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `resolution`.rawValue
@@ -3835,7 +3835,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_particles_collision_set_height_field_mask = lookupMethod("RenderingServer", "particles_collision_set_height_field_mask", 3411492887)
-    public func `particles_collision_set_height_field_mask`(_ `particles_collision`: GodotRID, _ `mask`: Int64) {
+    public func `particlesCollisionSetHeightFieldMask`(_ `particles_collision`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -3851,7 +3851,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_fog_volume_create = lookupMethod("RenderingServer", "fog_volume_create", 529393457)
-    public func `fog_volume_create`() -> GodotRID {
+    public func `fogVolumeCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3861,7 +3861,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_fog_volume_set_shape = lookupMethod("RenderingServer", "fog_volume_set_shape", 3818703106)
-    public func `fog_volume_set_shape`(_ `fog_volume`: GodotRID, _ `shape`: RenderingServer.FogVolumeShape) {
+    public func `fogVolumeSetShape`(_ `fog_volume`: GodotRID, _ `shape`: RenderingServer.FogVolumeShape) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `shape`.rawValue
@@ -3877,7 +3877,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_fog_volume_set_size = lookupMethod("RenderingServer", "fog_volume_set_size", 3227306858)
-    public func `fog_volume_set_size`(_ `fog_volume`: GodotRID, _ `size`: Vector3) {
+    public func `fogVolumeSetSize`(_ `fog_volume`: GodotRID, _ `size`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `fog_volume`.withStorage { p0 in
@@ -3892,7 +3892,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_fog_volume_set_material = lookupMethod("RenderingServer", "fog_volume_set_material", 395945892)
-    public func `fog_volume_set_material`(_ `fog_volume`: GodotRID, _ `material`: GodotRID) {
+    public func `fogVolumeSetMaterial`(_ `fog_volume`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `fog_volume`.withStorage { p0 in
@@ -3907,7 +3907,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_visibility_notifier_create = lookupMethod("RenderingServer", "visibility_notifier_create", 529393457)
-    public func `visibility_notifier_create`() -> GodotRID {
+    public func `visibilityNotifierCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3917,7 +3917,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_visibility_notifier_set_aabb = lookupMethod("RenderingServer", "visibility_notifier_set_aabb", 3696536120)
-    public func `visibility_notifier_set_aabb`(_ `notifier`: GodotRID, _ `aabb`: AABB) {
+    public func `visibilityNotifierSetAabb`(_ `notifier`: GodotRID, _ `aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `notifier`.withStorage { p0 in
@@ -3932,7 +3932,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_visibility_notifier_set_callbacks = lookupMethod("RenderingServer", "visibility_notifier_set_callbacks", 2689735388)
-    public func `visibility_notifier_set_callbacks`(_ `notifier`: GodotRID, _ `enter_callable`: borrowing GodotCallable, _ `exit_callable`: borrowing GodotCallable) {
+    public func `visibilityNotifierSetCallbacks`(_ `notifier`: GodotRID, _ `enter_callable`: borrowing GodotCallable, _ `exit_callable`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `notifier`.withStorage { p0 in
@@ -3949,7 +3949,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_occluder_create = lookupMethod("RenderingServer", "occluder_create", 529393457)
-    public func `occluder_create`() -> GodotRID {
+    public func `occluderCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3959,7 +3959,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_occluder_set_mesh = lookupMethod("RenderingServer", "occluder_set_mesh", 3854404263)
-    public func `occluder_set_mesh`(_ `occluder`: GodotRID, _ `vertices`: borrowing GodotPackedVector3Array, _ `indices`: borrowing GodotPackedInt32Array) {
+    public func `occluderSetMesh`(_ `occluder`: GodotRID, _ `vertices`: borrowing GodotPackedVector3Array, _ `indices`: borrowing GodotPackedInt32Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -3976,7 +3976,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_create = lookupMethod("RenderingServer", "camera_create", 529393457)
-    public func `camera_create`() -> GodotRID {
+    public func `cameraCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -3986,7 +3986,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_perspective = lookupMethod("RenderingServer", "camera_set_perspective", 157498339)
-    public func `camera_set_perspective`(_ `camera`: GodotRID, _ `fovy_degrees`: Double, _ `z_near`: Double, _ `z_far`: Double) {
+    public func `cameraSetPerspective`(_ `camera`: GodotRID, _ `fovy_degrees`: Double, _ `z_near`: Double, _ `z_far`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `fovy_degrees`
@@ -4008,7 +4008,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_orthogonal = lookupMethod("RenderingServer", "camera_set_orthogonal", 157498339)
-    public func `camera_set_orthogonal`(_ `camera`: GodotRID, _ `size`: Double, _ `z_near`: Double, _ `z_far`: Double) {
+    public func `cameraSetOrthogonal`(_ `camera`: GodotRID, _ `size`: Double, _ `z_near`: Double, _ `z_far`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `size`
@@ -4030,7 +4030,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_frustum = lookupMethod("RenderingServer", "camera_set_frustum", 1889878953)
-    public func `camera_set_frustum`(_ `camera`: GodotRID, _ `size`: Double, _ `offset`: Vector2, _ `z_near`: Double, _ `z_far`: Double) {
+    public func `cameraSetFrustum`(_ `camera`: GodotRID, _ `size`: Double, _ `offset`: Vector2, _ `z_near`: Double, _ `z_far`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `size`
@@ -4054,7 +4054,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_xr_projections = lookupMethod("RenderingServer", "camera_set_xr_projections", 1352140595)
-    public func `camera_set_xr_projections`(_ `camera`: GodotRID, _ `projections`: borrowing GodotArrayOf<Projection>, _ `offsets`: borrowing GodotArrayOf<Transform3D> = GodotArrayOf<Transform3D>()) {
+    public func `cameraSetXrProjections`(_ `camera`: GodotRID, _ `projections`: borrowing GodotArrayOf<Projection>, _ `offsets`: borrowing GodotArrayOf<Transform3D> = GodotArrayOf<Transform3D>()) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `camera`.withStorage { p0 in
@@ -4071,7 +4071,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_transform = lookupMethod("RenderingServer", "camera_set_transform", 3935195649)
-    public func `camera_set_transform`(_ `camera`: GodotRID, _ `transform`: Transform3D) {
+    public func `cameraSetTransform`(_ `camera`: GodotRID, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `camera`.withStorage { p0 in
@@ -4086,7 +4086,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_cull_mask = lookupMethod("RenderingServer", "camera_set_cull_mask", 3411492887)
-    public func `camera_set_cull_mask`(_ `camera`: GodotRID, _ `layers`: Int64) {
+    public func `cameraSetCullMask`(_ `camera`: GodotRID, _ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `layers`
@@ -4102,7 +4102,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_environment = lookupMethod("RenderingServer", "camera_set_environment", 395945892)
-    public func `camera_set_environment`(_ `camera`: GodotRID, _ `env`: GodotRID) {
+    public func `cameraSetEnvironment`(_ `camera`: GodotRID, _ `env`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `camera`.withStorage { p0 in
@@ -4117,7 +4117,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_camera_attributes = lookupMethod("RenderingServer", "camera_set_camera_attributes", 395945892)
-    public func `camera_set_camera_attributes`(_ `camera`: GodotRID, _ `effects`: GodotRID) {
+    public func `cameraSetCameraAttributes`(_ `camera`: GodotRID, _ `effects`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `camera`.withStorage { p0 in
@@ -4132,7 +4132,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_compositor = lookupMethod("RenderingServer", "camera_set_compositor", 395945892)
-    public func `camera_set_compositor`(_ `camera`: GodotRID, _ `compositor`: GodotRID) {
+    public func `cameraSetCompositor`(_ `camera`: GodotRID, _ `compositor`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `camera`.withStorage { p0 in
@@ -4147,7 +4147,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_set_use_vertical_aspect = lookupMethod("RenderingServer", "camera_set_use_vertical_aspect", 1265174801)
-    public func `camera_set_use_vertical_aspect`(_ `camera`: GodotRID, _ `enable`: Bool) {
+    public func `cameraSetUseVerticalAspect`(_ `camera`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -4163,7 +4163,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_create = lookupMethod("RenderingServer", "viewport_create", 529393457)
-    public func `viewport_create`() -> GodotRID {
+    public func `viewportCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -4173,7 +4173,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_use_xr = lookupMethod("RenderingServer", "viewport_set_use_xr", 1265174801)
-    public func `viewport_set_use_xr`(_ `viewport`: GodotRID, _ `use_xr`: Bool) {
+    public func `viewportSetUseXr`(_ `viewport`: GodotRID, _ `use_xr`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `use_xr` ? UInt8(1) : UInt8(0)
@@ -4189,7 +4189,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_size = lookupMethod("RenderingServer", "viewport_set_size", 3313592705)
-    public func `viewport_set_size`(_ `viewport`: GodotRID, _ `width`: Int64, _ `height`: Int64, _ `view_count`: Int64 = 1) {
+    public func `viewportSetSize`(_ `viewport`: GodotRID, _ `width`: Int64, _ `height`: Int64, _ `view_count`: Int64 = 1) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `width`
@@ -4211,7 +4211,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_active = lookupMethod("RenderingServer", "viewport_set_active", 1265174801)
-    public func `viewport_set_active`(_ `viewport`: GodotRID, _ `active`: Bool) {
+    public func `viewportSetActive`(_ `viewport`: GodotRID, _ `active`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `active` ? UInt8(1) : UInt8(0)
@@ -4227,7 +4227,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_parent_viewport = lookupMethod("RenderingServer", "viewport_set_parent_viewport", 395945892)
-    public func `viewport_set_parent_viewport`(_ `viewport`: GodotRID, _ `parent_viewport`: GodotRID) {
+    public func `viewportSetParentViewport`(_ `viewport`: GodotRID, _ `parent_viewport`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4242,7 +4242,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_attach_to_screen = lookupMethod("RenderingServer", "viewport_attach_to_screen", 1062245816)
-    public func `viewport_attach_to_screen`(_ `viewport`: GodotRID, _ `rect`: Rect2 = Rect2(0, 0, 0, 0), _ `screen`: Int64 = 0) {
+    public func `viewportAttachToScreen`(_ `viewport`: GodotRID, _ `rect`: Rect2 = Rect2(0, 0, 0, 0), _ `screen`: Int64 = 0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `screen`
@@ -4260,7 +4260,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_render_direct_to_screen = lookupMethod("RenderingServer", "viewport_set_render_direct_to_screen", 1265174801)
-    public func `viewport_set_render_direct_to_screen`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
+    public func `viewportSetRenderDirectToScreen`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -4276,7 +4276,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_canvas_cull_mask = lookupMethod("RenderingServer", "viewport_set_canvas_cull_mask", 3411492887)
-    public func `viewport_set_canvas_cull_mask`(_ `viewport`: GodotRID, _ `canvas_cull_mask`: Int64) {
+    public func `viewportSetCanvasCullMask`(_ `viewport`: GodotRID, _ `canvas_cull_mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `canvas_cull_mask`
@@ -4292,7 +4292,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_scaling_3d_mode = lookupMethod("RenderingServer", "viewport_set_scaling_3d_mode", 2386524376)
-    public func `viewport_set_scaling_3d_mode`(_ `viewport`: GodotRID, _ `scaling_3d_mode`: RenderingServer.ViewportScaling3DMode) {
+    public func `viewportSetScaling3dMode`(_ `viewport`: GodotRID, _ `scaling_3d_mode`: RenderingServer.ViewportScaling3DMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scaling_3d_mode`.rawValue
@@ -4308,7 +4308,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_scaling_3d_scale = lookupMethod("RenderingServer", "viewport_set_scaling_3d_scale", 1794382983)
-    public func `viewport_set_scaling_3d_scale`(_ `viewport`: GodotRID, _ `scale`: Double) {
+    public func `viewportSetScaling3dScale`(_ `viewport`: GodotRID, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scale`
@@ -4324,7 +4324,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_fsr_sharpness = lookupMethod("RenderingServer", "viewport_set_fsr_sharpness", 1794382983)
-    public func `viewport_set_fsr_sharpness`(_ `viewport`: GodotRID, _ `sharpness`: Double) {
+    public func `viewportSetFsrSharpness`(_ `viewport`: GodotRID, _ `sharpness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `sharpness`
@@ -4340,7 +4340,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_texture_mipmap_bias = lookupMethod("RenderingServer", "viewport_set_texture_mipmap_bias", 1794382983)
-    public func `viewport_set_texture_mipmap_bias`(_ `viewport`: GodotRID, _ `mipmap_bias`: Double) {
+    public func `viewportSetTextureMipmapBias`(_ `viewport`: GodotRID, _ `mipmap_bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mipmap_bias`
@@ -4356,7 +4356,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_anisotropic_filtering_level = lookupMethod("RenderingServer", "viewport_set_anisotropic_filtering_level", 3953214029)
-    public func `viewport_set_anisotropic_filtering_level`(_ `viewport`: GodotRID, _ `anisotropic_filtering_level`: RenderingServer.ViewportAnisotropicFiltering) {
+    public func `viewportSetAnisotropicFilteringLevel`(_ `viewport`: GodotRID, _ `anisotropic_filtering_level`: RenderingServer.ViewportAnisotropicFiltering) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `anisotropic_filtering_level`.rawValue
@@ -4372,7 +4372,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_update_mode = lookupMethod("RenderingServer", "viewport_set_update_mode", 3161116010)
-    public func `viewport_set_update_mode`(_ `viewport`: GodotRID, _ `update_mode`: RenderingServer.ViewportUpdateMode) {
+    public func `viewportSetUpdateMode`(_ `viewport`: GodotRID, _ `update_mode`: RenderingServer.ViewportUpdateMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `update_mode`.rawValue
@@ -4388,7 +4388,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_update_mode = lookupMethod("RenderingServer", "viewport_get_update_mode", 3803901472)
-    public func `viewport_get_update_mode`(_ `viewport`: GodotRID) -> RenderingServer.ViewportUpdateMode {
+    public func `viewportGetUpdateMode`(_ `viewport`: GodotRID) -> RenderingServer.ViewportUpdateMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> RenderingServer.ViewportUpdateMode {
             var result: Int64 = 0
@@ -4401,7 +4401,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_clear_mode = lookupMethod("RenderingServer", "viewport_set_clear_mode", 3628367896)
-    public func `viewport_set_clear_mode`(_ `viewport`: GodotRID, _ `clear_mode`: RenderingServer.ViewportClearMode) {
+    public func `viewportSetClearMode`(_ `viewport`: GodotRID, _ `clear_mode`: RenderingServer.ViewportClearMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `clear_mode`.rawValue
@@ -4417,7 +4417,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_render_target = lookupMethod("RenderingServer", "viewport_get_render_target", 3814569979)
-    public func `viewport_get_render_target`(_ `viewport`: GodotRID) -> GodotRID {
+    public func `viewportGetRenderTarget`(_ `viewport`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -4430,7 +4430,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_texture = lookupMethod("RenderingServer", "viewport_get_texture", 3814569979)
-    public func `viewport_get_texture`(_ `viewport`: GodotRID) -> GodotRID {
+    public func `viewportGetTexture`(_ `viewport`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -4443,7 +4443,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_disable_3d = lookupMethod("RenderingServer", "viewport_set_disable_3d", 1265174801)
-    public func `viewport_set_disable_3d`(_ `viewport`: GodotRID, _ `disable`: Bool) {
+    public func `viewportSetDisable3d`(_ `viewport`: GodotRID, _ `disable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `disable` ? UInt8(1) : UInt8(0)
@@ -4459,7 +4459,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_disable_2d = lookupMethod("RenderingServer", "viewport_set_disable_2d", 1265174801)
-    public func `viewport_set_disable_2d`(_ `viewport`: GodotRID, _ `disable`: Bool) {
+    public func `viewportSetDisable2d`(_ `viewport`: GodotRID, _ `disable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `disable` ? UInt8(1) : UInt8(0)
@@ -4475,7 +4475,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_environment_mode = lookupMethod("RenderingServer", "viewport_set_environment_mode", 2196892182)
-    public func `viewport_set_environment_mode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportEnvironmentMode) {
+    public func `viewportSetEnvironmentMode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportEnvironmentMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -4491,7 +4491,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_attach_camera = lookupMethod("RenderingServer", "viewport_attach_camera", 395945892)
-    public func `viewport_attach_camera`(_ `viewport`: GodotRID, _ `camera`: GodotRID) {
+    public func `viewportAttachCamera`(_ `viewport`: GodotRID, _ `camera`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4506,7 +4506,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_scenario = lookupMethod("RenderingServer", "viewport_set_scenario", 395945892)
-    public func `viewport_set_scenario`(_ `viewport`: GodotRID, _ `scenario`: GodotRID) {
+    public func `viewportSetScenario`(_ `viewport`: GodotRID, _ `scenario`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4521,7 +4521,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_attach_canvas = lookupMethod("RenderingServer", "viewport_attach_canvas", 395945892)
-    public func `viewport_attach_canvas`(_ `viewport`: GodotRID, _ `canvas`: GodotRID) {
+    public func `viewportAttachCanvas`(_ `viewport`: GodotRID, _ `canvas`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4536,7 +4536,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_remove_canvas = lookupMethod("RenderingServer", "viewport_remove_canvas", 395945892)
-    public func `viewport_remove_canvas`(_ `viewport`: GodotRID, _ `canvas`: GodotRID) {
+    public func `viewportRemoveCanvas`(_ `viewport`: GodotRID, _ `canvas`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4551,7 +4551,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_snap_2d_transforms_to_pixel = lookupMethod("RenderingServer", "viewport_set_snap_2d_transforms_to_pixel", 1265174801)
-    public func `viewport_set_snap_2d_transforms_to_pixel`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
+    public func `viewportSetSnap2dTransformsToPixel`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -4567,7 +4567,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_snap_2d_vertices_to_pixel = lookupMethod("RenderingServer", "viewport_set_snap_2d_vertices_to_pixel", 1265174801)
-    public func `viewport_set_snap_2d_vertices_to_pixel`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
+    public func `viewportSetSnap2dVerticesToPixel`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -4583,7 +4583,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_default_canvas_item_texture_filter = lookupMethod("RenderingServer", "viewport_set_default_canvas_item_texture_filter", 1155129294)
-    public func `viewport_set_default_canvas_item_texture_filter`(_ `viewport`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
+    public func `viewportSetDefaultCanvasItemTextureFilter`(_ `viewport`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `filter`.rawValue
@@ -4599,7 +4599,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_default_canvas_item_texture_repeat = lookupMethod("RenderingServer", "viewport_set_default_canvas_item_texture_repeat", 1652956681)
-    public func `viewport_set_default_canvas_item_texture_repeat`(_ `viewport`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
+    public func `viewportSetDefaultCanvasItemTextureRepeat`(_ `viewport`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `repeat`.rawValue
@@ -4615,7 +4615,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_canvas_transform = lookupMethod("RenderingServer", "viewport_set_canvas_transform", 3608606053)
-    public func `viewport_set_canvas_transform`(_ `viewport`: GodotRID, _ `canvas`: GodotRID, _ `offset`: Transform2D) {
+    public func `viewportSetCanvasTransform`(_ `viewport`: GodotRID, _ `canvas`: GodotRID, _ `offset`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4632,7 +4632,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_canvas_stacking = lookupMethod("RenderingServer", "viewport_set_canvas_stacking", 3713930247)
-    public func `viewport_set_canvas_stacking`(_ `viewport`: GodotRID, _ `canvas`: GodotRID, _ `layer`: Int64, _ `sublayer`: Int64) {
+    public func `viewportSetCanvasStacking`(_ `viewport`: GodotRID, _ `canvas`: GodotRID, _ `layer`: Int64, _ `sublayer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `layer`
@@ -4653,7 +4653,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_transparent_background = lookupMethod("RenderingServer", "viewport_set_transparent_background", 1265174801)
-    public func `viewport_set_transparent_background`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
+    public func `viewportSetTransparentBackground`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -4669,7 +4669,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_global_canvas_transform = lookupMethod("RenderingServer", "viewport_set_global_canvas_transform", 1246044741)
-    public func `viewport_set_global_canvas_transform`(_ `viewport`: GodotRID, _ `transform`: Transform2D) {
+    public func `viewportSetGlobalCanvasTransform`(_ `viewport`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -4684,7 +4684,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_sdf_oversize_and_scale = lookupMethod("RenderingServer", "viewport_set_sdf_oversize_and_scale", 1329198632)
-    public func `viewport_set_sdf_oversize_and_scale`(_ `viewport`: GodotRID, _ `oversize`: RenderingServer.ViewportSDFOversize, _ `scale`: RenderingServer.ViewportSDFScale) {
+    public func `viewportSetSdfOversizeAndScale`(_ `viewport`: GodotRID, _ `oversize`: RenderingServer.ViewportSDFOversize, _ `scale`: RenderingServer.ViewportSDFScale) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `oversize`.rawValue
@@ -4703,7 +4703,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_positional_shadow_atlas_size = lookupMethod("RenderingServer", "viewport_set_positional_shadow_atlas_size", 1904426712)
-    public func `viewport_set_positional_shadow_atlas_size`(_ `viewport`: GodotRID, _ `size`: Int64, _ `use_16_bits`: Bool = false) {
+    public func `viewportSetPositionalShadowAtlasSize`(_ `viewport`: GodotRID, _ `size`: Int64, _ `use_16_bits`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `size`
@@ -4722,7 +4722,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_positional_shadow_atlas_quadrant_subdivision = lookupMethod("RenderingServer", "viewport_set_positional_shadow_atlas_quadrant_subdivision", 4288446313)
-    public func `viewport_set_positional_shadow_atlas_quadrant_subdivision`(_ `viewport`: GodotRID, _ `quadrant`: Int64, _ `subdivision`: Int64) {
+    public func `viewportSetPositionalShadowAtlasQuadrantSubdivision`(_ `viewport`: GodotRID, _ `quadrant`: Int64, _ `subdivision`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `quadrant`
@@ -4741,7 +4741,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_msaa_3d = lookupMethod("RenderingServer", "viewport_set_msaa_3d", 3764433340)
-    public func `viewport_set_msaa_3d`(_ `viewport`: GodotRID, _ `msaa`: RenderingServer.ViewportMSAA) {
+    public func `viewportSetMsaa3d`(_ `viewport`: GodotRID, _ `msaa`: RenderingServer.ViewportMSAA) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `msaa`.rawValue
@@ -4757,7 +4757,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_msaa_2d = lookupMethod("RenderingServer", "viewport_set_msaa_2d", 3764433340)
-    public func `viewport_set_msaa_2d`(_ `viewport`: GodotRID, _ `msaa`: RenderingServer.ViewportMSAA) {
+    public func `viewportSetMsaa2d`(_ `viewport`: GodotRID, _ `msaa`: RenderingServer.ViewportMSAA) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `msaa`.rawValue
@@ -4773,7 +4773,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_use_hdr_2d = lookupMethod("RenderingServer", "viewport_set_use_hdr_2d", 1265174801)
-    public func `viewport_set_use_hdr_2d`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
+    public func `viewportSetUseHdr2d`(_ `viewport`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -4789,7 +4789,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_screen_space_aa = lookupMethod("RenderingServer", "viewport_set_screen_space_aa", 1447279591)
-    public func `viewport_set_screen_space_aa`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportScreenSpaceAA) {
+    public func `viewportSetScreenSpaceAa`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportScreenSpaceAA) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -4805,7 +4805,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_use_taa = lookupMethod("RenderingServer", "viewport_set_use_taa", 1265174801)
-    public func `viewport_set_use_taa`(_ `viewport`: GodotRID, _ `enable`: Bool) {
+    public func `viewportSetUseTaa`(_ `viewport`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -4821,7 +4821,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_use_debanding = lookupMethod("RenderingServer", "viewport_set_use_debanding", 1265174801)
-    public func `viewport_set_use_debanding`(_ `viewport`: GodotRID, _ `enable`: Bool) {
+    public func `viewportSetUseDebanding`(_ `viewport`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -4837,7 +4837,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_use_occlusion_culling = lookupMethod("RenderingServer", "viewport_set_use_occlusion_culling", 1265174801)
-    public func `viewport_set_use_occlusion_culling`(_ `viewport`: GodotRID, _ `enable`: Bool) {
+    public func `viewportSetUseOcclusionCulling`(_ `viewport`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -4853,7 +4853,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_viewport_set_occlusion_rays_per_thread = lookupMethod("RenderingServer", "viewport_set_occlusion_rays_per_thread", 1286410249)
-    @inlinable @inline(__always) public func `viewport_set_occlusion_rays_per_thread`(_ `rays_per_thread`: Int64) {
+    @inlinable @inline(__always) public func `viewportSetOcclusionRaysPerThread`(_ `rays_per_thread`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `rays_per_thread`
@@ -4865,7 +4865,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_viewport_set_occlusion_culling_build_quality = lookupMethod("RenderingServer", "viewport_set_occlusion_culling_build_quality", 2069725696)
-    @inlinable @inline(__always) public func `viewport_set_occlusion_culling_build_quality`(_ `quality`: RenderingServer.ViewportOcclusionCullingBuildQuality) {
+    @inlinable @inline(__always) public func `viewportSetOcclusionCullingBuildQuality`(_ `quality`: RenderingServer.ViewportOcclusionCullingBuildQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -4877,7 +4877,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_render_info = lookupMethod("RenderingServer", "viewport_get_render_info", 2041262392)
-    public func `viewport_get_render_info`(_ `viewport`: GodotRID, _ `type`: RenderingServer.ViewportRenderInfoType, _ `info`: RenderingServer.ViewportRenderInfo) -> Int64 {
+    public func `viewportGetRenderInfo`(_ `viewport`: GodotRID, _ `type`: RenderingServer.ViewportRenderInfoType, _ `info`: RenderingServer.ViewportRenderInfo) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a1 = `type`.rawValue
@@ -4898,7 +4898,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_debug_draw = lookupMethod("RenderingServer", "viewport_set_debug_draw", 2089420930)
-    public func `viewport_set_debug_draw`(_ `viewport`: GodotRID, _ `draw`: RenderingServer.ViewportDebugDraw) {
+    public func `viewportSetDebugDraw`(_ `viewport`: GodotRID, _ `draw`: RenderingServer.ViewportDebugDraw) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `draw`.rawValue
@@ -4914,7 +4914,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_measure_render_time = lookupMethod("RenderingServer", "viewport_set_measure_render_time", 1265174801)
-    public func `viewport_set_measure_render_time`(_ `viewport`: GodotRID, _ `enable`: Bool) {
+    public func `viewportSetMeasureRenderTime`(_ `viewport`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -4930,7 +4930,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_measured_render_time_cpu = lookupMethod("RenderingServer", "viewport_get_measured_render_time_cpu", 866169185)
-    public func `viewport_get_measured_render_time_cpu`(_ `viewport`: GodotRID) -> Double {
+    public func `viewportGetMeasuredRenderTimeCpu`(_ `viewport`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -4943,7 +4943,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_get_measured_render_time_gpu = lookupMethod("RenderingServer", "viewport_get_measured_render_time_gpu", 866169185)
-    public func `viewport_get_measured_render_time_gpu`(_ `viewport`: GodotRID) -> Double {
+    public func `viewportGetMeasuredRenderTimeGpu`(_ `viewport`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -4956,7 +4956,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_vrs_mode = lookupMethod("RenderingServer", "viewport_set_vrs_mode", 398809874)
-    public func `viewport_set_vrs_mode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportVRSMode) {
+    public func `viewportSetVrsMode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportVRSMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -4972,7 +4972,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_vrs_update_mode = lookupMethod("RenderingServer", "viewport_set_vrs_update_mode", 2696154815)
-    public func `viewport_set_vrs_update_mode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportVRSUpdateMode) {
+    public func `viewportSetVrsUpdateMode`(_ `viewport`: GodotRID, _ `mode`: RenderingServer.ViewportVRSUpdateMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -4988,7 +4988,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_viewport_set_vrs_texture = lookupMethod("RenderingServer", "viewport_set_vrs_texture", 395945892)
-    public func `viewport_set_vrs_texture`(_ `viewport`: GodotRID, _ `texture`: GodotRID) {
+    public func `viewportSetVrsTexture`(_ `viewport`: GodotRID, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `viewport`.withStorage { p0 in
@@ -5003,7 +5003,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_sky_create = lookupMethod("RenderingServer", "sky_create", 529393457)
-    public func `sky_create`() -> GodotRID {
+    public func `skyCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -5013,7 +5013,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_sky_set_radiance_size = lookupMethod("RenderingServer", "sky_set_radiance_size", 3411492887)
-    public func `sky_set_radiance_size`(_ `sky`: GodotRID, _ `radiance_size`: Int64) {
+    public func `skySetRadianceSize`(_ `sky`: GodotRID, _ `radiance_size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `radiance_size`
@@ -5029,7 +5029,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_sky_set_mode = lookupMethod("RenderingServer", "sky_set_mode", 3279019937)
-    public func `sky_set_mode`(_ `sky`: GodotRID, _ `mode`: RenderingServer.SkyMode) {
+    public func `skySetMode`(_ `sky`: GodotRID, _ `mode`: RenderingServer.SkyMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -5045,7 +5045,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_sky_set_material = lookupMethod("RenderingServer", "sky_set_material", 395945892)
-    public func `sky_set_material`(_ `sky`: GodotRID, _ `material`: GodotRID) {
+    public func `skySetMaterial`(_ `sky`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `sky`.withStorage { p0 in
@@ -5060,7 +5060,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_sky_bake_panorama = lookupMethod("RenderingServer", "sky_bake_panorama", 3875285818)
-    public func `sky_bake_panorama`(_ `sky`: GodotRID, _ `energy`: Double, _ `bake_irradiance`: Bool, _ `size`: Vector2i) -> Image? {
+    public func `skyBakePanorama`(_ `sky`: GodotRID, _ `energy`: Double, _ `bake_irradiance`: Bool, _ `size`: Vector2i) -> Image? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a1 = `energy`
@@ -5087,7 +5087,7 @@ extension RenderingServer {
         return object as? Image
 }
     nonisolated(unsafe) private static let mb_compositor_effect_create = lookupMethod("RenderingServer", "compositor_effect_create", 529393457)
-    public func `compositor_effect_create`() -> GodotRID {
+    public func `compositorEffectCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -5097,7 +5097,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_compositor_effect_set_enabled = lookupMethod("RenderingServer", "compositor_effect_set_enabled", 1265174801)
-    public func `compositor_effect_set_enabled`(_ `effect`: GodotRID, _ `enabled`: Bool) {
+    public func `compositorEffectSetEnabled`(_ `effect`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -5113,7 +5113,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_compositor_effect_set_callback = lookupMethod("RenderingServer", "compositor_effect_set_callback", 487412485)
-    public func `compositor_effect_set_callback`(_ `effect`: GodotRID, _ `callback_type`: RenderingServer.CompositorEffectCallbackType, _ `callback`: borrowing GodotCallable) {
+    public func `compositorEffectSetCallback`(_ `effect`: GodotRID, _ `callback_type`: RenderingServer.CompositorEffectCallbackType, _ `callback`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `callback_type`.rawValue
@@ -5131,7 +5131,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_compositor_effect_set_flag = lookupMethod("RenderingServer", "compositor_effect_set_flag", 3659527075)
-    public func `compositor_effect_set_flag`(_ `effect`: GodotRID, _ `flag`: RenderingServer.CompositorEffectFlags, _ `set`: Bool) {
+    public func `compositorEffectSetFlag`(_ `effect`: GodotRID, _ `flag`: RenderingServer.CompositorEffectFlags, _ `set`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `flag`.rawValue
@@ -5150,7 +5150,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_compositor_create = lookupMethod("RenderingServer", "compositor_create", 529393457)
-    public func `compositor_create`() -> GodotRID {
+    public func `compositorCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -5160,7 +5160,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_compositor_set_compositor_effects = lookupMethod("RenderingServer", "compositor_set_compositor_effects", 684822712)
-    public func `compositor_set_compositor_effects`(_ `compositor`: GodotRID, _ `effects`: borrowing GodotArrayOf<GodotRID>) {
+    public func `compositorSetCompositorEffects`(_ `compositor`: GodotRID, _ `effects`: borrowing GodotArrayOf<GodotRID>) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `compositor`.withStorage { p0 in
@@ -5175,7 +5175,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_create = lookupMethod("RenderingServer", "environment_create", 529393457)
-    public func `environment_create`() -> GodotRID {
+    public func `environmentCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -5185,7 +5185,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_background = lookupMethod("RenderingServer", "environment_set_background", 3937328877)
-    public func `environment_set_background`(_ `env`: GodotRID, _ `bg`: RenderingServer.EnvironmentBG) {
+    public func `environmentSetBackground`(_ `env`: GodotRID, _ `bg`: RenderingServer.EnvironmentBG) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bg`.rawValue
@@ -5201,7 +5201,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_camera_id = lookupMethod("RenderingServer", "environment_set_camera_id", 3411492887)
-    public func `environment_set_camera_id`(_ `env`: GodotRID, _ `id`: Int64) {
+    public func `environmentSetCameraId`(_ `env`: GodotRID, _ `id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `id`
@@ -5217,7 +5217,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_sky = lookupMethod("RenderingServer", "environment_set_sky", 395945892)
-    public func `environment_set_sky`(_ `env`: GodotRID, _ `sky`: GodotRID) {
+    public func `environmentSetSky`(_ `env`: GodotRID, _ `sky`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `env`.withStorage { p0 in
@@ -5232,7 +5232,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_sky_custom_fov = lookupMethod("RenderingServer", "environment_set_sky_custom_fov", 1794382983)
-    public func `environment_set_sky_custom_fov`(_ `env`: GodotRID, _ `scale`: Double) {
+    public func `environmentSetSkyCustomFov`(_ `env`: GodotRID, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scale`
@@ -5248,7 +5248,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_sky_orientation = lookupMethod("RenderingServer", "environment_set_sky_orientation", 1735850857)
-    public func `environment_set_sky_orientation`(_ `env`: GodotRID, _ `orientation`: Basis) {
+    public func `environmentSetSkyOrientation`(_ `env`: GodotRID, _ `orientation`: Basis) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `env`.withStorage { p0 in
@@ -5263,7 +5263,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_bg_color = lookupMethod("RenderingServer", "environment_set_bg_color", 2948539648)
-    public func `environment_set_bg_color`(_ `env`: GodotRID, _ `color`: Color) {
+    public func `environmentSetBgColor`(_ `env`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `env`.withStorage { p0 in
@@ -5278,7 +5278,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_bg_energy = lookupMethod("RenderingServer", "environment_set_bg_energy", 2513314492)
-    public func `environment_set_bg_energy`(_ `env`: GodotRID, _ `multiplier`: Double, _ `exposure_value`: Double) {
+    public func `environmentSetBgEnergy`(_ `env`: GodotRID, _ `multiplier`: Double, _ `exposure_value`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `multiplier`
@@ -5297,7 +5297,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_canvas_max_layer = lookupMethod("RenderingServer", "environment_set_canvas_max_layer", 3411492887)
-    public func `environment_set_canvas_max_layer`(_ `env`: GodotRID, _ `max_layer`: Int64) {
+    public func `environmentSetCanvasMaxLayer`(_ `env`: GodotRID, _ `max_layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `max_layer`
@@ -5313,7 +5313,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_ambient_light = lookupMethod("RenderingServer", "environment_set_ambient_light", 1214961493)
-    public func `environment_set_ambient_light`(_ `env`: GodotRID, _ `color`: Color, _ `ambient`: RenderingServer.EnvironmentAmbientSource = RenderingServer.EnvironmentAmbientSource(rawValue: 0), _ `energy`: Double = 1.0, _ `sky_contribution`: Double = 0.0, _ `reflection_source`: RenderingServer.EnvironmentReflectionSource = RenderingServer.EnvironmentReflectionSource(rawValue: 0)) {
+    public func `environmentSetAmbientLight`(_ `env`: GodotRID, _ `color`: Color, _ `ambient`: RenderingServer.EnvironmentAmbientSource = RenderingServer.EnvironmentAmbientSource(rawValue: 0), _ `energy`: Double = 1.0, _ `sky_contribution`: Double = 0.0, _ `reflection_source`: RenderingServer.EnvironmentReflectionSource = RenderingServer.EnvironmentReflectionSource(rawValue: 0)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `ambient`.rawValue
@@ -5340,7 +5340,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_glow = lookupMethod("RenderingServer", "environment_set_glow", 2421724940)
-    public func `environment_set_glow`(_ `env`: GodotRID, _ `enable`: Bool, _ `levels`: borrowing GodotPackedFloat32Array, _ `intensity`: Double, _ `strength`: Double, _ `mix`: Double, _ `bloom_threshold`: Double, _ `blend_mode`: RenderingServer.EnvironmentGlowBlendMode, _ `hdr_bleed_threshold`: Double, _ `hdr_bleed_scale`: Double, _ `hdr_luminance_cap`: Double, _ `glow_map_strength`: Double, _ `glow_map`: GodotRID) {
+    public func `environmentSetGlow`(_ `env`: GodotRID, _ `enable`: Bool, _ `levels`: borrowing GodotPackedFloat32Array, _ `intensity`: Double, _ `strength`: Double, _ `mix`: Double, _ `bloom_threshold`: Double, _ `blend_mode`: RenderingServer.EnvironmentGlowBlendMode, _ `hdr_bleed_threshold`: Double, _ `hdr_bleed_scale`: Double, _ `hdr_luminance_cap`: Double, _ `glow_map_strength`: Double, _ `glow_map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5387,7 +5387,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_tonemap = lookupMethod("RenderingServer", "environment_set_tonemap", 2914312638)
-    public func `environment_set_tonemap`(_ `env`: GodotRID, _ `tone_mapper`: RenderingServer.EnvironmentToneMapper, _ `exposure`: Double, _ `white`: Double) {
+    public func `environmentSetTonemap`(_ `env`: GodotRID, _ `tone_mapper`: RenderingServer.EnvironmentToneMapper, _ `exposure`: Double, _ `white`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `tone_mapper`.rawValue
@@ -5409,7 +5409,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_tonemap_agx_contrast = lookupMethod("RenderingServer", "environment_set_tonemap_agx_contrast", 1794382983)
-    public func `environment_set_tonemap_agx_contrast`(_ `env`: GodotRID, _ `agx_contrast`: Double) {
+    public func `environmentSetTonemapAgxContrast`(_ `env`: GodotRID, _ `agx_contrast`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `agx_contrast`
@@ -5425,7 +5425,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_adjustment = lookupMethod("RenderingServer", "environment_set_adjustment", 876799838)
-    public func `environment_set_adjustment`(_ `env`: GodotRID, _ `enable`: Bool, _ `brightness`: Double, _ `contrast`: Double, _ `saturation`: Double, _ `use_1d_color_correction`: Bool, _ `color_correction`: GodotRID) {
+    public func `environmentSetAdjustment`(_ `env`: GodotRID, _ `enable`: Bool, _ `brightness`: Double, _ `contrast`: Double, _ `saturation`: Double, _ `use_1d_color_correction`: Bool, _ `color_correction`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5455,7 +5455,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_ssr = lookupMethod("RenderingServer", "environment_set_ssr", 3607294374)
-    public func `environment_set_ssr`(_ `env`: GodotRID, _ `enable`: Bool, _ `max_steps`: Int64, _ `fade_in`: Double, _ `fade_out`: Double, _ `depth_tolerance`: Double) {
+    public func `environmentSetSsr`(_ `env`: GodotRID, _ `enable`: Bool, _ `max_steps`: Int64, _ `fade_in`: Double, _ `fade_out`: Double, _ `depth_tolerance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5483,7 +5483,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_ssao = lookupMethod("RenderingServer", "environment_set_ssao", 3994732740)
-    public func `environment_set_ssao`(_ `env`: GodotRID, _ `enable`: Bool, _ `radius`: Double, _ `intensity`: Double, _ `power`: Double, _ `detail`: Double, _ `horizon`: Double, _ `sharpness`: Double, _ `light_affect`: Double, _ `ao_channel_affect`: Double) {
+    public func `environmentSetSsao`(_ `env`: GodotRID, _ `enable`: Bool, _ `radius`: Double, _ `intensity`: Double, _ `power`: Double, _ `detail`: Double, _ `horizon`: Double, _ `sharpness`: Double, _ `light_affect`: Double, _ `ao_channel_affect`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5523,7 +5523,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_fog = lookupMethod("RenderingServer", "environment_set_fog", 105051629)
-    public func `environment_set_fog`(_ `env`: GodotRID, _ `enable`: Bool, _ `light_color`: Color, _ `light_energy`: Double, _ `sun_scatter`: Double, _ `density`: Double, _ `height`: Double, _ `height_density`: Double, _ `aerial_perspective`: Double, _ `sky_affect`: Double, _ `fog_mode`: RenderingServer.EnvironmentFogMode = RenderingServer.EnvironmentFogMode(rawValue: 0)) {
+    public func `environmentSetFog`(_ `env`: GodotRID, _ `enable`: Bool, _ `light_color`: Color, _ `light_energy`: Double, _ `sun_scatter`: Double, _ `density`: Double, _ `height`: Double, _ `height_density`: Double, _ `aerial_perspective`: Double, _ `sky_affect`: Double, _ `fog_mode`: RenderingServer.EnvironmentFogMode = RenderingServer.EnvironmentFogMode(rawValue: 0)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5565,7 +5565,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_fog_depth = lookupMethod("RenderingServer", "environment_set_fog_depth", 157498339)
-    public func `environment_set_fog_depth`(_ `env`: GodotRID, _ `curve`: Double, _ `begin`: Double, _ `end`: Double) {
+    public func `environmentSetFogDepth`(_ `env`: GodotRID, _ `curve`: Double, _ `begin`: Double, _ `end`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `curve`
@@ -5587,7 +5587,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_sdfgi = lookupMethod("RenderingServer", "environment_set_sdfgi", 3519144388)
-    public func `environment_set_sdfgi`(_ `env`: GodotRID, _ `enable`: Bool, _ `cascades`: Int64, _ `min_cell_size`: Double, _ `y_scale`: RenderingServer.EnvironmentSDFGIYScale, _ `use_occlusion`: Bool, _ `bounce_feedback`: Double, _ `read_sky`: Bool, _ `energy`: Double, _ `normal_bias`: Double, _ `probe_bias`: Double) {
+    public func `environmentSetSdfgi`(_ `env`: GodotRID, _ `enable`: Bool, _ `cascades`: Int64, _ `min_cell_size`: Double, _ `y_scale`: RenderingServer.EnvironmentSDFGIYScale, _ `use_occlusion`: Bool, _ `bounce_feedback`: Double, _ `read_sky`: Bool, _ `energy`: Double, _ `normal_bias`: Double, _ `probe_bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5630,7 +5630,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_set_volumetric_fog = lookupMethod("RenderingServer", "environment_set_volumetric_fog", 1553633833)
-    public func `environment_set_volumetric_fog`(_ `env`: GodotRID, _ `enable`: Bool, _ `density`: Double, _ `albedo`: Color, _ `emission`: Color, _ `emission_energy`: Double, _ `anisotropy`: Double, _ `length`: Double, _ `detail_spread`: Double, _ `gi_inject`: Double, _ `temporal_reprojection`: Bool, _ `temporal_reprojection_amount`: Double, _ `ambient_inject`: Double, _ `sky_affect`: Double) {
+    public func `environmentSetVolumetricFog`(_ `env`: GodotRID, _ `enable`: Bool, _ `density`: Double, _ `albedo`: Color, _ `emission`: Color, _ `emission_energy`: Double, _ `anisotropy`: Double, _ `length`: Double, _ `detail_spread`: Double, _ `gi_inject`: Double, _ `temporal_reprojection`: Bool, _ `temporal_reprojection_amount`: Double, _ `ambient_inject`: Double, _ `sky_affect`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -5680,7 +5680,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_glow_set_use_bicubic_upscale = lookupMethod("RenderingServer", "environment_glow_set_use_bicubic_upscale", 2586408642)
-    @inlinable @inline(__always) public func `environment_glow_set_use_bicubic_upscale`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `environmentGlowSetUseBicubicUpscale`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -5692,7 +5692,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_ssr_half_size = lookupMethod("RenderingServer", "environment_set_ssr_half_size", 2586408642)
-    @inlinable @inline(__always) public func `environment_set_ssr_half_size`(_ `half_size`: Bool) {
+    @inlinable @inline(__always) public func `environmentSetSsrHalfSize`(_ `half_size`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `half_size` ? UInt8(1) : UInt8(0)
@@ -5704,7 +5704,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_ssr_roughness_quality = lookupMethod("RenderingServer", "environment_set_ssr_roughness_quality", 1190026788)
-    @inlinable @inline(__always) public func `environment_set_ssr_roughness_quality`(_ `quality`: RenderingServer.EnvironmentSSRRoughnessQuality) {
+    @inlinable @inline(__always) public func `environmentSetSsrRoughnessQuality`(_ `quality`: RenderingServer.EnvironmentSSRRoughnessQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -5716,7 +5716,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_ssao_quality = lookupMethod("RenderingServer", "environment_set_ssao_quality", 189753569)
-    @inlinable @inline(__always) public func `environment_set_ssao_quality`(_ `quality`: RenderingServer.EnvironmentSSAOQuality, _ `half_size`: Bool, _ `adaptive_target`: Double, _ `blur_passes`: Int64, _ `fadeout_from`: Double, _ `fadeout_to`: Double) {
+    @inlinable @inline(__always) public func `environmentSetSsaoQuality`(_ `quality`: RenderingServer.EnvironmentSSAOQuality, _ `half_size`: Bool, _ `adaptive_target`: Double, _ `blur_passes`: Int64, _ `fadeout_from`: Double, _ `fadeout_to`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -5745,7 +5745,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_ssil_quality = lookupMethod("RenderingServer", "environment_set_ssil_quality", 1713836683)
-    @inlinable @inline(__always) public func `environment_set_ssil_quality`(_ `quality`: RenderingServer.EnvironmentSSILQuality, _ `half_size`: Bool, _ `adaptive_target`: Double, _ `blur_passes`: Int64, _ `fadeout_from`: Double, _ `fadeout_to`: Double) {
+    @inlinable @inline(__always) public func `environmentSetSsilQuality`(_ `quality`: RenderingServer.EnvironmentSSILQuality, _ `half_size`: Bool, _ `adaptive_target`: Double, _ `blur_passes`: Int64, _ `fadeout_from`: Double, _ `fadeout_to`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -5774,7 +5774,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_sdfgi_ray_count = lookupMethod("RenderingServer", "environment_set_sdfgi_ray_count", 340137951)
-    @inlinable @inline(__always) public func `environment_set_sdfgi_ray_count`(_ `ray_count`: RenderingServer.EnvironmentSDFGIRayCount) {
+    @inlinable @inline(__always) public func `environmentSetSdfgiRayCount`(_ `ray_count`: RenderingServer.EnvironmentSDFGIRayCount) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `ray_count`.rawValue
@@ -5786,7 +5786,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_sdfgi_frames_to_converge = lookupMethod("RenderingServer", "environment_set_sdfgi_frames_to_converge", 2182444374)
-    @inlinable @inline(__always) public func `environment_set_sdfgi_frames_to_converge`(_ `frames`: RenderingServer.EnvironmentSDFGIFramesToConverge) {
+    @inlinable @inline(__always) public func `environmentSetSdfgiFramesToConverge`(_ `frames`: RenderingServer.EnvironmentSDFGIFramesToConverge) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `frames`.rawValue
@@ -5798,7 +5798,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_sdfgi_frames_to_update_light = lookupMethod("RenderingServer", "environment_set_sdfgi_frames_to_update_light", 1251144068)
-    @inlinable @inline(__always) public func `environment_set_sdfgi_frames_to_update_light`(_ `frames`: RenderingServer.EnvironmentSDFGIFramesToUpdateLight) {
+    @inlinable @inline(__always) public func `environmentSetSdfgiFramesToUpdateLight`(_ `frames`: RenderingServer.EnvironmentSDFGIFramesToUpdateLight) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `frames`.rawValue
@@ -5810,7 +5810,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_volumetric_fog_volume_size = lookupMethod("RenderingServer", "environment_set_volumetric_fog_volume_size", 3937882851)
-    @inlinable @inline(__always) public func `environment_set_volumetric_fog_volume_size`(_ `size`: Int64, _ `depth`: Int64) {
+    @inlinable @inline(__always) public func `environmentSetVolumetricFogVolumeSize`(_ `size`: Int64, _ `depth`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -5827,7 +5827,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_environment_set_volumetric_fog_filter_active = lookupMethod("RenderingServer", "environment_set_volumetric_fog_filter_active", 2586408642)
-    @inlinable @inline(__always) public func `environment_set_volumetric_fog_filter_active`(_ `active`: Bool) {
+    @inlinable @inline(__always) public func `environmentSetVolumetricFogFilterActive`(_ `active`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `active` ? UInt8(1) : UInt8(0)
@@ -5839,7 +5839,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_environment_bake_panorama = lookupMethod("RenderingServer", "environment_bake_panorama", 2452908646)
-    public func `environment_bake_panorama`(_ `environment`: GodotRID, _ `bake_irradiance`: Bool, _ `size`: Vector2i) -> Image? {
+    public func `environmentBakePanorama`(_ `environment`: GodotRID, _ `bake_irradiance`: Bool, _ `size`: Vector2i) -> Image? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a1 = `bake_irradiance` ? UInt8(1) : UInt8(0)
@@ -5863,7 +5863,7 @@ extension RenderingServer {
         return object as? Image
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_screen_space_roughness_limiter_set_active = lookupMethod("RenderingServer", "screen_space_roughness_limiter_set_active", 916716790)
-    @inlinable @inline(__always) public func `screen_space_roughness_limiter_set_active`(_ `enable`: Bool, _ `amount`: Double, _ `limit`: Double) {
+    @inlinable @inline(__always) public func `screenSpaceRoughnessLimiterSetActive`(_ `enable`: Bool, _ `amount`: Double, _ `limit`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -5883,7 +5883,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_sub_surface_scattering_set_quality = lookupMethod("RenderingServer", "sub_surface_scattering_set_quality", 64571803)
-    @inlinable @inline(__always) public func `sub_surface_scattering_set_quality`(_ `quality`: RenderingServer.SubSurfaceScatteringQuality) {
+    @inlinable @inline(__always) public func `subSurfaceScatteringSetQuality`(_ `quality`: RenderingServer.SubSurfaceScatteringQuality) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -5895,7 +5895,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_sub_surface_scattering_set_scale = lookupMethod("RenderingServer", "sub_surface_scattering_set_scale", 1017552074)
-    @inlinable @inline(__always) public func `sub_surface_scattering_set_scale`(_ `scale`: Double, _ `depth_scale`: Double) {
+    @inlinable @inline(__always) public func `subSurfaceScatteringSetScale`(_ `scale`: Double, _ `depth_scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `scale`
@@ -5912,7 +5912,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_attributes_create = lookupMethod("RenderingServer", "camera_attributes_create", 529393457)
-    public func `camera_attributes_create`() -> GodotRID {
+    public func `cameraAttributesCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -5922,7 +5922,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_camera_attributes_set_dof_blur_quality = lookupMethod("RenderingServer", "camera_attributes_set_dof_blur_quality", 2220136795)
-    @inlinable @inline(__always) public func `camera_attributes_set_dof_blur_quality`(_ `quality`: RenderingServer.DOFBlurQuality, _ `use_jitter`: Bool) {
+    @inlinable @inline(__always) public func `cameraAttributesSetDofBlurQuality`(_ `quality`: RenderingServer.DOFBlurQuality, _ `use_jitter`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `quality`.rawValue
@@ -5939,7 +5939,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_camera_attributes_set_dof_blur_bokeh_shape = lookupMethod("RenderingServer", "camera_attributes_set_dof_blur_bokeh_shape", 1205058394)
-    @inlinable @inline(__always) public func `camera_attributes_set_dof_blur_bokeh_shape`(_ `shape`: RenderingServer.DOFBokehShape) {
+    @inlinable @inline(__always) public func `cameraAttributesSetDofBlurBokehShape`(_ `shape`: RenderingServer.DOFBokehShape) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `shape`.rawValue
@@ -5951,7 +5951,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_attributes_set_dof_blur = lookupMethod("RenderingServer", "camera_attributes_set_dof_blur", 316272616)
-    public func `camera_attributes_set_dof_blur`(_ `camera_attributes`: GodotRID, _ `far_enable`: Bool, _ `far_distance`: Double, _ `far_transition`: Double, _ `near_enable`: Bool, _ `near_distance`: Double, _ `near_transition`: Double, _ `amount`: Double) {
+    public func `cameraAttributesSetDofBlur`(_ `camera_attributes`: GodotRID, _ `far_enable`: Bool, _ `far_distance`: Double, _ `far_transition`: Double, _ `near_enable`: Bool, _ `near_distance`: Double, _ `near_transition`: Double, _ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `far_enable` ? UInt8(1) : UInt8(0)
@@ -5985,7 +5985,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_attributes_set_exposure = lookupMethod("RenderingServer", "camera_attributes_set_exposure", 2513314492)
-    public func `camera_attributes_set_exposure`(_ `camera_attributes`: GodotRID, _ `multiplier`: Double, _ `normalization`: Double) {
+    public func `cameraAttributesSetExposure`(_ `camera_attributes`: GodotRID, _ `multiplier`: Double, _ `normalization`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `multiplier`
@@ -6004,7 +6004,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_camera_attributes_set_auto_exposure = lookupMethod("RenderingServer", "camera_attributes_set_auto_exposure", 4266986332)
-    public func `camera_attributes_set_auto_exposure`(_ `camera_attributes`: GodotRID, _ `enable`: Bool, _ `min_sensitivity`: Double, _ `max_sensitivity`: Double, _ `speed`: Double, _ `scale`: Double) {
+    public func `cameraAttributesSetAutoExposure`(_ `camera_attributes`: GodotRID, _ `enable`: Bool, _ `min_sensitivity`: Double, _ `max_sensitivity`: Double, _ `speed`: Double, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -6032,7 +6032,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_scenario_create = lookupMethod("RenderingServer", "scenario_create", 529393457)
-    public func `scenario_create`() -> GodotRID {
+    public func `scenarioCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6042,7 +6042,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_scenario_set_environment = lookupMethod("RenderingServer", "scenario_set_environment", 395945892)
-    public func `scenario_set_environment`(_ `scenario`: GodotRID, _ `environment`: GodotRID) {
+    public func `scenarioSetEnvironment`(_ `scenario`: GodotRID, _ `environment`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `scenario`.withStorage { p0 in
@@ -6057,7 +6057,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_scenario_set_fallback_environment = lookupMethod("RenderingServer", "scenario_set_fallback_environment", 395945892)
-    public func `scenario_set_fallback_environment`(_ `scenario`: GodotRID, _ `environment`: GodotRID) {
+    public func `scenarioSetFallbackEnvironment`(_ `scenario`: GodotRID, _ `environment`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `scenario`.withStorage { p0 in
@@ -6072,7 +6072,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_scenario_set_camera_attributes = lookupMethod("RenderingServer", "scenario_set_camera_attributes", 395945892)
-    public func `scenario_set_camera_attributes`(_ `scenario`: GodotRID, _ `effects`: GodotRID) {
+    public func `scenarioSetCameraAttributes`(_ `scenario`: GodotRID, _ `effects`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `scenario`.withStorage { p0 in
@@ -6087,7 +6087,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_scenario_set_compositor = lookupMethod("RenderingServer", "scenario_set_compositor", 395945892)
-    public func `scenario_set_compositor`(_ `scenario`: GodotRID, _ `compositor`: GodotRID) {
+    public func `scenarioSetCompositor`(_ `scenario`: GodotRID, _ `compositor`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `scenario`.withStorage { p0 in
@@ -6102,7 +6102,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_create2 = lookupMethod("RenderingServer", "instance_create2", 746547085)
-    public func `instance_create2`(_ `base_value`: GodotRID, _ `scenario`: GodotRID) -> GodotRID {
+    public func `instanceCreate2`(_ `base_value`: GodotRID, _ `scenario`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6119,7 +6119,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_create = lookupMethod("RenderingServer", "instance_create", 529393457)
-    public func `instance_create`() -> GodotRID {
+    public func `instanceCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6129,7 +6129,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_base = lookupMethod("RenderingServer", "instance_set_base", 395945892)
-    public func `instance_set_base`(_ `instance`: GodotRID, _ `base_value`: GodotRID) {
+    public func `instanceSetBase`(_ `instance`: GodotRID, _ `base_value`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6144,7 +6144,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_scenario = lookupMethod("RenderingServer", "instance_set_scenario", 395945892)
-    public func `instance_set_scenario`(_ `instance`: GodotRID, _ `scenario`: GodotRID) {
+    public func `instanceSetScenario`(_ `instance`: GodotRID, _ `scenario`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6159,7 +6159,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_layer_mask = lookupMethod("RenderingServer", "instance_set_layer_mask", 3411492887)
-    public func `instance_set_layer_mask`(_ `instance`: GodotRID, _ `mask`: Int64) {
+    public func `instanceSetLayerMask`(_ `instance`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -6175,7 +6175,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_pivot_data = lookupMethod("RenderingServer", "instance_set_pivot_data", 1280615259)
-    public func `instance_set_pivot_data`(_ `instance`: GodotRID, _ `sorting_offset`: Double, _ `use_aabb_center`: Bool) {
+    public func `instanceSetPivotData`(_ `instance`: GodotRID, _ `sorting_offset`: Double, _ `use_aabb_center`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `sorting_offset`
@@ -6194,7 +6194,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_transform = lookupMethod("RenderingServer", "instance_set_transform", 3935195649)
-    public func `instance_set_transform`(_ `instance`: GodotRID, _ `transform`: Transform3D) {
+    public func `instanceSetTransform`(_ `instance`: GodotRID, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6209,7 +6209,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_attach_object_instance_id = lookupMethod("RenderingServer", "instance_attach_object_instance_id", 3411492887)
-    public func `instance_attach_object_instance_id`(_ `instance`: GodotRID, _ `id`: Int64) {
+    public func `instanceAttachObjectInstanceId`(_ `instance`: GodotRID, _ `id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `id`
@@ -6225,7 +6225,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_blend_shape_weight = lookupMethod("RenderingServer", "instance_set_blend_shape_weight", 1892459533)
-    public func `instance_set_blend_shape_weight`(_ `instance`: GodotRID, _ `shape`: Int64, _ `weight`: Double) {
+    public func `instanceSetBlendShapeWeight`(_ `instance`: GodotRID, _ `shape`: Int64, _ `weight`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `shape`
@@ -6244,7 +6244,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_surface_override_material = lookupMethod("RenderingServer", "instance_set_surface_override_material", 2310537182)
-    public func `instance_set_surface_override_material`(_ `instance`: GodotRID, _ `surface`: Int64, _ `material`: GodotRID) {
+    public func `instanceSetSurfaceOverrideMaterial`(_ `instance`: GodotRID, _ `surface`: Int64, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `surface`
@@ -6262,7 +6262,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_visible = lookupMethod("RenderingServer", "instance_set_visible", 1265174801)
-    public func `instance_set_visible`(_ `instance`: GodotRID, _ `visible`: Bool) {
+    public func `instanceSetVisible`(_ `instance`: GodotRID, _ `visible`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `visible` ? UInt8(1) : UInt8(0)
@@ -6278,7 +6278,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_transparency = lookupMethod("RenderingServer", "instance_geometry_set_transparency", 1794382983)
-    public func `instance_geometry_set_transparency`(_ `instance`: GodotRID, _ `transparency`: Double) {
+    public func `instanceGeometrySetTransparency`(_ `instance`: GodotRID, _ `transparency`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `transparency`
@@ -6294,7 +6294,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_teleport = lookupMethod("RenderingServer", "instance_teleport", 2722037293)
-    public func `instance_teleport`(_ `instance`: GodotRID) {
+    public func `instanceTeleport`(_ `instance`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6305,7 +6305,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_custom_aabb = lookupMethod("RenderingServer", "instance_set_custom_aabb", 3696536120)
-    public func `instance_set_custom_aabb`(_ `instance`: GodotRID, _ `aabb`: AABB) {
+    public func `instanceSetCustomAabb`(_ `instance`: GodotRID, _ `aabb`: AABB) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6320,7 +6320,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_attach_skeleton = lookupMethod("RenderingServer", "instance_attach_skeleton", 395945892)
-    public func `instance_attach_skeleton`(_ `instance`: GodotRID, _ `skeleton`: GodotRID) {
+    public func `instanceAttachSkeleton`(_ `instance`: GodotRID, _ `skeleton`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6335,7 +6335,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_extra_visibility_margin = lookupMethod("RenderingServer", "instance_set_extra_visibility_margin", 1794382983)
-    public func `instance_set_extra_visibility_margin`(_ `instance`: GodotRID, _ `margin`: Double) {
+    public func `instanceSetExtraVisibilityMargin`(_ `instance`: GodotRID, _ `margin`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `margin`
@@ -6351,7 +6351,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_visibility_parent = lookupMethod("RenderingServer", "instance_set_visibility_parent", 395945892)
-    public func `instance_set_visibility_parent`(_ `instance`: GodotRID, _ `parent`: GodotRID) {
+    public func `instanceSetVisibilityParent`(_ `instance`: GodotRID, _ `parent`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6366,7 +6366,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_set_ignore_culling = lookupMethod("RenderingServer", "instance_set_ignore_culling", 1265174801)
-    public func `instance_set_ignore_culling`(_ `instance`: GodotRID, _ `enabled`: Bool) {
+    public func `instanceSetIgnoreCulling`(_ `instance`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -6382,7 +6382,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_flag = lookupMethod("RenderingServer", "instance_geometry_set_flag", 1014989537)
-    public func `instance_geometry_set_flag`(_ `instance`: GodotRID, _ `flag`: RenderingServer.InstanceFlags, _ `enabled`: Bool) {
+    public func `instanceGeometrySetFlag`(_ `instance`: GodotRID, _ `flag`: RenderingServer.InstanceFlags, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `flag`.rawValue
@@ -6401,7 +6401,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_cast_shadows_setting = lookupMethod("RenderingServer", "instance_geometry_set_cast_shadows_setting", 3768836020)
-    public func `instance_geometry_set_cast_shadows_setting`(_ `instance`: GodotRID, _ `shadow_casting_setting`: RenderingServer.ShadowCastingSetting) {
+    public func `instanceGeometrySetCastShadowsSetting`(_ `instance`: GodotRID, _ `shadow_casting_setting`: RenderingServer.ShadowCastingSetting) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `shadow_casting_setting`.rawValue
@@ -6417,7 +6417,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_material_override = lookupMethod("RenderingServer", "instance_geometry_set_material_override", 395945892)
-    public func `instance_geometry_set_material_override`(_ `instance`: GodotRID, _ `material`: GodotRID) {
+    public func `instanceGeometrySetMaterialOverride`(_ `instance`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6432,7 +6432,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_material_overlay = lookupMethod("RenderingServer", "instance_geometry_set_material_overlay", 395945892)
-    public func `instance_geometry_set_material_overlay`(_ `instance`: GodotRID, _ `material`: GodotRID) {
+    public func `instanceGeometrySetMaterialOverlay`(_ `instance`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6447,7 +6447,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_visibility_range = lookupMethod("RenderingServer", "instance_geometry_set_visibility_range", 4263925858)
-    public func `instance_geometry_set_visibility_range`(_ `instance`: GodotRID, _ `min`: Double, _ `max`: Double, _ `min_margin`: Double, _ `max_margin`: Double, _ `fade_mode`: RenderingServer.VisibilityRangeFadeMode) {
+    public func `instanceGeometrySetVisibilityRange`(_ `instance`: GodotRID, _ `min`: Double, _ `max`: Double, _ `min_margin`: Double, _ `max_margin`: Double, _ `fade_mode`: RenderingServer.VisibilityRangeFadeMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `min`
@@ -6475,7 +6475,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_lightmap = lookupMethod("RenderingServer", "instance_geometry_set_lightmap", 536974962)
-    public func `instance_geometry_set_lightmap`(_ `instance`: GodotRID, _ `lightmap`: GodotRID, _ `lightmap_uv_scale`: Rect2, _ `lightmap_slice`: Int64) {
+    public func `instanceGeometrySetLightmap`(_ `instance`: GodotRID, _ `lightmap`: GodotRID, _ `lightmap_uv_scale`: Rect2, _ `lightmap_slice`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `lightmap_slice`
@@ -6495,7 +6495,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_lod_bias = lookupMethod("RenderingServer", "instance_geometry_set_lod_bias", 1794382983)
-    public func `instance_geometry_set_lod_bias`(_ `instance`: GodotRID, _ `lod_bias`: Double) {
+    public func `instanceGeometrySetLodBias`(_ `instance`: GodotRID, _ `lod_bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `lod_bias`
@@ -6511,7 +6511,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_set_shader_parameter = lookupMethod("RenderingServer", "instance_geometry_set_shader_parameter", 3477296213)
-    public func `instance_geometry_set_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `instanceGeometrySetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -6528,7 +6528,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_get_shader_parameter = lookupMethod("RenderingServer", "instance_geometry_get_shader_parameter", 2621281810)
-    public func `instance_geometry_get_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
+    public func `instanceGeometryGetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -6545,7 +6545,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_get_shader_parameter_default_value = lookupMethod("RenderingServer", "instance_geometry_get_shader_parameter_default_value", 2621281810)
-    public func `instance_geometry_get_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
+    public func `instanceGeometryGetShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -6562,7 +6562,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instance_geometry_get_shader_parameter_list = lookupMethod("RenderingServer", "instance_geometry_get_shader_parameter_list", 2684255073)
-    public func `instance_geometry_get_shader_parameter_list`(_ `instance`: GodotRID) -> GodotArrayOf<GodotDictionary> {
+    public func `instanceGeometryGetShaderParameterList`(_ `instance`: GodotRID) -> GodotArrayOf<GodotDictionary> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotDictionary> {
             return GodotArrayOf<GodotDictionary>(initializing: { result in
@@ -6575,7 +6575,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instances_cull_aabb = lookupMethod("RenderingServer", "instances_cull_aabb", 2570105777)
-    public func `instances_cull_aabb`(_ `aabb`: AABB, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
+    public func `instancesCullAabb`(_ `aabb`: AABB, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt64Array {
             return GodotPackedInt64Array(initializing: { result in
@@ -6592,7 +6592,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instances_cull_ray = lookupMethod("RenderingServer", "instances_cull_ray", 2208759584)
-    public func `instances_cull_ray`(_ `from`: Vector3, _ `to`: Vector3, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
+    public func `instancesCullRay`(_ `from`: Vector3, _ `to`: Vector3, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt64Array {
             return GodotPackedInt64Array(initializing: { result in
@@ -6611,7 +6611,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_instances_cull_convex = lookupMethod("RenderingServer", "instances_cull_convex", 2488539944)
-    public func `instances_cull_convex`(_ `convex`: borrowing GodotArrayOf<Plane>, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
+    public func `instancesCullConvex`(_ `convex`: borrowing GodotArrayOf<Plane>, _ `scenario`: GodotRID = GodotRID()) -> GodotPackedInt64Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedInt64Array {
             return GodotPackedInt64Array(initializing: { result in
@@ -6628,7 +6628,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_bake_render_uv2 = lookupMethod("RenderingServer", "bake_render_uv2", 1904608558)
-    public func `bake_render_uv2`(_ `base_value`: GodotRID, _ `material_overrides`: borrowing GodotArrayOf<GodotRID>, _ `image_size`: Vector2i) -> GodotArrayOf<Image> {
+    public func `bakeRenderUv2`(_ `base_value`: GodotRID, _ `material_overrides`: borrowing GodotArrayOf<GodotRID>, _ `image_size`: Vector2i) -> GodotArrayOf<Image> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Image> {
             return GodotArrayOf<Image>(initializing: { result in
@@ -6647,7 +6647,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_create = lookupMethod("RenderingServer", "canvas_create", 529393457)
-    public func `canvas_create`() -> GodotRID {
+    public func `canvasCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6657,7 +6657,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_set_item_mirroring = lookupMethod("RenderingServer", "canvas_set_item_mirroring", 2343975398)
-    public func `canvas_set_item_mirroring`(_ `canvas`: GodotRID, _ `item`: GodotRID, _ `mirroring`: Vector2) {
+    public func `canvasSetItemMirroring`(_ `canvas`: GodotRID, _ `item`: GodotRID, _ `mirroring`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `canvas`.withStorage { p0 in
@@ -6674,7 +6674,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_set_item_repeat = lookupMethod("RenderingServer", "canvas_set_item_repeat", 1739512717)
-    public func `canvas_set_item_repeat`(_ `item`: GodotRID, _ `repeat_size`: Vector2, _ `repeat_times`: Int64) {
+    public func `canvasSetItemRepeat`(_ `item`: GodotRID, _ `repeat_size`: Vector2, _ `repeat_times`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `repeat_times`
@@ -6692,7 +6692,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_set_modulate = lookupMethod("RenderingServer", "canvas_set_modulate", 2948539648)
-    public func `canvas_set_modulate`(_ `canvas`: GodotRID, _ `color`: Color) {
+    public func `canvasSetModulate`(_ `canvas`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `canvas`.withStorage { p0 in
@@ -6707,7 +6707,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_canvas_set_disable_scale = lookupMethod("RenderingServer", "canvas_set_disable_scale", 2586408642)
-    @inlinable @inline(__always) public func `canvas_set_disable_scale`(_ `disable`: Bool) {
+    @inlinable @inline(__always) public func `canvasSetDisableScale`(_ `disable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `disable` ? UInt8(1) : UInt8(0)
@@ -6719,7 +6719,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_texture_create = lookupMethod("RenderingServer", "canvas_texture_create", 529393457)
-    public func `canvas_texture_create`() -> GodotRID {
+    public func `canvasTextureCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6729,7 +6729,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_texture_set_channel = lookupMethod("RenderingServer", "canvas_texture_set_channel", 3822119138)
-    public func `canvas_texture_set_channel`(_ `canvas_texture`: GodotRID, _ `channel`: RenderingServer.CanvasTextureChannel, _ `texture`: GodotRID) {
+    public func `canvasTextureSetChannel`(_ `canvas_texture`: GodotRID, _ `channel`: RenderingServer.CanvasTextureChannel, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `channel`.rawValue
@@ -6747,7 +6747,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_texture_set_shading_parameters = lookupMethod("RenderingServer", "canvas_texture_set_shading_parameters", 2124967469)
-    public func `canvas_texture_set_shading_parameters`(_ `canvas_texture`: GodotRID, _ `base_color`: Color, _ `shininess`: Double) {
+    public func `canvasTextureSetShadingParameters`(_ `canvas_texture`: GodotRID, _ `base_color`: Color, _ `shininess`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `shininess`
@@ -6765,7 +6765,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_texture_set_texture_filter = lookupMethod("RenderingServer", "canvas_texture_set_texture_filter", 1155129294)
-    public func `canvas_texture_set_texture_filter`(_ `canvas_texture`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
+    public func `canvasTextureSetTextureFilter`(_ `canvas_texture`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `filter`.rawValue
@@ -6781,7 +6781,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_texture_set_texture_repeat = lookupMethod("RenderingServer", "canvas_texture_set_texture_repeat", 1652956681)
-    public func `canvas_texture_set_texture_repeat`(_ `canvas_texture`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
+    public func `canvasTextureSetTextureRepeat`(_ `canvas_texture`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `repeat`.rawValue
@@ -6797,7 +6797,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_create = lookupMethod("RenderingServer", "canvas_item_create", 529393457)
-    public func `canvas_item_create`() -> GodotRID {
+    public func `canvasItemCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -6807,7 +6807,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_parent = lookupMethod("RenderingServer", "canvas_item_set_parent", 395945892)
-    public func `canvas_item_set_parent`(_ `item`: GodotRID, _ `parent`: GodotRID) {
+    public func `canvasItemSetParent`(_ `item`: GodotRID, _ `parent`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -6822,7 +6822,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_default_texture_filter = lookupMethod("RenderingServer", "canvas_item_set_default_texture_filter", 1155129294)
-    public func `canvas_item_set_default_texture_filter`(_ `item`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
+    public func `canvasItemSetDefaultTextureFilter`(_ `item`: GodotRID, _ `filter`: RenderingServer.CanvasItemTextureFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `filter`.rawValue
@@ -6838,7 +6838,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_default_texture_repeat = lookupMethod("RenderingServer", "canvas_item_set_default_texture_repeat", 1652956681)
-    public func `canvas_item_set_default_texture_repeat`(_ `item`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
+    public func `canvasItemSetDefaultTextureRepeat`(_ `item`: GodotRID, _ `repeat`: RenderingServer.CanvasItemTextureRepeat) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `repeat`.rawValue
@@ -6854,7 +6854,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_visible = lookupMethod("RenderingServer", "canvas_item_set_visible", 1265174801)
-    public func `canvas_item_set_visible`(_ `item`: GodotRID, _ `visible`: Bool) {
+    public func `canvasItemSetVisible`(_ `item`: GodotRID, _ `visible`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `visible` ? UInt8(1) : UInt8(0)
@@ -6870,7 +6870,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_light_mask = lookupMethod("RenderingServer", "canvas_item_set_light_mask", 3411492887)
-    public func `canvas_item_set_light_mask`(_ `item`: GodotRID, _ `mask`: Int64) {
+    public func `canvasItemSetLightMask`(_ `item`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -6886,7 +6886,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_visibility_layer = lookupMethod("RenderingServer", "canvas_item_set_visibility_layer", 3411492887)
-    public func `canvas_item_set_visibility_layer`(_ `item`: GodotRID, _ `visibility_layer`: Int64) {
+    public func `canvasItemSetVisibilityLayer`(_ `item`: GodotRID, _ `visibility_layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `visibility_layer`
@@ -6902,7 +6902,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_transform = lookupMethod("RenderingServer", "canvas_item_set_transform", 1246044741)
-    public func `canvas_item_set_transform`(_ `item`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasItemSetTransform`(_ `item`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -6917,7 +6917,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_clip = lookupMethod("RenderingServer", "canvas_item_set_clip", 1265174801)
-    public func `canvas_item_set_clip`(_ `item`: GodotRID, _ `clip`: Bool) {
+    public func `canvasItemSetClip`(_ `item`: GodotRID, _ `clip`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `clip` ? UInt8(1) : UInt8(0)
@@ -6933,7 +6933,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_distance_field_mode = lookupMethod("RenderingServer", "canvas_item_set_distance_field_mode", 1265174801)
-    public func `canvas_item_set_distance_field_mode`(_ `item`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasItemSetDistanceFieldMode`(_ `item`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -6949,7 +6949,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_custom_rect = lookupMethod("RenderingServer", "canvas_item_set_custom_rect", 1333997032)
-    public func `canvas_item_set_custom_rect`(_ `item`: GodotRID, _ `use_custom_rect`: Bool, _ `rect`: Rect2 = Rect2(0, 0, 0, 0)) {
+    public func `canvasItemSetCustomRect`(_ `item`: GodotRID, _ `use_custom_rect`: Bool, _ `rect`: Rect2 = Rect2(0, 0, 0, 0)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `use_custom_rect` ? UInt8(1) : UInt8(0)
@@ -6967,7 +6967,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_modulate = lookupMethod("RenderingServer", "canvas_item_set_modulate", 2948539648)
-    public func `canvas_item_set_modulate`(_ `item`: GodotRID, _ `color`: Color) {
+    public func `canvasItemSetModulate`(_ `item`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -6982,7 +6982,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_self_modulate = lookupMethod("RenderingServer", "canvas_item_set_self_modulate", 2948539648)
-    public func `canvas_item_set_self_modulate`(_ `item`: GodotRID, _ `color`: Color) {
+    public func `canvasItemSetSelfModulate`(_ `item`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -6997,7 +6997,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_draw_behind_parent = lookupMethod("RenderingServer", "canvas_item_set_draw_behind_parent", 1265174801)
-    public func `canvas_item_set_draw_behind_parent`(_ `item`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasItemSetDrawBehindParent`(_ `item`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7013,7 +7013,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_interpolated = lookupMethod("RenderingServer", "canvas_item_set_interpolated", 1265174801)
-    public func `canvas_item_set_interpolated`(_ `item`: GodotRID, _ `interpolated`: Bool) {
+    public func `canvasItemSetInterpolated`(_ `item`: GodotRID, _ `interpolated`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `interpolated` ? UInt8(1) : UInt8(0)
@@ -7029,7 +7029,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_reset_physics_interpolation = lookupMethod("RenderingServer", "canvas_item_reset_physics_interpolation", 2722037293)
-    public func `canvas_item_reset_physics_interpolation`(_ `item`: GodotRID) {
+    public func `canvasItemResetPhysicsInterpolation`(_ `item`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7040,7 +7040,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_transform_physics_interpolation = lookupMethod("RenderingServer", "canvas_item_transform_physics_interpolation", 1246044741)
-    public func `canvas_item_transform_physics_interpolation`(_ `item`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasItemTransformPhysicsInterpolation`(_ `item`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7055,7 +7055,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_line = lookupMethod("RenderingServer", "canvas_item_add_line", 1819681853)
-    public func `canvas_item_add_line`(_ `item`: GodotRID, _ `from`: Vector2, _ `to`: Vector2, _ `color`: Color, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddLine`(_ `item`: GodotRID, _ `from`: Vector2, _ `to`: Vector2, _ `color`: Color, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a4 = `width`
@@ -7080,7 +7080,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_polyline = lookupMethod("RenderingServer", "canvas_item_add_polyline", 3098767073)
-    public func `canvas_item_add_polyline`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddPolyline`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `width`
@@ -7103,7 +7103,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_multiline = lookupMethod("RenderingServer", "canvas_item_add_multiline", 3098767073)
-    public func `canvas_item_add_multiline`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddMultiline`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `width`: Double = -1.0, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `width`
@@ -7126,7 +7126,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_rect = lookupMethod("RenderingServer", "canvas_item_add_rect", 3523446176)
-    public func `canvas_item_add_rect`(_ `item`: GodotRID, _ `rect`: Rect2, _ `color`: Color, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddRect`(_ `item`: GodotRID, _ `rect`: Rect2, _ `color`: Color, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `antialiased` ? UInt8(1) : UInt8(0)
@@ -7146,7 +7146,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_circle = lookupMethod("RenderingServer", "canvas_item_add_circle", 333077949)
-    public func `canvas_item_add_circle`(_ `item`: GodotRID, _ `pos`: Vector2, _ `radius`: Double, _ `color`: Color, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddCircle`(_ `item`: GodotRID, _ `pos`: Vector2, _ `radius`: Double, _ `color`: Color, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `radius`
@@ -7169,7 +7169,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_ellipse = lookupMethod("RenderingServer", "canvas_item_add_ellipse", 4188642757)
-    public func `canvas_item_add_ellipse`(_ `item`: GodotRID, _ `pos`: Vector2, _ `major`: Double, _ `minor`: Double, _ `color`: Color, _ `antialiased`: Bool = false) {
+    public func `canvasItemAddEllipse`(_ `item`: GodotRID, _ `pos`: Vector2, _ `major`: Double, _ `minor`: Double, _ `color`: Color, _ `antialiased`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `major`
@@ -7195,7 +7195,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_texture_rect = lookupMethod("RenderingServer", "canvas_item_add_texture_rect", 324864032)
-    public func `canvas_item_add_texture_rect`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `tile`: Bool = false, _ `modulate`: Color = Color(1, 1, 1, 1), _ `transpose`: Bool = false) {
+    public func `canvasItemAddTextureRect`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `tile`: Bool = false, _ `modulate`: Color = Color(1, 1, 1, 1), _ `transpose`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a3 = `tile` ? UInt8(1) : UInt8(0)
@@ -7220,7 +7220,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_msdf_texture_rect_region = lookupMethod("RenderingServer", "canvas_item_add_msdf_texture_rect_region", 97408773)
-    public func `canvas_item_add_msdf_texture_rect_region`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color = Color(1, 1, 1, 1), _ `outline_size`: Int64 = 0, _ `px_range`: Double = 1.0, _ `scale`: Double = 1.0) {
+    public func `canvasItemAddMsdfTextureRectRegion`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color = Color(1, 1, 1, 1), _ `outline_size`: Int64 = 0, _ `px_range`: Double = 1.0, _ `scale`: Double = 1.0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a5 = `outline_size`
@@ -7250,7 +7250,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_lcd_texture_rect_region = lookupMethod("RenderingServer", "canvas_item_add_lcd_texture_rect_region", 359793297)
-    public func `canvas_item_add_lcd_texture_rect_region`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color) {
+    public func `canvasItemAddLcdTextureRectRegion`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7271,7 +7271,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_texture_rect_region = lookupMethod("RenderingServer", "canvas_item_add_texture_rect_region", 485157892)
-    public func `canvas_item_add_texture_rect_region`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color = Color(1, 1, 1, 1), _ `transpose`: Bool = false, _ `clip_uv`: Bool = true) {
+    public func `canvasItemAddTextureRectRegion`(_ `item`: GodotRID, _ `rect`: Rect2, _ `texture`: GodotRID, _ `src_rect`: Rect2, _ `modulate`: Color = Color(1, 1, 1, 1), _ `transpose`: Bool = false, _ `clip_uv`: Bool = true) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a5 = `transpose` ? UInt8(1) : UInt8(0)
@@ -7298,7 +7298,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_nine_patch = lookupMethod("RenderingServer", "canvas_item_add_nine_patch", 389957886)
-    public func `canvas_item_add_nine_patch`(_ `item`: GodotRID, _ `rect`: Rect2, _ `source`: Rect2, _ `texture`: GodotRID, _ `topleft`: Vector2, _ `bottomright`: Vector2, _ `x_axis_mode`: RenderingServer.NinePatchAxisMode = RenderingServer.NinePatchAxisMode(rawValue: 0), _ `y_axis_mode`: RenderingServer.NinePatchAxisMode = RenderingServer.NinePatchAxisMode(rawValue: 0), _ `draw_center`: Bool = true, _ `modulate`: Color = Color(1, 1, 1, 1)) {
+    public func `canvasItemAddNinePatch`(_ `item`: GodotRID, _ `rect`: Rect2, _ `source`: Rect2, _ `texture`: GodotRID, _ `topleft`: Vector2, _ `bottomright`: Vector2, _ `x_axis_mode`: RenderingServer.NinePatchAxisMode = RenderingServer.NinePatchAxisMode(rawValue: 0), _ `y_axis_mode`: RenderingServer.NinePatchAxisMode = RenderingServer.NinePatchAxisMode(rawValue: 0), _ `draw_center`: Bool = true, _ `modulate`: Color = Color(1, 1, 1, 1)) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a6 = `x_axis_mode`.rawValue
@@ -7332,7 +7332,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_primitive = lookupMethod("RenderingServer", "canvas_item_add_primitive", 3731601077)
-    public func `canvas_item_add_primitive`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array, _ `texture`: GodotRID) {
+    public func `canvasItemAddPrimitive`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7353,7 +7353,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_polygon = lookupMethod("RenderingServer", "canvas_item_add_polygon", 3580000528)
-    public func `canvas_item_add_polygon`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array = GodotPackedVector2Array(), _ `texture`: GodotRID = GodotRID()) {
+    public func `canvasItemAddPolygon`(_ `item`: GodotRID, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array = GodotPackedVector2Array(), _ `texture`: GodotRID = GodotRID()) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7374,7 +7374,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_triangle_array = lookupMethod("RenderingServer", "canvas_item_add_triangle_array", 660261329)
-    public func `canvas_item_add_triangle_array`(_ `item`: GodotRID, _ `indices`: borrowing GodotPackedInt32Array, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array = GodotPackedVector2Array(), _ `bones`: borrowing GodotPackedInt32Array = GodotPackedInt32Array(), _ `weights`: borrowing GodotPackedFloat32Array = GodotPackedFloat32Array(), _ `texture`: GodotRID = GodotRID(), _ `count`: Int64 = -1) {
+    public func `canvasItemAddTriangleArray`(_ `item`: GodotRID, _ `indices`: borrowing GodotPackedInt32Array, _ `points`: borrowing GodotPackedVector2Array, _ `colors`: borrowing GodotPackedColorArray, _ `uvs`: borrowing GodotPackedVector2Array = GodotPackedVector2Array(), _ `bones`: borrowing GodotPackedInt32Array = GodotPackedInt32Array(), _ `weights`: borrowing GodotPackedFloat32Array = GodotPackedFloat32Array(), _ `texture`: GodotRID = GodotRID(), _ `count`: Int64 = -1) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a8 = `count`
@@ -7404,7 +7404,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_mesh = lookupMethod("RenderingServer", "canvas_item_add_mesh", 316450961)
-    public func `canvas_item_add_mesh`(_ `item`: GodotRID, _ `mesh`: GodotRID, _ `transform`: Transform2D = Transform2D(Vector2(1, 0), Vector2(0, 1), Vector2(0, 0)), _ `modulate`: Color = Color(1, 1, 1, 1), _ `texture`: GodotRID = GodotRID()) {
+    public func `canvasItemAddMesh`(_ `item`: GodotRID, _ `mesh`: GodotRID, _ `transform`: Transform2D = Transform2D(Vector2(1, 0), Vector2(0, 1), Vector2(0, 0)), _ `modulate`: Color = Color(1, 1, 1, 1), _ `texture`: GodotRID = GodotRID()) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7425,7 +7425,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_multimesh = lookupMethod("RenderingServer", "canvas_item_add_multimesh", 2131855138)
-    public func `canvas_item_add_multimesh`(_ `item`: GodotRID, _ `mesh`: GodotRID, _ `texture`: GodotRID = GodotRID()) {
+    public func `canvasItemAddMultimesh`(_ `item`: GodotRID, _ `mesh`: GodotRID, _ `texture`: GodotRID = GodotRID()) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7442,7 +7442,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_particles = lookupMethod("RenderingServer", "canvas_item_add_particles", 2575754278)
-    public func `canvas_item_add_particles`(_ `item`: GodotRID, _ `particles`: GodotRID, _ `texture`: GodotRID) {
+    public func `canvasItemAddParticles`(_ `item`: GodotRID, _ `particles`: GodotRID, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7459,7 +7459,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_set_transform = lookupMethod("RenderingServer", "canvas_item_add_set_transform", 1246044741)
-    public func `canvas_item_add_set_transform`(_ `item`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasItemAddSetTransform`(_ `item`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7474,7 +7474,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_clip_ignore = lookupMethod("RenderingServer", "canvas_item_add_clip_ignore", 1265174801)
-    public func `canvas_item_add_clip_ignore`(_ `item`: GodotRID, _ `ignore`: Bool) {
+    public func `canvasItemAddClipIgnore`(_ `item`: GodotRID, _ `ignore`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `ignore` ? UInt8(1) : UInt8(0)
@@ -7490,7 +7490,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_add_animation_slice = lookupMethod("RenderingServer", "canvas_item_add_animation_slice", 2646834499)
-    public func `canvas_item_add_animation_slice`(_ `item`: GodotRID, _ `animation_length`: Double, _ `slice_begin`: Double, _ `slice_end`: Double, _ `offset`: Double = 0.0) {
+    public func `canvasItemAddAnimationSlice`(_ `item`: GodotRID, _ `animation_length`: Double, _ `slice_begin`: Double, _ `slice_end`: Double, _ `offset`: Double = 0.0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `animation_length`
@@ -7515,7 +7515,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_sort_children_by_y = lookupMethod("RenderingServer", "canvas_item_set_sort_children_by_y", 1265174801)
-    public func `canvas_item_set_sort_children_by_y`(_ `item`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasItemSetSortChildrenByY`(_ `item`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7531,7 +7531,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_z_index = lookupMethod("RenderingServer", "canvas_item_set_z_index", 3411492887)
-    public func `canvas_item_set_z_index`(_ `item`: GodotRID, _ `z_index`: Int64) {
+    public func `canvasItemSetZIndex`(_ `item`: GodotRID, _ `z_index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `z_index`
@@ -7547,7 +7547,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_z_as_relative_to_parent = lookupMethod("RenderingServer", "canvas_item_set_z_as_relative_to_parent", 1265174801)
-    public func `canvas_item_set_z_as_relative_to_parent`(_ `item`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasItemSetZAsRelativeToParent`(_ `item`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7563,7 +7563,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_copy_to_backbuffer = lookupMethod("RenderingServer", "canvas_item_set_copy_to_backbuffer", 2429202503)
-    public func `canvas_item_set_copy_to_backbuffer`(_ `item`: GodotRID, _ `enabled`: Bool, _ `rect`: Rect2) {
+    public func `canvasItemSetCopyToBackbuffer`(_ `item`: GodotRID, _ `enabled`: Bool, _ `rect`: Rect2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7581,7 +7581,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_attach_skeleton = lookupMethod("RenderingServer", "canvas_item_attach_skeleton", 395945892)
-    public func `canvas_item_attach_skeleton`(_ `item`: GodotRID, _ `skeleton`: GodotRID) {
+    public func `canvasItemAttachSkeleton`(_ `item`: GodotRID, _ `skeleton`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7596,7 +7596,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_clear = lookupMethod("RenderingServer", "canvas_item_clear", 2722037293)
-    public func `canvas_item_clear`(_ `item`: GodotRID) {
+    public func `canvasItemClear`(_ `item`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7607,7 +7607,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_draw_index = lookupMethod("RenderingServer", "canvas_item_set_draw_index", 3411492887)
-    public func `canvas_item_set_draw_index`(_ `item`: GodotRID, _ `index`: Int64) {
+    public func `canvasItemSetDrawIndex`(_ `item`: GodotRID, _ `index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `index`
@@ -7623,7 +7623,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_material = lookupMethod("RenderingServer", "canvas_item_set_material", 395945892)
-    public func `canvas_item_set_material`(_ `item`: GodotRID, _ `material`: GodotRID) {
+    public func `canvasItemSetMaterial`(_ `item`: GodotRID, _ `material`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `item`.withStorage { p0 in
@@ -7638,7 +7638,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_use_parent_material = lookupMethod("RenderingServer", "canvas_item_set_use_parent_material", 1265174801)
-    public func `canvas_item_set_use_parent_material`(_ `item`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasItemSetUseParentMaterial`(_ `item`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7654,7 +7654,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_instance_shader_parameter = lookupMethod("RenderingServer", "canvas_item_set_instance_shader_parameter", 3477296213)
-    public func `canvas_item_set_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `canvasItemSetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `instance`.withStorage { p0 in
@@ -7671,7 +7671,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_get_instance_shader_parameter = lookupMethod("RenderingServer", "canvas_item_get_instance_shader_parameter", 2621281810)
-    public func `canvas_item_get_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
+    public func `canvasItemGetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -7688,7 +7688,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_get_instance_shader_parameter_default_value = lookupMethod("RenderingServer", "canvas_item_get_instance_shader_parameter_default_value", 2621281810)
-    public func `canvas_item_get_instance_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
+    public func `canvasItemGetInstanceShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -7705,7 +7705,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_get_instance_shader_parameter_list = lookupMethod("RenderingServer", "canvas_item_get_instance_shader_parameter_list", 2684255073)
-    public func `canvas_item_get_instance_shader_parameter_list`(_ `instance`: GodotRID) -> GodotArrayOf<GodotDictionary> {
+    public func `canvasItemGetInstanceShaderParameterList`(_ `instance`: GodotRID) -> GodotArrayOf<GodotDictionary> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotDictionary> {
             return GodotArrayOf<GodotDictionary>(initializing: { result in
@@ -7718,7 +7718,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_visibility_notifier = lookupMethod("RenderingServer", "canvas_item_set_visibility_notifier", 3568945579)
-    public func `canvas_item_set_visibility_notifier`(_ `item`: GodotRID, _ `enable`: Bool, _ `area`: Rect2, _ `enter_callable`: borrowing GodotCallable, _ `exit_callable`: borrowing GodotCallable) {
+    public func `canvasItemSetVisibilityNotifier`(_ `item`: GodotRID, _ `enable`: Bool, _ `area`: Rect2, _ `enter_callable`: borrowing GodotCallable, _ `exit_callable`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -7740,7 +7740,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_item_set_canvas_group_mode = lookupMethod("RenderingServer", "canvas_item_set_canvas_group_mode", 3973586316)
-    public func `canvas_item_set_canvas_group_mode`(_ `item`: GodotRID, _ `mode`: RenderingServer.CanvasGroupMode, _ `clear_margin`: Double = 5.0, _ `fit_empty`: Bool = false, _ `fit_margin`: Double = 0.0, _ `blur_mipmaps`: Bool = false) {
+    public func `canvasItemSetCanvasGroupMode`(_ `item`: GodotRID, _ `mode`: RenderingServer.CanvasGroupMode, _ `clear_margin`: Double = 5.0, _ `fit_empty`: Bool = false, _ `fit_margin`: Double = 0.0, _ `blur_mipmaps`: Bool = false) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -7768,7 +7768,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_debug_canvas_item_get_rect = lookupMethod("RenderingServer", "debug_canvas_item_get_rect", 624227424)
-    public func `debug_canvas_item_get_rect`(_ `item`: GodotRID) -> Rect2 {
+    public func `debugCanvasItemGetRect`(_ `item`: GodotRID) -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -7782,7 +7782,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_create = lookupMethod("RenderingServer", "canvas_light_create", 529393457)
-    public func `canvas_light_create`() -> GodotRID {
+    public func `canvasLightCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -7792,7 +7792,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_attach_to_canvas = lookupMethod("RenderingServer", "canvas_light_attach_to_canvas", 395945892)
-    public func `canvas_light_attach_to_canvas`(_ `light`: GodotRID, _ `canvas`: GodotRID) {
+    public func `canvasLightAttachToCanvas`(_ `light`: GodotRID, _ `canvas`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -7807,7 +7807,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_enabled = lookupMethod("RenderingServer", "canvas_light_set_enabled", 1265174801)
-    public func `canvas_light_set_enabled`(_ `light`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasLightSetEnabled`(_ `light`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -7823,7 +7823,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_texture_scale = lookupMethod("RenderingServer", "canvas_light_set_texture_scale", 1794382983)
-    public func `canvas_light_set_texture_scale`(_ `light`: GodotRID, _ `scale`: Double) {
+    public func `canvasLightSetTextureScale`(_ `light`: GodotRID, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scale`
@@ -7839,7 +7839,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_transform = lookupMethod("RenderingServer", "canvas_light_set_transform", 1246044741)
-    public func `canvas_light_set_transform`(_ `light`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasLightSetTransform`(_ `light`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -7854,7 +7854,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_texture = lookupMethod("RenderingServer", "canvas_light_set_texture", 395945892)
-    public func `canvas_light_set_texture`(_ `light`: GodotRID, _ `texture`: GodotRID) {
+    public func `canvasLightSetTexture`(_ `light`: GodotRID, _ `texture`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -7869,7 +7869,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_texture_offset = lookupMethod("RenderingServer", "canvas_light_set_texture_offset", 3201125042)
-    public func `canvas_light_set_texture_offset`(_ `light`: GodotRID, _ `offset`: Vector2) {
+    public func `canvasLightSetTextureOffset`(_ `light`: GodotRID, _ `offset`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -7884,7 +7884,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_color = lookupMethod("RenderingServer", "canvas_light_set_color", 2948539648)
-    public func `canvas_light_set_color`(_ `light`: GodotRID, _ `color`: Color) {
+    public func `canvasLightSetColor`(_ `light`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -7899,7 +7899,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_height = lookupMethod("RenderingServer", "canvas_light_set_height", 1794382983)
-    public func `canvas_light_set_height`(_ `light`: GodotRID, _ `height`: Double) {
+    public func `canvasLightSetHeight`(_ `light`: GodotRID, _ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `height`
@@ -7915,7 +7915,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_energy = lookupMethod("RenderingServer", "canvas_light_set_energy", 1794382983)
-    public func `canvas_light_set_energy`(_ `light`: GodotRID, _ `energy`: Double) {
+    public func `canvasLightSetEnergy`(_ `light`: GodotRID, _ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `energy`
@@ -7931,7 +7931,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_z_range = lookupMethod("RenderingServer", "canvas_light_set_z_range", 4288446313)
-    public func `canvas_light_set_z_range`(_ `light`: GodotRID, _ `min_z`: Int64, _ `max_z`: Int64) {
+    public func `canvasLightSetZRange`(_ `light`: GodotRID, _ `min_z`: Int64, _ `max_z`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `min_z`
@@ -7950,7 +7950,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_layer_range = lookupMethod("RenderingServer", "canvas_light_set_layer_range", 4288446313)
-    public func `canvas_light_set_layer_range`(_ `light`: GodotRID, _ `min_layer`: Int64, _ `max_layer`: Int64) {
+    public func `canvasLightSetLayerRange`(_ `light`: GodotRID, _ `min_layer`: Int64, _ `max_layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `min_layer`
@@ -7969,7 +7969,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_item_cull_mask = lookupMethod("RenderingServer", "canvas_light_set_item_cull_mask", 3411492887)
-    public func `canvas_light_set_item_cull_mask`(_ `light`: GodotRID, _ `mask`: Int64) {
+    public func `canvasLightSetItemCullMask`(_ `light`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -7985,7 +7985,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_item_shadow_cull_mask = lookupMethod("RenderingServer", "canvas_light_set_item_shadow_cull_mask", 3411492887)
-    public func `canvas_light_set_item_shadow_cull_mask`(_ `light`: GodotRID, _ `mask`: Int64) {
+    public func `canvasLightSetItemShadowCullMask`(_ `light`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -8001,7 +8001,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_mode = lookupMethod("RenderingServer", "canvas_light_set_mode", 2957564891)
-    public func `canvas_light_set_mode`(_ `light`: GodotRID, _ `mode`: RenderingServer.CanvasLightMode) {
+    public func `canvasLightSetMode`(_ `light`: GodotRID, _ `mode`: RenderingServer.CanvasLightMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -8017,7 +8017,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_shadow_enabled = lookupMethod("RenderingServer", "canvas_light_set_shadow_enabled", 1265174801)
-    public func `canvas_light_set_shadow_enabled`(_ `light`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasLightSetShadowEnabled`(_ `light`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -8033,7 +8033,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_shadow_filter = lookupMethod("RenderingServer", "canvas_light_set_shadow_filter", 393119659)
-    public func `canvas_light_set_shadow_filter`(_ `light`: GodotRID, _ `filter`: RenderingServer.CanvasLightShadowFilter) {
+    public func `canvasLightSetShadowFilter`(_ `light`: GodotRID, _ `filter`: RenderingServer.CanvasLightShadowFilter) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `filter`.rawValue
@@ -8049,7 +8049,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_shadow_color = lookupMethod("RenderingServer", "canvas_light_set_shadow_color", 2948539648)
-    public func `canvas_light_set_shadow_color`(_ `light`: GodotRID, _ `color`: Color) {
+    public func `canvasLightSetShadowColor`(_ `light`: GodotRID, _ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -8064,7 +8064,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_shadow_smooth = lookupMethod("RenderingServer", "canvas_light_set_shadow_smooth", 1794382983)
-    public func `canvas_light_set_shadow_smooth`(_ `light`: GodotRID, _ `smooth`: Double) {
+    public func `canvasLightSetShadowSmooth`(_ `light`: GodotRID, _ `smooth`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `smooth`
@@ -8080,7 +8080,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_blend_mode = lookupMethod("RenderingServer", "canvas_light_set_blend_mode", 804895945)
-    public func `canvas_light_set_blend_mode`(_ `light`: GodotRID, _ `mode`: RenderingServer.CanvasLightBlendMode) {
+    public func `canvasLightSetBlendMode`(_ `light`: GodotRID, _ `mode`: RenderingServer.CanvasLightBlendMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -8096,7 +8096,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_set_interpolated = lookupMethod("RenderingServer", "canvas_light_set_interpolated", 1265174801)
-    public func `canvas_light_set_interpolated`(_ `light`: GodotRID, _ `interpolated`: Bool) {
+    public func `canvasLightSetInterpolated`(_ `light`: GodotRID, _ `interpolated`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `interpolated` ? UInt8(1) : UInt8(0)
@@ -8112,7 +8112,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_reset_physics_interpolation = lookupMethod("RenderingServer", "canvas_light_reset_physics_interpolation", 2722037293)
-    public func `canvas_light_reset_physics_interpolation`(_ `light`: GodotRID) {
+    public func `canvasLightResetPhysicsInterpolation`(_ `light`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -8123,7 +8123,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_transform_physics_interpolation = lookupMethod("RenderingServer", "canvas_light_transform_physics_interpolation", 1246044741)
-    public func `canvas_light_transform_physics_interpolation`(_ `light`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasLightTransformPhysicsInterpolation`(_ `light`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light`.withStorage { p0 in
@@ -8138,7 +8138,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_create = lookupMethod("RenderingServer", "canvas_light_occluder_create", 529393457)
-    public func `canvas_light_occluder_create`() -> GodotRID {
+    public func `canvasLightOccluderCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -8148,7 +8148,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_attach_to_canvas = lookupMethod("RenderingServer", "canvas_light_occluder_attach_to_canvas", 395945892)
-    public func `canvas_light_occluder_attach_to_canvas`(_ `occluder`: GodotRID, _ `canvas`: GodotRID) {
+    public func `canvasLightOccluderAttachToCanvas`(_ `occluder`: GodotRID, _ `canvas`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -8163,7 +8163,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_enabled = lookupMethod("RenderingServer", "canvas_light_occluder_set_enabled", 1265174801)
-    public func `canvas_light_occluder_set_enabled`(_ `occluder`: GodotRID, _ `enabled`: Bool) {
+    public func `canvasLightOccluderSetEnabled`(_ `occluder`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -8179,7 +8179,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_polygon = lookupMethod("RenderingServer", "canvas_light_occluder_set_polygon", 395945892)
-    public func `canvas_light_occluder_set_polygon`(_ `occluder`: GodotRID, _ `polygon`: GodotRID) {
+    public func `canvasLightOccluderSetPolygon`(_ `occluder`: GodotRID, _ `polygon`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -8194,7 +8194,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_as_sdf_collision = lookupMethod("RenderingServer", "canvas_light_occluder_set_as_sdf_collision", 1265174801)
-    public func `canvas_light_occluder_set_as_sdf_collision`(_ `occluder`: GodotRID, _ `enable`: Bool) {
+    public func `canvasLightOccluderSetAsSdfCollision`(_ `occluder`: GodotRID, _ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enable` ? UInt8(1) : UInt8(0)
@@ -8210,7 +8210,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_transform = lookupMethod("RenderingServer", "canvas_light_occluder_set_transform", 1246044741)
-    public func `canvas_light_occluder_set_transform`(_ `occluder`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasLightOccluderSetTransform`(_ `occluder`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -8225,7 +8225,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_light_mask = lookupMethod("RenderingServer", "canvas_light_occluder_set_light_mask", 3411492887)
-    public func `canvas_light_occluder_set_light_mask`(_ `occluder`: GodotRID, _ `mask`: Int64) {
+    public func `canvasLightOccluderSetLightMask`(_ `occluder`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -8241,7 +8241,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_set_interpolated = lookupMethod("RenderingServer", "canvas_light_occluder_set_interpolated", 1265174801)
-    public func `canvas_light_occluder_set_interpolated`(_ `occluder`: GodotRID, _ `interpolated`: Bool) {
+    public func `canvasLightOccluderSetInterpolated`(_ `occluder`: GodotRID, _ `interpolated`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `interpolated` ? UInt8(1) : UInt8(0)
@@ -8257,7 +8257,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_reset_physics_interpolation = lookupMethod("RenderingServer", "canvas_light_occluder_reset_physics_interpolation", 2722037293)
-    public func `canvas_light_occluder_reset_physics_interpolation`(_ `occluder`: GodotRID) {
+    public func `canvasLightOccluderResetPhysicsInterpolation`(_ `occluder`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -8268,7 +8268,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_light_occluder_transform_physics_interpolation = lookupMethod("RenderingServer", "canvas_light_occluder_transform_physics_interpolation", 1246044741)
-    public func `canvas_light_occluder_transform_physics_interpolation`(_ `occluder`: GodotRID, _ `transform`: Transform2D) {
+    public func `canvasLightOccluderTransformPhysicsInterpolation`(_ `occluder`: GodotRID, _ `transform`: Transform2D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `occluder`.withStorage { p0 in
@@ -8283,7 +8283,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_occluder_polygon_create = lookupMethod("RenderingServer", "canvas_occluder_polygon_create", 529393457)
-    public func `canvas_occluder_polygon_create`() -> GodotRID {
+    public func `canvasOccluderPolygonCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -8293,7 +8293,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_occluder_polygon_set_shape = lookupMethod("RenderingServer", "canvas_occluder_polygon_set_shape", 2103882027)
-    public func `canvas_occluder_polygon_set_shape`(_ `occluder_polygon`: GodotRID, _ `shape`: borrowing GodotPackedVector2Array, _ `closed`: Bool) {
+    public func `canvasOccluderPolygonSetShape`(_ `occluder_polygon`: GodotRID, _ `shape`: borrowing GodotPackedVector2Array, _ `closed`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a2 = `closed` ? UInt8(1) : UInt8(0)
@@ -8311,7 +8311,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_canvas_occluder_polygon_set_cull_mode = lookupMethod("RenderingServer", "canvas_occluder_polygon_set_cull_mode", 1839404663)
-    public func `canvas_occluder_polygon_set_cull_mode`(_ `occluder_polygon`: GodotRID, _ `mode`: RenderingServer.CanvasOccluderPolygonCullMode) {
+    public func `canvasOccluderPolygonSetCullMode`(_ `occluder_polygon`: GodotRID, _ `mode`: RenderingServer.CanvasOccluderPolygonCullMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mode`.rawValue
@@ -8327,7 +8327,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_canvas_set_shadow_texture_size = lookupMethod("RenderingServer", "canvas_set_shadow_texture_size", 1286410249)
-    @inlinable @inline(__always) public func `canvas_set_shadow_texture_size`(_ `size`: Int64) {
+    @inlinable @inline(__always) public func `canvasSetShadowTextureSize`(_ `size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -8339,7 +8339,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_add = lookupMethod("RenderingServer", "global_shader_parameter_add", 463390080)
-    public func `global_shader_parameter_add`(_ `name`: borrowing GodotStringName, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
+    public func `globalShaderParameterAdd`(_ `name`: borrowing GodotStringName, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `type`.rawValue
@@ -8357,7 +8357,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_remove = lookupMethod("RenderingServer", "global_shader_parameter_remove", 3304788590)
-    public func `global_shader_parameter_remove`(_ `name`: borrowing GodotStringName) {
+    public func `globalShaderParameterRemove`(_ `name`: borrowing GodotStringName) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -8368,7 +8368,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_get_list = lookupMethod("RenderingServer", "global_shader_parameter_get_list", 3995934104)
-    public func `global_shader_parameter_get_list`() -> GodotArrayOf<GodotStringName> {
+    public func `globalShaderParameterGetList`() -> GodotArrayOf<GodotStringName> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotStringName> {
             return GodotArrayOf<GodotStringName>(initializing: { result in
@@ -8378,7 +8378,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_set = lookupMethod("RenderingServer", "global_shader_parameter_set", 3776071444)
-    public func `global_shader_parameter_set`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `globalShaderParameterSet`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -8393,7 +8393,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_set_override = lookupMethod("RenderingServer", "global_shader_parameter_set_override", 3776071444)
-    public func `global_shader_parameter_set_override`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+    public func `globalShaderParameterSetOverride`(_ `name`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -8408,7 +8408,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_get = lookupMethod("RenderingServer", "global_shader_parameter_get", 2760726917)
-    public func `global_shader_parameter_get`(_ `name`: borrowing GodotStringName) -> GodotVariant {
+    public func `globalShaderParameterGet`(_ `name`: borrowing GodotStringName) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -8421,7 +8421,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_global_shader_parameter_get_type = lookupMethod("RenderingServer", "global_shader_parameter_get_type", 1601414142)
-    public func `global_shader_parameter_get_type`(_ `name`: borrowing GodotStringName) -> RenderingServer.GlobalShaderParameterType {
+    public func `globalShaderParameterGetType`(_ `name`: borrowing GodotStringName) -> RenderingServer.GlobalShaderParameterType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> RenderingServer.GlobalShaderParameterType {
             var result: Int64 = 0
@@ -8434,7 +8434,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_free_rid = lookupMethod("RenderingServer", "free_rid", 2722037293)
-    public func `free_rid`(_ `rid`: GodotRID) {
+    public func `freeRid`(_ `rid`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `rid`.withStorage { p0 in
@@ -8445,7 +8445,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_request_frame_drawn_callback = lookupMethod("RenderingServer", "request_frame_drawn_callback", 1611583062)
-    public func `request_frame_drawn_callback`(_ `callable`: borrowing GodotCallable) {
+    public func `requestFrameDrawnCallback`(_ `callable`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `callable`.withStorage { p0 in
@@ -8456,14 +8456,14 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_changed = lookupMethod("RenderingServer", "has_changed", 36873697)
-    @inlinable @inline(__always) public func `has_changed`() -> Bool {
+    @inlinable @inline(__always) public func `hasChanged`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_has_changed, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rendering_info = lookupMethod("RenderingServer", "get_rendering_info", 3763192241)
-    @inlinable @inline(__always) public func `get_rendering_info`(_ `info`: RenderingServer.RenderingInfo) -> Int64 {
+    @inlinable @inline(__always) public func `getRenderingInfo`(_ `info`: RenderingServer.RenderingInfo) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `info`.rawValue
@@ -8477,7 +8477,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_video_adapter_name = lookupMethod("RenderingServer", "get_video_adapter_name", 201670096)
-    public func `get_video_adapter_name`() -> GodotString {
+    public func `getVideoAdapterName`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -8487,7 +8487,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_video_adapter_vendor = lookupMethod("RenderingServer", "get_video_adapter_vendor", 201670096)
-    public func `get_video_adapter_vendor`() -> GodotString {
+    public func `getVideoAdapterVendor`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -8497,14 +8497,14 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_video_adapter_type = lookupMethod("RenderingServer", "get_video_adapter_type", 3099547011)
-    @inlinable @inline(__always) public func `get_video_adapter_type`() -> RenderingDevice.DeviceType {
+    @inlinable @inline(__always) public func `getVideoAdapterType`() -> RenderingDevice.DeviceType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_video_adapter_type, requireHandle(), nil, &result)
         return RenderingDevice.DeviceType(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_get_video_adapter_api_version = lookupMethod("RenderingServer", "get_video_adapter_api_version", 201670096)
-    public func `get_video_adapter_api_version`() -> GodotString {
+    public func `getVideoAdapterApiVersion`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -8514,7 +8514,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_current_rendering_driver_name = lookupMethod("RenderingServer", "get_current_rendering_driver_name", 201670096)
-    public func `get_current_rendering_driver_name`() -> GodotString {
+    public func `getCurrentRenderingDriverName`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -8524,7 +8524,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_current_rendering_method = lookupMethod("RenderingServer", "get_current_rendering_method", 201670096)
-    public func `get_current_rendering_method`() -> GodotString {
+    public func `getCurrentRenderingMethod`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -8534,7 +8534,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_make_sphere_mesh = lookupMethod("RenderingServer", "make_sphere_mesh", 2251015897)
-    public func `make_sphere_mesh`(_ `latitudes`: Int64, _ `longitudes`: Int64, _ `radius`: Double) -> GodotRID {
+    public func `makeSphereMesh`(_ `latitudes`: Int64, _ `longitudes`: Int64, _ `radius`: Double) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `latitudes`
@@ -8556,7 +8556,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_test_cube = lookupMethod("RenderingServer", "get_test_cube", 529393457)
-    public func `get_test_cube`() -> GodotRID {
+    public func `getTestCube`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -8566,7 +8566,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_test_texture = lookupMethod("RenderingServer", "get_test_texture", 529393457)
-    public func `get_test_texture`() -> GodotRID {
+    public func `getTestTexture`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -8576,7 +8576,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_white_texture = lookupMethod("RenderingServer", "get_white_texture", 529393457)
-    public func `get_white_texture`() -> GodotRID {
+    public func `getWhiteTexture`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -8586,7 +8586,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_boot_image_with_stretch = lookupMethod("RenderingServer", "set_boot_image_with_stretch", 1104470771)
-    public func `set_boot_image_with_stretch`(_ `image`: Image?, _ `color`: Color, _ `stretch_mode`: RenderingServer.SplashStretchMode, _ `use_filter`: Bool = true) {
+    public func `setBootImageWithStretch`(_ `image`: Image?, _ `color`: Color, _ `stretch_mode`: RenderingServer.SplashStretchMode, _ `use_filter`: Bool = true) {
         defer { withExtendedLifetime((self, `image`)) { @Sendable in } }
         let __handle0 = `image`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -8609,7 +8609,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_boot_image = lookupMethod("RenderingServer", "set_boot_image", 3759744527)
-    public func `set_boot_image`(_ `image`: Image?, _ `color`: Color, _ `scale`: Bool, _ `use_filter`: Bool = true) {
+    public func `setBootImage`(_ `image`: Image?, _ `color`: Color, _ `scale`: Bool, _ `use_filter`: Bool = true) {
         defer { withExtendedLifetime((self, `image`)) { @Sendable in } }
         let __handle0 = `image`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -8632,7 +8632,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_default_clear_color = lookupMethod("RenderingServer", "get_default_clear_color", 3200896285)
-    @inlinable @inline(__always) public func `get_default_clear_color`() -> Color {
+    @inlinable @inline(__always) public func `getDefaultClearColor`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -8643,7 +8643,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_default_clear_color = lookupMethod("RenderingServer", "set_default_clear_color", 2920490490)
-    @inlinable @inline(__always) public func `set_default_clear_color`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setDefaultClearColor`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -8654,7 +8654,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_os_feature = lookupMethod("RenderingServer", "has_os_feature", 3927539163)
-    public func `has_os_feature`(_ `feature`: borrowing GodotString) -> Bool {
+    public func `hasOsFeature`(_ `feature`: borrowing GodotString) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -8667,7 +8667,7 @@ extension RenderingServer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_generate_wireframes = lookupMethod("RenderingServer", "set_debug_generate_wireframes", 2586408642)
-    @inlinable @inline(__always) public func `set_debug_generate_wireframes`(_ `generate`: Bool) {
+    @inlinable @inline(__always) public func `setDebugGenerateWireframes`(_ `generate`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `generate` ? UInt8(1) : UInt8(0)
@@ -8679,14 +8679,14 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_render_loop_enabled = lookupMethod("RenderingServer", "is_render_loop_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_render_loop_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isRenderLoopEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_render_loop_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_render_loop_enabled = lookupMethod("RenderingServer", "set_render_loop_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_render_loop_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setRenderLoopEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -8698,19 +8698,19 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frame_setup_time_cpu = lookupMethod("RenderingServer", "get_frame_setup_time_cpu", 1740695150)
-    @inlinable @inline(__always) public func `get_frame_setup_time_cpu`() -> Double {
+    @inlinable @inline(__always) public func `getFrameSetupTimeCpu`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_frame_setup_time_cpu, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_force_sync = lookupMethod("RenderingServer", "force_sync", 3218959716)
-    @inlinable @inline(__always) public func `force_sync`() {
+    @inlinable @inline(__always) public func `forceSync`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_force_sync, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_force_draw = lookupMethod("RenderingServer", "force_draw", 1076185472)
-    @inlinable @inline(__always) public func `force_draw`(_ `swap_buffers`: Bool = true, _ `frame_step`: Double = 0.0) {
+    @inlinable @inline(__always) public func `forceDraw`(_ `swap_buffers`: Bool = true, _ `frame_step`: Double = 0.0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `swap_buffers` ? UInt8(1) : UInt8(0)
@@ -8727,7 +8727,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_rendering_device = lookupMethod("RenderingServer", "get_rendering_device", 1405107940)
-    public func `get_rendering_device`() -> RenderingDevice? {
+    public func `getRenderingDevice`() -> RenderingDevice? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_rendering_device, requireHandle(), nil, &nativeResult)
@@ -8736,7 +8736,7 @@ extension RenderingServer {
         return object as? RenderingDevice
 }
     nonisolated(unsafe) private static let mb_create_local_rendering_device = lookupMethod("RenderingServer", "create_local_rendering_device", 1405107940)
-    public func `create_local_rendering_device`() -> RenderingDevice? {
+    public func `createLocalRenderingDevice`() -> RenderingDevice? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_create_local_rendering_device, requireHandle(), nil, &nativeResult)
@@ -8745,14 +8745,14 @@ extension RenderingServer {
         return object as? RenderingDevice
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_on_render_thread = lookupMethod("RenderingServer", "is_on_render_thread", 2240911060)
-    @inlinable @inline(__always) public func `is_on_render_thread`() -> Bool {
+    @inlinable @inline(__always) public func `isOnRenderThread`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_on_render_thread, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_call_on_render_thread = lookupMethod("RenderingServer", "call_on_render_thread", 1611583062)
-    public func `call_on_render_thread`(_ `callable`: borrowing GodotCallable) {
+    public func `callOnRenderThread`(_ `callable`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `callable`.withStorage { p0 in
@@ -8763,7 +8763,7 @@ extension RenderingServer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_feature = lookupMethod("RenderingServer", "has_feature", 598462696)
-    @inlinable @inline(__always) public func `has_feature`(_ `feature`: RenderingServer.Features) -> Bool {
+    @inlinable @inline(__always) public func `hasFeature`(_ `feature`: RenderingServer.Features) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `feature`.rawValue

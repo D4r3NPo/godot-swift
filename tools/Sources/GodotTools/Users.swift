@@ -65,7 +65,7 @@ func generateUsers(_ model:APIModel,_ declarations:Item,output path:String="Gene
             else {
                 output.append("        var arguments = VariantArguments(capacity: \(args.count))")
                 output += args.enumerated().map{"        arguments.append("+(string($0.element,"type")=="Variant" ? "value\($0.offset)":"GodotVariant(value\($0.offset))")+")"}
-                output.append("        emitSignal(requireHandle(), \(n)_\(name)_name, arguments: arguments)")
+                output.append("        GodotSwift.emitSignal(requireHandle(), \(n)_\(name)_name, arguments: arguments)")
             }
             output += ["    }","}"]
         }

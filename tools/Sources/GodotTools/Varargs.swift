@@ -4,7 +4,7 @@ extension EngineGenerator {
     func ergonomicVarargs(owner:String,name:String,args:[Item],ret:String?,modifier:String,throwing:Bool,requiredResult:Bool=false,resultAttribute:String="")throws->[String] {
         let fixed=try model.parameters(args)
         let returns=try ret.map { " -> "+(try model.swiftResult($0, required: requiredResult)) } ?? ""
-        let declaration = "    \(resultAttribute)public \(modifier)func `\(name)`"
+        let declaration = "    \(resultAttribute)public \(modifier)func `\(swiftMemberName(name))`"
         let receiver = modifier.contains("static") ? "Self" : "self"
         let values = args.indices.map { model.parameterName($0, args) }
         return ["extension \(owner) {"] + ergonomicVarargDeclaration(
@@ -24,7 +24,7 @@ extension EngineGenerator {
                 "        for _ in repeat each values { count += 1 }",
                 "        var arguments = VariantArguments(capacity: count)",
                 "        for value in repeat each values { arguments.append(value) }",
-                "        \(returns.isEmpty ? "" : "return ")\(throwing ? "try " : "")\(receiver).`\(name)`(\(callArgs))",
+                "        \(returns.isEmpty ? "" : "return ")\(throwing ? "try " : "")\(receiver).`\(swiftMemberName(name))`(\(callArgs))",
                 "    }"]
     }
 }

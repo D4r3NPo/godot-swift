@@ -102,7 +102,7 @@ public struct GodotStringName: ~Copyable {
     // Builtin element types have no class name. Check that natively rather
     // than creating an empty String and round-tripping it through UTF-8.
     internal borrowing func matchesClassName(_ expected: String?) -> Bool {
-        guard let expected, !expected.isEmpty else { return is_empty() }
+        guard let expected, !expected.isEmpty else { return isEmpty() }
         return asSwiftString() == expected
     }
     deinit { withUnsafePointer(to: storage) { BuiltinDestructors.string_name(UnsafeMutableRawPointer(mutating: $0)) } }

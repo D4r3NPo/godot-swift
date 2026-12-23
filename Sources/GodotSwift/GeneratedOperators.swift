@@ -5777,7 +5777,7 @@ extension Color {
     }
 }
 extension Color {
-    public var `ok_hsl_h`: Double {
+    public var `okHslH`: Double {
         get {
             var result: Double = 0
             withStorage { NativeMembers.Color_ok_hsl_h_get($0, &result) }
@@ -5793,7 +5793,7 @@ extension Color {
     }
 }
 extension Color {
-    public var `ok_hsl_s`: Double {
+    public var `okHslS`: Double {
         get {
             var result: Double = 0
             withStorage { NativeMembers.Color_ok_hsl_s_get($0, &result) }
@@ -5809,7 +5809,7 @@ extension Color {
     }
 }
 extension Color {
-    public var `ok_hsl_l`: Double {
+    public var `okHslL`: Double {
         get {
             var result: Double = 0
             withStorage { NativeMembers.Color_ok_hsl_l_get($0, &result) }

@@ -2,7 +2,7 @@
 import CGodot
 extension NavigationServer3D {
     nonisolated(unsafe) private static let mb_get_maps = lookupMethod("NavigationServer3D", "get_maps", 3995934104)
-    public func `get_maps`() -> GodotArrayOf<GodotRID> {
+    public func `getMaps`() -> GodotArrayOf<GodotRID> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotRID> {
             return GodotArrayOf<GodotRID>(initializing: { result in
@@ -12,7 +12,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_create = lookupMethod("NavigationServer3D", "map_create", 529393457)
-    public func `map_create`() -> GodotRID {
+    public func `mapCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -22,7 +22,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_active = lookupMethod("NavigationServer3D", "map_set_active", 1265174801)
-    public func `map_set_active`(_ `map`: GodotRID, _ `active`: Bool) {
+    public func `mapSetActive`(_ `map`: GodotRID, _ `active`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `active` ? UInt8(1) : UInt8(0)
@@ -38,7 +38,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_is_active = lookupMethod("NavigationServer3D", "map_is_active", 4155700596)
-    public func `map_is_active`(_ `map`: GodotRID) -> Bool {
+    public func `mapIsActive`(_ `map`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -51,7 +51,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_up = lookupMethod("NavigationServer3D", "map_set_up", 3227306858)
-    public func `map_set_up`(_ `map`: GodotRID, _ `up`: Vector3) {
+    public func `mapSetUp`(_ `map`: GodotRID, _ `up`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `map`.withStorage { p0 in
@@ -66,7 +66,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_up = lookupMethod("NavigationServer3D", "map_get_up", 531438156)
-    public func `map_get_up`(_ `map`: GodotRID) -> Vector3 {
+    public func `mapGetUp`(_ `map`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -80,7 +80,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_cell_size = lookupMethod("NavigationServer3D", "map_set_cell_size", 1794382983)
-    public func `map_set_cell_size`(_ `map`: GodotRID, _ `cell_size`: Double) {
+    public func `mapSetCellSize`(_ `map`: GodotRID, _ `cell_size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `cell_size`
@@ -96,7 +96,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_cell_size = lookupMethod("NavigationServer3D", "map_get_cell_size", 866169185)
-    public func `map_get_cell_size`(_ `map`: GodotRID) -> Double {
+    public func `mapGetCellSize`(_ `map`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -109,7 +109,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_cell_height = lookupMethod("NavigationServer3D", "map_set_cell_height", 1794382983)
-    public func `map_set_cell_height`(_ `map`: GodotRID, _ `cell_height`: Double) {
+    public func `mapSetCellHeight`(_ `map`: GodotRID, _ `cell_height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `cell_height`
@@ -125,7 +125,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_cell_height = lookupMethod("NavigationServer3D", "map_get_cell_height", 866169185)
-    public func `map_get_cell_height`(_ `map`: GodotRID) -> Double {
+    public func `mapGetCellHeight`(_ `map`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -138,7 +138,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_merge_rasterizer_cell_scale = lookupMethod("NavigationServer3D", "map_set_merge_rasterizer_cell_scale", 1794382983)
-    public func `map_set_merge_rasterizer_cell_scale`(_ `map`: GodotRID, _ `scale`: Double) {
+    public func `mapSetMergeRasterizerCellScale`(_ `map`: GodotRID, _ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `scale`
@@ -154,7 +154,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_merge_rasterizer_cell_scale = lookupMethod("NavigationServer3D", "map_get_merge_rasterizer_cell_scale", 866169185)
-    public func `map_get_merge_rasterizer_cell_scale`(_ `map`: GodotRID) -> Double {
+    public func `mapGetMergeRasterizerCellScale`(_ `map`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -167,7 +167,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_use_edge_connections = lookupMethod("NavigationServer3D", "map_set_use_edge_connections", 1265174801)
-    public func `map_set_use_edge_connections`(_ `map`: GodotRID, _ `enabled`: Bool) {
+    public func `mapSetUseEdgeConnections`(_ `map`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -183,7 +183,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_use_edge_connections = lookupMethod("NavigationServer3D", "map_get_use_edge_connections", 4155700596)
-    public func `map_get_use_edge_connections`(_ `map`: GodotRID) -> Bool {
+    public func `mapGetUseEdgeConnections`(_ `map`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -196,7 +196,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_edge_connection_margin = lookupMethod("NavigationServer3D", "map_set_edge_connection_margin", 1794382983)
-    public func `map_set_edge_connection_margin`(_ `map`: GodotRID, _ `margin`: Double) {
+    public func `mapSetEdgeConnectionMargin`(_ `map`: GodotRID, _ `margin`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `margin`
@@ -212,7 +212,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_edge_connection_margin = lookupMethod("NavigationServer3D", "map_get_edge_connection_margin", 866169185)
-    public func `map_get_edge_connection_margin`(_ `map`: GodotRID) -> Double {
+    public func `mapGetEdgeConnectionMargin`(_ `map`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -225,7 +225,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_link_connection_radius = lookupMethod("NavigationServer3D", "map_set_link_connection_radius", 1794382983)
-    public func `map_set_link_connection_radius`(_ `map`: GodotRID, _ `radius`: Double) {
+    public func `mapSetLinkConnectionRadius`(_ `map`: GodotRID, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `radius`
@@ -241,7 +241,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_link_connection_radius = lookupMethod("NavigationServer3D", "map_get_link_connection_radius", 866169185)
-    public func `map_get_link_connection_radius`(_ `map`: GodotRID) -> Double {
+    public func `mapGetLinkConnectionRadius`(_ `map`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -254,7 +254,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_path = lookupMethod("NavigationServer3D", "map_get_path", 276783190)
-    public func `map_get_path`(_ `map`: GodotRID, _ `origin`: Vector3, _ `destination_value`: Vector3, _ `optimize`: Bool, _ `navigation_layers`: Int64 = 1) -> GodotPackedVector3Array {
+    public func `mapGetPath`(_ `map`: GodotRID, _ `origin`: Vector3, _ `destination_value`: Vector3, _ `optimize`: Bool, _ `navigation_layers`: Int64 = 1) -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             var a3 = `optimize` ? UInt8(1) : UInt8(0)
@@ -279,7 +279,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_closest_point_to_segment = lookupMethod("NavigationServer3D", "map_get_closest_point_to_segment", 3830095642)
-    public func `map_get_closest_point_to_segment`(_ `map`: GodotRID, _ `start`: Vector3, _ `end`: Vector3, _ `use_collision`: Bool = false) -> Vector3 {
+    public func `mapGetClosestPointToSegment`(_ `map`: GodotRID, _ `start`: Vector3, _ `end`: Vector3, _ `use_collision`: Bool = false) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a3 = `use_collision` ? UInt8(1) : UInt8(0)
@@ -302,7 +302,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_closest_point = lookupMethod("NavigationServer3D", "map_get_closest_point", 2056183332)
-    public func `map_get_closest_point`(_ `map`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
+    public func `mapGetClosestPoint`(_ `map`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -320,7 +320,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_closest_point_normal = lookupMethod("NavigationServer3D", "map_get_closest_point_normal", 2056183332)
-    public func `map_get_closest_point_normal`(_ `map`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
+    public func `mapGetClosestPointNormal`(_ `map`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -338,7 +338,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_closest_point_owner = lookupMethod("NavigationServer3D", "map_get_closest_point_owner", 553364610)
-    public func `map_get_closest_point_owner`(_ `map`: GodotRID, _ `to_point`: Vector3) -> GodotRID {
+    public func `mapGetClosestPointOwner`(_ `map`: GodotRID, _ `to_point`: Vector3) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -355,7 +355,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_links = lookupMethod("NavigationServer3D", "map_get_links", 2684255073)
-    public func `map_get_links`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
+    public func `mapGetLinks`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotRID> {
             return GodotArrayOf<GodotRID>(initializing: { result in
@@ -368,7 +368,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_regions = lookupMethod("NavigationServer3D", "map_get_regions", 2684255073)
-    public func `map_get_regions`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
+    public func `mapGetRegions`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotRID> {
             return GodotArrayOf<GodotRID>(initializing: { result in
@@ -381,7 +381,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_agents = lookupMethod("NavigationServer3D", "map_get_agents", 2684255073)
-    public func `map_get_agents`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
+    public func `mapGetAgents`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotRID> {
             return GodotArrayOf<GodotRID>(initializing: { result in
@@ -394,7 +394,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_obstacles = lookupMethod("NavigationServer3D", "map_get_obstacles", 2684255073)
-    public func `map_get_obstacles`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
+    public func `mapGetObstacles`(_ `map`: GodotRID) -> GodotArrayOf<GodotRID> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<GodotRID> {
             return GodotArrayOf<GodotRID>(initializing: { result in
@@ -407,7 +407,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_force_update = lookupMethod("NavigationServer3D", "map_force_update", 2722037293)
-    public func `map_force_update`(_ `map`: GodotRID) {
+    public func `mapForceUpdate`(_ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `map`.withStorage { p0 in
@@ -418,7 +418,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_iteration_id = lookupMethod("NavigationServer3D", "map_get_iteration_id", 2198884583)
-    public func `map_get_iteration_id`(_ `map`: GodotRID) -> Int64 {
+    public func `mapGetIterationId`(_ `map`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -431,7 +431,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_set_use_async_iterations = lookupMethod("NavigationServer3D", "map_set_use_async_iterations", 1265174801)
-    public func `map_set_use_async_iterations`(_ `map`: GodotRID, _ `enabled`: Bool) {
+    public func `mapSetUseAsyncIterations`(_ `map`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -447,7 +447,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_use_async_iterations = lookupMethod("NavigationServer3D", "map_get_use_async_iterations", 4155700596)
-    public func `map_get_use_async_iterations`(_ `map`: GodotRID) -> Bool {
+    public func `mapGetUseAsyncIterations`(_ `map`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -460,7 +460,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_map_get_random_point = lookupMethod("NavigationServer3D", "map_get_random_point", 722801526)
-    public func `map_get_random_point`(_ `map`: GodotRID, _ `navigation_layers`: Int64, _ `uniformly`: Bool) -> Vector3 {
+    public func `mapGetRandomPoint`(_ `map`: GodotRID, _ `navigation_layers`: Int64, _ `uniformly`: Bool) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a1 = `navigation_layers`
@@ -482,7 +482,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_query_path = lookupMethod("NavigationServer3D", "query_path", 2146930868)
-    public func `query_path`(_ `parameters`: NavigationPathQueryParameters3D?, _ `result_value`: NavigationPathQueryResult3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `queryPath`(_ `parameters`: NavigationPathQueryParameters3D?, _ `result_value`: NavigationPathQueryResult3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `parameters`, `result_value`)) { @Sendable in } }
         let __handle0 = `parameters`?.requireHandle()
         let __handle1 = `result_value`?.requireHandle()
@@ -503,7 +503,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_create = lookupMethod("NavigationServer3D", "region_create", 529393457)
-    public func `region_create`() -> GodotRID {
+    public func `regionCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -513,7 +513,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_iteration_id = lookupMethod("NavigationServer3D", "region_get_iteration_id", 2198884583)
-    public func `region_get_iteration_id`(_ `region`: GodotRID) -> Int64 {
+    public func `regionGetIterationId`(_ `region`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -526,7 +526,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_use_async_iterations = lookupMethod("NavigationServer3D", "region_set_use_async_iterations", 1265174801)
-    public func `region_set_use_async_iterations`(_ `region`: GodotRID, _ `enabled`: Bool) {
+    public func `regionSetUseAsyncIterations`(_ `region`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -542,7 +542,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_use_async_iterations = lookupMethod("NavigationServer3D", "region_get_use_async_iterations", 4155700596)
-    public func `region_get_use_async_iterations`(_ `region`: GodotRID) -> Bool {
+    public func `regionGetUseAsyncIterations`(_ `region`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -555,7 +555,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_enabled = lookupMethod("NavigationServer3D", "region_set_enabled", 1265174801)
-    public func `region_set_enabled`(_ `region`: GodotRID, _ `enabled`: Bool) {
+    public func `regionSetEnabled`(_ `region`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -571,7 +571,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_enabled = lookupMethod("NavigationServer3D", "region_get_enabled", 4155700596)
-    public func `region_get_enabled`(_ `region`: GodotRID) -> Bool {
+    public func `regionGetEnabled`(_ `region`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -584,7 +584,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_use_edge_connections = lookupMethod("NavigationServer3D", "region_set_use_edge_connections", 1265174801)
-    public func `region_set_use_edge_connections`(_ `region`: GodotRID, _ `enabled`: Bool) {
+    public func `regionSetUseEdgeConnections`(_ `region`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -600,7 +600,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_use_edge_connections = lookupMethod("NavigationServer3D", "region_get_use_edge_connections", 4155700596)
-    public func `region_get_use_edge_connections`(_ `region`: GodotRID) -> Bool {
+    public func `regionGetUseEdgeConnections`(_ `region`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -613,7 +613,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_enter_cost = lookupMethod("NavigationServer3D", "region_set_enter_cost", 1794382983)
-    public func `region_set_enter_cost`(_ `region`: GodotRID, _ `enter_cost`: Double) {
+    public func `regionSetEnterCost`(_ `region`: GodotRID, _ `enter_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enter_cost`
@@ -629,7 +629,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_enter_cost = lookupMethod("NavigationServer3D", "region_get_enter_cost", 866169185)
-    public func `region_get_enter_cost`(_ `region`: GodotRID) -> Double {
+    public func `regionGetEnterCost`(_ `region`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -642,7 +642,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_travel_cost = lookupMethod("NavigationServer3D", "region_set_travel_cost", 1794382983)
-    public func `region_set_travel_cost`(_ `region`: GodotRID, _ `travel_cost`: Double) {
+    public func `regionSetTravelCost`(_ `region`: GodotRID, _ `travel_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `travel_cost`
@@ -658,7 +658,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_travel_cost = lookupMethod("NavigationServer3D", "region_get_travel_cost", 866169185)
-    public func `region_get_travel_cost`(_ `region`: GodotRID) -> Double {
+    public func `regionGetTravelCost`(_ `region`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -671,7 +671,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_owner_id = lookupMethod("NavigationServer3D", "region_set_owner_id", 3411492887)
-    public func `region_set_owner_id`(_ `region`: GodotRID, _ `owner_id`: Int64) {
+    public func `regionSetOwnerId`(_ `region`: GodotRID, _ `owner_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `owner_id`
@@ -687,7 +687,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_owner_id = lookupMethod("NavigationServer3D", "region_get_owner_id", 2198884583)
-    public func `region_get_owner_id`(_ `region`: GodotRID) -> Int64 {
+    public func `regionGetOwnerId`(_ `region`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -700,7 +700,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_owns_point = lookupMethod("NavigationServer3D", "region_owns_point", 2360011153)
-    public func `region_owns_point`(_ `region`: GodotRID, _ `point`: Vector3) -> Bool {
+    public func `regionOwnsPoint`(_ `region`: GodotRID, _ `point`: Vector3) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -717,7 +717,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_map = lookupMethod("NavigationServer3D", "region_set_map", 395945892)
-    public func `region_set_map`(_ `region`: GodotRID, _ `map`: GodotRID) {
+    public func `regionSetMap`(_ `region`: GodotRID, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `region`.withStorage { p0 in
@@ -732,7 +732,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_map = lookupMethod("NavigationServer3D", "region_get_map", 3814569979)
-    public func `region_get_map`(_ `region`: GodotRID) -> GodotRID {
+    public func `regionGetMap`(_ `region`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -745,7 +745,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_navigation_layers = lookupMethod("NavigationServer3D", "region_set_navigation_layers", 3411492887)
-    public func `region_set_navigation_layers`(_ `region`: GodotRID, _ `navigation_layers`: Int64) {
+    public func `regionSetNavigationLayers`(_ `region`: GodotRID, _ `navigation_layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `navigation_layers`
@@ -761,7 +761,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_navigation_layers = lookupMethod("NavigationServer3D", "region_get_navigation_layers", 2198884583)
-    public func `region_get_navigation_layers`(_ `region`: GodotRID) -> Int64 {
+    public func `regionGetNavigationLayers`(_ `region`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -774,7 +774,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_transform = lookupMethod("NavigationServer3D", "region_set_transform", 3935195649)
-    public func `region_set_transform`(_ `region`: GodotRID, _ `transform`: Transform3D) {
+    public func `regionSetTransform`(_ `region`: GodotRID, _ `transform`: Transform3D) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `region`.withStorage { p0 in
@@ -789,7 +789,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_transform = lookupMethod("NavigationServer3D", "region_get_transform", 1128465797)
-    public func `region_get_transform`(_ `region`: GodotRID) -> Transform3D {
+    public func `regionGetTransform`(_ `region`: GodotRID) -> Transform3D {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Transform3D {
             return withUnsafeTemporaryAllocation(of: Transform3D.self, capacity: 1) { result in
@@ -803,7 +803,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_set_navigation_mesh = lookupMethod("NavigationServer3D", "region_set_navigation_mesh", 2764952978)
-    public func `region_set_navigation_mesh`(_ `region`: GodotRID, _ `navigation_mesh`: NavigationMesh?) {
+    public func `regionSetNavigationMesh`(_ `region`: GodotRID, _ `navigation_mesh`: NavigationMesh?) {
         defer { withExtendedLifetime((self, `navigation_mesh`)) { @Sendable in } }
         let __handle1 = `navigation_mesh`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -820,7 +820,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_bake_navigation_mesh = lookupMethod("NavigationServer3D", "region_bake_navigation_mesh", 1401173477)
-    public func `region_bake_navigation_mesh`(_ `navigation_mesh`: NavigationMesh?, _ `root_node`: Node?) {
+    public func `regionBakeNavigationMesh`(_ `navigation_mesh`: NavigationMesh?, _ `root_node`: Node?) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `root_node`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `root_node`?.requireHandle()
@@ -839,7 +839,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_connections_count = lookupMethod("NavigationServer3D", "region_get_connections_count", 2198884583)
-    public func `region_get_connections_count`(_ `region`: GodotRID) -> Int64 {
+    public func `regionGetConnectionsCount`(_ `region`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -852,7 +852,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_connection_pathway_start = lookupMethod("NavigationServer3D", "region_get_connection_pathway_start", 3440143363)
-    public func `region_get_connection_pathway_start`(_ `region`: GodotRID, _ `connection`: Int64) -> Vector3 {
+    public func `regionGetConnectionPathwayStart`(_ `region`: GodotRID, _ `connection`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a1 = `connection`
@@ -871,7 +871,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_connection_pathway_end = lookupMethod("NavigationServer3D", "region_get_connection_pathway_end", 3440143363)
-    public func `region_get_connection_pathway_end`(_ `region`: GodotRID, _ `connection`: Int64) -> Vector3 {
+    public func `regionGetConnectionPathwayEnd`(_ `region`: GodotRID, _ `connection`: Int64) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a1 = `connection`
@@ -890,7 +890,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_closest_point_to_segment = lookupMethod("NavigationServer3D", "region_get_closest_point_to_segment", 3830095642)
-    public func `region_get_closest_point_to_segment`(_ `region`: GodotRID, _ `start`: Vector3, _ `end`: Vector3, _ `use_collision`: Bool = false) -> Vector3 {
+    public func `regionGetClosestPointToSegment`(_ `region`: GodotRID, _ `start`: Vector3, _ `end`: Vector3, _ `use_collision`: Bool = false) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a3 = `use_collision` ? UInt8(1) : UInt8(0)
@@ -913,7 +913,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_closest_point = lookupMethod("NavigationServer3D", "region_get_closest_point", 2056183332)
-    public func `region_get_closest_point`(_ `region`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
+    public func `regionGetClosestPoint`(_ `region`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -931,7 +931,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_closest_point_normal = lookupMethod("NavigationServer3D", "region_get_closest_point_normal", 2056183332)
-    public func `region_get_closest_point_normal`(_ `region`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
+    public func `regionGetClosestPointNormal`(_ `region`: GodotRID, _ `to_point`: Vector3) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -949,7 +949,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_random_point = lookupMethod("NavigationServer3D", "region_get_random_point", 722801526)
-    public func `region_get_random_point`(_ `region`: GodotRID, _ `navigation_layers`: Int64, _ `uniformly`: Bool) -> Vector3 {
+    public func `regionGetRandomPoint`(_ `region`: GodotRID, _ `navigation_layers`: Int64, _ `uniformly`: Bool) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             var a1 = `navigation_layers`
@@ -971,7 +971,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_region_get_bounds = lookupMethod("NavigationServer3D", "region_get_bounds", 974181306)
-    public func `region_get_bounds`(_ `region`: GodotRID) -> AABB {
+    public func `regionGetBounds`(_ `region`: GodotRID) -> AABB {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> AABB {
             return withUnsafeTemporaryAllocation(of: AABB.self, capacity: 1) { result in
@@ -985,7 +985,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_create = lookupMethod("NavigationServer3D", "link_create", 529393457)
-    public func `link_create`() -> GodotRID {
+    public func `linkCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -995,7 +995,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_iteration_id = lookupMethod("NavigationServer3D", "link_get_iteration_id", 2198884583)
-    public func `link_get_iteration_id`(_ `link`: GodotRID) -> Int64 {
+    public func `linkGetIterationId`(_ `link`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1008,7 +1008,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_map = lookupMethod("NavigationServer3D", "link_set_map", 395945892)
-    public func `link_set_map`(_ `link`: GodotRID, _ `map`: GodotRID) {
+    public func `linkSetMap`(_ `link`: GodotRID, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `link`.withStorage { p0 in
@@ -1023,7 +1023,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_map = lookupMethod("NavigationServer3D", "link_get_map", 3814569979)
-    public func `link_get_map`(_ `link`: GodotRID) -> GodotRID {
+    public func `linkGetMap`(_ `link`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1036,7 +1036,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_enabled = lookupMethod("NavigationServer3D", "link_set_enabled", 1265174801)
-    public func `link_set_enabled`(_ `link`: GodotRID, _ `enabled`: Bool) {
+    public func `linkSetEnabled`(_ `link`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1052,7 +1052,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_enabled = lookupMethod("NavigationServer3D", "link_get_enabled", 4155700596)
-    public func `link_get_enabled`(_ `link`: GodotRID) -> Bool {
+    public func `linkGetEnabled`(_ `link`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1065,7 +1065,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_bidirectional = lookupMethod("NavigationServer3D", "link_set_bidirectional", 1265174801)
-    public func `link_set_bidirectional`(_ `link`: GodotRID, _ `bidirectional`: Bool) {
+    public func `linkSetBidirectional`(_ `link`: GodotRID, _ `bidirectional`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `bidirectional` ? UInt8(1) : UInt8(0)
@@ -1081,7 +1081,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_is_bidirectional = lookupMethod("NavigationServer3D", "link_is_bidirectional", 4155700596)
-    public func `link_is_bidirectional`(_ `link`: GodotRID) -> Bool {
+    public func `linkIsBidirectional`(_ `link`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1094,7 +1094,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_navigation_layers = lookupMethod("NavigationServer3D", "link_set_navigation_layers", 3411492887)
-    public func `link_set_navigation_layers`(_ `link`: GodotRID, _ `navigation_layers`: Int64) {
+    public func `linkSetNavigationLayers`(_ `link`: GodotRID, _ `navigation_layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `navigation_layers`
@@ -1110,7 +1110,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_navigation_layers = lookupMethod("NavigationServer3D", "link_get_navigation_layers", 2198884583)
-    public func `link_get_navigation_layers`(_ `link`: GodotRID) -> Int64 {
+    public func `linkGetNavigationLayers`(_ `link`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1123,7 +1123,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_start_position = lookupMethod("NavigationServer3D", "link_set_start_position", 3227306858)
-    public func `link_set_start_position`(_ `link`: GodotRID, _ `position`: Vector3) {
+    public func `linkSetStartPosition`(_ `link`: GodotRID, _ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `link`.withStorage { p0 in
@@ -1138,7 +1138,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_start_position = lookupMethod("NavigationServer3D", "link_get_start_position", 531438156)
-    public func `link_get_start_position`(_ `link`: GodotRID) -> Vector3 {
+    public func `linkGetStartPosition`(_ `link`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1152,7 +1152,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_end_position = lookupMethod("NavigationServer3D", "link_set_end_position", 3227306858)
-    public func `link_set_end_position`(_ `link`: GodotRID, _ `position`: Vector3) {
+    public func `linkSetEndPosition`(_ `link`: GodotRID, _ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `link`.withStorage { p0 in
@@ -1167,7 +1167,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_end_position = lookupMethod("NavigationServer3D", "link_get_end_position", 531438156)
-    public func `link_get_end_position`(_ `link`: GodotRID) -> Vector3 {
+    public func `linkGetEndPosition`(_ `link`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1181,7 +1181,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_enter_cost = lookupMethod("NavigationServer3D", "link_set_enter_cost", 1794382983)
-    public func `link_set_enter_cost`(_ `link`: GodotRID, _ `enter_cost`: Double) {
+    public func `linkSetEnterCost`(_ `link`: GodotRID, _ `enter_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enter_cost`
@@ -1197,7 +1197,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_enter_cost = lookupMethod("NavigationServer3D", "link_get_enter_cost", 866169185)
-    public func `link_get_enter_cost`(_ `link`: GodotRID) -> Double {
+    public func `linkGetEnterCost`(_ `link`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1210,7 +1210,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_travel_cost = lookupMethod("NavigationServer3D", "link_set_travel_cost", 1794382983)
-    public func `link_set_travel_cost`(_ `link`: GodotRID, _ `travel_cost`: Double) {
+    public func `linkSetTravelCost`(_ `link`: GodotRID, _ `travel_cost`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `travel_cost`
@@ -1226,7 +1226,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_travel_cost = lookupMethod("NavigationServer3D", "link_get_travel_cost", 866169185)
-    public func `link_get_travel_cost`(_ `link`: GodotRID) -> Double {
+    public func `linkGetTravelCost`(_ `link`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1239,7 +1239,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_set_owner_id = lookupMethod("NavigationServer3D", "link_set_owner_id", 3411492887)
-    public func `link_set_owner_id`(_ `link`: GodotRID, _ `owner_id`: Int64) {
+    public func `linkSetOwnerId`(_ `link`: GodotRID, _ `owner_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `owner_id`
@@ -1255,7 +1255,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_link_get_owner_id = lookupMethod("NavigationServer3D", "link_get_owner_id", 2198884583)
-    public func `link_get_owner_id`(_ `link`: GodotRID) -> Int64 {
+    public func `linkGetOwnerId`(_ `link`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1268,7 +1268,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_create = lookupMethod("NavigationServer3D", "agent_create", 529393457)
-    public func `agent_create`() -> GodotRID {
+    public func `agentCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1278,7 +1278,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_avoidance_enabled = lookupMethod("NavigationServer3D", "agent_set_avoidance_enabled", 1265174801)
-    public func `agent_set_avoidance_enabled`(_ `agent`: GodotRID, _ `enabled`: Bool) {
+    public func `agentSetAvoidanceEnabled`(_ `agent`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1294,7 +1294,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_avoidance_enabled = lookupMethod("NavigationServer3D", "agent_get_avoidance_enabled", 4155700596)
-    public func `agent_get_avoidance_enabled`(_ `agent`: GodotRID) -> Bool {
+    public func `agentGetAvoidanceEnabled`(_ `agent`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1307,7 +1307,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_use_3d_avoidance = lookupMethod("NavigationServer3D", "agent_set_use_3d_avoidance", 1265174801)
-    public func `agent_set_use_3d_avoidance`(_ `agent`: GodotRID, _ `enabled`: Bool) {
+    public func `agentSetUse3dAvoidance`(_ `agent`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1323,7 +1323,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_use_3d_avoidance = lookupMethod("NavigationServer3D", "agent_get_use_3d_avoidance", 4155700596)
-    public func `agent_get_use_3d_avoidance`(_ `agent`: GodotRID) -> Bool {
+    public func `agentGetUse3dAvoidance`(_ `agent`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1336,7 +1336,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_map = lookupMethod("NavigationServer3D", "agent_set_map", 395945892)
-    public func `agent_set_map`(_ `agent`: GodotRID, _ `map`: GodotRID) {
+    public func `agentSetMap`(_ `agent`: GodotRID, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `agent`.withStorage { p0 in
@@ -1351,7 +1351,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_map = lookupMethod("NavigationServer3D", "agent_get_map", 3814569979)
-    public func `agent_get_map`(_ `agent`: GodotRID) -> GodotRID {
+    public func `agentGetMap`(_ `agent`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1364,7 +1364,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_paused = lookupMethod("NavigationServer3D", "agent_set_paused", 1265174801)
-    public func `agent_set_paused`(_ `agent`: GodotRID, _ `paused`: Bool) {
+    public func `agentSetPaused`(_ `agent`: GodotRID, _ `paused`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `paused` ? UInt8(1) : UInt8(0)
@@ -1380,7 +1380,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_paused = lookupMethod("NavigationServer3D", "agent_get_paused", 4155700596)
-    public func `agent_get_paused`(_ `agent`: GodotRID) -> Bool {
+    public func `agentGetPaused`(_ `agent`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1393,7 +1393,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_neighbor_distance = lookupMethod("NavigationServer3D", "agent_set_neighbor_distance", 1794382983)
-    public func `agent_set_neighbor_distance`(_ `agent`: GodotRID, _ `distance`: Double) {
+    public func `agentSetNeighborDistance`(_ `agent`: GodotRID, _ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `distance`
@@ -1409,7 +1409,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_neighbor_distance = lookupMethod("NavigationServer3D", "agent_get_neighbor_distance", 866169185)
-    public func `agent_get_neighbor_distance`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetNeighborDistance`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1422,7 +1422,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_max_neighbors = lookupMethod("NavigationServer3D", "agent_set_max_neighbors", 3411492887)
-    public func `agent_set_max_neighbors`(_ `agent`: GodotRID, _ `count`: Int64) {
+    public func `agentSetMaxNeighbors`(_ `agent`: GodotRID, _ `count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `count`
@@ -1438,7 +1438,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_max_neighbors = lookupMethod("NavigationServer3D", "agent_get_max_neighbors", 2198884583)
-    public func `agent_get_max_neighbors`(_ `agent`: GodotRID) -> Int64 {
+    public func `agentGetMaxNeighbors`(_ `agent`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1451,7 +1451,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_time_horizon_agents = lookupMethod("NavigationServer3D", "agent_set_time_horizon_agents", 1794382983)
-    public func `agent_set_time_horizon_agents`(_ `agent`: GodotRID, _ `time_horizon`: Double) {
+    public func `agentSetTimeHorizonAgents`(_ `agent`: GodotRID, _ `time_horizon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `time_horizon`
@@ -1467,7 +1467,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_time_horizon_agents = lookupMethod("NavigationServer3D", "agent_get_time_horizon_agents", 866169185)
-    public func `agent_get_time_horizon_agents`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetTimeHorizonAgents`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1480,7 +1480,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_time_horizon_obstacles = lookupMethod("NavigationServer3D", "agent_set_time_horizon_obstacles", 1794382983)
-    public func `agent_set_time_horizon_obstacles`(_ `agent`: GodotRID, _ `time_horizon`: Double) {
+    public func `agentSetTimeHorizonObstacles`(_ `agent`: GodotRID, _ `time_horizon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `time_horizon`
@@ -1496,7 +1496,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_time_horizon_obstacles = lookupMethod("NavigationServer3D", "agent_get_time_horizon_obstacles", 866169185)
-    public func `agent_get_time_horizon_obstacles`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetTimeHorizonObstacles`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1509,7 +1509,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_radius = lookupMethod("NavigationServer3D", "agent_set_radius", 1794382983)
-    public func `agent_set_radius`(_ `agent`: GodotRID, _ `radius`: Double) {
+    public func `agentSetRadius`(_ `agent`: GodotRID, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `radius`
@@ -1525,7 +1525,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_radius = lookupMethod("NavigationServer3D", "agent_get_radius", 866169185)
-    public func `agent_get_radius`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetRadius`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1538,7 +1538,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_height = lookupMethod("NavigationServer3D", "agent_set_height", 1794382983)
-    public func `agent_set_height`(_ `agent`: GodotRID, _ `height`: Double) {
+    public func `agentSetHeight`(_ `agent`: GodotRID, _ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `height`
@@ -1554,7 +1554,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_height = lookupMethod("NavigationServer3D", "agent_get_height", 866169185)
-    public func `agent_get_height`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetHeight`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1567,7 +1567,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_max_speed = lookupMethod("NavigationServer3D", "agent_set_max_speed", 1794382983)
-    public func `agent_set_max_speed`(_ `agent`: GodotRID, _ `max_speed`: Double) {
+    public func `agentSetMaxSpeed`(_ `agent`: GodotRID, _ `max_speed`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `max_speed`
@@ -1583,7 +1583,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_max_speed = lookupMethod("NavigationServer3D", "agent_get_max_speed", 866169185)
-    public func `agent_get_max_speed`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetMaxSpeed`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1596,7 +1596,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_velocity_forced = lookupMethod("NavigationServer3D", "agent_set_velocity_forced", 3227306858)
-    public func `agent_set_velocity_forced`(_ `agent`: GodotRID, _ `velocity`: Vector3) {
+    public func `agentSetVelocityForced`(_ `agent`: GodotRID, _ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `agent`.withStorage { p0 in
@@ -1611,7 +1611,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_velocity = lookupMethod("NavigationServer3D", "agent_set_velocity", 3227306858)
-    public func `agent_set_velocity`(_ `agent`: GodotRID, _ `velocity`: Vector3) {
+    public func `agentSetVelocity`(_ `agent`: GodotRID, _ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `agent`.withStorage { p0 in
@@ -1626,7 +1626,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_velocity = lookupMethod("NavigationServer3D", "agent_get_velocity", 531438156)
-    public func `agent_get_velocity`(_ `agent`: GodotRID) -> Vector3 {
+    public func `agentGetVelocity`(_ `agent`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1640,7 +1640,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_position = lookupMethod("NavigationServer3D", "agent_set_position", 3227306858)
-    public func `agent_set_position`(_ `agent`: GodotRID, _ `position`: Vector3) {
+    public func `agentSetPosition`(_ `agent`: GodotRID, _ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `agent`.withStorage { p0 in
@@ -1655,7 +1655,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_position = lookupMethod("NavigationServer3D", "agent_get_position", 531438156)
-    public func `agent_get_position`(_ `agent`: GodotRID) -> Vector3 {
+    public func `agentGetPosition`(_ `agent`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -1669,7 +1669,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_is_map_changed = lookupMethod("NavigationServer3D", "agent_is_map_changed", 4155700596)
-    public func `agent_is_map_changed`(_ `agent`: GodotRID) -> Bool {
+    public func `agentIsMapChanged`(_ `agent`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1682,7 +1682,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_avoidance_callback = lookupMethod("NavigationServer3D", "agent_set_avoidance_callback", 3379118538)
-    public func `agent_set_avoidance_callback`(_ `agent`: GodotRID, _ `callback`: borrowing GodotCallable) {
+    public func `agentSetAvoidanceCallback`(_ `agent`: GodotRID, _ `callback`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `agent`.withStorage { p0 in
@@ -1697,7 +1697,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_has_avoidance_callback = lookupMethod("NavigationServer3D", "agent_has_avoidance_callback", 4155700596)
-    public func `agent_has_avoidance_callback`(_ `agent`: GodotRID) -> Bool {
+    public func `agentHasAvoidanceCallback`(_ `agent`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1710,7 +1710,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_avoidance_layers = lookupMethod("NavigationServer3D", "agent_set_avoidance_layers", 3411492887)
-    public func `agent_set_avoidance_layers`(_ `agent`: GodotRID, _ `layers`: Int64) {
+    public func `agentSetAvoidanceLayers`(_ `agent`: GodotRID, _ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `layers`
@@ -1726,7 +1726,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_avoidance_layers = lookupMethod("NavigationServer3D", "agent_get_avoidance_layers", 2198884583)
-    public func `agent_get_avoidance_layers`(_ `agent`: GodotRID) -> Int64 {
+    public func `agentGetAvoidanceLayers`(_ `agent`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1739,7 +1739,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_avoidance_mask = lookupMethod("NavigationServer3D", "agent_set_avoidance_mask", 3411492887)
-    public func `agent_set_avoidance_mask`(_ `agent`: GodotRID, _ `mask`: Int64) {
+    public func `agentSetAvoidanceMask`(_ `agent`: GodotRID, _ `mask`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `mask`
@@ -1755,7 +1755,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_avoidance_mask = lookupMethod("NavigationServer3D", "agent_get_avoidance_mask", 2198884583)
-    public func `agent_get_avoidance_mask`(_ `agent`: GodotRID) -> Int64 {
+    public func `agentGetAvoidanceMask`(_ `agent`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1768,7 +1768,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_set_avoidance_priority = lookupMethod("NavigationServer3D", "agent_set_avoidance_priority", 1794382983)
-    public func `agent_set_avoidance_priority`(_ `agent`: GodotRID, _ `priority`: Double) {
+    public func `agentSetAvoidancePriority`(_ `agent`: GodotRID, _ `priority`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `priority`
@@ -1784,7 +1784,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_agent_get_avoidance_priority = lookupMethod("NavigationServer3D", "agent_get_avoidance_priority", 866169185)
-    public func `agent_get_avoidance_priority`(_ `agent`: GodotRID) -> Double {
+    public func `agentGetAvoidancePriority`(_ `agent`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1797,7 +1797,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_create = lookupMethod("NavigationServer3D", "obstacle_create", 529393457)
-    public func `obstacle_create`() -> GodotRID {
+    public func `obstacleCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1807,7 +1807,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_avoidance_enabled = lookupMethod("NavigationServer3D", "obstacle_set_avoidance_enabled", 1265174801)
-    public func `obstacle_set_avoidance_enabled`(_ `obstacle`: GodotRID, _ `enabled`: Bool) {
+    public func `obstacleSetAvoidanceEnabled`(_ `obstacle`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1823,7 +1823,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_avoidance_enabled = lookupMethod("NavigationServer3D", "obstacle_get_avoidance_enabled", 4155700596)
-    public func `obstacle_get_avoidance_enabled`(_ `obstacle`: GodotRID) -> Bool {
+    public func `obstacleGetAvoidanceEnabled`(_ `obstacle`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1836,7 +1836,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_use_3d_avoidance = lookupMethod("NavigationServer3D", "obstacle_set_use_3d_avoidance", 1265174801)
-    public func `obstacle_set_use_3d_avoidance`(_ `obstacle`: GodotRID, _ `enabled`: Bool) {
+    public func `obstacleSetUse3dAvoidance`(_ `obstacle`: GodotRID, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1852,7 +1852,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_use_3d_avoidance = lookupMethod("NavigationServer3D", "obstacle_get_use_3d_avoidance", 4155700596)
-    public func `obstacle_get_use_3d_avoidance`(_ `obstacle`: GodotRID) -> Bool {
+    public func `obstacleGetUse3dAvoidance`(_ `obstacle`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1865,7 +1865,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_map = lookupMethod("NavigationServer3D", "obstacle_set_map", 395945892)
-    public func `obstacle_set_map`(_ `obstacle`: GodotRID, _ `map`: GodotRID) {
+    public func `obstacleSetMap`(_ `obstacle`: GodotRID, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstacle`.withStorage { p0 in
@@ -1880,7 +1880,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_map = lookupMethod("NavigationServer3D", "obstacle_get_map", 3814569979)
-    public func `obstacle_get_map`(_ `obstacle`: GodotRID) -> GodotRID {
+    public func `obstacleGetMap`(_ `obstacle`: GodotRID) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -1893,7 +1893,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_paused = lookupMethod("NavigationServer3D", "obstacle_set_paused", 1265174801)
-    public func `obstacle_set_paused`(_ `obstacle`: GodotRID, _ `paused`: Bool) {
+    public func `obstacleSetPaused`(_ `obstacle`: GodotRID, _ `paused`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `paused` ? UInt8(1) : UInt8(0)
@@ -1909,7 +1909,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_paused = lookupMethod("NavigationServer3D", "obstacle_get_paused", 4155700596)
-    public func `obstacle_get_paused`(_ `obstacle`: GodotRID) -> Bool {
+    public func `obstacleGetPaused`(_ `obstacle`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1922,7 +1922,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_radius = lookupMethod("NavigationServer3D", "obstacle_set_radius", 1794382983)
-    public func `obstacle_set_radius`(_ `obstacle`: GodotRID, _ `radius`: Double) {
+    public func `obstacleSetRadius`(_ `obstacle`: GodotRID, _ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `radius`
@@ -1938,7 +1938,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_radius = lookupMethod("NavigationServer3D", "obstacle_get_radius", 866169185)
-    public func `obstacle_get_radius`(_ `obstacle`: GodotRID) -> Double {
+    public func `obstacleGetRadius`(_ `obstacle`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1951,7 +1951,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_height = lookupMethod("NavigationServer3D", "obstacle_set_height", 1794382983)
-    public func `obstacle_set_height`(_ `obstacle`: GodotRID, _ `height`: Double) {
+    public func `obstacleSetHeight`(_ `obstacle`: GodotRID, _ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `height`
@@ -1967,7 +1967,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_height = lookupMethod("NavigationServer3D", "obstacle_get_height", 866169185)
-    public func `obstacle_get_height`(_ `obstacle`: GodotRID) -> Double {
+    public func `obstacleGetHeight`(_ `obstacle`: GodotRID) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var result: Double = 0
@@ -1980,7 +1980,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_velocity = lookupMethod("NavigationServer3D", "obstacle_set_velocity", 3227306858)
-    public func `obstacle_set_velocity`(_ `obstacle`: GodotRID, _ `velocity`: Vector3) {
+    public func `obstacleSetVelocity`(_ `obstacle`: GodotRID, _ `velocity`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstacle`.withStorage { p0 in
@@ -1995,7 +1995,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_velocity = lookupMethod("NavigationServer3D", "obstacle_get_velocity", 531438156)
-    public func `obstacle_get_velocity`(_ `obstacle`: GodotRID) -> Vector3 {
+    public func `obstacleGetVelocity`(_ `obstacle`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2009,7 +2009,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_position = lookupMethod("NavigationServer3D", "obstacle_set_position", 3227306858)
-    public func `obstacle_set_position`(_ `obstacle`: GodotRID, _ `position`: Vector3) {
+    public func `obstacleSetPosition`(_ `obstacle`: GodotRID, _ `position`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstacle`.withStorage { p0 in
@@ -2024,7 +2024,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_position = lookupMethod("NavigationServer3D", "obstacle_get_position", 531438156)
-    public func `obstacle_get_position`(_ `obstacle`: GodotRID) -> Vector3 {
+    public func `obstacleGetPosition`(_ `obstacle`: GodotRID) -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2038,7 +2038,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_vertices = lookupMethod("NavigationServer3D", "obstacle_set_vertices", 4030257846)
-    public func `obstacle_set_vertices`(_ `obstacle`: GodotRID, _ `vertices`: borrowing GodotPackedVector3Array) {
+    public func `obstacleSetVertices`(_ `obstacle`: GodotRID, _ `vertices`: borrowing GodotPackedVector3Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `obstacle`.withStorage { p0 in
@@ -2053,7 +2053,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_vertices = lookupMethod("NavigationServer3D", "obstacle_get_vertices", 808965560)
-    public func `obstacle_get_vertices`(_ `obstacle`: GodotRID) -> GodotPackedVector3Array {
+    public func `obstacleGetVertices`(_ `obstacle`: GodotRID) -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             return GodotPackedVector3Array(initializing: { result in
@@ -2066,7 +2066,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_set_avoidance_layers = lookupMethod("NavigationServer3D", "obstacle_set_avoidance_layers", 3411492887)
-    public func `obstacle_set_avoidance_layers`(_ `obstacle`: GodotRID, _ `layers`: Int64) {
+    public func `obstacleSetAvoidanceLayers`(_ `obstacle`: GodotRID, _ `layers`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `layers`
@@ -2082,7 +2082,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_obstacle_get_avoidance_layers = lookupMethod("NavigationServer3D", "obstacle_get_avoidance_layers", 2198884583)
-    public func `obstacle_get_avoidance_layers`(_ `obstacle`: GodotRID) -> Int64 {
+    public func `obstacleGetAvoidanceLayers`(_ `obstacle`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -2095,7 +2095,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_parse_source_geometry_data = lookupMethod("NavigationServer3D", "parse_source_geometry_data", 3172802542)
-    public func `parse_source_geometry_data`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `root_node`: Node?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `parseSourceGeometryData`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `root_node`: Node?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `source_geometry_data`, `root_node`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `source_geometry_data`?.requireHandle()
@@ -2120,7 +2120,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_bake_from_source_geometry_data = lookupMethod("NavigationServer3D", "bake_from_source_geometry_data", 1286748856)
-    public func `bake_from_source_geometry_data`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `bakeFromSourceGeometryData`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `source_geometry_data`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `source_geometry_data`?.requireHandle()
@@ -2141,7 +2141,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_bake_from_source_geometry_data_async = lookupMethod("NavigationServer3D", "bake_from_source_geometry_data_async", 1286748856)
-    public func `bake_from_source_geometry_data_async`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
+    public func `bakeFromSourceGeometryDataAsync`(_ `navigation_mesh`: NavigationMesh?, _ `source_geometry_data`: NavigationMeshSourceGeometryData3D?, _ `callback`: borrowing GodotCallable = GodotCallable()) {
         defer { withExtendedLifetime((self, `navigation_mesh`, `source_geometry_data`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         let __handle1 = `source_geometry_data`?.requireHandle()
@@ -2162,7 +2162,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_is_baking_navigation_mesh = lookupMethod("NavigationServer3D", "is_baking_navigation_mesh", 3142026141)
-    public func `is_baking_navigation_mesh`(_ `navigation_mesh`: NavigationMesh?) -> Bool {
+    public func `isBakingNavigationMesh`(_ `navigation_mesh`: NavigationMesh?) -> Bool {
         defer { withExtendedLifetime((self, `navigation_mesh`)) { @Sendable in } }
         let __handle0 = `navigation_mesh`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
@@ -2177,7 +2177,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_source_geometry_parser_create = lookupMethod("NavigationServer3D", "source_geometry_parser_create", 529393457)
-    public func `source_geometry_parser_create`() -> GodotRID {
+    public func `sourceGeometryParserCreate`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2187,7 +2187,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_source_geometry_parser_set_callback = lookupMethod("NavigationServer3D", "source_geometry_parser_set_callback", 3379118538)
-    public func `source_geometry_parser_set_callback`(_ `parser`: GodotRID, _ `callback`: borrowing GodotCallable) {
+    public func `sourceGeometryParserSetCallback`(_ `parser`: GodotRID, _ `callback`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `parser`.withStorage { p0 in
@@ -2202,7 +2202,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_simplify_path = lookupMethod("NavigationServer3D", "simplify_path", 2344122170)
-    public func `simplify_path`(_ `path`: borrowing GodotPackedVector3Array, _ `epsilon`: Double) -> GodotPackedVector3Array {
+    public func `simplifyPath`(_ `path`: borrowing GodotPackedVector3Array, _ `epsilon`: Double) -> GodotPackedVector3Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector3Array {
             var a1 = `epsilon`
@@ -2220,7 +2220,7 @@ extension NavigationServer3D {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_free_rid = lookupMethod("NavigationServer3D", "free_rid", 2722037293)
-    public func `free_rid`(_ `rid`: GodotRID) {
+    public func `freeRid`(_ `rid`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `rid`.withStorage { p0 in
@@ -2231,7 +2231,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_active = lookupMethod("NavigationServer3D", "set_active", 2586408642)
-    @inlinable @inline(__always) public func `set_active`(_ `active`: Bool) {
+    @inlinable @inline(__always) public func `setActive`(_ `active`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `active` ? UInt8(1) : UInt8(0)
@@ -2243,7 +2243,7 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_debug_enabled = lookupMethod("NavigationServer3D", "set_debug_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_debug_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setDebugEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2255,14 +2255,14 @@ extension NavigationServer3D {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_debug_enabled = lookupMethod("NavigationServer3D", "get_debug_enabled", 36873697)
-    @inlinable @inline(__always) public func `get_debug_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `getDebugEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_debug_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_process_info = lookupMethod("NavigationServer3D", "get_process_info", 1938440894)
-    @inlinable @inline(__always) public func `get_process_info`(_ `process_info`: NavigationServer3D.ProcessInfo) -> Int64 {
+    @inlinable @inline(__always) public func `getProcessInfo`(_ `process_info`: NavigationServer3D.ProcessInfo) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `process_info`.rawValue
@@ -2278,7 +2278,7 @@ extension NavigationServer3D {
 }
 extension NavigationServer3DManager {
     nonisolated(unsafe) private static let mb_register_server = lookupMethod("NavigationServer3DManager", "register_server", 2137474292)
-    public func `register_server`(_ `name`: borrowing GodotString, _ `create_callback`: borrowing GodotCallable) {
+    public func `registerServer`(_ `name`: borrowing GodotString, _ `create_callback`: borrowing GodotCallable) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `name`.withStorage { p0 in
@@ -2293,7 +2293,7 @@ extension NavigationServer3DManager {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_default_server = lookupMethod("NavigationServer3DManager", "set_default_server", 2956805083)
-    public func `set_default_server`(_ `name`: borrowing GodotString, _ `priority`: Int64) {
+    public func `setDefaultServer`(_ `name`: borrowing GodotString, _ `priority`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `priority`
@@ -2311,7 +2311,7 @@ extension NavigationServer3DManager {
 }
 extension NinePatchRect {
     nonisolated(unsafe) private static let mb_set_texture = lookupMethod("NinePatchRect", "set_texture", 4051416890)
-    public func `set_texture`(_ `texture`: Texture2D?) {
+    public func `setTexture`(_ `texture`: Texture2D?) {
         defer { withExtendedLifetime((self, `texture`)) { @Sendable in } }
         let __handle0 = `texture`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2324,7 +2324,7 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_texture = lookupMethod("NinePatchRect", "get_texture", 3635182373)
-    public func `get_texture`() -> Texture2D? {
+    public func `getTexture`() -> Texture2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_texture, requireHandle(), nil, &nativeResult)
@@ -2334,7 +2334,7 @@ extension NinePatchRect {
         return object as? Texture2D
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_patch_margin = lookupMethod("NinePatchRect", "set_patch_margin", 437707142)
-    @inlinable @inline(__always) public func `set_patch_margin`(_ `margin`: Godot.Side, _ `value`: Int64) {
+    @inlinable @inline(__always) public func `setPatchMargin`(_ `margin`: Godot.Side, _ `value`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `margin`.rawValue
@@ -2351,7 +2351,7 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_patch_margin = lookupMethod("NinePatchRect", "get_patch_margin", 1983885014)
-    @inlinable @inline(__always) public func `get_patch_margin`(_ `margin`: Godot.Side) -> Int64 {
+    @inlinable @inline(__always) public func `getPatchMargin`(_ `margin`: Godot.Side) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `margin`.rawValue
@@ -2365,7 +2365,7 @@ extension NinePatchRect {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_region_rect = lookupMethod("NinePatchRect", "set_region_rect", 2046264180)
-    @inlinable @inline(__always) public func `set_region_rect`(_ `rect`: Rect2) {
+    @inlinable @inline(__always) public func `setRegionRect`(_ `rect`: Rect2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `rect`.withStorage { p0 in
@@ -2376,7 +2376,7 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_region_rect = lookupMethod("NinePatchRect", "get_region_rect", 1639390495)
-    @inlinable @inline(__always) public func `get_region_rect`() -> Rect2 {
+    @inlinable @inline(__always) public func `getRegionRect`() -> Rect2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2 {
             return withUnsafeTemporaryAllocation(of: Rect2.self, capacity: 1) { result in
@@ -2387,7 +2387,7 @@ extension NinePatchRect {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_draw_center = lookupMethod("NinePatchRect", "set_draw_center", 2586408642)
-    @inlinable @inline(__always) public func `set_draw_center`(_ `draw_center`: Bool) {
+    @inlinable @inline(__always) public func `setDrawCenter`(_ `draw_center`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `draw_center` ? UInt8(1) : UInt8(0)
@@ -2399,14 +2399,14 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_draw_center_enabled = lookupMethod("NinePatchRect", "is_draw_center_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_draw_center_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isDrawCenterEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_draw_center_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_h_axis_stretch_mode = lookupMethod("NinePatchRect", "set_h_axis_stretch_mode", 3219608417)
-    @inlinable @inline(__always) public func `set_h_axis_stretch_mode`(_ `mode`: NinePatchRect.AxisStretchMode) {
+    @inlinable @inline(__always) public func `setHAxisStretchMode`(_ `mode`: NinePatchRect.AxisStretchMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -2418,14 +2418,14 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_h_axis_stretch_mode = lookupMethod("NinePatchRect", "get_h_axis_stretch_mode", 3317113799)
-    @inlinable @inline(__always) public func `get_h_axis_stretch_mode`() -> NinePatchRect.AxisStretchMode {
+    @inlinable @inline(__always) public func `getHAxisStretchMode`() -> NinePatchRect.AxisStretchMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_h_axis_stretch_mode, requireHandle(), nil, &result)
         return NinePatchRect.AxisStretchMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_v_axis_stretch_mode = lookupMethod("NinePatchRect", "set_v_axis_stretch_mode", 3219608417)
-    @inlinable @inline(__always) public func `set_v_axis_stretch_mode`(_ `mode`: NinePatchRect.AxisStretchMode) {
+    @inlinable @inline(__always) public func `setVAxisStretchMode`(_ `mode`: NinePatchRect.AxisStretchMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -2437,7 +2437,7 @@ extension NinePatchRect {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_v_axis_stretch_mode = lookupMethod("NinePatchRect", "get_v_axis_stretch_mode", 3317113799)
-    @inlinable @inline(__always) public func `get_v_axis_stretch_mode`() -> NinePatchRect.AxisStretchMode {
+    @inlinable @inline(__always) public func `getVAxisStretchMode`() -> NinePatchRect.AxisStretchMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_v_axis_stretch_mode, requireHandle(), nil, &result)

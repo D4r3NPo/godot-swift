@@ -1,29 +1,29 @@
 // Generated ergonomic variable-argument overloads.
 extension ClassDB {
-    public func `class_call_static`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public func `classCallStatic`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_do_method`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `addDoMethod`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`add_do_method`(`object_value`, `method`, arguments: arguments)
+        try self.`addDoMethod`(`object_value`, `method`, arguments: arguments)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_undo_method`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `addUndoMethod`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`add_undo_method`(`object_value`, `method`, arguments: arguments)
+        try self.`addUndoMethod`(`object_value`, `method`, arguments: arguments)
     }
 }
 extension GDScript {
@@ -36,12 +36,12 @@ extension GDScript {
     }
 }
 extension JavaScriptBridge {
-    public func `create_object`<each T: GodotValue>(_ `object_value`: borrowing GodotString, _ values: repeat each T) throws -> GodotVariant {
+    public func `createObject`<each T: GodotValue>(_ `object_value`: borrowing GodotString, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`create_object`(`object_value`, arguments: arguments)
+        return try self.`createObject`(`object_value`, arguments: arguments)
     }
 }
 extension Node {
@@ -54,39 +54,39 @@ extension Node {
     }
 }
 extension Node {
-    public func `rpc_id`<each T: GodotValue>(_ `peer_id`: Int64, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> Godot.Error {
+    public func `rpcId`<each T: GodotValue>(_ `peer_id`: Int64, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> Godot.Error {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`rpc_id`(`peer_id`, `method`, arguments: arguments)
+        return try self.`rpcId`(`peer_id`, `method`, arguments: arguments)
     }
 }
 extension Node {
-    public func `call_deferred_thread_group`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public func `callDeferredThreadGroup`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_deferred_thread_group`(`method`, arguments: arguments)
+        return try self.`callDeferredThreadGroup`(`method`, arguments: arguments)
     }
 }
 extension Node {
-    public func `call_thread_safe`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public func `callThreadSafe`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_thread_safe`(`method`, arguments: arguments)
+        return try self.`callThreadSafe`(`method`, arguments: arguments)
     }
 }
 extension Object {
-    @discardableResult public func `emit_signal`<each T: GodotValue>(_ `signal`: borrowing GodotStringName, _ values: repeat each T) throws -> Godot.Error {
+    @discardableResult public func `emitSignal`<each T: GodotValue>(_ `signal`: borrowing GodotStringName, _ values: repeat each T) throws -> Godot.Error {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`emit_signal`(`signal`, arguments: arguments)
+        return try self.`emitSignal`(`signal`, arguments: arguments)
     }
 }
 extension Object {
@@ -99,39 +99,39 @@ extension Object {
     }
 }
 extension Object {
-    public func `call_deferred`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public func `callDeferred`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_deferred`(`method`, arguments: arguments)
+        return try self.`callDeferred`(`method`, arguments: arguments)
     }
 }
 extension SceneTree {
-    public func `call_group_flags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `callGroupFlags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group_flags`(`flags`, `group`, `method`, arguments: arguments)
+        try self.`callGroupFlags`(`flags`, `group`, `method`, arguments: arguments)
     }
 }
 extension SceneTree {
-    public func `call_group`<each T: GodotValue>(_ `group`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `callGroup`<each T: GodotValue>(_ `group`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group`(`group`, `method`, arguments: arguments)
+        try self.`callGroup`(`group`, `method`, arguments: arguments)
     }
 }
 extension TreeItem {
-    public func `call_recursive`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `callRecursive`<each T: GodotValue>(_ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_recursive`(`method`, arguments: arguments)
+        try self.`callRecursive`(`method`, arguments: arguments)
     }
 }
 extension GodotCallable {
@@ -144,12 +144,12 @@ extension GodotCallable {
     }
 }
 extension GodotCallable {
-    public borrowing func `call_deferred`<each T: GodotValue>(_ values: repeat each T) throws {
+    public borrowing func `callDeferred`<each T: GodotValue>(_ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_deferred`(arguments: arguments)
+        try self.`callDeferred`(arguments: arguments)
     }
 }
 extension GodotCallable {
@@ -162,12 +162,12 @@ extension GodotCallable {
     }
 }
 extension GodotCallable {
-    public borrowing func `rpc_id`<each T: GodotValue>(_ `peer_id`: Int64, _ values: repeat each T) throws {
+    public borrowing func `rpcId`<each T: GodotValue>(_ `peer_id`: Int64, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`rpc_id`(`peer_id`, arguments: arguments)
+        try self.`rpcId`(`peer_id`, arguments: arguments)
     }
 }
 extension GodotCallable {
@@ -189,21 +189,21 @@ extension GodotSignal {
     }
 }
 extension ClassDB {
-    public static func `class_call_static`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public static func `classCallStatic`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try Self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try Self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
 }
 extension JavaScriptBridge {
-    public static func `create_object`<each T: GodotValue>(_ `object_value`: borrowing GodotString, _ values: repeat each T) throws -> GodotVariant {
+    public static func `createObject`<each T: GodotValue>(_ `object_value`: borrowing GodotString, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try Self.`create_object`(`object_value`, arguments: arguments)
+        return try Self.`createObject`(`object_value`, arguments: arguments)
     }
 }
 extension Godot {
@@ -243,12 +243,12 @@ extension Godot {
     }
 }
 extension Godot {
-    public static func `print_rich`<each T: GodotValue>(_ values: repeat each T) {
+    public static func `printRich`<each T: GodotValue>(_ values: repeat each T) {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        Self.`print_rich`(arguments: arguments)
+        Self.`printRich`(arguments: arguments)
     }
 }
 extension Godot {
@@ -288,29 +288,29 @@ extension Godot {
     }
 }
 extension Godot {
-    public static func `print_verbose`<each T: GodotValue>(_ values: repeat each T) {
+    public static func `printVerbose`<each T: GodotValue>(_ values: repeat each T) {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        Self.`print_verbose`(arguments: arguments)
+        Self.`printVerbose`(arguments: arguments)
     }
 }
 extension Godot {
-    public static func `push_error`<each T: GodotValue>(_ values: repeat each T) {
+    public static func `pushError`<each T: GodotValue>(_ values: repeat each T) {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        Self.`push_error`(arguments: arguments)
+        Self.`pushError`(arguments: arguments)
     }
 }
 extension Godot {
-    public static func `push_warning`<each T: GodotValue>(_ values: repeat each T) {
+    public static func `pushWarning`<each T: GodotValue>(_ values: repeat each T) {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        Self.`push_warning`(arguments: arguments)
+        Self.`pushWarning`(arguments: arguments)
     }
 }

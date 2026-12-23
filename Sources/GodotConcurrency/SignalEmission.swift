@@ -40,11 +40,11 @@ enum SignalWaits {
         let continuation: CheckedContinuation<SignalEmissionError?, Never>
 
         @GodotMainActor func disconnect() {
-            guard runtimeABIReady, let source = Godot.instance_from_id(ownerID) else { return }
+            guard runtimeABIReady, let source = Godot.instanceFromId(ownerID) else { return }
             // Only cancellation and shutdown need to recover the callable. Holding
             // a native copy during suspension would mask external disconnection.
             let signalName = GodotStringName(name)
-            let connections = source.get_signal_connection_list(signalName)
+            let connections = source.getSignalConnectionList(signalName)
             let key = GodotVariant(GodotString("callable"))
             for index in 0..<connections.count {
                 guard let entry = try? connections.get(index),
@@ -70,7 +70,7 @@ enum SignalWaits {
             waiter.continuation.resume(returning: .hostUnavailable)
             return
         }
-        let failure: SignalEmissionError = Godot.instance_from_id(waiter.ownerID) == nil
+        let failure: SignalEmissionError = Godot.instanceFromId(waiter.ownerID) == nil
             ? .emitterDestroyed : .disconnected
         waiter.continuation.resume(returning: failure)
     }
@@ -108,7 +108,7 @@ extension Signal {
                         continuation.resume(returning: .unavailable)
                         return
                     }
-                    let ownerID = owner.get_instance_id()
+                    let ownerID = owner.getInstanceId()
                     let signalName = GodotStringName(name)
                     let lifetime = EmissionLifetime(id: id)
                     let callable = GodotCallable(signalLifetime: lifetime) { (values: repeat each T) in
@@ -119,8 +119,8 @@ extension Signal {
                             waiter.continuation.resume(returning: nil)
                         }
                     }
-                    let error = owner.connect(signalName, callable, flags: [.CONNECT_ONE_SHOT])
-                    guard error == .OK else {
+                    let error = owner.connect(signalName, callable, flags: [.connectOneShot])
+                    guard error == .ok else {
                         continuation.resume(returning: .connectionFailed(error))
                         return
                     }

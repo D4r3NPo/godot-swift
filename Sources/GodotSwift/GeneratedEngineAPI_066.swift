@@ -2,7 +2,7 @@
 import CGodot
 extension TileData {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_h = lookupMethod("TileData", "set_flip_h", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_h`(_ `flip_h`: Bool) {
+    @inlinable @inline(__always) public func `setFlipH`(_ `flip_h`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_h` ? UInt8(1) : UInt8(0)
@@ -14,14 +14,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_flip_h = lookupMethod("TileData", "get_flip_h", 36873697)
-    @inlinable @inline(__always) public func `get_flip_h`() -> Bool {
+    @inlinable @inline(__always) public func `getFlipH`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_flip_h, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_flip_v = lookupMethod("TileData", "set_flip_v", 2586408642)
-    @inlinable @inline(__always) public func `set_flip_v`(_ `flip_v`: Bool) {
+    @inlinable @inline(__always) public func `setFlipV`(_ `flip_v`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `flip_v` ? UInt8(1) : UInt8(0)
@@ -33,14 +33,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_flip_v = lookupMethod("TileData", "get_flip_v", 36873697)
-    @inlinable @inline(__always) public func `get_flip_v`() -> Bool {
+    @inlinable @inline(__always) public func `getFlipV`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_flip_v, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_transpose = lookupMethod("TileData", "set_transpose", 2586408642)
-    @inlinable @inline(__always) public func `set_transpose`(_ `transpose`: Bool) {
+    @inlinable @inline(__always) public func `setTranspose`(_ `transpose`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `transpose` ? UInt8(1) : UInt8(0)
@@ -52,14 +52,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_transpose = lookupMethod("TileData", "get_transpose", 36873697)
-    @inlinable @inline(__always) public func `get_transpose`() -> Bool {
+    @inlinable @inline(__always) public func `getTranspose`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_transpose, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_material = lookupMethod("TileData", "set_material", 2757459619)
-    public func `set_material`(_ `material`: Material?) {
+    public func `setMaterial`(_ `material`: Material?) {
         defer { withExtendedLifetime((self, `material`)) { @Sendable in } }
         let __handle0 = `material`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -72,7 +72,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_material = lookupMethod("TileData", "get_material", 5934680)
-    public func `get_material`() -> Material? {
+    public func `getMaterial`() -> Material? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_material, requireHandle(), nil, &nativeResult)
@@ -82,7 +82,7 @@ extension TileData {
         return object as? Material
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_texture_origin = lookupMethod("TileData", "set_texture_origin", 1130785943)
-    @inlinable @inline(__always) public func `set_texture_origin`(_ `texture_origin`: Vector2i) {
+    @inlinable @inline(__always) public func `setTextureOrigin`(_ `texture_origin`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `texture_origin`.withStorage { p0 in
@@ -93,7 +93,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_texture_origin = lookupMethod("TileData", "get_texture_origin", 3690982128)
-    @inlinable @inline(__always) public func `get_texture_origin`() -> Vector2i {
+    @inlinable @inline(__always) public func `getTextureOrigin`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -104,7 +104,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_modulate = lookupMethod("TileData", "set_modulate", 2920490490)
-    @inlinable @inline(__always) public func `set_modulate`(_ `modulate`: Color) {
+    @inlinable @inline(__always) public func `setModulate`(_ `modulate`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `modulate`.withStorage { p0 in
@@ -115,7 +115,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_modulate = lookupMethod("TileData", "get_modulate", 3444240500)
-    @inlinable @inline(__always) public func `get_modulate`() -> Color {
+    @inlinable @inline(__always) public func `getModulate`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -126,7 +126,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_z_index = lookupMethod("TileData", "set_z_index", 1286410249)
-    @inlinable @inline(__always) public func `set_z_index`(_ `z_index`: Int64) {
+    @inlinable @inline(__always) public func `setZIndex`(_ `z_index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `z_index`
@@ -138,14 +138,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_z_index = lookupMethod("TileData", "get_z_index", 3905245786)
-    @inlinable @inline(__always) public func `get_z_index`() -> Int64 {
+    @inlinable @inline(__always) public func `getZIndex`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_z_index, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_y_sort_origin = lookupMethod("TileData", "set_y_sort_origin", 1286410249)
-    @inlinable @inline(__always) public func `set_y_sort_origin`(_ `y_sort_origin`: Int64) {
+    @inlinable @inline(__always) public func `setYSortOrigin`(_ `y_sort_origin`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `y_sort_origin`
@@ -157,14 +157,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_y_sort_origin = lookupMethod("TileData", "get_y_sort_origin", 3905245786)
-    @inlinable @inline(__always) public func `get_y_sort_origin`() -> Int64 {
+    @inlinable @inline(__always) public func `getYSortOrigin`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_y_sort_origin, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_occluder_polygons_count = lookupMethod("TileData", "set_occluder_polygons_count", 3937882851)
-    @inlinable @inline(__always) public func `set_occluder_polygons_count`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
+    @inlinable @inline(__always) public func `setOccluderPolygonsCount`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -181,7 +181,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_occluder_polygons_count = lookupMethod("TileData", "get_occluder_polygons_count", 923996154)
-    @inlinable @inline(__always) public func `get_occluder_polygons_count`(_ `layer_id`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getOccluderPolygonsCount`(_ `layer_id`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer_id`
@@ -195,7 +195,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_add_occluder_polygon = lookupMethod("TileData", "add_occluder_polygon", 1286410249)
-    @inlinable @inline(__always) public func `add_occluder_polygon`(_ `layer_id`: Int64) {
+    @inlinable @inline(__always) public func `addOccluderPolygon`(_ `layer_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -207,7 +207,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_remove_occluder_polygon = lookupMethod("TileData", "remove_occluder_polygon", 3937882851)
-    @inlinable @inline(__always) public func `remove_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
+    @inlinable @inline(__always) public func `removeOccluderPolygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -224,7 +224,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_occluder_polygon = lookupMethod("TileData", "set_occluder_polygon", 164249167)
-    public func `set_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: OccluderPolygon2D?) {
+    public func `setOccluderPolygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: OccluderPolygon2D?) {
         defer { withExtendedLifetime((self, `polygon`)) { @Sendable in } }
         let __handle2 = `polygon`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -245,7 +245,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_occluder_polygon = lookupMethod("TileData", "get_occluder_polygon", 971166743)
-    public func `get_occluder_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
+    public func `getOccluderPolygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `layer_id`
@@ -277,7 +277,7 @@ extension TileData {
         return object as? OccluderPolygon2D
 }
     nonisolated(unsafe) private static let mb_set_occluder = lookupMethod("TileData", "set_occluder", 914399637)
-    public func `set_occluder`(_ `layer_id`: Int64, _ `occluder_polygon`: OccluderPolygon2D?) {
+    public func `setOccluder`(_ `layer_id`: Int64, _ `occluder_polygon`: OccluderPolygon2D?) {
         defer { withExtendedLifetime((self, `occluder_polygon`)) { @Sendable in } }
         let __handle1 = `occluder_polygon`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -295,7 +295,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_occluder = lookupMethod("TileData", "get_occluder", 2377324099)
-    public func `get_occluder`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
+    public func `getOccluder`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> OccluderPolygon2D? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `layer_id`
@@ -324,7 +324,7 @@ extension TileData {
         return object as? OccluderPolygon2D
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_linear_velocity = lookupMethod("TileData", "set_constant_linear_velocity", 163021252)
-    @inlinable @inline(__always) public func `set_constant_linear_velocity`(_ `layer_id`: Int64, _ `velocity`: Vector2) {
+    @inlinable @inline(__always) public func `setConstantLinearVelocity`(_ `layer_id`: Int64, _ `velocity`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -340,7 +340,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_linear_velocity = lookupMethod("TileData", "get_constant_linear_velocity", 2299179447)
-    @inlinable @inline(__always) public func `get_constant_linear_velocity`(_ `layer_id`: Int64) -> Vector2 {
+    @inlinable @inline(__always) public func `getConstantLinearVelocity`(_ `layer_id`: Int64) -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             var a0 = `layer_id`
@@ -355,7 +355,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_constant_angular_velocity = lookupMethod("TileData", "set_constant_angular_velocity", 1602489585)
-    @inlinable @inline(__always) public func `set_constant_angular_velocity`(_ `layer_id`: Int64, _ `velocity`: Double) {
+    @inlinable @inline(__always) public func `setConstantAngularVelocity`(_ `layer_id`: Int64, _ `velocity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -372,7 +372,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_constant_angular_velocity = lookupMethod("TileData", "get_constant_angular_velocity", 2339986948)
-    @inlinable @inline(__always) public func `get_constant_angular_velocity`(_ `layer_id`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getConstantAngularVelocity`(_ `layer_id`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `layer_id`
@@ -386,7 +386,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygons_count = lookupMethod("TileData", "set_collision_polygons_count", 3937882851)
-    @inlinable @inline(__always) public func `set_collision_polygons_count`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
+    @inlinable @inline(__always) public func `setCollisionPolygonsCount`(_ `layer_id`: Int64, _ `polygons_count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -403,7 +403,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_polygons_count = lookupMethod("TileData", "get_collision_polygons_count", 923996154)
-    @inlinable @inline(__always) public func `get_collision_polygons_count`(_ `layer_id`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getCollisionPolygonsCount`(_ `layer_id`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer_id`
@@ -417,7 +417,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_add_collision_polygon = lookupMethod("TileData", "add_collision_polygon", 1286410249)
-    @inlinable @inline(__always) public func `add_collision_polygon`(_ `layer_id`: Int64) {
+    @inlinable @inline(__always) public func `addCollisionPolygon`(_ `layer_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -429,7 +429,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_remove_collision_polygon = lookupMethod("TileData", "remove_collision_polygon", 3937882851)
-    @inlinable @inline(__always) public func `remove_collision_polygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
+    @inlinable @inline(__always) public func `removeCollisionPolygon`(_ `layer_id`: Int64, _ `polygon_index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -446,7 +446,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_collision_polygon_points = lookupMethod("TileData", "set_collision_polygon_points", 3230546541)
-    public func `set_collision_polygon_points`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: borrowing GodotPackedVector2Array) {
+    public func `setCollisionPolygonPoints`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `polygon`: borrowing GodotPackedVector2Array) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -465,7 +465,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_collision_polygon_points = lookupMethod("TileData", "get_collision_polygon_points", 103942801)
-    public func `get_collision_polygon_points`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> GodotPackedVector2Array {
+    public func `getCollisionPolygonPoints`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> GodotPackedVector2Array {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedVector2Array {
             var a0 = `layer_id`
@@ -484,7 +484,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygon_one_way = lookupMethod("TileData", "set_collision_polygon_one_way", 1383440665)
-    @inlinable @inline(__always) public func `set_collision_polygon_one_way`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way`: Bool) {
+    @inlinable @inline(__always) public func `setCollisionPolygonOneWay`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -504,7 +504,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_polygon_one_way = lookupMethod("TileData", "is_collision_polygon_one_way", 2522259332)
-    @inlinable @inline(__always) public func `is_collision_polygon_one_way`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isCollisionPolygonOneWay`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer_id`
@@ -523,7 +523,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_polygon_one_way_margin = lookupMethod("TileData", "set_collision_polygon_one_way_margin", 3506521499)
-    @inlinable @inline(__always) public func `set_collision_polygon_one_way_margin`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way_margin`: Double) {
+    @inlinable @inline(__always) public func `setCollisionPolygonOneWayMargin`(_ `layer_id`: Int64, _ `polygon_index`: Int64, _ `one_way_margin`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -543,7 +543,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_polygon_one_way_margin = lookupMethod("TileData", "get_collision_polygon_one_way_margin", 3085491603)
-    @inlinable @inline(__always) public func `get_collision_polygon_one_way_margin`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getCollisionPolygonOneWayMargin`(_ `layer_id`: Int64, _ `polygon_index`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `layer_id`
@@ -562,7 +562,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain_set = lookupMethod("TileData", "set_terrain_set", 1286410249)
-    @inlinable @inline(__always) public func `set_terrain_set`(_ `terrain_set`: Int64) {
+    @inlinable @inline(__always) public func `setTerrainSet`(_ `terrain_set`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `terrain_set`
@@ -574,14 +574,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain_set = lookupMethod("TileData", "get_terrain_set", 3905245786)
-    @inlinable @inline(__always) public func `get_terrain_set`() -> Int64 {
+    @inlinable @inline(__always) public func `getTerrainSet`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_terrain_set, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain = lookupMethod("TileData", "set_terrain", 1286410249)
-    @inlinable @inline(__always) public func `set_terrain`(_ `terrain`: Int64) {
+    @inlinable @inline(__always) public func `setTerrain`(_ `terrain`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `terrain`
@@ -593,14 +593,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain = lookupMethod("TileData", "get_terrain", 3905245786)
-    @inlinable @inline(__always) public func `get_terrain`() -> Int64 {
+    @inlinable @inline(__always) public func `getTerrain`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_terrain, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_terrain_peering_bit = lookupMethod("TileData", "set_terrain_peering_bit", 1084452308)
-    @inlinable @inline(__always) public func `set_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor, _ `terrain`: Int64) {
+    @inlinable @inline(__always) public func `setTerrainPeeringBit`(_ `peering_bit`: TileSet.CellNeighbor, _ `terrain`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `peering_bit`.rawValue
@@ -617,7 +617,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_terrain_peering_bit = lookupMethod("TileData", "get_terrain_peering_bit", 3831796792)
-    @inlinable @inline(__always) public func `get_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor) -> Int64 {
+    @inlinable @inline(__always) public func `getTerrainPeeringBit`(_ `peering_bit`: TileSet.CellNeighbor) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `peering_bit`.rawValue
@@ -631,7 +631,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_valid_terrain_peering_bit = lookupMethod("TileData", "is_valid_terrain_peering_bit", 845723972)
-    @inlinable @inline(__always) public func `is_valid_terrain_peering_bit`(_ `peering_bit`: TileSet.CellNeighbor) -> Bool {
+    @inlinable @inline(__always) public func `isValidTerrainPeeringBit`(_ `peering_bit`: TileSet.CellNeighbor) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `peering_bit`.rawValue
@@ -645,7 +645,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_navigation_polygon = lookupMethod("TileData", "set_navigation_polygon", 2224691167)
-    public func `set_navigation_polygon`(_ `layer_id`: Int64, _ `navigation_polygon`: NavigationPolygon?) {
+    public func `setNavigationPolygon`(_ `layer_id`: Int64, _ `navigation_polygon`: NavigationPolygon?) {
         defer { withExtendedLifetime((self, `navigation_polygon`)) { @Sendable in } }
         let __handle1 = `navigation_polygon`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -663,7 +663,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_polygon = lookupMethod("TileData", "get_navigation_polygon", 2907127272)
-    public func `get_navigation_polygon`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> NavigationPolygon? {
+    public func `getNavigationPolygon`(_ `layer_id`: Int64, _ `flip_h`: Bool = false, _ `flip_v`: Bool = false, _ `transpose`: Bool = false) -> NavigationPolygon? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `layer_id`
@@ -692,7 +692,7 @@ extension TileData {
         return object as? NavigationPolygon
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_probability = lookupMethod("TileData", "set_probability", 373806689)
-    @inlinable @inline(__always) public func `set_probability`(_ `probability`: Double) {
+    @inlinable @inline(__always) public func `setProbability`(_ `probability`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `probability`
@@ -704,14 +704,14 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_probability = lookupMethod("TileData", "get_probability", 1740695150)
-    @inlinable @inline(__always) public func `get_probability`() -> Double {
+    @inlinable @inline(__always) public func `getProbability`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_probability, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_custom_data = lookupMethod("TileData", "set_custom_data", 402577236)
-    public func `set_custom_data`(_ `layer_name`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
+    public func `setCustomData`(_ `layer_name`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `layer_name`.withStorage { p0 in
@@ -726,7 +726,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_custom_data = lookupMethod("TileData", "get_custom_data", 1868160156)
-    public func `get_custom_data`(_ `layer_name`: borrowing GodotString) -> GodotVariant {
+    public func `getCustomData`(_ `layer_name`: borrowing GodotString) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             return GodotVariant(initializing: { result in
@@ -739,7 +739,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_custom_data = lookupMethod("TileData", "has_custom_data", 3927539163)
-    public func `has_custom_data`(_ `layer_name`: borrowing GodotString) -> Bool {
+    public func `hasCustomData`(_ `layer_name`: borrowing GodotString) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -752,7 +752,7 @@ extension TileData {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_custom_data_by_layer_id = lookupMethod("TileData", "set_custom_data_by_layer_id", 2152698145)
-    public func `set_custom_data_by_layer_id`(_ `layer_id`: Int64, _ `value`: borrowing GodotVariant) {
+    public func `setCustomDataByLayerId`(_ `layer_id`: Int64, _ `value`: borrowing GodotVariant) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer_id`
@@ -768,7 +768,7 @@ extension TileData {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_custom_data_by_layer_id = lookupMethod("TileData", "get_custom_data_by_layer_id", 4227898402)
-    public func `get_custom_data_by_layer_id`(_ `layer_id`: Int64) -> GodotVariant {
+    public func `getCustomDataByLayerId`(_ `layer_id`: Int64) -> GodotVariant {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotVariant {
             var a0 = `layer_id`
@@ -784,7 +784,7 @@ extension TileData {
 }
 extension TileMap {
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("TileMap", "set_navigation_map", 4040184819)
-    public func `set_navigation_map`(_ `layer`: Int64, _ `map`: GodotRID) {
+    public func `setNavigationMap`(_ `layer`: Int64, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -800,7 +800,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("TileMap", "get_navigation_map", 495598643)
-    public func `get_navigation_map`(_ `layer`: Int64) -> GodotRID {
+    public func `getNavigationMap`(_ `layer`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `layer`
@@ -814,7 +814,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_force_update = lookupMethod("TileMap", "force_update", 1025054187)
-    @inlinable @inline(__always) public func `force_update`(_ `layer`: Int64 = -1) {
+    @inlinable @inline(__always) public func `forceUpdate`(_ `layer`: Int64 = -1) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -826,7 +826,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_tileset = lookupMethod("TileMap", "set_tileset", 774531446)
-    public func `set_tileset`(_ `tileset`: TileSet?) {
+    public func `setTileset`(_ `tileset`: TileSet?) {
         defer { withExtendedLifetime((self, `tileset`)) { @Sendable in } }
         let __handle0 = `tileset`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -839,7 +839,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tileset = lookupMethod("TileMap", "get_tileset", 2678226422)
-    public func `get_tileset`() -> TileSet? {
+    public func `getTileset`() -> TileSet? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_tileset, requireHandle(), nil, &nativeResult)
@@ -849,7 +849,7 @@ extension TileMap {
         return object as? TileSet
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_rendering_quadrant_size = lookupMethod("TileMap", "set_rendering_quadrant_size", 1286410249)
-    @inlinable @inline(__always) public func `set_rendering_quadrant_size`(_ `size`: Int64) {
+    @inlinable @inline(__always) public func `setRenderingQuadrantSize`(_ `size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -861,21 +861,21 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rendering_quadrant_size = lookupMethod("TileMap", "get_rendering_quadrant_size", 3905245786)
-    @inlinable @inline(__always) public func `get_rendering_quadrant_size`() -> Int64 {
+    @inlinable @inline(__always) public func `getRenderingQuadrantSize`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_rendering_quadrant_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_layers_count = lookupMethod("TileMap", "get_layers_count", 3905245786)
-    @inlinable @inline(__always) public func `get_layers_count`() -> Int64 {
+    @inlinable @inline(__always) public func `getLayersCount`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_layers_count, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_add_layer = lookupMethod("TileMap", "add_layer", 1286410249)
-    @inlinable @inline(__always) public func `add_layer`(_ `to_position`: Int64) {
+    @inlinable @inline(__always) public func `addLayer`(_ `to_position`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `to_position`
@@ -887,7 +887,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_move_layer = lookupMethod("TileMap", "move_layer", 3937882851)
-    @inlinable @inline(__always) public func `move_layer`(_ `layer`: Int64, _ `to_position`: Int64) {
+    @inlinable @inline(__always) public func `moveLayer`(_ `layer`: Int64, _ `to_position`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -904,7 +904,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_remove_layer = lookupMethod("TileMap", "remove_layer", 1286410249)
-    @inlinable @inline(__always) public func `remove_layer`(_ `layer`: Int64) {
+    @inlinable @inline(__always) public func `removeLayer`(_ `layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -916,7 +916,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_layer_name = lookupMethod("TileMap", "set_layer_name", 501894301)
-    public func `set_layer_name`(_ `layer`: Int64, _ `name`: borrowing GodotString) {
+    public func `setLayerName`(_ `layer`: Int64, _ `name`: borrowing GodotString) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -932,7 +932,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_layer_name = lookupMethod("TileMap", "get_layer_name", 844755477)
-    public func `get_layer_name`(_ `layer`: Int64) -> GodotString {
+    public func `getLayerName`(_ `layer`: Int64) -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             var a0 = `layer`
@@ -946,7 +946,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_enabled = lookupMethod("TileMap", "set_layer_enabled", 300928843)
-    @inlinable @inline(__always) public func `set_layer_enabled`(_ `layer`: Int64, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setLayerEnabled`(_ `layer`: Int64, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -963,7 +963,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_enabled = lookupMethod("TileMap", "is_layer_enabled", 1116898809)
-    @inlinable @inline(__always) public func `is_layer_enabled`(_ `layer`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isLayerEnabled`(_ `layer`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -977,7 +977,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_modulate = lookupMethod("TileMap", "set_layer_modulate", 2878471219)
-    @inlinable @inline(__always) public func `set_layer_modulate`(_ `layer`: Int64, _ `modulate`: Color) {
+    @inlinable @inline(__always) public func `setLayerModulate`(_ `layer`: Int64, _ `modulate`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -993,7 +993,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_modulate = lookupMethod("TileMap", "get_layer_modulate", 3457211756)
-    @inlinable @inline(__always) public func `get_layer_modulate`(_ `layer`: Int64) -> Color {
+    @inlinable @inline(__always) public func `getLayerModulate`(_ `layer`: Int64) -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             var a0 = `layer`
@@ -1008,7 +1008,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_y_sort_enabled = lookupMethod("TileMap", "set_layer_y_sort_enabled", 300928843)
-    @inlinable @inline(__always) public func `set_layer_y_sort_enabled`(_ `layer`: Int64, _ `y_sort_enabled`: Bool) {
+    @inlinable @inline(__always) public func `setLayerYSortEnabled`(_ `layer`: Int64, _ `y_sort_enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1025,7 +1025,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_y_sort_enabled = lookupMethod("TileMap", "is_layer_y_sort_enabled", 1116898809)
-    @inlinable @inline(__always) public func `is_layer_y_sort_enabled`(_ `layer`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isLayerYSortEnabled`(_ `layer`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -1039,7 +1039,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_y_sort_origin = lookupMethod("TileMap", "set_layer_y_sort_origin", 3937882851)
-    @inlinable @inline(__always) public func `set_layer_y_sort_origin`(_ `layer`: Int64, _ `y_sort_origin`: Int64) {
+    @inlinable @inline(__always) public func `setLayerYSortOrigin`(_ `layer`: Int64, _ `y_sort_origin`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1056,7 +1056,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_y_sort_origin = lookupMethod("TileMap", "get_layer_y_sort_origin", 923996154)
-    @inlinable @inline(__always) public func `get_layer_y_sort_origin`(_ `layer`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getLayerYSortOrigin`(_ `layer`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer`
@@ -1070,7 +1070,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_z_index = lookupMethod("TileMap", "set_layer_z_index", 3937882851)
-    @inlinable @inline(__always) public func `set_layer_z_index`(_ `layer`: Int64, _ `z_index`: Int64) {
+    @inlinable @inline(__always) public func `setLayerZIndex`(_ `layer`: Int64, _ `z_index`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1087,7 +1087,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_layer_z_index = lookupMethod("TileMap", "get_layer_z_index", 923996154)
-    @inlinable @inline(__always) public func `get_layer_z_index`(_ `layer`: Int64) -> Int64 {
+    @inlinable @inline(__always) public func `getLayerZIndex`(_ `layer`: Int64) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer`
@@ -1101,7 +1101,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_layer_navigation_enabled = lookupMethod("TileMap", "set_layer_navigation_enabled", 300928843)
-    @inlinable @inline(__always) public func `set_layer_navigation_enabled`(_ `layer`: Int64, _ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setLayerNavigationEnabled`(_ `layer`: Int64, _ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1118,7 +1118,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_layer_navigation_enabled = lookupMethod("TileMap", "is_layer_navigation_enabled", 1116898809)
-    @inlinable @inline(__always) public func `is_layer_navigation_enabled`(_ `layer`: Int64) -> Bool {
+    @inlinable @inline(__always) public func `isLayerNavigationEnabled`(_ `layer`: Int64) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -1132,7 +1132,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_layer_navigation_map = lookupMethod("TileMap", "set_layer_navigation_map", 4040184819)
-    public func `set_layer_navigation_map`(_ `layer`: Int64, _ `map`: GodotRID) {
+    public func `setLayerNavigationMap`(_ `layer`: Int64, _ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1148,7 +1148,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_layer_navigation_map = lookupMethod("TileMap", "get_layer_navigation_map", 495598643)
-    public func `get_layer_navigation_map`(_ `layer`: Int64) -> GodotRID {
+    public func `getLayerNavigationMap`(_ `layer`: Int64) -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             var a0 = `layer`
@@ -1162,7 +1162,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_animatable = lookupMethod("TileMap", "set_collision_animatable", 2586408642)
-    @inlinable @inline(__always) public func `set_collision_animatable`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCollisionAnimatable`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1174,14 +1174,14 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_animatable = lookupMethod("TileMap", "is_collision_animatable", 36873697)
-    @inlinable @inline(__always) public func `is_collision_animatable`() -> Bool {
+    @inlinable @inline(__always) public func `isCollisionAnimatable`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_collision_animatable, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_visibility_mode = lookupMethod("TileMap", "set_collision_visibility_mode", 3193440636)
-    @inlinable @inline(__always) public func `set_collision_visibility_mode`(_ `collision_visibility_mode`: TileMap.VisibilityMode) {
+    @inlinable @inline(__always) public func `setCollisionVisibilityMode`(_ `collision_visibility_mode`: TileMap.VisibilityMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `collision_visibility_mode`.rawValue
@@ -1193,14 +1193,14 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_visibility_mode = lookupMethod("TileMap", "get_collision_visibility_mode", 1697018252)
-    @inlinable @inline(__always) public func `get_collision_visibility_mode`() -> TileMap.VisibilityMode {
+    @inlinable @inline(__always) public func `getCollisionVisibilityMode`() -> TileMap.VisibilityMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_collision_visibility_mode, requireHandle(), nil, &result)
         return TileMap.VisibilityMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_visibility_mode = lookupMethod("TileMap", "set_navigation_visibility_mode", 3193440636)
-    @inlinable @inline(__always) public func `set_navigation_visibility_mode`(_ `navigation_visibility_mode`: TileMap.VisibilityMode) {
+    @inlinable @inline(__always) public func `setNavigationVisibilityMode`(_ `navigation_visibility_mode`: TileMap.VisibilityMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `navigation_visibility_mode`.rawValue
@@ -1212,14 +1212,14 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_visibility_mode = lookupMethod("TileMap", "get_navigation_visibility_mode", 1697018252)
-    @inlinable @inline(__always) public func `get_navigation_visibility_mode`() -> TileMap.VisibilityMode {
+    @inlinable @inline(__always) public func `getNavigationVisibilityMode`() -> TileMap.VisibilityMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_navigation_visibility_mode, requireHandle(), nil, &result)
         return TileMap.VisibilityMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMap", "set_cell", 966713560)
-    @inlinable @inline(__always) public func `set_cell`(_ `layer`: Int64, _ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
+    @inlinable @inline(__always) public func `setCell`(_ `layer`: Int64, _ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1243,7 +1243,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_erase_cell = lookupMethod("TileMap", "erase_cell", 2311374912)
-    @inlinable @inline(__always) public func `erase_cell`(_ `layer`: Int64, _ `coords`: Vector2i) {
+    @inlinable @inline(__always) public func `eraseCell`(_ `layer`: Int64, _ `coords`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1259,7 +1259,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMap", "get_cell_source_id", 551761942)
-    @inlinable @inline(__always) public func `get_cell_source_id`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
+    @inlinable @inline(__always) public func `getCellSourceId`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer`
@@ -1280,7 +1280,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMap", "get_cell_atlas_coords", 1869815066)
-    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Vector2i {
+    @inlinable @inline(__always) public func `getCellAtlasCoords`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             var a0 = `layer`
@@ -1302,7 +1302,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMap", "get_cell_alternative_tile", 551761942)
-    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
+    @inlinable @inline(__always) public func `getCellAlternativeTile`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var a0 = `layer`
@@ -1323,7 +1323,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_cell_tile_data = lookupMethod("TileMap", "get_cell_tile_data", 2849631287)
-    public func `get_cell_tile_data`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> TileData? {
+    public func `getCellTileData`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> TileData? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `layer`
@@ -1347,7 +1347,7 @@ extension TileMap {
         return object as? TileData
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_h = lookupMethod("TileMap", "is_cell_flipped_h", 2908343862)
-    @inlinable @inline(__always) public func `is_cell_flipped_h`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+    @inlinable @inline(__always) public func `isCellFlippedH`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -1368,7 +1368,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_v = lookupMethod("TileMap", "is_cell_flipped_v", 2908343862)
-    @inlinable @inline(__always) public func `is_cell_flipped_v`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+    @inlinable @inline(__always) public func `isCellFlippedV`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -1389,7 +1389,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_transposed = lookupMethod("TileMap", "is_cell_transposed", 2908343862)
-    @inlinable @inline(__always) public func `is_cell_transposed`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
+    @inlinable @inline(__always) public func `isCellTransposed`(_ `layer`: Int64, _ `coords`: Vector2i, _ `use_proxies`: Bool = false) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var a0 = `layer`
@@ -1410,7 +1410,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_coords_for_body_rid = lookupMethod("TileMap", "get_coords_for_body_rid", 291584212)
-    public func `get_coords_for_body_rid`(_ `body`: GodotRID) -> Vector2i {
+    public func `getCoordsForBodyRid`(_ `body`: GodotRID) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1424,7 +1424,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_layer_for_body_rid = lookupMethod("TileMap", "get_layer_for_body_rid", 3917799429)
-    public func `get_layer_for_body_rid`(_ `body`: GodotRID) -> Int64 {
+    public func `getLayerForBodyRid`(_ `body`: GodotRID) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1437,7 +1437,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_pattern = lookupMethod("TileMap", "get_pattern", 2833570986)
-    public func `get_pattern`(_ `layer`: Int64, _ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
+    public func `getPattern`(_ `layer`: Int64, _ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var a0 = `layer`
@@ -1459,7 +1459,7 @@ extension TileMap {
         return object as? TileMapPattern
 }
     nonisolated(unsafe) private static let mb_map_pattern = lookupMethod("TileMap", "map_pattern", 1864516957)
-    public func `map_pattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
+    public func `mapPattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
         defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
         let __handle2 = `pattern`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
@@ -1481,7 +1481,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_pattern = lookupMethod("TileMap", "set_pattern", 1195853946)
-    public func `set_pattern`(_ `layer`: Int64, _ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
+    public func `setPattern`(_ `layer`: Int64, _ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
         defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
         let __handle2 = `pattern`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1501,7 +1501,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_cells_terrain_connect = lookupMethod("TileMap", "set_cells_terrain_connect", 3578627656)
-    public func `set_cells_terrain_connect`(_ `layer`: Int64, _ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+    public func `setCellsTerrainConnect`(_ `layer`: Int64, _ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1526,7 +1526,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_cells_terrain_path = lookupMethod("TileMap", "set_cells_terrain_path", 3578627656)
-    public func `set_cells_terrain_path`(_ `layer`: Int64, _ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+    public func `setCellsTerrainPath`(_ `layer`: Int64, _ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1551,12 +1551,12 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_fix_invalid_tiles = lookupMethod("TileMap", "fix_invalid_tiles", 3218959716)
-    @inlinable @inline(__always) public func `fix_invalid_tiles`() {
+    @inlinable @inline(__always) public func `fixInvalidTiles`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_fix_invalid_tiles, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_clear_layer = lookupMethod("TileMap", "clear_layer", 1286410249)
-    @inlinable @inline(__always) public func `clear_layer`(_ `layer`: Int64) {
+    @inlinable @inline(__always) public func `clearLayer`(_ `layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1573,12 +1573,12 @@ extension TileMap {
         api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_update_internals = lookupMethod("TileMap", "update_internals", 3218959716)
-    @inlinable @inline(__always) public func `update_internals`() {
+    @inlinable @inline(__always) public func `updateInternals`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_update_internals, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_notify_runtime_tile_data_update = lookupMethod("TileMap", "notify_runtime_tile_data_update", 1025054187)
-    @inlinable @inline(__always) public func `notify_runtime_tile_data_update`(_ `layer`: Int64 = -1) {
+    @inlinable @inline(__always) public func `notifyRuntimeTileDataUpdate`(_ `layer`: Int64 = -1) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -1590,7 +1590,7 @@ extension TileMap {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_surrounding_cells = lookupMethod("TileMap", "get_surrounding_cells", 2673526557)
-    public func `get_surrounding_cells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
+    public func `getSurroundingCells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             return GodotArrayOf<Vector2i>(initializing: { result in
@@ -1603,7 +1603,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMap", "get_used_cells", 663333327)
-    public func `get_used_cells`(_ `layer`: Int64) -> GodotArrayOf<Vector2i> {
+    public func `getUsedCells`(_ `layer`: Int64) -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             var a0 = `layer`
@@ -1617,7 +1617,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_used_cells_by_id = lookupMethod("TileMap", "get_used_cells_by_id", 2931012785)
-    public func `get_used_cells_by_id`(_ `layer`: Int64, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
+    public func `getUsedCellsById`(_ `layer`: Int64, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             var a0 = `layer`
@@ -1641,7 +1641,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_used_rect = lookupMethod("TileMap", "get_used_rect", 410525958)
-    @inlinable @inline(__always) public func `get_used_rect`() -> Rect2i {
+    @inlinable @inline(__always) public func `getUsedRect`() -> Rect2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
             return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
@@ -1652,7 +1652,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_map_to_local = lookupMethod("TileMap", "map_to_local", 108438297)
-    @inlinable @inline(__always) public func `map_to_local`(_ `map_position`: Vector2i) -> Vector2 {
+    @inlinable @inline(__always) public func `mapToLocal`(_ `map_position`: Vector2i) -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -1666,7 +1666,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_local_to_map = lookupMethod("TileMap", "local_to_map", 837806996)
-    @inlinable @inline(__always) public func `local_to_map`(_ `local_position`: Vector2) -> Vector2i {
+    @inlinable @inline(__always) public func `localToMap`(_ `local_position`: Vector2) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1680,7 +1680,7 @@ extension TileMap {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_neighbor_cell = lookupMethod("TileMap", "get_neighbor_cell", 986575103)
-    @inlinable @inline(__always) public func `get_neighbor_cell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
+    @inlinable @inline(__always) public func `getNeighborCell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             var a1 = `neighbor`.rawValue
@@ -1701,7 +1701,7 @@ extension TileMap {
 }
 extension TileMapLayer {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMapLayer", "set_cell", 2428518503)
-    @inlinable @inline(__always) public func `set_cell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
+    @inlinable @inline(__always) public func `setCell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = 0) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `source_id`
@@ -1722,7 +1722,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_erase_cell = lookupMethod("TileMapLayer", "erase_cell", 1130785943)
-    @inlinable @inline(__always) public func `erase_cell`(_ `coords`: Vector2i) {
+    @inlinable @inline(__always) public func `eraseCell`(_ `coords`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `coords`.withStorage { p0 in
@@ -1733,7 +1733,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_fix_invalid_tiles = lookupMethod("TileMapLayer", "fix_invalid_tiles", 3218959716)
-    @inlinable @inline(__always) public func `fix_invalid_tiles`() {
+    @inlinable @inline(__always) public func `fixInvalidTiles`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_fix_invalid_tiles, requireHandle(), nil, nil)
 }
@@ -1743,7 +1743,7 @@ extension TileMapLayer {
         api.object_method_bind_ptrcall!(Self.mb_clear, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMapLayer", "get_cell_source_id", 2485466453)
-    @inlinable @inline(__always) public func `get_cell_source_id`(_ `coords`: Vector2i) -> Int64 {
+    @inlinable @inline(__always) public func `getCellSourceId`(_ `coords`: Vector2i) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1756,7 +1756,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMapLayer", "get_cell_atlas_coords", 3050897911)
-    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `coords`: Vector2i) -> Vector2i {
+    @inlinable @inline(__always) public func `getCellAtlasCoords`(_ `coords`: Vector2i) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1770,7 +1770,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMapLayer", "get_cell_alternative_tile", 2485466453)
-    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `coords`: Vector2i) -> Int64 {
+    @inlinable @inline(__always) public func `getCellAlternativeTile`(_ `coords`: Vector2i) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -1783,7 +1783,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_cell_tile_data = lookupMethod("TileMapLayer", "get_cell_tile_data", 205084707)
-    public func `get_cell_tile_data`(_ `coords`: Vector2i) -> TileData? {
+    public func `getCellTileData`(_ `coords`: Vector2i) -> TileData? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1799,7 +1799,7 @@ extension TileMapLayer {
         return object as? TileData
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_h = lookupMethod("TileMapLayer", "is_cell_flipped_h", 3900751641)
-    @inlinable @inline(__always) public func `is_cell_flipped_h`(_ `coords`: Vector2i) -> Bool {
+    @inlinable @inline(__always) public func `isCellFlippedH`(_ `coords`: Vector2i) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1812,7 +1812,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_flipped_v = lookupMethod("TileMapLayer", "is_cell_flipped_v", 3900751641)
-    @inlinable @inline(__always) public func `is_cell_flipped_v`(_ `coords`: Vector2i) -> Bool {
+    @inlinable @inline(__always) public func `isCellFlippedV`(_ `coords`: Vector2i) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1825,7 +1825,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_cell_transposed = lookupMethod("TileMapLayer", "is_cell_transposed", 3900751641)
-    @inlinable @inline(__always) public func `is_cell_transposed`(_ `coords`: Vector2i) -> Bool {
+    @inlinable @inline(__always) public func `isCellTransposed`(_ `coords`: Vector2i) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1838,7 +1838,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMapLayer", "get_used_cells", 3995934104)
-    public func `get_used_cells`() -> GodotArrayOf<Vector2i> {
+    public func `getUsedCells`() -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             return GodotArrayOf<Vector2i>(initializing: { result in
@@ -1848,7 +1848,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_used_cells_by_id = lookupMethod("TileMapLayer", "get_used_cells_by_id", 4175304538)
-    public func `get_used_cells_by_id`(_ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
+    public func `getUsedCellsById`(_ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             var a0 = `source_id`
@@ -1869,7 +1869,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_used_rect = lookupMethod("TileMapLayer", "get_used_rect", 410525958)
-    @inlinable @inline(__always) public func `get_used_rect`() -> Rect2i {
+    @inlinable @inline(__always) public func `getUsedRect`() -> Rect2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Rect2i {
             return withUnsafeTemporaryAllocation(of: Rect2i.self, capacity: 1) { result in
@@ -1880,7 +1880,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_pattern = lookupMethod("TileMapLayer", "get_pattern", 3820813253)
-    public func `get_pattern`(_ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
+    public func `getPattern`(_ `coords_array`: borrowing GodotArrayOf<Vector2i>) -> TileMapPattern? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> UnsafeMutableRawPointer? {
             var nativeResult: UnsafeMutableRawPointer? = nil
@@ -1897,7 +1897,7 @@ extension TileMapLayer {
         return object as? TileMapPattern
 }
     nonisolated(unsafe) private static let mb_set_pattern = lookupMethod("TileMapLayer", "set_pattern", 1491151770)
-    public func `set_pattern`(_ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
+    public func `setPattern`(_ `position`: Vector2i, _ `pattern`: TileMapPattern?) {
         defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
         let __handle1 = `pattern`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1914,7 +1914,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_cells_terrain_connect = lookupMethod("TileMapLayer", "set_cells_terrain_connect", 748968311)
-    public func `set_cells_terrain_connect`(_ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+    public func `setCellsTerrainConnect`(_ `cells`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `terrain_set`
@@ -1936,7 +1936,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_cells_terrain_path = lookupMethod("TileMapLayer", "set_cells_terrain_path", 748968311)
-    public func `set_cells_terrain_path`(_ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
+    public func `setCellsTerrainPath`(_ `path`: borrowing GodotArrayOf<Vector2i>, _ `terrain_set`: Int64, _ `terrain`: Int64, _ `ignore_empty_terrains`: Bool = true) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `terrain_set`
@@ -1958,7 +1958,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_has_body_rid = lookupMethod("TileMapLayer", "has_body_rid", 4155700596)
-    public func `has_body_rid`(_ `body`: GodotRID) -> Bool {
+    public func `hasBodyRid`(_ `body`: GodotRID) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -1971,7 +1971,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_coords_for_body_rid = lookupMethod("TileMapLayer", "get_coords_for_body_rid", 733700038)
-    public func `get_coords_for_body_rid`(_ `body`: GodotRID) -> Vector2i {
+    public func `getCoordsForBodyRid`(_ `body`: GodotRID) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -1985,17 +1985,17 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_update_internals = lookupMethod("TileMapLayer", "update_internals", 3218959716)
-    @inlinable @inline(__always) public func `update_internals`() {
+    @inlinable @inline(__always) public func `updateInternals`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_update_internals, requireHandle(), nil, nil)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_notify_runtime_tile_data_update = lookupMethod("TileMapLayer", "notify_runtime_tile_data_update", 3218959716)
-    @inlinable @inline(__always) public func `notify_runtime_tile_data_update`() {
+    @inlinable @inline(__always) public func `notifyRuntimeTileDataUpdate`() {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         api.object_method_bind_ptrcall!(Self.mb_notify_runtime_tile_data_update, requireHandle(), nil, nil)
 }
     nonisolated(unsafe) private static let mb_map_pattern = lookupMethod("TileMapLayer", "map_pattern", 1864516957)
-    public func `map_pattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
+    public func `mapPattern`(_ `position_in_tilemap`: Vector2i, _ `coords_in_pattern`: Vector2i, _ `pattern`: TileMapPattern?) -> Vector2i {
         defer { withExtendedLifetime((self, `pattern`)) { @Sendable in } }
         let __handle2 = `pattern`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
@@ -2017,7 +2017,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_surrounding_cells = lookupMethod("TileMapLayer", "get_surrounding_cells", 2673526557)
-    public func `get_surrounding_cells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
+    public func `getSurroundingCells`(_ `coords`: Vector2i) -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             return GodotArrayOf<Vector2i>(initializing: { result in
@@ -2030,7 +2030,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_neighbor_cell = lookupMethod("TileMapLayer", "get_neighbor_cell", 986575103)
-    @inlinable @inline(__always) public func `get_neighbor_cell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
+    @inlinable @inline(__always) public func `getNeighborCell`(_ `coords`: Vector2i, _ `neighbor`: TileSet.CellNeighbor) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             var a1 = `neighbor`.rawValue
@@ -2049,7 +2049,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_map_to_local = lookupMethod("TileMapLayer", "map_to_local", 108438297)
-    @inlinable @inline(__always) public func `map_to_local`(_ `map_position`: Vector2i) -> Vector2 {
+    @inlinable @inline(__always) public func `mapToLocal`(_ `map_position`: Vector2i) -> Vector2 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2 {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -2063,7 +2063,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_local_to_map = lookupMethod("TileMapLayer", "local_to_map", 837806996)
-    @inlinable @inline(__always) public func `local_to_map`(_ `local_position`: Vector2) -> Vector2i {
+    @inlinable @inline(__always) public func `localToMap`(_ `local_position`: Vector2) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -2077,7 +2077,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_set_tile_map_data_from_array = lookupMethod("TileMapLayer", "set_tile_map_data_from_array", 2971499966)
-    public func `set_tile_map_data_from_array`(_ `tile_map_layer_data`: borrowing GodotPackedByteArray) {
+    public func `setTileMapDataFromArray`(_ `tile_map_layer_data`: borrowing GodotPackedByteArray) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `tile_map_layer_data`.withStorage { p0 in
@@ -2088,7 +2088,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tile_map_data_as_array = lookupMethod("TileMapLayer", "get_tile_map_data_as_array", 2362200018)
-    public func `get_tile_map_data_as_array`() -> GodotPackedByteArray {
+    public func `getTileMapDataAsArray`() -> GodotPackedByteArray {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotPackedByteArray {
             return GodotPackedByteArray(initializing: { result in
@@ -2098,7 +2098,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_enabled = lookupMethod("TileMapLayer", "set_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2110,14 +2110,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_enabled = lookupMethod("TileMapLayer", "is_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_tile_set = lookupMethod("TileMapLayer", "set_tile_set", 774531446)
-    public func `set_tile_set`(_ `tile_set`: TileSet?) {
+    public func `setTileSet`(_ `tile_set`: TileSet?) {
         defer { withExtendedLifetime((self, `tile_set`)) { @Sendable in } }
         let __handle0 = `tile_set`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -2130,7 +2130,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_tile_set = lookupMethod("TileMapLayer", "get_tile_set", 2678226422)
-    public func `get_tile_set`() -> TileSet? {
+    public func `getTileSet`() -> TileSet? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_tile_set, requireHandle(), nil, &nativeResult)
@@ -2140,7 +2140,7 @@ extension TileMapLayer {
         return object as? TileSet
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_y_sort_origin = lookupMethod("TileMapLayer", "set_y_sort_origin", 1286410249)
-    @inlinable @inline(__always) public func `set_y_sort_origin`(_ `y_sort_origin`: Int64) {
+    @inlinable @inline(__always) public func `setYSortOrigin`(_ `y_sort_origin`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `y_sort_origin`
@@ -2152,14 +2152,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_y_sort_origin = lookupMethod("TileMapLayer", "get_y_sort_origin", 3905245786)
-    @inlinable @inline(__always) public func `get_y_sort_origin`() -> Int64 {
+    @inlinable @inline(__always) public func `getYSortOrigin`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_y_sort_origin, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_x_draw_order_reversed = lookupMethod("TileMapLayer", "set_x_draw_order_reversed", 2586408642)
-    @inlinable @inline(__always) public func `set_x_draw_order_reversed`(_ `x_draw_order_reversed`: Bool) {
+    @inlinable @inline(__always) public func `setXDrawOrderReversed`(_ `x_draw_order_reversed`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `x_draw_order_reversed` ? UInt8(1) : UInt8(0)
@@ -2171,14 +2171,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_x_draw_order_reversed = lookupMethod("TileMapLayer", "is_x_draw_order_reversed", 36873697)
-    @inlinable @inline(__always) public func `is_x_draw_order_reversed`() -> Bool {
+    @inlinable @inline(__always) public func `isXDrawOrderReversed`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_x_draw_order_reversed, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_rendering_quadrant_size = lookupMethod("TileMapLayer", "set_rendering_quadrant_size", 1286410249)
-    @inlinable @inline(__always) public func `set_rendering_quadrant_size`(_ `size`: Int64) {
+    @inlinable @inline(__always) public func `setRenderingQuadrantSize`(_ `size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -2190,14 +2190,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_rendering_quadrant_size = lookupMethod("TileMapLayer", "get_rendering_quadrant_size", 3905245786)
-    @inlinable @inline(__always) public func `get_rendering_quadrant_size`() -> Int64 {
+    @inlinable @inline(__always) public func `getRenderingQuadrantSize`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_rendering_quadrant_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_enabled = lookupMethod("TileMapLayer", "set_collision_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_collision_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setCollisionEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2209,14 +2209,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_collision_enabled = lookupMethod("TileMapLayer", "is_collision_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_collision_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isCollisionEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_collision_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_use_kinematic_bodies = lookupMethod("TileMapLayer", "set_use_kinematic_bodies", 2586408642)
-    @inlinable @inline(__always) public func `set_use_kinematic_bodies`(_ `use_kinematic_bodies`: Bool) {
+    @inlinable @inline(__always) public func `setUseKinematicBodies`(_ `use_kinematic_bodies`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `use_kinematic_bodies` ? UInt8(1) : UInt8(0)
@@ -2228,14 +2228,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_using_kinematic_bodies = lookupMethod("TileMapLayer", "is_using_kinematic_bodies", 36873697)
-    @inlinable @inline(__always) public func `is_using_kinematic_bodies`() -> Bool {
+    @inlinable @inline(__always) public func `isUsingKinematicBodies`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_using_kinematic_bodies, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_collision_visibility_mode = lookupMethod("TileMapLayer", "set_collision_visibility_mode", 3508099847)
-    @inlinable @inline(__always) public func `set_collision_visibility_mode`(_ `visibility_mode`: TileMapLayer.DebugVisibilityMode) {
+    @inlinable @inline(__always) public func `setCollisionVisibilityMode`(_ `visibility_mode`: TileMapLayer.DebugVisibilityMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `visibility_mode`.rawValue
@@ -2247,14 +2247,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_collision_visibility_mode = lookupMethod("TileMapLayer", "get_collision_visibility_mode", 338220793)
-    @inlinable @inline(__always) public func `get_collision_visibility_mode`() -> TileMapLayer.DebugVisibilityMode {
+    @inlinable @inline(__always) public func `getCollisionVisibilityMode`() -> TileMapLayer.DebugVisibilityMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_collision_visibility_mode, requireHandle(), nil, &result)
         return TileMapLayer.DebugVisibilityMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_physics_quadrant_size = lookupMethod("TileMapLayer", "set_physics_quadrant_size", 1286410249)
-    @inlinable @inline(__always) public func `set_physics_quadrant_size`(_ `size`: Int64) {
+    @inlinable @inline(__always) public func `setPhysicsQuadrantSize`(_ `size`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -2266,14 +2266,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_physics_quadrant_size = lookupMethod("TileMapLayer", "get_physics_quadrant_size", 3905245786)
-    @inlinable @inline(__always) public func `get_physics_quadrant_size`() -> Int64 {
+    @inlinable @inline(__always) public func `getPhysicsQuadrantSize`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_physics_quadrant_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_occlusion_enabled = lookupMethod("TileMapLayer", "set_occlusion_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_occlusion_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setOcclusionEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2285,14 +2285,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_occlusion_enabled = lookupMethod("TileMapLayer", "is_occlusion_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_occlusion_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isOcclusionEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_occlusion_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_enabled = lookupMethod("TileMapLayer", "set_navigation_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_navigation_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setNavigationEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -2304,14 +2304,14 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_navigation_enabled = lookupMethod("TileMapLayer", "is_navigation_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_navigation_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isNavigationEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_navigation_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_set_navigation_map = lookupMethod("TileMapLayer", "set_navigation_map", 2722037293)
-    public func `set_navigation_map`(_ `map`: GodotRID) {
+    public func `setNavigationMap`(_ `map`: GodotRID) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `map`.withStorage { p0 in
@@ -2322,7 +2322,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_navigation_map = lookupMethod("TileMapLayer", "get_navigation_map", 2944877500)
-    public func `get_navigation_map`() -> GodotRID {
+    public func `getNavigationMap`() -> GodotRID {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotRID {
             return GodotRID(initializing: { result in
@@ -2332,7 +2332,7 @@ extension TileMapLayer {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_navigation_visibility_mode = lookupMethod("TileMapLayer", "set_navigation_visibility_mode", 3508099847)
-    @inlinable @inline(__always) public func `set_navigation_visibility_mode`(_ `show_navigation`: TileMapLayer.DebugVisibilityMode) {
+    @inlinable @inline(__always) public func `setNavigationVisibilityMode`(_ `show_navigation`: TileMapLayer.DebugVisibilityMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `show_navigation`.rawValue
@@ -2344,7 +2344,7 @@ extension TileMapLayer {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_navigation_visibility_mode = lookupMethod("TileMapLayer", "get_navigation_visibility_mode", 338220793)
-    @inlinable @inline(__always) public func `get_navigation_visibility_mode`() -> TileMapLayer.DebugVisibilityMode {
+    @inlinable @inline(__always) public func `getNavigationVisibilityMode`() -> TileMapLayer.DebugVisibilityMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_navigation_visibility_mode, requireHandle(), nil, &result)
@@ -2353,7 +2353,7 @@ extension TileMapLayer {
 }
 extension TileMapPattern {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cell = lookupMethod("TileMapPattern", "set_cell", 2224802556)
-    @inlinable @inline(__always) public func `set_cell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) {
+    @inlinable @inline(__always) public func `setCell`(_ `coords`: Vector2i, _ `source_id`: Int64 = -1, _ `atlas_coords`: Vector2i = Vector2i(-1, -1), _ `alternative_tile`: Int64 = -1) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `source_id`
@@ -2374,7 +2374,7 @@ extension TileMapPattern {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_cell = lookupMethod("TileMapPattern", "has_cell", 3900751641)
-    @inlinable @inline(__always) public func `has_cell`(_ `coords`: Vector2i) -> Bool {
+    @inlinable @inline(__always) public func `hasCell`(_ `coords`: Vector2i) -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Bool {
             var result: UInt8 = 0
@@ -2387,7 +2387,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_remove_cell = lookupMethod("TileMapPattern", "remove_cell", 4153096796)
-    @inlinable @inline(__always) public func `remove_cell`(_ `coords`: Vector2i, _ `update_size`: Bool) {
+    @inlinable @inline(__always) public func `removeCell`(_ `coords`: Vector2i, _ `update_size`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a1 = `update_size` ? UInt8(1) : UInt8(0)
@@ -2403,7 +2403,7 @@ extension TileMapPattern {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_source_id = lookupMethod("TileMapPattern", "get_cell_source_id", 2485466453)
-    @inlinable @inline(__always) public func `get_cell_source_id`(_ `coords`: Vector2i) -> Int64 {
+    @inlinable @inline(__always) public func `getCellSourceId`(_ `coords`: Vector2i) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -2416,7 +2416,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_atlas_coords = lookupMethod("TileMapPattern", "get_cell_atlas_coords", 3050897911)
-    @inlinable @inline(__always) public func `get_cell_atlas_coords`(_ `coords`: Vector2i) -> Vector2i {
+    @inlinable @inline(__always) public func `getCellAtlasCoords`(_ `coords`: Vector2i) -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -2430,7 +2430,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cell_alternative_tile = lookupMethod("TileMapPattern", "get_cell_alternative_tile", 2485466453)
-    @inlinable @inline(__always) public func `get_cell_alternative_tile`(_ `coords`: Vector2i) -> Int64 {
+    @inlinable @inline(__always) public func `getCellAlternativeTile`(_ `coords`: Vector2i) -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Int64 {
             var result: Int64 = 0
@@ -2443,7 +2443,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_used_cells = lookupMethod("TileMapPattern", "get_used_cells", 3995934104)
-    public func `get_used_cells`() -> GodotArrayOf<Vector2i> {
+    public func `getUsedCells`() -> GodotArrayOf<Vector2i> {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotArrayOf<Vector2i> {
             return GodotArrayOf<Vector2i>(initializing: { result in
@@ -2453,7 +2453,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_size = lookupMethod("TileMapPattern", "get_size", 3690982128)
-    @inlinable @inline(__always) public func `get_size`() -> Vector2i {
+    @inlinable @inline(__always) public func `getSize`() -> Vector2i {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector2i {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -2464,7 +2464,7 @@ extension TileMapPattern {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_size = lookupMethod("TileMapPattern", "set_size", 1130785943)
-    @inlinable @inline(__always) public func `set_size`(_ `size`: Vector2i) {
+    @inlinable @inline(__always) public func `setSize`(_ `size`: Vector2i) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `size`.withStorage { p0 in
@@ -2475,7 +2475,7 @@ extension TileMapPattern {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_empty = lookupMethod("TileMapPattern", "is_empty", 36873697)
-    @inlinable @inline(__always) public func `is_empty`() -> Bool {
+    @inlinable @inline(__always) public func `isEmpty`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_empty, requireHandle(), nil, &result)

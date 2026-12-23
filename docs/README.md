@@ -8,6 +8,13 @@ for building and tests.
 
 ## API conventions
 
+Swift constants and enum values use camelCase, including `Vector2.up`,
+`Node.notificationReady` and `.connectOneShot`.
+Methods, properties and signals also use camelCase, such as `queueRedraw()`,
+`collisionMask` and `treeExiting`. Virtual overrides keep their leading
+underscore, as in `_physicsProcess(_:)`. Use the original Godot names in
+dynamic lookups, such as `StringName("queue_redraw")`.
+
 Use `import Godot` for the binding and its macros. Collections are `Godot.Array<Variant>` for
 heterogeneous values and `Godot.Array<T>` for typed values (for example,
 `Godot.Array<Node>`). Swift collections remain `[T]` or `Swift.Array<T>`.
@@ -20,21 +27,21 @@ Native names use `StringName`; native strings use `Godot.String`, while Swift
 strings use `Swift.String`. Packed arrays use names such as `PackedByteArray` and `PackedVector3Array`.
 
 Engine singleton methods can be called directly, for example
-`Input.is_action_pressed(StringName("ui_right"))`. The instance remains available
+`Input.isActionPressed(StringName("ui_right"))`. The instance remains available
 through `Input.shared` for signals, properties and object operations.
 
 Engine signals are typed properties. For example, inside a node in the scene tree:
 
 ```swift
-get_tree()?.create_timer(1.0).timeout.connect(flags: .CONNECT_ONE_SHOT) {
+getTree()?.createTimer(1.0).timeout.connect(flags: .connectOneShot) {
     print("Timer finished")
 }
 ```
 
 The optional `flags` parameter takes an `Object.ConnectFlags` option set. Combine
-options with `[.CONNECT_ONE_SHOT, .CONNECT_DEFERRED]`.
+options with `[.connectOneShot, .connectDeferred]`.
 
-The native `Node.ready` signal is exposed as `ready_signal` alongside the
+The native `Node.ready` signal is exposed as `readySignal` alongside the
 `ready()` lifecycle hook.
 
 Native signal arguments use Swift strings for Godot `String` and `SlowVariant`
@@ -108,12 +115,12 @@ See [macros](Macros.md) for signals and `SlowVariant`.
 }
 
 // After connecting the multiplayer peer and adding the node to the scene:
-// try player.rpc_id(1, StringName("hit"), 10)
+// try player.rpcId(1, StringName("hit"), 10)
 ```
 
 `@Rpc` also registers the method as callable using its [snake_case name](Macros.md#callable-names-and-migration).
 Add `@Callable("custom_name")` to override the name for both registration and RPC. A normal
-Swift call remains local. Use `rpc(...)` or `rpc_id(...)` to send a network call.
+Swift call remains local. Use `rpc(...)` or `rpcId(...)` to send a network call.
 Defaults are `.authority`, `callLocal: false`, `.reliable` and channel `0`.
 Modes are `.authority`, `.anyPeer` and `.disabled`; transfer modes are `.reliable`,
 `.unreliable` and `.unreliableOrdered`. Options are literals; channel must be a

@@ -1,6 +1,6 @@
 import Godot
 
-#initGodotExtension("game_init", types: PlayerStats.self, Player.self)
+#initGDExtension("game_init", types: PlayerStats.self, Player.self)
 
 @Godot final class PlayerStats: Resource {
 	@Export var health: Int = 100
@@ -25,15 +25,15 @@ import Godot
 
 	override func _ready() {
 		if stats == nil { stats = PlayerStats() }
-		queue_redraw()
+		queueRedraw()
 	}
 
 	override func _draw() {
-		draw_rect(Rect2(-8, -8, 16, 16), Color(0.2, 0.8, 0.4, 1))
+		drawRect(Rect2(-8, -8, 16, 16), Color(0.2, 0.8, 0.4, 1))
 	}
 
-	override func _physics_process(_ delta: Double) {
-		if Input.is_action_pressed(moveRight) {
+	override func _physicsProcess(_ delta: Double) {
+		if Input.isActionPressed(moveRight) {
 			position += Vector2(speed * delta, 0)
 		}
 	}
@@ -45,7 +45,7 @@ import Godot
 		guard let stats, stats.health > 0 else { return }
 		stats.health = max(0, stats.health - amount)
 		if stats.health == 0 {
-			set_physics_process(false)
+			setPhysicsProcess(false)
 			died.emit()
 		}
 	}

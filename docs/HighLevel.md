@@ -45,12 +45,12 @@ func updateTargets(_ tree: SceneTree) {
 Keep these engine-owned values within the engine lifetime.
 
 ```swift
-if let hit = space.intersectRay(query), let enemy = hit.get_collider() as? Enemy {
+if let hit = space.intersectRay(query), let enemy = hit.getCollider() as? Enemy {
     enemy.takeDamage(10)
 }
 ```
 
-Ray queries use Godot's `intersect_ray_into`. The one-argument form returns
+Ray queries use Godot's `intersectRayInto`. The one-argument form returns
 `PhysicsIntersectRayResult2D?` or `PhysicsIntersectRayResult3D?`. A miss
 returns nil. Read the fields you need through Godot's typed getters.
 
@@ -61,7 +61,7 @@ Read the object only after a hit.
 let result = PhysicsIntersectRayResult3D()
 for query in queries {
     if space.intersectRay(query, reusing: result) {
-        print(result.get_position())
+        print(result.getPosition())
     }
 }
 ```

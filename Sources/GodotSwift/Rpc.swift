@@ -16,6 +16,6 @@ extension Node {
         _ = config.set(GodotVariant("call_local"), GodotVariant(callLocal))
         _ = config.set(GodotVariant("transfer_mode"), GodotVariant(transferMode.rawValue))
         _ = config.set(GodotVariant("channel"), GodotVariant(channel))
-        rpc_config(GodotStringName(method), GodotVariant(config))
+        rpcConfig(GodotStringName(method), GodotVariant(config))
     }
 }

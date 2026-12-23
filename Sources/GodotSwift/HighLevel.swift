@@ -26,9 +26,9 @@ extension Resource {
         guard !path.isEmpty, !path.utf8.contains(0) else { throw .invalidPath(path) }
         let nativePath = GodotString(path)
         if path.hasPrefix("uid://") {
-            let uid = ResourceUID.text_to_id(nativePath)
+            let uid = ResourceUID.textToId(nativePath)
             guard uid >= 0 else { throw .invalidPath(path) }
-            guard ResourceUID.has_id(uid) else { throw .notFound(path) }
+            guard ResourceUID.hasId(uid) else { throw .notFound(path) }
         }
         let noHint = GodotString("")
         guard let resource = ResourceLoader.load(nativePath, noHint) else {
@@ -36,7 +36,7 @@ extension Resource {
             throw .notFound(path)
         }
         guard let typed = resource as? Self else {
-            throw .typeMismatch(expected: Self.nativeClassName, actual: resource.get_class().asSwiftString())
+            throw .typeMismatch(expected: Self.nativeClassName, actual: resource.getClass().asSwiftString())
         }
         return typed
     }
@@ -44,11 +44,11 @@ extension Resource {
 
 extension PackedScene {
     public func instantiate<T: Node>() throws(SceneInstantiationError) -> T {
-        guard can_instantiate(), let root = instantiate(.init(rawValue: 0)) else {
+        guard canInstantiate(), let root = instantiate(.init(rawValue: 0)) else {
             throw .instantiationFailed
         }
         guard let typed = root as? T else {
-            let actual = root.get_class().asSwiftString()
+            let actual = root.getClass().asSwiftString()
             root.free()
             throw .typeMismatch(expected: T.nativeClassName, actual: actual)
         }
@@ -58,31 +58,31 @@ extension PackedScene {
 
 extension Node {
     public func getNode<T: Node>(_ path: String) throws(NodeLookupError) -> T {
-        guard let node = get_node_or_null(path) else { throw .notFound(path) }
+        guard let node = getNodeOrNull(path) else { throw .notFound(path) }
         guard let typed = node as? T else {
-            throw .typeMismatch(path: path, expected: T.nativeClassName, actual: node.get_class().asSwiftString())
+            throw .typeMismatch(path: path, expected: T.nativeClassName, actual: node.getClass().asSwiftString())
         }
         return typed
     }
 
     /// Borrows a pre-parsed path. Only format it when reporting a failure.
     public func getNode<T: Node>(_ path: borrowing GodotNodePath) throws(NodeLookupError) -> T {
-        guard let node = get_node_or_null(path) else {
+        guard let node = getNodeOrNull(path) else {
             throw .notFound(GodotString(path).asSwiftString())
         }
         guard let typed = node as? T else {
             throw .typeMismatch(path: GodotString(path).asSwiftString(),
-                                expected: T.nativeClassName, actual: node.get_class().asSwiftString())
+                                expected: T.nativeClassName, actual: node.getClass().asSwiftString())
         }
         return typed
     }
 
     public func getNodeOrNil<T: Node>(_ path: borrowing GodotNodePath) -> T? {
-        get_node_or_null(path) as? T
+        getNodeOrNull(path) as? T
     }
 
     public func getNodeOrNil<T: Node>(_ path: String) -> T? {
-        get_node_or_null(path) as? T
+        getNodeOrNull(path) as? T
     }
 }
 
@@ -93,7 +93,7 @@ extension SceneTree {
     }
 
     public func getNodesInGroup<T: Node>(_ group: borrowing GodotStringName) -> [T] {
-        let nodes = get_nodes_in_group(group)
+        let nodes = getNodesInGroup(group)
         let count = nodes.count
         var result: [T] = []
         if T.self == Node.self { result.reserveCapacity(count) }
@@ -131,7 +131,7 @@ extension PhysicsDirectSpaceState2D {
     /// Use a separate result object for each concurrent query.
     @inlinable public func intersectRay(_ query: PhysicsRayQueryParameters2D,
                              reusing result: PhysicsIntersectRayResult2D) -> Bool {
-        intersect_ray_into(query, result)
+        intersectRayInto(query, result)
     }
 }
 
@@ -146,6 +146,6 @@ extension PhysicsDirectSpaceState3D {
     /// Use a separate result object for each concurrent query.
     @inlinable public func intersectRay(_ query: PhysicsRayQueryParameters3D,
                              reusing result: PhysicsIntersectRayResult3D) -> Bool {
-        intersect_ray_into(query, result)
+        intersectRayInto(query, result)
     }
 }

@@ -30,15 +30,15 @@ struct VectorScalingTests {
     @Test func metricsAndInterpolationWithoutEngine() {
         let a = Vector2(3, 4)
         #expect(a.length() == 5)
-        #expect(a.length_squared() == 25)
+        #expect(a.lengthSquared() == 25)
         #expect(a.dot(Vector2(-4, 3)) == 0)
-        #expect(a.distance_to(.zero) == 5)
+        #expect(a.distanceTo(.zero) == 5)
         let b = Vector3(2, 3, 6)
-        #expect(b.distance_squared_to(.zero) == 49)
+        #expect(b.distanceSquaredTo(.zero) == 49)
         #expect(b.lerp(.zero, 1.5) == Vector3(-1, -1.5, -3))
         let c = Vector4(1, 2, 2, 4)
         #expect(c.dot(c) == 25)
-        #expect(c.distance_to(.zero) == 5)
+        #expect(c.distanceTo(.zero) == 5)
         #expect(Vector2(.nan, 1).length().isNaN)
     }
 }

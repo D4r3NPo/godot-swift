@@ -13,7 +13,7 @@ Import `Godot` to use these macros in your extension.
 - `@Rpc(.anyPeer, callLocal: true)` exposes and configures a multiplayer method
   on a Node, without an extra `@Callable`. See [RPC details](README.md#multiplayer-rpc).
 - `@Signal var died: Signal< >` or `@Signal var damaged: Signal<Int>` declares typed signals.
-- `#initGodotExtension("game_init", types: Player.self)` defines the C entry point.
+- `#initGDExtension("game_init", types: Player.self)` defines the C entry point.
 
 Use `Signal< >` (with a space) for a signal without arguments.
 Variadic `Signal<...>` declarations accept Copyable `GodotValue` arguments. Emit
@@ -125,7 +125,7 @@ enum Difficulty: Int, CaseIterable {
     @Export(.colorNoAlpha) var tint: Color = Color()
     @Export(.resource(Texture2D.self)) var texture: Texture2D?
     @Export(.node(Camera3D.self)) var camera: Camera3D?
-    @Export(usage: .PROPERTY_USAGE_STORAGE) var savedScore: Int = 0
+    @Export(usage: .propertyUsageStorage) var savedScore: Int = 0
 }
 ```
 
@@ -140,8 +140,8 @@ and serialization key. Migrate saved scenes and resources when renaming it.
 `group` and `subgroup` start sections in declaration order. Pass an empty
 string to end a section. Writable properties default to editor and storage
 usage. Read-only properties default to editor visibility and always retain
-the read-only flag. Combine flags with `usage: [.PROPERTY_USAGE_STORAGE,
-.PROPERTY_USAGE_EDITOR]`.
+the read-only flag. Combine flags with `usage: [.propertyUsageStorage,
+.propertyUsageEditor]`.
 
 ## Documentation in the Godot editor
 
@@ -184,15 +184,15 @@ defines the extension, alongside the `Godot` library dependency.
 Choose one entry point per extension target.
 
 ```swift
-#initGodotExtension("game_init")
+#initGDExtension("game_init")
 ```
 
 ```swift
-#initGodotExtension("game_init", exclude: [DebugNode.self, ExperimentalNode.self])
+#initGDExtension("game_init", exclude: [DebugNode.self, ExperimentalNode.self])
 ```
 
 ```swift
-#initGodotExtension("game_init", types: Player.self, Enemy.self)
+#initGDExtension("game_init", types: Player.self, Enemy.self)
 ```
 
 The explicit form can build without the plugin. Discovery scans the target's

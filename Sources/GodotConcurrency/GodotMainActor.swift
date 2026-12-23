@@ -15,37 +15,37 @@ extension GodotMainActor {
 @Godot public final class GodotConcurrencyHost: Node {
     private var drivesFrames = false
 
-    public override func _enter_tree() {
+    public override func _enterTree() {
         guard !GodotFrames.isActive else {
-            set_process(false)
-            set_physics_process(false)
+            setProcess(false)
+            setPhysicsProcess(false)
             return
         }
         drivesFrames = true
-        set_process(true)
-        set_physics_process(true)
+        setProcess(true)
+        setPhysicsProcess(true)
         GodotMainActor.executor.start()
-        set_process_mode(.PROCESS_MODE_ALWAYS)
-        GodotFrames.start(in: get_tree())
+        setProcessMode(.processModeAlways)
+        GodotFrames.start(in: getTree())
     }
 
     public override func _process(_ delta: Double) {
         if GodotFrames.hasWaiters {
-            let paused = get_tree()?.is_paused() ?? true
+            let paused = getTree()?.isPaused() ?? true
             GodotFrames.tick(.idle, paused: paused)
         }
         GodotMainActor.executor.drain()
     }
 
-    public override func _physics_process(_ delta: Double) {
+    public override func _physicsProcess(_ delta: Double) {
         if GodotFrames.hasWaiters {
-            let paused = get_tree()?.is_paused() ?? true
+            let paused = getTree()?.isPaused() ?? true
             GodotFrames.tick(.physics, paused: paused)
         }
         GodotMainActor.executor.drain()
     }
 
-    public override func _exit_tree() {
+    public override func _exitTree() {
         guard drivesFrames else { return }
         drivesFrames = false
         GodotMainActor.shutdown()

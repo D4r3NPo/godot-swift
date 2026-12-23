@@ -16,18 +16,18 @@ final class SceneDriver {
 
     static func activate() -> Bool {
         if GodotFrames.isActive { return true }
-        guard runtimeABIReady, let tree = Engine.get_main_loop() as? SceneTree,
-              tree.get_root().is_inside_tree() else { return false }
+        guard runtimeABIReady, let tree = Engine.getMainLoop() as? SceneTree,
+              tree.getRoot().isInsideTree() else { return false }
         let driver = SceneDriver()
-        guard tree.connect("process_frame", driver.idle, flags: []) == .OK else { return false }
-        guard tree.connect("physics_frame", driver.physics, flags: []) == .OK else {
+        guard tree.connect("process_frame", driver.idle, flags: []) == .ok else { return false }
+        guard tree.connect("physics_frame", driver.physics, flags: []) == .ok else {
             tree.disconnect("process_frame", driver.idle)
             return false
         }
-        let result = tree.get_root().tree_exiting.connect(flags: [.CONNECT_ONE_SHOT]) {
+        let result = tree.getRoot().treeExiting.connect(flags: [.connectOneShot]) {
             GodotMainActor.assumeIsolated { shutdown() }
         }
-        guard result == .OK else {
+        guard result == .ok else {
             driver.disconnect(tree)
             return false
         }
@@ -39,7 +39,7 @@ final class SceneDriver {
 
     private static func tick(_ phase: GodotFrames.Phase) {
         if GodotFrames.hasWaiters, let tree = GodotFrames.tree {
-            GodotFrames.tick(phase, paused: tree.is_paused())
+            GodotFrames.tick(phase, paused: tree.isPaused())
         }
         GodotMainActor.executor.drain()
     }

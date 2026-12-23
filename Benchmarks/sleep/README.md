@@ -9,7 +9,7 @@ d'échauffement précède les neuf séries enregistrées, dont l'ordre des
 scénarios est mélangé avec une graine fixe.
 
 - `scan` appelle le `GodotFrames.sleep` de la branche.
-- `timer` appelle `create_timer(seconds, false)` et reprend une continuation
+- `timer` appelle `createTimer(seconds, false)` et reprend une continuation
   via une connexion directe one-shot à `timeout`.
 - `heap` utilise une horloge en temps de simulation et un tas binaire Swift,
   avec un ordre stable à échéance égale.

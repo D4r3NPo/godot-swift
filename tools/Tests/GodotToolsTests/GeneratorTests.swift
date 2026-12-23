@@ -112,7 +112,7 @@ extension GeneratorTests {
         do {
             let files=try generateAll(root:root,apiDirectory:root.appendingPathComponent("api"))
             let engine=files.filter{$0.key.contains("GeneratedEngineAPI")}.sorted{$0.key<$1.key}.map(\.value).joined(separator:"\n")
-            #expect(engine.contains("@inlinable @inline(__always) public func `get_position`() -> Vector2"))
+            #expect(engine.contains("@inlinable @inline(__always) public func `getPosition`() -> Vector2"))
             #expect(engine.contains("withUnsafeTemporaryAllocation(of: Vector2.self"))
             #expect(files["Sources/GodotSwift/GeneratedBuiltinAPI.swift"]!.contains("self.init(initializing:"))
             #expect(engine.contains("_ `include_internal`: Bool = false"))
@@ -120,9 +120,9 @@ extension GeneratorTests {
             #expect(engine.contains("api.object_method_bind_ptrcall!(Self.mb_get_position"))
             #expect(!(files["Sources/GodotSwift/Generated.swift"]!.contains("extension Node2D")))
             let stringOverloads = try #require(files["Sources/GodotSwift/GeneratedStringOverloads.swift"])
-            #expect(stringOverloads.contains("func `rename_animation`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName)"))
-            #expect(stringOverloads.contains("func `rename_animation`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String)"))
-            #expect(stringOverloads.contains("func `rename_animation`(_ `name`: Swift.String, _ `newname`: Swift.String)"))
+            #expect(stringOverloads.contains("func `renameAnimation`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName)"))
+            #expect(stringOverloads.contains("func `renameAnimation`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String)"))
+            #expect(stringOverloads.contains("func `renameAnimation`(_ `name`: Swift.String, _ `newname`: Swift.String)"))
             #expect(stringOverloads.contains("public init(_ path: Swift.String)"))
             let manifest=try JSONSerialization.jsonObject(with:Data(files["api/generated_manifest.json"]!.utf8)) as! Item
             #expect(manifest["model"] == nil)

@@ -12,8 +12,8 @@ final class NodeTasks {
         _ ownerID: Int64, name: String?,
         operation: @escaping @GodotMainActor (Owner) async throws -> Void
     ) -> Task<Void, any Error> {
-        guard let owner = Godot.instance_from_id(ownerID) as? Owner,
-              owner.is_inside_tree(), SceneDriver.activate() else {
+        guard let owner = Godot.instanceFromId(ownerID) as? Owner,
+              owner.isInsideTree(), SceneDriver.activate() else {
             return Task { throw GodotFrameError.hostUnavailable }
         }
         let scope: NodeTasks
@@ -21,12 +21,12 @@ final class NodeTasks {
             scope = existing
         } else {
             scope = NodeTasks()
-            let result = owner.tree_exiting.connect(flags: [.CONNECT_ONE_SHOT]) {
+            let result = owner.treeExiting.connect(flags: [.connectOneShot]) {
                 GodotMainActor.assumeIsolated {
                     owners.removeValue(forKey: ownerID)?.cancelAll()
                 }
             }
-            guard result == .OK else { return Task { throw GodotFrameError.hostUnavailable } }
+            guard result == .ok else { return Task { throw GodotFrameError.hostUnavailable } }
             owners[ownerID] = scope
         }
         let id = scope.nextID
@@ -50,7 +50,7 @@ final class NodeTasks {
             if let name, names[name] == id { names.removeValue(forKey: name) }
         }
         try Task.checkCancellation()
-        guard let owner = Godot.instance_from_id(ownerID) as? Owner, owner.is_inside_tree() else {
+        guard let owner = Godot.instanceFromId(ownerID) as? Owner, owner.isInsideTree() else {
             throw GodotFrameError.hostUnavailable
         }
         try await operation(owner)
@@ -83,7 +83,7 @@ extension Node {
         _ name: String? = nil,
         operation: @escaping @GodotMainActor (Self) async throws -> Void
     ) -> Task<Void, any Error> {
-        NodeTasks.start(get_instance_id(), name: name, operation: operation)
+        NodeTasks.start(getInstanceId(), name: name, operation: operation)
     }
 
     /// Use the argument-free form for work that does not access the owner.
@@ -102,6 +102,6 @@ extension Node {
     }
 
     public func cancelTask(_ name: String) {
-        NodeTasks.cancel(get_instance_id(), name: name)
+        NodeTasks.cancel(getInstanceId(), name: name)
     }
 }

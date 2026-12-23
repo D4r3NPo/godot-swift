@@ -32,7 +32,7 @@ Create `Sources/Game/Enemy.swift`:
 ```swift
 import Godot
 
-#initGodotExtension("game_init", types: Enemy.self)
+#initGDExtension("game_init", types: Enemy.self)
 
 @Godot final class Enemy: Node3D {
     @Export var health: Int = 100
@@ -50,7 +50,7 @@ import Godot
         health_changed.emit(health)
         if health == 0 {
             died.emit()
-            queue_free()
+            queueFree()
         }
     }
 }

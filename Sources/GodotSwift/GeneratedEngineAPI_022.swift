@@ -2,7 +2,7 @@
 import CGodot
 extension Environment {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_background = lookupMethod("Environment", "set_background", 4071623990)
-    @inlinable @inline(__always) public func `set_background`(_ `mode`: Environment.BGMode) {
+    @inlinable @inline(__always) public func `setBackground`(_ `mode`: Environment.BGMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -14,14 +14,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_background = lookupMethod("Environment", "get_background", 1843210413)
-    @inlinable @inline(__always) public func `get_background`() -> Environment.BGMode {
+    @inlinable @inline(__always) public func `getBackground`() -> Environment.BGMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_background, requireHandle(), nil, &result)
         return Environment.BGMode(rawValue: result)
 }
     nonisolated(unsafe) private static let mb_set_sky = lookupMethod("Environment", "set_sky", 3336722921)
-    public func `set_sky`(_ `sky`: Sky?) {
+    public func `setSky`(_ `sky`: Sky?) {
         defer { withExtendedLifetime((self, `sky`)) { @Sendable in } }
         let __handle0 = `sky`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -34,7 +34,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_sky = lookupMethod("Environment", "get_sky", 1177136966)
-    public func `get_sky`() -> Sky? {
+    public func `getSky`() -> Sky? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_sky, requireHandle(), nil, &nativeResult)
@@ -44,7 +44,7 @@ extension Environment {
         return object as? Sky
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sky_custom_fov = lookupMethod("Environment", "set_sky_custom_fov", 373806689)
-    @inlinable @inline(__always) public func `set_sky_custom_fov`(_ `scale`: Double) {
+    @inlinable @inline(__always) public func `setSkyCustomFov`(_ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `scale`
@@ -56,14 +56,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sky_custom_fov = lookupMethod("Environment", "get_sky_custom_fov", 1740695150)
-    @inlinable @inline(__always) public func `get_sky_custom_fov`() -> Double {
+    @inlinable @inline(__always) public func `getSkyCustomFov`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sky_custom_fov, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sky_rotation = lookupMethod("Environment", "set_sky_rotation", 3460891852)
-    @inlinable @inline(__always) public func `set_sky_rotation`(_ `euler_radians`: Vector3) {
+    @inlinable @inline(__always) public func `setSkyRotation`(_ `euler_radians`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `euler_radians`.withStorage { p0 in
@@ -74,7 +74,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sky_rotation = lookupMethod("Environment", "get_sky_rotation", 3360562783)
-    @inlinable @inline(__always) public func `get_sky_rotation`() -> Vector3 {
+    @inlinable @inline(__always) public func `getSkyRotation`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -85,7 +85,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bg_color = lookupMethod("Environment", "set_bg_color", 2920490490)
-    @inlinable @inline(__always) public func `set_bg_color`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setBgColor`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -96,7 +96,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bg_color = lookupMethod("Environment", "get_bg_color", 3444240500)
-    @inlinable @inline(__always) public func `get_bg_color`() -> Color {
+    @inlinable @inline(__always) public func `getBgColor`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -107,7 +107,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bg_energy_multiplier = lookupMethod("Environment", "set_bg_energy_multiplier", 373806689)
-    @inlinable @inline(__always) public func `set_bg_energy_multiplier`(_ `energy`: Double) {
+    @inlinable @inline(__always) public func `setBgEnergyMultiplier`(_ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `energy`
@@ -119,14 +119,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bg_energy_multiplier = lookupMethod("Environment", "get_bg_energy_multiplier", 1740695150)
-    @inlinable @inline(__always) public func `get_bg_energy_multiplier`() -> Double {
+    @inlinable @inline(__always) public func `getBgEnergyMultiplier`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_bg_energy_multiplier, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_bg_intensity = lookupMethod("Environment", "set_bg_intensity", 373806689)
-    @inlinable @inline(__always) public func `set_bg_intensity`(_ `energy`: Double) {
+    @inlinable @inline(__always) public func `setBgIntensity`(_ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `energy`
@@ -138,14 +138,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_bg_intensity = lookupMethod("Environment", "get_bg_intensity", 1740695150)
-    @inlinable @inline(__always) public func `get_bg_intensity`() -> Double {
+    @inlinable @inline(__always) public func `getBgIntensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_bg_intensity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_canvas_max_layer = lookupMethod("Environment", "set_canvas_max_layer", 1286410249)
-    @inlinable @inline(__always) public func `set_canvas_max_layer`(_ `layer`: Int64) {
+    @inlinable @inline(__always) public func `setCanvasMaxLayer`(_ `layer`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `layer`
@@ -157,14 +157,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_canvas_max_layer = lookupMethod("Environment", "get_canvas_max_layer", 3905245786)
-    @inlinable @inline(__always) public func `get_canvas_max_layer`() -> Int64 {
+    @inlinable @inline(__always) public func `getCanvasMaxLayer`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_canvas_max_layer, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_camera_feed_id = lookupMethod("Environment", "set_camera_feed_id", 1286410249)
-    @inlinable @inline(__always) public func `set_camera_feed_id`(_ `id`: Int64) {
+    @inlinable @inline(__always) public func `setCameraFeedId`(_ `id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `id`
@@ -176,14 +176,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_camera_feed_id = lookupMethod("Environment", "get_camera_feed_id", 3905245786)
-    @inlinable @inline(__always) public func `get_camera_feed_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getCameraFeedId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_camera_feed_id, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ambient_light_color = lookupMethod("Environment", "set_ambient_light_color", 2920490490)
-    @inlinable @inline(__always) public func `set_ambient_light_color`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setAmbientLightColor`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -194,7 +194,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ambient_light_color = lookupMethod("Environment", "get_ambient_light_color", 3444240500)
-    @inlinable @inline(__always) public func `get_ambient_light_color`() -> Color {
+    @inlinable @inline(__always) public func `getAmbientLightColor`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -205,7 +205,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ambient_source = lookupMethod("Environment", "set_ambient_source", 2607780160)
-    @inlinable @inline(__always) public func `set_ambient_source`(_ `source`: Environment.AmbientSource) {
+    @inlinable @inline(__always) public func `setAmbientSource`(_ `source`: Environment.AmbientSource) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `source`.rawValue
@@ -217,14 +217,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ambient_source = lookupMethod("Environment", "get_ambient_source", 67453933)
-    @inlinable @inline(__always) public func `get_ambient_source`() -> Environment.AmbientSource {
+    @inlinable @inline(__always) public func `getAmbientSource`() -> Environment.AmbientSource {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ambient_source, requireHandle(), nil, &result)
         return Environment.AmbientSource(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ambient_light_energy = lookupMethod("Environment", "set_ambient_light_energy", 373806689)
-    @inlinable @inline(__always) public func `set_ambient_light_energy`(_ `energy`: Double) {
+    @inlinable @inline(__always) public func `setAmbientLightEnergy`(_ `energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `energy`
@@ -236,14 +236,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ambient_light_energy = lookupMethod("Environment", "get_ambient_light_energy", 1740695150)
-    @inlinable @inline(__always) public func `get_ambient_light_energy`() -> Double {
+    @inlinable @inline(__always) public func `getAmbientLightEnergy`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ambient_light_energy, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ambient_light_sky_contribution = lookupMethod("Environment", "set_ambient_light_sky_contribution", 373806689)
-    @inlinable @inline(__always) public func `set_ambient_light_sky_contribution`(_ `ratio`: Double) {
+    @inlinable @inline(__always) public func `setAmbientLightSkyContribution`(_ `ratio`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `ratio`
@@ -255,14 +255,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ambient_light_sky_contribution = lookupMethod("Environment", "get_ambient_light_sky_contribution", 1740695150)
-    @inlinable @inline(__always) public func `get_ambient_light_sky_contribution`() -> Double {
+    @inlinable @inline(__always) public func `getAmbientLightSkyContribution`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ambient_light_sky_contribution, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_reflection_source = lookupMethod("Environment", "set_reflection_source", 299673197)
-    @inlinable @inline(__always) public func `set_reflection_source`(_ `source`: Environment.ReflectionSource) {
+    @inlinable @inline(__always) public func `setReflectionSource`(_ `source`: Environment.ReflectionSource) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `source`.rawValue
@@ -274,14 +274,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_reflection_source = lookupMethod("Environment", "get_reflection_source", 777700713)
-    @inlinable @inline(__always) public func `get_reflection_source`() -> Environment.ReflectionSource {
+    @inlinable @inline(__always) public func `getReflectionSource`() -> Environment.ReflectionSource {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_reflection_source, requireHandle(), nil, &result)
         return Environment.ReflectionSource(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tonemapper = lookupMethod("Environment", "set_tonemapper", 1509116664)
-    @inlinable @inline(__always) public func `set_tonemapper`(_ `mode`: Environment.ToneMapper) {
+    @inlinable @inline(__always) public func `setTonemapper`(_ `mode`: Environment.ToneMapper) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -293,14 +293,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tonemapper = lookupMethod("Environment", "get_tonemapper", 2908408137)
-    @inlinable @inline(__always) public func `get_tonemapper`() -> Environment.ToneMapper {
+    @inlinable @inline(__always) public func `getTonemapper`() -> Environment.ToneMapper {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tonemapper, requireHandle(), nil, &result)
         return Environment.ToneMapper(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tonemap_exposure = lookupMethod("Environment", "set_tonemap_exposure", 373806689)
-    @inlinable @inline(__always) public func `set_tonemap_exposure`(_ `exposure`: Double) {
+    @inlinable @inline(__always) public func `setTonemapExposure`(_ `exposure`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `exposure`
@@ -312,14 +312,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tonemap_exposure = lookupMethod("Environment", "get_tonemap_exposure", 1740695150)
-    @inlinable @inline(__always) public func `get_tonemap_exposure`() -> Double {
+    @inlinable @inline(__always) public func `getTonemapExposure`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tonemap_exposure, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tonemap_white = lookupMethod("Environment", "set_tonemap_white", 373806689)
-    @inlinable @inline(__always) public func `set_tonemap_white`(_ `white`: Double) {
+    @inlinable @inline(__always) public func `setTonemapWhite`(_ `white`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `white`
@@ -331,14 +331,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tonemap_white = lookupMethod("Environment", "get_tonemap_white", 1740695150)
-    @inlinable @inline(__always) public func `get_tonemap_white`() -> Double {
+    @inlinable @inline(__always) public func `getTonemapWhite`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tonemap_white, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tonemap_agx_white = lookupMethod("Environment", "set_tonemap_agx_white", 373806689)
-    @inlinable @inline(__always) public func `set_tonemap_agx_white`(_ `white`: Double) {
+    @inlinable @inline(__always) public func `setTonemapAgxWhite`(_ `white`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `white`
@@ -350,14 +350,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tonemap_agx_white = lookupMethod("Environment", "get_tonemap_agx_white", 1740695150)
-    @inlinable @inline(__always) public func `get_tonemap_agx_white`() -> Double {
+    @inlinable @inline(__always) public func `getTonemapAgxWhite`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tonemap_agx_white, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_tonemap_agx_contrast = lookupMethod("Environment", "set_tonemap_agx_contrast", 373806689)
-    @inlinable @inline(__always) public func `set_tonemap_agx_contrast`(_ `contrast`: Double) {
+    @inlinable @inline(__always) public func `setTonemapAgxContrast`(_ `contrast`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `contrast`
@@ -369,14 +369,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_tonemap_agx_contrast = lookupMethod("Environment", "get_tonemap_agx_contrast", 1740695150)
-    @inlinable @inline(__always) public func `get_tonemap_agx_contrast`() -> Double {
+    @inlinable @inline(__always) public func `getTonemapAgxContrast`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_tonemap_agx_contrast, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssr_enabled = lookupMethod("Environment", "set_ssr_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_ssr_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setSsrEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -388,14 +388,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_ssr_enabled = lookupMethod("Environment", "is_ssr_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_ssr_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isSsrEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_ssr_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssr_max_steps = lookupMethod("Environment", "set_ssr_max_steps", 1286410249)
-    @inlinable @inline(__always) public func `set_ssr_max_steps`(_ `max_steps`: Int64) {
+    @inlinable @inline(__always) public func `setSsrMaxSteps`(_ `max_steps`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `max_steps`
@@ -407,14 +407,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssr_max_steps = lookupMethod("Environment", "get_ssr_max_steps", 3905245786)
-    @inlinable @inline(__always) public func `get_ssr_max_steps`() -> Int64 {
+    @inlinable @inline(__always) public func `getSsrMaxSteps`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssr_max_steps, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssr_fade_in = lookupMethod("Environment", "set_ssr_fade_in", 373806689)
-    @inlinable @inline(__always) public func `set_ssr_fade_in`(_ `fade_in`: Double) {
+    @inlinable @inline(__always) public func `setSsrFadeIn`(_ `fade_in`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `fade_in`
@@ -426,14 +426,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssr_fade_in = lookupMethod("Environment", "get_ssr_fade_in", 1740695150)
-    @inlinable @inline(__always) public func `get_ssr_fade_in`() -> Double {
+    @inlinable @inline(__always) public func `getSsrFadeIn`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssr_fade_in, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssr_fade_out = lookupMethod("Environment", "set_ssr_fade_out", 373806689)
-    @inlinable @inline(__always) public func `set_ssr_fade_out`(_ `fade_out`: Double) {
+    @inlinable @inline(__always) public func `setSsrFadeOut`(_ `fade_out`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `fade_out`
@@ -445,14 +445,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssr_fade_out = lookupMethod("Environment", "get_ssr_fade_out", 1740695150)
-    @inlinable @inline(__always) public func `get_ssr_fade_out`() -> Double {
+    @inlinable @inline(__always) public func `getSsrFadeOut`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssr_fade_out, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssr_depth_tolerance = lookupMethod("Environment", "set_ssr_depth_tolerance", 373806689)
-    @inlinable @inline(__always) public func `set_ssr_depth_tolerance`(_ `depth_tolerance`: Double) {
+    @inlinable @inline(__always) public func `setSsrDepthTolerance`(_ `depth_tolerance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `depth_tolerance`
@@ -464,14 +464,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssr_depth_tolerance = lookupMethod("Environment", "get_ssr_depth_tolerance", 1740695150)
-    @inlinable @inline(__always) public func `get_ssr_depth_tolerance`() -> Double {
+    @inlinable @inline(__always) public func `getSsrDepthTolerance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssr_depth_tolerance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_enabled = lookupMethod("Environment", "set_ssao_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_ssao_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setSsaoEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -483,14 +483,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_ssao_enabled = lookupMethod("Environment", "is_ssao_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_ssao_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isSsaoEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_ssao_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_radius = lookupMethod("Environment", "set_ssao_radius", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setSsaoRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -502,14 +502,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_radius = lookupMethod("Environment", "get_ssao_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_radius`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_intensity = lookupMethod("Environment", "set_ssao_intensity", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_intensity`(_ `intensity`: Double) {
+    @inlinable @inline(__always) public func `setSsaoIntensity`(_ `intensity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `intensity`
@@ -521,14 +521,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_intensity = lookupMethod("Environment", "get_ssao_intensity", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_intensity`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoIntensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_intensity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_power = lookupMethod("Environment", "set_ssao_power", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_power`(_ `power`: Double) {
+    @inlinable @inline(__always) public func `setSsaoPower`(_ `power`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `power`
@@ -540,14 +540,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_power = lookupMethod("Environment", "get_ssao_power", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_power`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoPower`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_power, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_detail = lookupMethod("Environment", "set_ssao_detail", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_detail`(_ `detail`: Double) {
+    @inlinable @inline(__always) public func `setSsaoDetail`(_ `detail`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `detail`
@@ -559,14 +559,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_detail = lookupMethod("Environment", "get_ssao_detail", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_detail`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoDetail`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_detail, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_horizon = lookupMethod("Environment", "set_ssao_horizon", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_horizon`(_ `horizon`: Double) {
+    @inlinable @inline(__always) public func `setSsaoHorizon`(_ `horizon`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `horizon`
@@ -578,14 +578,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_horizon = lookupMethod("Environment", "get_ssao_horizon", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_horizon`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoHorizon`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_horizon, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_sharpness = lookupMethod("Environment", "set_ssao_sharpness", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_sharpness`(_ `sharpness`: Double) {
+    @inlinable @inline(__always) public func `setSsaoSharpness`(_ `sharpness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sharpness`
@@ -597,14 +597,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_sharpness = lookupMethod("Environment", "get_ssao_sharpness", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_sharpness`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoSharpness`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_sharpness, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_direct_light_affect = lookupMethod("Environment", "set_ssao_direct_light_affect", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_direct_light_affect`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setSsaoDirectLightAffect`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -616,14 +616,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_direct_light_affect = lookupMethod("Environment", "get_ssao_direct_light_affect", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_direct_light_affect`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoDirectLightAffect`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_direct_light_affect, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssao_ao_channel_affect = lookupMethod("Environment", "set_ssao_ao_channel_affect", 373806689)
-    @inlinable @inline(__always) public func `set_ssao_ao_channel_affect`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setSsaoAoChannelAffect`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -635,14 +635,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssao_ao_channel_affect = lookupMethod("Environment", "get_ssao_ao_channel_affect", 1740695150)
-    @inlinable @inline(__always) public func `get_ssao_ao_channel_affect`() -> Double {
+    @inlinable @inline(__always) public func `getSsaoAoChannelAffect`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssao_ao_channel_affect, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssil_enabled = lookupMethod("Environment", "set_ssil_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_ssil_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setSsilEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -654,14 +654,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_ssil_enabled = lookupMethod("Environment", "is_ssil_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_ssil_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isSsilEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_ssil_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssil_radius = lookupMethod("Environment", "set_ssil_radius", 373806689)
-    @inlinable @inline(__always) public func `set_ssil_radius`(_ `radius`: Double) {
+    @inlinable @inline(__always) public func `setSsilRadius`(_ `radius`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `radius`
@@ -673,14 +673,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssil_radius = lookupMethod("Environment", "get_ssil_radius", 1740695150)
-    @inlinable @inline(__always) public func `get_ssil_radius`() -> Double {
+    @inlinable @inline(__always) public func `getSsilRadius`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssil_radius, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssil_intensity = lookupMethod("Environment", "set_ssil_intensity", 373806689)
-    @inlinable @inline(__always) public func `set_ssil_intensity`(_ `intensity`: Double) {
+    @inlinable @inline(__always) public func `setSsilIntensity`(_ `intensity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `intensity`
@@ -692,14 +692,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssil_intensity = lookupMethod("Environment", "get_ssil_intensity", 1740695150)
-    @inlinable @inline(__always) public func `get_ssil_intensity`() -> Double {
+    @inlinable @inline(__always) public func `getSsilIntensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssil_intensity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssil_sharpness = lookupMethod("Environment", "set_ssil_sharpness", 373806689)
-    @inlinable @inline(__always) public func `set_ssil_sharpness`(_ `sharpness`: Double) {
+    @inlinable @inline(__always) public func `setSsilSharpness`(_ `sharpness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sharpness`
@@ -711,14 +711,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssil_sharpness = lookupMethod("Environment", "get_ssil_sharpness", 1740695150)
-    @inlinable @inline(__always) public func `get_ssil_sharpness`() -> Double {
+    @inlinable @inline(__always) public func `getSsilSharpness`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssil_sharpness, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_ssil_normal_rejection = lookupMethod("Environment", "set_ssil_normal_rejection", 373806689)
-    @inlinable @inline(__always) public func `set_ssil_normal_rejection`(_ `normal_rejection`: Double) {
+    @inlinable @inline(__always) public func `setSsilNormalRejection`(_ `normal_rejection`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `normal_rejection`
@@ -730,14 +730,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_ssil_normal_rejection = lookupMethod("Environment", "get_ssil_normal_rejection", 1740695150)
-    @inlinable @inline(__always) public func `get_ssil_normal_rejection`() -> Double {
+    @inlinable @inline(__always) public func `getSsilNormalRejection`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_ssil_normal_rejection, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_enabled = lookupMethod("Environment", "set_sdfgi_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_sdfgi_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setSdfgiEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -749,14 +749,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_sdfgi_enabled = lookupMethod("Environment", "is_sdfgi_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_sdfgi_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isSdfgiEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_sdfgi_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_cascades = lookupMethod("Environment", "set_sdfgi_cascades", 1286410249)
-    @inlinable @inline(__always) public func `set_sdfgi_cascades`(_ `amount`: Int64) {
+    @inlinable @inline(__always) public func `setSdfgiCascades`(_ `amount`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -768,14 +768,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_cascades = lookupMethod("Environment", "get_sdfgi_cascades", 3905245786)
-    @inlinable @inline(__always) public func `get_sdfgi_cascades`() -> Int64 {
+    @inlinable @inline(__always) public func `getSdfgiCascades`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_cascades, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_min_cell_size = lookupMethod("Environment", "set_sdfgi_min_cell_size", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_min_cell_size`(_ `size`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiMinCellSize`(_ `size`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `size`
@@ -787,14 +787,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_min_cell_size = lookupMethod("Environment", "get_sdfgi_min_cell_size", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_min_cell_size`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiMinCellSize`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_min_cell_size, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_max_distance = lookupMethod("Environment", "set_sdfgi_max_distance", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_max_distance`(_ `distance`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiMaxDistance`(_ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `distance`
@@ -806,14 +806,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_max_distance = lookupMethod("Environment", "get_sdfgi_max_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_max_distance`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiMaxDistance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_max_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_cascade0_distance = lookupMethod("Environment", "set_sdfgi_cascade0_distance", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_cascade0_distance`(_ `distance`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiCascade0Distance`(_ `distance`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `distance`
@@ -825,14 +825,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_cascade0_distance = lookupMethod("Environment", "get_sdfgi_cascade0_distance", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_cascade0_distance`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiCascade0Distance`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_cascade0_distance, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_y_scale = lookupMethod("Environment", "set_sdfgi_y_scale", 3608608372)
-    @inlinable @inline(__always) public func `set_sdfgi_y_scale`(_ `scale`: Environment.SDFGIYScale) {
+    @inlinable @inline(__always) public func `setSdfgiYScale`(_ `scale`: Environment.SDFGIYScale) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `scale`.rawValue
@@ -844,14 +844,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_y_scale = lookupMethod("Environment", "get_sdfgi_y_scale", 2568002245)
-    @inlinable @inline(__always) public func `get_sdfgi_y_scale`() -> Environment.SDFGIYScale {
+    @inlinable @inline(__always) public func `getSdfgiYScale`() -> Environment.SDFGIYScale {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_y_scale, requireHandle(), nil, &result)
         return Environment.SDFGIYScale(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_use_occlusion = lookupMethod("Environment", "set_sdfgi_use_occlusion", 2586408642)
-    @inlinable @inline(__always) public func `set_sdfgi_use_occlusion`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setSdfgiUseOcclusion`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -863,14 +863,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_sdfgi_using_occlusion = lookupMethod("Environment", "is_sdfgi_using_occlusion", 36873697)
-    @inlinable @inline(__always) public func `is_sdfgi_using_occlusion`() -> Bool {
+    @inlinable @inline(__always) public func `isSdfgiUsingOcclusion`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_sdfgi_using_occlusion, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_bounce_feedback = lookupMethod("Environment", "set_sdfgi_bounce_feedback", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_bounce_feedback`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiBounceFeedback`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -882,14 +882,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_bounce_feedback = lookupMethod("Environment", "get_sdfgi_bounce_feedback", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_bounce_feedback`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiBounceFeedback`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_bounce_feedback, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_read_sky_light = lookupMethod("Environment", "set_sdfgi_read_sky_light", 2586408642)
-    @inlinable @inline(__always) public func `set_sdfgi_read_sky_light`(_ `enable`: Bool) {
+    @inlinable @inline(__always) public func `setSdfgiReadSkyLight`(_ `enable`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enable` ? UInt8(1) : UInt8(0)
@@ -901,14 +901,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_sdfgi_reading_sky_light = lookupMethod("Environment", "is_sdfgi_reading_sky_light", 36873697)
-    @inlinable @inline(__always) public func `is_sdfgi_reading_sky_light`() -> Bool {
+    @inlinable @inline(__always) public func `isSdfgiReadingSkyLight`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_sdfgi_reading_sky_light, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_energy = lookupMethod("Environment", "set_sdfgi_energy", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_energy`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiEnergy`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -920,14 +920,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_energy = lookupMethod("Environment", "get_sdfgi_energy", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_energy`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiEnergy`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_energy, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_normal_bias = lookupMethod("Environment", "set_sdfgi_normal_bias", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_normal_bias`(_ `bias`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiNormalBias`(_ `bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bias`
@@ -939,14 +939,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_normal_bias = lookupMethod("Environment", "get_sdfgi_normal_bias", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_normal_bias`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiNormalBias`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_normal_bias, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_sdfgi_probe_bias = lookupMethod("Environment", "set_sdfgi_probe_bias", 373806689)
-    @inlinable @inline(__always) public func `set_sdfgi_probe_bias`(_ `bias`: Double) {
+    @inlinable @inline(__always) public func `setSdfgiProbeBias`(_ `bias`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `bias`
@@ -958,14 +958,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_sdfgi_probe_bias = lookupMethod("Environment", "get_sdfgi_probe_bias", 1740695150)
-    @inlinable @inline(__always) public func `get_sdfgi_probe_bias`() -> Double {
+    @inlinable @inline(__always) public func `getSdfgiProbeBias`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_sdfgi_probe_bias, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_enabled = lookupMethod("Environment", "set_glow_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_glow_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setGlowEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -977,14 +977,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_glow_enabled = lookupMethod("Environment", "is_glow_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_glow_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isGlowEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_glow_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_level = lookupMethod("Environment", "set_glow_level", 1602489585)
-    @inlinable @inline(__always) public func `set_glow_level`(_ `idx`: Int64, _ `intensity`: Double) {
+    @inlinable @inline(__always) public func `setGlowLevel`(_ `idx`: Int64, _ `intensity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `idx`
@@ -1001,7 +1001,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_level = lookupMethod("Environment", "get_glow_level", 2339986948)
-    @inlinable @inline(__always) public func `get_glow_level`(_ `idx`: Int64) -> Double {
+    @inlinable @inline(__always) public func `getGlowLevel`(_ `idx`: Int64) -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Double {
             var a0 = `idx`
@@ -1015,7 +1015,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_normalized = lookupMethod("Environment", "set_glow_normalized", 2586408642)
-    @inlinable @inline(__always) public func `set_glow_normalized`(_ `normalize`: Bool) {
+    @inlinable @inline(__always) public func `setGlowNormalized`(_ `normalize`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `normalize` ? UInt8(1) : UInt8(0)
@@ -1027,14 +1027,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_glow_normalized = lookupMethod("Environment", "is_glow_normalized", 36873697)
-    @inlinable @inline(__always) public func `is_glow_normalized`() -> Bool {
+    @inlinable @inline(__always) public func `isGlowNormalized`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_glow_normalized, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_intensity = lookupMethod("Environment", "set_glow_intensity", 373806689)
-    @inlinable @inline(__always) public func `set_glow_intensity`(_ `intensity`: Double) {
+    @inlinable @inline(__always) public func `setGlowIntensity`(_ `intensity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `intensity`
@@ -1046,14 +1046,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_intensity = lookupMethod("Environment", "get_glow_intensity", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_intensity`() -> Double {
+    @inlinable @inline(__always) public func `getGlowIntensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_intensity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_strength = lookupMethod("Environment", "set_glow_strength", 373806689)
-    @inlinable @inline(__always) public func `set_glow_strength`(_ `strength`: Double) {
+    @inlinable @inline(__always) public func `setGlowStrength`(_ `strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `strength`
@@ -1065,14 +1065,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_strength = lookupMethod("Environment", "get_glow_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_strength`() -> Double {
+    @inlinable @inline(__always) public func `getGlowStrength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_strength, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_mix = lookupMethod("Environment", "set_glow_mix", 373806689)
-    @inlinable @inline(__always) public func `set_glow_mix`(_ `mix`: Double) {
+    @inlinable @inline(__always) public func `setGlowMix`(_ `mix`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mix`
@@ -1084,14 +1084,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_mix = lookupMethod("Environment", "get_glow_mix", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_mix`() -> Double {
+    @inlinable @inline(__always) public func `getGlowMix`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_mix, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_bloom = lookupMethod("Environment", "set_glow_bloom", 373806689)
-    @inlinable @inline(__always) public func `set_glow_bloom`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setGlowBloom`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -1103,14 +1103,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_bloom = lookupMethod("Environment", "get_glow_bloom", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_bloom`() -> Double {
+    @inlinable @inline(__always) public func `getGlowBloom`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_bloom, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_blend_mode = lookupMethod("Environment", "set_glow_blend_mode", 2561587761)
-    @inlinable @inline(__always) public func `set_glow_blend_mode`(_ `mode`: Environment.GlowBlendMode) {
+    @inlinable @inline(__always) public func `setGlowBlendMode`(_ `mode`: Environment.GlowBlendMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -1122,14 +1122,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_blend_mode = lookupMethod("Environment", "get_glow_blend_mode", 1529667332)
-    @inlinable @inline(__always) public func `get_glow_blend_mode`() -> Environment.GlowBlendMode {
+    @inlinable @inline(__always) public func `getGlowBlendMode`() -> Environment.GlowBlendMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_blend_mode, requireHandle(), nil, &result)
         return Environment.GlowBlendMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_hdr_bleed_threshold = lookupMethod("Environment", "set_glow_hdr_bleed_threshold", 373806689)
-    @inlinable @inline(__always) public func `set_glow_hdr_bleed_threshold`(_ `threshold`: Double) {
+    @inlinable @inline(__always) public func `setGlowHdrBleedThreshold`(_ `threshold`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `threshold`
@@ -1141,14 +1141,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_hdr_bleed_threshold = lookupMethod("Environment", "get_glow_hdr_bleed_threshold", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_hdr_bleed_threshold`() -> Double {
+    @inlinable @inline(__always) public func `getGlowHdrBleedThreshold`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_hdr_bleed_threshold, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_hdr_bleed_scale = lookupMethod("Environment", "set_glow_hdr_bleed_scale", 373806689)
-    @inlinable @inline(__always) public func `set_glow_hdr_bleed_scale`(_ `scale`: Double) {
+    @inlinable @inline(__always) public func `setGlowHdrBleedScale`(_ `scale`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `scale`
@@ -1160,14 +1160,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_hdr_bleed_scale = lookupMethod("Environment", "get_glow_hdr_bleed_scale", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_hdr_bleed_scale`() -> Double {
+    @inlinable @inline(__always) public func `getGlowHdrBleedScale`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_hdr_bleed_scale, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_hdr_luminance_cap = lookupMethod("Environment", "set_glow_hdr_luminance_cap", 373806689)
-    @inlinable @inline(__always) public func `set_glow_hdr_luminance_cap`(_ `amount`: Double) {
+    @inlinable @inline(__always) public func `setGlowHdrLuminanceCap`(_ `amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `amount`
@@ -1179,14 +1179,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_hdr_luminance_cap = lookupMethod("Environment", "get_glow_hdr_luminance_cap", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_hdr_luminance_cap`() -> Double {
+    @inlinable @inline(__always) public func `getGlowHdrLuminanceCap`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_hdr_luminance_cap, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_glow_map_strength = lookupMethod("Environment", "set_glow_map_strength", 373806689)
-    @inlinable @inline(__always) public func `set_glow_map_strength`(_ `strength`: Double) {
+    @inlinable @inline(__always) public func `setGlowMapStrength`(_ `strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `strength`
@@ -1198,14 +1198,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_glow_map_strength = lookupMethod("Environment", "get_glow_map_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_glow_map_strength`() -> Double {
+    @inlinable @inline(__always) public func `getGlowMapStrength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_glow_map_strength, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_glow_map = lookupMethod("Environment", "set_glow_map", 1790811099)
-    public func `set_glow_map`(_ `mode`: Texture?) {
+    public func `setGlowMap`(_ `mode`: Texture?) {
         defer { withExtendedLifetime((self, `mode`)) { @Sendable in } }
         let __handle0 = `mode`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1218,7 +1218,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_glow_map = lookupMethod("Environment", "get_glow_map", 4037048985)
-    public func `get_glow_map`() -> Texture? {
+    public func `getGlowMap`() -> Texture? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_glow_map, requireHandle(), nil, &nativeResult)
@@ -1228,7 +1228,7 @@ extension Environment {
         return object as? Texture
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_enabled = lookupMethod("Environment", "set_fog_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_fog_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setFogEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1240,14 +1240,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_fog_enabled = lookupMethod("Environment", "is_fog_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_fog_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isFogEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_fog_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_mode = lookupMethod("Environment", "set_fog_mode", 3059806579)
-    @inlinable @inline(__always) public func `set_fog_mode`(_ `mode`: Environment.FogMode) {
+    @inlinable @inline(__always) public func `setFogMode`(_ `mode`: Environment.FogMode) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `mode`.rawValue
@@ -1259,14 +1259,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_mode = lookupMethod("Environment", "get_fog_mode", 2456062483)
-    @inlinable @inline(__always) public func `get_fog_mode`() -> Environment.FogMode {
+    @inlinable @inline(__always) public func `getFogMode`() -> Environment.FogMode {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_mode, requireHandle(), nil, &result)
         return Environment.FogMode(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_light_color = lookupMethod("Environment", "set_fog_light_color", 2920490490)
-    @inlinable @inline(__always) public func `set_fog_light_color`(_ `light_color`: Color) {
+    @inlinable @inline(__always) public func `setFogLightColor`(_ `light_color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `light_color`.withStorage { p0 in
@@ -1277,7 +1277,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_light_color = lookupMethod("Environment", "get_fog_light_color", 3444240500)
-    @inlinable @inline(__always) public func `get_fog_light_color`() -> Color {
+    @inlinable @inline(__always) public func `getFogLightColor`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -1288,7 +1288,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_light_energy = lookupMethod("Environment", "set_fog_light_energy", 373806689)
-    @inlinable @inline(__always) public func `set_fog_light_energy`(_ `light_energy`: Double) {
+    @inlinable @inline(__always) public func `setFogLightEnergy`(_ `light_energy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `light_energy`
@@ -1300,14 +1300,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_light_energy = lookupMethod("Environment", "get_fog_light_energy", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_light_energy`() -> Double {
+    @inlinable @inline(__always) public func `getFogLightEnergy`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_light_energy, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_sun_scatter = lookupMethod("Environment", "set_fog_sun_scatter", 373806689)
-    @inlinable @inline(__always) public func `set_fog_sun_scatter`(_ `sun_scatter`: Double) {
+    @inlinable @inline(__always) public func `setFogSunScatter`(_ `sun_scatter`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sun_scatter`
@@ -1319,14 +1319,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_sun_scatter = lookupMethod("Environment", "get_fog_sun_scatter", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_sun_scatter`() -> Double {
+    @inlinable @inline(__always) public func `getFogSunScatter`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_sun_scatter, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_density = lookupMethod("Environment", "set_fog_density", 373806689)
-    @inlinable @inline(__always) public func `set_fog_density`(_ `density`: Double) {
+    @inlinable @inline(__always) public func `setFogDensity`(_ `density`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `density`
@@ -1338,14 +1338,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_density = lookupMethod("Environment", "get_fog_density", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_density`() -> Double {
+    @inlinable @inline(__always) public func `getFogDensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_density, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_height = lookupMethod("Environment", "set_fog_height", 373806689)
-    @inlinable @inline(__always) public func `set_fog_height`(_ `height`: Double) {
+    @inlinable @inline(__always) public func `setFogHeight`(_ `height`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `height`
@@ -1357,14 +1357,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_height = lookupMethod("Environment", "get_fog_height", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_height`() -> Double {
+    @inlinable @inline(__always) public func `getFogHeight`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_height, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_height_density = lookupMethod("Environment", "set_fog_height_density", 373806689)
-    @inlinable @inline(__always) public func `set_fog_height_density`(_ `height_density`: Double) {
+    @inlinable @inline(__always) public func `setFogHeightDensity`(_ `height_density`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `height_density`
@@ -1376,14 +1376,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_height_density = lookupMethod("Environment", "get_fog_height_density", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_height_density`() -> Double {
+    @inlinable @inline(__always) public func `getFogHeightDensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_height_density, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_aerial_perspective = lookupMethod("Environment", "set_fog_aerial_perspective", 373806689)
-    @inlinable @inline(__always) public func `set_fog_aerial_perspective`(_ `aerial_perspective`: Double) {
+    @inlinable @inline(__always) public func `setFogAerialPerspective`(_ `aerial_perspective`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `aerial_perspective`
@@ -1395,14 +1395,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_aerial_perspective = lookupMethod("Environment", "get_fog_aerial_perspective", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_aerial_perspective`() -> Double {
+    @inlinable @inline(__always) public func `getFogAerialPerspective`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_aerial_perspective, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_sky_affect = lookupMethod("Environment", "set_fog_sky_affect", 373806689)
-    @inlinable @inline(__always) public func `set_fog_sky_affect`(_ `sky_affect`: Double) {
+    @inlinable @inline(__always) public func `setFogSkyAffect`(_ `sky_affect`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sky_affect`
@@ -1414,14 +1414,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_sky_affect = lookupMethod("Environment", "get_fog_sky_affect", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_sky_affect`() -> Double {
+    @inlinable @inline(__always) public func `getFogSkyAffect`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_sky_affect, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_depth_curve = lookupMethod("Environment", "set_fog_depth_curve", 373806689)
-    @inlinable @inline(__always) public func `set_fog_depth_curve`(_ `curve`: Double) {
+    @inlinable @inline(__always) public func `setFogDepthCurve`(_ `curve`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `curve`
@@ -1433,14 +1433,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_depth_curve = lookupMethod("Environment", "get_fog_depth_curve", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_depth_curve`() -> Double {
+    @inlinable @inline(__always) public func `getFogDepthCurve`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_depth_curve, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_depth_begin = lookupMethod("Environment", "set_fog_depth_begin", 373806689)
-    @inlinable @inline(__always) public func `set_fog_depth_begin`(_ `begin`: Double) {
+    @inlinable @inline(__always) public func `setFogDepthBegin`(_ `begin`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `begin`
@@ -1452,14 +1452,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_depth_begin = lookupMethod("Environment", "get_fog_depth_begin", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_depth_begin`() -> Double {
+    @inlinable @inline(__always) public func `getFogDepthBegin`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_depth_begin, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fog_depth_end = lookupMethod("Environment", "set_fog_depth_end", 373806689)
-    @inlinable @inline(__always) public func `set_fog_depth_end`(_ `end`: Double) {
+    @inlinable @inline(__always) public func `setFogDepthEnd`(_ `end`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `end`
@@ -1471,14 +1471,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fog_depth_end = lookupMethod("Environment", "get_fog_depth_end", 1740695150)
-    @inlinable @inline(__always) public func `get_fog_depth_end`() -> Double {
+    @inlinable @inline(__always) public func `getFogDepthEnd`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fog_depth_end, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_enabled = lookupMethod("Environment", "set_volumetric_fog_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_volumetric_fog_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setVolumetricFogEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1490,14 +1490,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_volumetric_fog_enabled = lookupMethod("Environment", "is_volumetric_fog_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_volumetric_fog_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isVolumetricFogEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_volumetric_fog_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_emission = lookupMethod("Environment", "set_volumetric_fog_emission", 2920490490)
-    @inlinable @inline(__always) public func `set_volumetric_fog_emission`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setVolumetricFogEmission`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -1508,7 +1508,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_emission = lookupMethod("Environment", "get_volumetric_fog_emission", 3444240500)
-    @inlinable @inline(__always) public func `get_volumetric_fog_emission`() -> Color {
+    @inlinable @inline(__always) public func `getVolumetricFogEmission`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -1519,7 +1519,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_albedo = lookupMethod("Environment", "set_volumetric_fog_albedo", 2920490490)
-    @inlinable @inline(__always) public func `set_volumetric_fog_albedo`(_ `color`: Color) {
+    @inlinable @inline(__always) public func `setVolumetricFogAlbedo`(_ `color`: Color) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `color`.withStorage { p0 in
@@ -1530,7 +1530,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_albedo = lookupMethod("Environment", "get_volumetric_fog_albedo", 3444240500)
-    @inlinable @inline(__always) public func `get_volumetric_fog_albedo`() -> Color {
+    @inlinable @inline(__always) public func `getVolumetricFogAlbedo`() -> Color {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Color {
             return withUnsafeTemporaryAllocation(of: Color.self, capacity: 1) { result in
@@ -1541,7 +1541,7 @@ extension Environment {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_density = lookupMethod("Environment", "set_volumetric_fog_density", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_density`(_ `density`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogDensity`(_ `density`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `density`
@@ -1553,14 +1553,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_density = lookupMethod("Environment", "get_volumetric_fog_density", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_density`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogDensity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_density, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_emission_energy = lookupMethod("Environment", "set_volumetric_fog_emission_energy", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_emission_energy`(_ `begin`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogEmissionEnergy`(_ `begin`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `begin`
@@ -1572,14 +1572,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_emission_energy = lookupMethod("Environment", "get_volumetric_fog_emission_energy", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_emission_energy`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogEmissionEnergy`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_emission_energy, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_anisotropy = lookupMethod("Environment", "set_volumetric_fog_anisotropy", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_anisotropy`(_ `anisotropy`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogAnisotropy`(_ `anisotropy`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `anisotropy`
@@ -1591,14 +1591,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_anisotropy = lookupMethod("Environment", "get_volumetric_fog_anisotropy", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_anisotropy`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogAnisotropy`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_anisotropy, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_length = lookupMethod("Environment", "set_volumetric_fog_length", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_length`(_ `length`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogLength`(_ `length`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `length`
@@ -1610,14 +1610,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_length = lookupMethod("Environment", "get_volumetric_fog_length", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_length`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogLength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_length, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_detail_spread = lookupMethod("Environment", "set_volumetric_fog_detail_spread", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_detail_spread`(_ `detail_spread`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogDetailSpread`(_ `detail_spread`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `detail_spread`
@@ -1629,14 +1629,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_detail_spread = lookupMethod("Environment", "get_volumetric_fog_detail_spread", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_detail_spread`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogDetailSpread`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_detail_spread, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_gi_inject = lookupMethod("Environment", "set_volumetric_fog_gi_inject", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_gi_inject`(_ `gi_inject`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogGiInject`(_ `gi_inject`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `gi_inject`
@@ -1648,14 +1648,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_gi_inject = lookupMethod("Environment", "get_volumetric_fog_gi_inject", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_gi_inject`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogGiInject`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_gi_inject, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_ambient_inject = lookupMethod("Environment", "set_volumetric_fog_ambient_inject", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_ambient_inject`(_ `enabled`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogAmbientInject`(_ `enabled`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled`
@@ -1667,14 +1667,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_ambient_inject = lookupMethod("Environment", "get_volumetric_fog_ambient_inject", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_ambient_inject`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogAmbientInject`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_ambient_inject, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_sky_affect = lookupMethod("Environment", "set_volumetric_fog_sky_affect", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_sky_affect`(_ `sky_affect`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogSkyAffect`(_ `sky_affect`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `sky_affect`
@@ -1686,14 +1686,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_sky_affect = lookupMethod("Environment", "get_volumetric_fog_sky_affect", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_sky_affect`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogSkyAffect`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_sky_affect, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_temporal_reprojection_enabled = lookupMethod("Environment", "set_volumetric_fog_temporal_reprojection_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_volumetric_fog_temporal_reprojection_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setVolumetricFogTemporalReprojectionEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1705,14 +1705,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_volumetric_fog_temporal_reprojection_enabled = lookupMethod("Environment", "is_volumetric_fog_temporal_reprojection_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_volumetric_fog_temporal_reprojection_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isVolumetricFogTemporalReprojectionEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_volumetric_fog_temporal_reprojection_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_volumetric_fog_temporal_reprojection_amount = lookupMethod("Environment", "set_volumetric_fog_temporal_reprojection_amount", 373806689)
-    @inlinable @inline(__always) public func `set_volumetric_fog_temporal_reprojection_amount`(_ `temporal_reprojection_amount`: Double) {
+    @inlinable @inline(__always) public func `setVolumetricFogTemporalReprojectionAmount`(_ `temporal_reprojection_amount`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `temporal_reprojection_amount`
@@ -1724,14 +1724,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_volumetric_fog_temporal_reprojection_amount = lookupMethod("Environment", "get_volumetric_fog_temporal_reprojection_amount", 1740695150)
-    @inlinable @inline(__always) public func `get_volumetric_fog_temporal_reprojection_amount`() -> Double {
+    @inlinable @inline(__always) public func `getVolumetricFogTemporalReprojectionAmount`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_volumetric_fog_temporal_reprojection_amount, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_adjustment_enabled = lookupMethod("Environment", "set_adjustment_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_adjustment_enabled`(_ `enabled`: Bool) {
+    @inlinable @inline(__always) public func `setAdjustmentEnabled`(_ `enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `enabled` ? UInt8(1) : UInt8(0)
@@ -1743,14 +1743,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_adjustment_enabled = lookupMethod("Environment", "is_adjustment_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_adjustment_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isAdjustmentEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_adjustment_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_adjustment_brightness = lookupMethod("Environment", "set_adjustment_brightness", 373806689)
-    @inlinable @inline(__always) public func `set_adjustment_brightness`(_ `brightness`: Double) {
+    @inlinable @inline(__always) public func `setAdjustmentBrightness`(_ `brightness`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `brightness`
@@ -1762,14 +1762,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_adjustment_brightness = lookupMethod("Environment", "get_adjustment_brightness", 1740695150)
-    @inlinable @inline(__always) public func `get_adjustment_brightness`() -> Double {
+    @inlinable @inline(__always) public func `getAdjustmentBrightness`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_adjustment_brightness, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_adjustment_contrast = lookupMethod("Environment", "set_adjustment_contrast", 373806689)
-    @inlinable @inline(__always) public func `set_adjustment_contrast`(_ `contrast`: Double) {
+    @inlinable @inline(__always) public func `setAdjustmentContrast`(_ `contrast`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `contrast`
@@ -1781,14 +1781,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_adjustment_contrast = lookupMethod("Environment", "get_adjustment_contrast", 1740695150)
-    @inlinable @inline(__always) public func `get_adjustment_contrast`() -> Double {
+    @inlinable @inline(__always) public func `getAdjustmentContrast`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_adjustment_contrast, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_adjustment_saturation = lookupMethod("Environment", "set_adjustment_saturation", 373806689)
-    @inlinable @inline(__always) public func `set_adjustment_saturation`(_ `saturation`: Double) {
+    @inlinable @inline(__always) public func `setAdjustmentSaturation`(_ `saturation`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `saturation`
@@ -1800,14 +1800,14 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_adjustment_saturation = lookupMethod("Environment", "get_adjustment_saturation", 1740695150)
-    @inlinable @inline(__always) public func `get_adjustment_saturation`() -> Double {
+    @inlinable @inline(__always) public func `getAdjustmentSaturation`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_adjustment_saturation, requireHandle(), nil, &result)
         return result
 }
     nonisolated(unsafe) private static let mb_set_adjustment_color_correction = lookupMethod("Environment", "set_adjustment_color_correction", 1790811099)
-    public func `set_adjustment_color_correction`(_ `color_correction`: Texture?) {
+    public func `setAdjustmentColorCorrection`(_ `color_correction`: Texture?) {
         defer { withExtendedLifetime((self, `color_correction`)) { @Sendable in } }
         let __handle0 = `color_correction`?.requireHandle()
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
@@ -1820,7 +1820,7 @@ extension Environment {
         __ptrcall(requireHandle())
 }
     nonisolated(unsafe) private static let mb_get_adjustment_color_correction = lookupMethod("Environment", "get_adjustment_color_correction", 4037048985)
-    public func `get_adjustment_color_correction`() -> Texture? {
+    public func `getAdjustmentColorCorrection`() -> Texture? {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var nativeResult: UnsafeMutableRawPointer? = nil
         api.object_method_bind_ptrcall!(Self.mb_get_adjustment_color_correction, requireHandle(), nil, &nativeResult)
@@ -1874,14 +1874,14 @@ extension Expression {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_has_execute_failed = lookupMethod("Expression", "has_execute_failed", 36873697)
-    @inlinable @inline(__always) public func `has_execute_failed`() -> Bool {
+    @inlinable @inline(__always) public func `hasExecuteFailed`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_has_execute_failed, requireHandle(), nil, &result)
         return result != 0
 }
     nonisolated(unsafe) private static let mb_get_error_text = lookupMethod("Expression", "get_error_text", 201670096)
-    public func `get_error_text`() -> GodotString {
+    public func `getErrorText`() -> GodotString {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> GodotString {
             return GodotString(initializing: { result in
@@ -1893,7 +1893,7 @@ extension Expression {
 }
 extension ExternalTexture {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_size = lookupMethod("ExternalTexture", "set_size", 743155724)
-    @inlinable @inline(__always) public func `set_size`(_ `size`: Vector2) {
+    @inlinable @inline(__always) public func `setSize`(_ `size`: Vector2) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `size`.withStorage { p0 in
@@ -1904,14 +1904,14 @@ extension ExternalTexture {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_external_texture_id = lookupMethod("ExternalTexture", "get_external_texture_id", 3905245786)
-    @inlinable @inline(__always) public func `get_external_texture_id`() -> Int64 {
+    @inlinable @inline(__always) public func `getExternalTextureId`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_external_texture_id, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_external_buffer_id = lookupMethod("ExternalTexture", "set_external_buffer_id", 1286410249)
-    @inlinable @inline(__always) public func `set_external_buffer_id`(_ `external_buffer_id`: Int64) {
+    @inlinable @inline(__always) public func `setExternalBufferId`(_ `external_buffer_id`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `external_buffer_id`
@@ -1929,14 +1929,14 @@ extension FBXDocument {
 }
 extension FBXState {
     @usableFromInline nonisolated(unsafe) internal static let mb_get_allow_geometry_helper_nodes = lookupMethod("FBXState", "get_allow_geometry_helper_nodes", 2240911060)
-    @inlinable @inline(__always) public func `get_allow_geometry_helper_nodes`() -> Bool {
+    @inlinable @inline(__always) public func `getAllowGeometryHelperNodes`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_allow_geometry_helper_nodes, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_allow_geometry_helper_nodes = lookupMethod("FBXState", "set_allow_geometry_helper_nodes", 2586408642)
-    @inlinable @inline(__always) public func `set_allow_geometry_helper_nodes`(_ `allow`: Bool) {
+    @inlinable @inline(__always) public func `setAllowGeometryHelperNodes`(_ `allow`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `allow` ? UInt8(1) : UInt8(0)
@@ -1950,7 +1950,7 @@ extension FBXState {
 }
 extension FastNoiseLite {
     @usableFromInline nonisolated(unsafe) internal static let mb_set_noise_type = lookupMethod("FastNoiseLite", "set_noise_type", 2624461392)
-    @inlinable @inline(__always) public func `set_noise_type`(_ `type`: FastNoiseLite.NoiseType) {
+    @inlinable @inline(__always) public func `setNoiseType`(_ `type`: FastNoiseLite.NoiseType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `type`.rawValue
@@ -1962,14 +1962,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_noise_type = lookupMethod("FastNoiseLite", "get_noise_type", 1458108610)
-    @inlinable @inline(__always) public func `get_noise_type`() -> FastNoiseLite.NoiseType {
+    @inlinable @inline(__always) public func `getNoiseType`() -> FastNoiseLite.NoiseType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_noise_type, requireHandle(), nil, &result)
         return FastNoiseLite.NoiseType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_seed = lookupMethod("FastNoiseLite", "set_seed", 1286410249)
-    @inlinable @inline(__always) public func `set_seed`(_ `seed`: Int64) {
+    @inlinable @inline(__always) public func `setSeed`(_ `seed`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `seed`
@@ -1981,14 +1981,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_seed = lookupMethod("FastNoiseLite", "get_seed", 3905245786)
-    @inlinable @inline(__always) public func `get_seed`() -> Int64 {
+    @inlinable @inline(__always) public func `getSeed`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_seed, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_frequency = lookupMethod("FastNoiseLite", "set_frequency", 373806689)
-    @inlinable @inline(__always) public func `set_frequency`(_ `freq`: Double) {
+    @inlinable @inline(__always) public func `setFrequency`(_ `freq`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `freq`
@@ -2000,14 +2000,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_frequency = lookupMethod("FastNoiseLite", "get_frequency", 1740695150)
-    @inlinable @inline(__always) public func `get_frequency`() -> Double {
+    @inlinable @inline(__always) public func `getFrequency`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_frequency, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_offset = lookupMethod("FastNoiseLite", "set_offset", 3460891852)
-    @inlinable @inline(__always) public func `set_offset`(_ `offset`: Vector3) {
+    @inlinable @inline(__always) public func `setOffset`(_ `offset`: Vector3) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             `offset`.withStorage { p0 in
@@ -2018,7 +2018,7 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_offset = lookupMethod("FastNoiseLite", "get_offset", 3360562783)
-    @inlinable @inline(__always) public func `get_offset`() -> Vector3 {
+    @inlinable @inline(__always) public func `getOffset`() -> Vector3 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) -> Vector3 {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -2029,7 +2029,7 @@ extension FastNoiseLite {
         return __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_type = lookupMethod("FastNoiseLite", "set_fractal_type", 4132731174)
-    @inlinable @inline(__always) public func `set_fractal_type`(_ `type`: FastNoiseLite.FractalType) {
+    @inlinable @inline(__always) public func `setFractalType`(_ `type`: FastNoiseLite.FractalType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `type`.rawValue
@@ -2041,14 +2041,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_type = lookupMethod("FastNoiseLite", "get_fractal_type", 1036889279)
-    @inlinable @inline(__always) public func `get_fractal_type`() -> FastNoiseLite.FractalType {
+    @inlinable @inline(__always) public func `getFractalType`() -> FastNoiseLite.FractalType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_type, requireHandle(), nil, &result)
         return FastNoiseLite.FractalType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_octaves = lookupMethod("FastNoiseLite", "set_fractal_octaves", 1286410249)
-    @inlinable @inline(__always) public func `set_fractal_octaves`(_ `octave_count`: Int64) {
+    @inlinable @inline(__always) public func `setFractalOctaves`(_ `octave_count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `octave_count`
@@ -2060,14 +2060,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_octaves = lookupMethod("FastNoiseLite", "get_fractal_octaves", 3905245786)
-    @inlinable @inline(__always) public func `get_fractal_octaves`() -> Int64 {
+    @inlinable @inline(__always) public func `getFractalOctaves`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_octaves, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_lacunarity = lookupMethod("FastNoiseLite", "set_fractal_lacunarity", 373806689)
-    @inlinable @inline(__always) public func `set_fractal_lacunarity`(_ `lacunarity`: Double) {
+    @inlinable @inline(__always) public func `setFractalLacunarity`(_ `lacunarity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `lacunarity`
@@ -2079,14 +2079,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_lacunarity = lookupMethod("FastNoiseLite", "get_fractal_lacunarity", 1740695150)
-    @inlinable @inline(__always) public func `get_fractal_lacunarity`() -> Double {
+    @inlinable @inline(__always) public func `getFractalLacunarity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_lacunarity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_gain = lookupMethod("FastNoiseLite", "set_fractal_gain", 373806689)
-    @inlinable @inline(__always) public func `set_fractal_gain`(_ `gain`: Double) {
+    @inlinable @inline(__always) public func `setFractalGain`(_ `gain`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `gain`
@@ -2098,14 +2098,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_gain = lookupMethod("FastNoiseLite", "get_fractal_gain", 1740695150)
-    @inlinable @inline(__always) public func `get_fractal_gain`() -> Double {
+    @inlinable @inline(__always) public func `getFractalGain`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_gain, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_weighted_strength = lookupMethod("FastNoiseLite", "set_fractal_weighted_strength", 373806689)
-    @inlinable @inline(__always) public func `set_fractal_weighted_strength`(_ `weighted_strength`: Double) {
+    @inlinable @inline(__always) public func `setFractalWeightedStrength`(_ `weighted_strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `weighted_strength`
@@ -2117,14 +2117,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_weighted_strength = lookupMethod("FastNoiseLite", "get_fractal_weighted_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_fractal_weighted_strength`() -> Double {
+    @inlinable @inline(__always) public func `getFractalWeightedStrength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_weighted_strength, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_fractal_ping_pong_strength = lookupMethod("FastNoiseLite", "set_fractal_ping_pong_strength", 373806689)
-    @inlinable @inline(__always) public func `set_fractal_ping_pong_strength`(_ `ping_pong_strength`: Double) {
+    @inlinable @inline(__always) public func `setFractalPingPongStrength`(_ `ping_pong_strength`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `ping_pong_strength`
@@ -2136,14 +2136,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_fractal_ping_pong_strength = lookupMethod("FastNoiseLite", "get_fractal_ping_pong_strength", 1740695150)
-    @inlinable @inline(__always) public func `get_fractal_ping_pong_strength`() -> Double {
+    @inlinable @inline(__always) public func `getFractalPingPongStrength`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_fractal_ping_pong_strength, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cellular_distance_function = lookupMethod("FastNoiseLite", "set_cellular_distance_function", 1006013267)
-    @inlinable @inline(__always) public func `set_cellular_distance_function`(_ `func`: FastNoiseLite.CellularDistanceFunction) {
+    @inlinable @inline(__always) public func `setCellularDistanceFunction`(_ `func`: FastNoiseLite.CellularDistanceFunction) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `func`.rawValue
@@ -2155,14 +2155,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cellular_distance_function = lookupMethod("FastNoiseLite", "get_cellular_distance_function", 2021274088)
-    @inlinable @inline(__always) public func `get_cellular_distance_function`() -> FastNoiseLite.CellularDistanceFunction {
+    @inlinable @inline(__always) public func `getCellularDistanceFunction`() -> FastNoiseLite.CellularDistanceFunction {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_cellular_distance_function, requireHandle(), nil, &result)
         return FastNoiseLite.CellularDistanceFunction(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cellular_jitter = lookupMethod("FastNoiseLite", "set_cellular_jitter", 373806689)
-    @inlinable @inline(__always) public func `set_cellular_jitter`(_ `jitter`: Double) {
+    @inlinable @inline(__always) public func `setCellularJitter`(_ `jitter`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `jitter`
@@ -2174,14 +2174,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cellular_jitter = lookupMethod("FastNoiseLite", "get_cellular_jitter", 1740695150)
-    @inlinable @inline(__always) public func `get_cellular_jitter`() -> Double {
+    @inlinable @inline(__always) public func `getCellularJitter`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_cellular_jitter, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_cellular_return_type = lookupMethod("FastNoiseLite", "set_cellular_return_type", 2654169698)
-    @inlinable @inline(__always) public func `set_cellular_return_type`(_ `ret`: FastNoiseLite.CellularReturnType) {
+    @inlinable @inline(__always) public func `setCellularReturnType`(_ `ret`: FastNoiseLite.CellularReturnType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `ret`.rawValue
@@ -2193,14 +2193,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_cellular_return_type = lookupMethod("FastNoiseLite", "get_cellular_return_type", 3699796343)
-    @inlinable @inline(__always) public func `get_cellular_return_type`() -> FastNoiseLite.CellularReturnType {
+    @inlinable @inline(__always) public func `getCellularReturnType`() -> FastNoiseLite.CellularReturnType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_cellular_return_type, requireHandle(), nil, &result)
         return FastNoiseLite.CellularReturnType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_enabled = lookupMethod("FastNoiseLite", "set_domain_warp_enabled", 2586408642)
-    @inlinable @inline(__always) public func `set_domain_warp_enabled`(_ `domain_warp_enabled`: Bool) {
+    @inlinable @inline(__always) public func `setDomainWarpEnabled`(_ `domain_warp_enabled`: Bool) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_enabled` ? UInt8(1) : UInt8(0)
@@ -2212,14 +2212,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_is_domain_warp_enabled = lookupMethod("FastNoiseLite", "is_domain_warp_enabled", 36873697)
-    @inlinable @inline(__always) public func `is_domain_warp_enabled`() -> Bool {
+    @inlinable @inline(__always) public func `isDomainWarpEnabled`() -> Bool {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: UInt8 = 0
         api.object_method_bind_ptrcall!(Self.mb_is_domain_warp_enabled, requireHandle(), nil, &result)
         return result != 0
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_type = lookupMethod("FastNoiseLite", "set_domain_warp_type", 3629692980)
-    @inlinable @inline(__always) public func `set_domain_warp_type`(_ `domain_warp_type`: FastNoiseLite.DomainWarpType) {
+    @inlinable @inline(__always) public func `setDomainWarpType`(_ `domain_warp_type`: FastNoiseLite.DomainWarpType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_type`.rawValue
@@ -2231,14 +2231,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_type = lookupMethod("FastNoiseLite", "get_domain_warp_type", 2980162020)
-    @inlinable @inline(__always) public func `get_domain_warp_type`() -> FastNoiseLite.DomainWarpType {
+    @inlinable @inline(__always) public func `getDomainWarpType`() -> FastNoiseLite.DomainWarpType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_type, requireHandle(), nil, &result)
         return FastNoiseLite.DomainWarpType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_amplitude = lookupMethod("FastNoiseLite", "set_domain_warp_amplitude", 373806689)
-    @inlinable @inline(__always) public func `set_domain_warp_amplitude`(_ `domain_warp_amplitude`: Double) {
+    @inlinable @inline(__always) public func `setDomainWarpAmplitude`(_ `domain_warp_amplitude`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_amplitude`
@@ -2250,14 +2250,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_amplitude = lookupMethod("FastNoiseLite", "get_domain_warp_amplitude", 1740695150)
-    @inlinable @inline(__always) public func `get_domain_warp_amplitude`() -> Double {
+    @inlinable @inline(__always) public func `getDomainWarpAmplitude`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_amplitude, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_frequency = lookupMethod("FastNoiseLite", "set_domain_warp_frequency", 373806689)
-    @inlinable @inline(__always) public func `set_domain_warp_frequency`(_ `domain_warp_frequency`: Double) {
+    @inlinable @inline(__always) public func `setDomainWarpFrequency`(_ `domain_warp_frequency`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_frequency`
@@ -2269,14 +2269,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_frequency = lookupMethod("FastNoiseLite", "get_domain_warp_frequency", 1740695150)
-    @inlinable @inline(__always) public func `get_domain_warp_frequency`() -> Double {
+    @inlinable @inline(__always) public func `getDomainWarpFrequency`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_frequency, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_fractal_type = lookupMethod("FastNoiseLite", "set_domain_warp_fractal_type", 3999408287)
-    @inlinable @inline(__always) public func `set_domain_warp_fractal_type`(_ `domain_warp_fractal_type`: FastNoiseLite.DomainWarpFractalType) {
+    @inlinable @inline(__always) public func `setDomainWarpFractalType`(_ `domain_warp_fractal_type`: FastNoiseLite.DomainWarpFractalType) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_fractal_type`.rawValue
@@ -2288,14 +2288,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_fractal_type = lookupMethod("FastNoiseLite", "get_domain_warp_fractal_type", 407716934)
-    @inlinable @inline(__always) public func `get_domain_warp_fractal_type`() -> FastNoiseLite.DomainWarpFractalType {
+    @inlinable @inline(__always) public func `getDomainWarpFractalType`() -> FastNoiseLite.DomainWarpFractalType {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_fractal_type, requireHandle(), nil, &result)
         return FastNoiseLite.DomainWarpFractalType(rawValue: result)
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_fractal_octaves = lookupMethod("FastNoiseLite", "set_domain_warp_fractal_octaves", 1286410249)
-    @inlinable @inline(__always) public func `set_domain_warp_fractal_octaves`(_ `domain_warp_octave_count`: Int64) {
+    @inlinable @inline(__always) public func `setDomainWarpFractalOctaves`(_ `domain_warp_octave_count`: Int64) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_octave_count`
@@ -2307,14 +2307,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_fractal_octaves = lookupMethod("FastNoiseLite", "get_domain_warp_fractal_octaves", 3905245786)
-    @inlinable @inline(__always) public func `get_domain_warp_fractal_octaves`() -> Int64 {
+    @inlinable @inline(__always) public func `getDomainWarpFractalOctaves`() -> Int64 {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Int64 = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_fractal_octaves, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_fractal_lacunarity = lookupMethod("FastNoiseLite", "set_domain_warp_fractal_lacunarity", 373806689)
-    @inlinable @inline(__always) public func `set_domain_warp_fractal_lacunarity`(_ `domain_warp_lacunarity`: Double) {
+    @inlinable @inline(__always) public func `setDomainWarpFractalLacunarity`(_ `domain_warp_lacunarity`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_lacunarity`
@@ -2326,14 +2326,14 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_fractal_lacunarity = lookupMethod("FastNoiseLite", "get_domain_warp_fractal_lacunarity", 1740695150)
-    @inlinable @inline(__always) public func `get_domain_warp_fractal_lacunarity`() -> Double {
+    @inlinable @inline(__always) public func `getDomainWarpFractalLacunarity`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_fractal_lacunarity, requireHandle(), nil, &result)
         return result
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_set_domain_warp_fractal_gain = lookupMethod("FastNoiseLite", "set_domain_warp_fractal_gain", 373806689)
-    @inlinable @inline(__always) public func `set_domain_warp_fractal_gain`(_ `domain_warp_gain`: Double) {
+    @inlinable @inline(__always) public func `setDomainWarpFractalGain`(_ `domain_warp_gain`: Double) {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         @inline(__always) nonisolated func __ptrcall(_ __receiver: UnsafeMutableRawPointer) {
             var a0 = `domain_warp_gain`
@@ -2345,7 +2345,7 @@ extension FastNoiseLite {
         __ptrcall(requireHandle())
 }
     @usableFromInline nonisolated(unsafe) internal static let mb_get_domain_warp_fractal_gain = lookupMethod("FastNoiseLite", "get_domain_warp_fractal_gain", 1740695150)
-    @inlinable @inline(__always) public func `get_domain_warp_fractal_gain`() -> Double {
+    @inlinable @inline(__always) public func `getDomainWarpFractalGain`() -> Double {
         defer { withExtendedLifetime((self)) { @Sendable in } }
         var result: Double = 0
         api.object_method_bind_ptrcall!(Self.mb_get_domain_warp_fractal_gain, requireHandle(), nil, &result)

@@ -11,13 +11,13 @@ import Godot
 
     @Callable func activate() {
         let scope = GodotTasks()
-        scope.set_name("Scope")
-        add_child(scope)
-        let scopeID = scope.get_instance_id()
-        let subjectID = get_instance_id()
+        scope.setName("Scope")
+        addChild(scope)
+        let scopeID = scope.getInstanceId()
+        let subjectID = getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let scope = Godot.instance_from_id(scopeID) as? GodotTasks,
-                  let subject = Godot.instance_from_id(subjectID) as? BenchConcurrency else { return }
+            guard let scope = Godot.instanceFromId(scopeID) as? GodotTasks,
+                  let subject = Godot.instanceFromId(subjectID) as? BenchConcurrency else { return }
             scope.start("idle") { [weak subject] in
                 while (try? await GodotFrames.next()) != nil {
                     guard let subject else { return }
@@ -42,16 +42,16 @@ import Godot
     override func _process(_ delta: Double) { heartbeat.emit(1) }
 
     @Callable func async_samples(_ name: String, _ rounds: Int) {
-        let id = get_instance_id()
+        let id = getInstanceId()
         GodotMainActor.assumeIsolated {
-            guard let subject = Godot.instance_from_id(id) as? BenchConcurrency,
+            guard let subject = Godot.instanceFromId(id) as? BenchConcurrency,
                   let scope: GodotTasks = subject.getNodeOrNil("Scope") else { return }
             scope.start("sample") { [weak subject] in
                 guard let subject else { return }
                 defer { subject.finished = true }
                 do {
                     for sample in -5..<rounds {
-                        let start = Time.get_ticks_usec()
+                        let start = Time.getTicksUsec()
                         switch name {
                         case "async_task":
                             _ = await Task { @GodotMainActor in 1 }.value
@@ -65,7 +65,7 @@ import Godot
                         default: return
                         }
                         if sample >= 0 {
-                            print("BENCH,\(name),\(sample),1,\(Time.get_ticks_usec() - start),1")
+                            print("BENCH,\(name),\(sample),1,\(Time.getTicksUsec() - start),1")
                         }
                     }
                 } catch { print("ERROR: async benchmark stopped \(error)") }

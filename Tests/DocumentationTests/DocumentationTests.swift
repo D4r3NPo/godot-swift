@@ -112,6 +112,10 @@ final class DocumentationTests {
             return try GodotMacro.expansion(of: attr, providingMembersOf: cls, conformingTo: [],
                 in: BasicMacroExpansionContext()).map(\.description).joined()
         }
+        #expect(godotSnakeCase("_generic6dofJointGetFlag", virtual: true) == "_generic_6dof_joint_get_flag")
+        let virtual = try expand("override func _physicsProcess(_ delta: Double) {}")
+        #expect(virtual.contains(#"makeName("_physics_process")"#))
+        #expect(virtual.contains("receiver._physicsProcess("))
         let code = try expand(#"@Rpc @Callable("apply_damage") func takeDamage() {}"#)
         #expect(code.contains(#"configureRpc("apply_damage""#))
         #expect(code.contains("receiver.takeDamage()"))
@@ -161,12 +165,12 @@ final class DocumentationTests {
             let node = try #require(item.as(MacroExpansionDeclSyntax.self))
             return try EntryMacro.expansion(of: node, in: context).map(\.description).joined()
         }
-        let explicit = try expand(#"#initGodotExtension("game_init", types: Player.self, Enemy.self)"#)
+        let explicit = try expand(#"#initGDExtension("game_init", types: Player.self, Enemy.self)"#)
         #expect(explicit.contains("(Player.self).registerGodotClass()"))
         #expect(explicit.contains("(Enemy.self).registerGodotClass()"))
-        let automatic = try expand(#"#initGodotExtension("game_init")"#)
+        let automatic = try expand(#"#initGDExtension("game_init")"#)
         #expect(automatic.contains("registerDiscoveredGodotClasses(__godotDiscoveredClasses(), excluding: [])"))
-        let excluded = try expand(#"#initGodotExtension("game_init", exclude: [DebugNode.self])"#)
+        let excluded = try expand(#"#initGDExtension("game_init", exclude: [DebugNode.self])"#)
         #expect(excluded.contains("registerDiscoveredGodotClasses(__godotDiscoveredClasses(), excluding: [DebugNode.self])"))
     }
 

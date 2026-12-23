@@ -7,8 +7,8 @@ Double precision and let the vector initializer perform the conversion.
 ```swift
 @Export var speed: Double = 120
 
-override func _physics_process(_ delta: Double) {
-    let direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+override func _physicsProcess(_ delta: Double) {
+    let direction = Input.getVector("ui_left", "ui_right", "ui_up", "ui_down")
     position += direction * (speed * delta)
 }
 ```
@@ -26,7 +26,7 @@ engine initialization. The generated Godot constants remain available.
 For range tests, avoid computing the square root when you only need a comparison.
 
 ```swift
-if position.distance_squared_to(target) <= radius * radius {
+if position.distanceSquaredTo(target) <= radius * radius {
     position = position.lerp(target, 0.25)
 }
 ```

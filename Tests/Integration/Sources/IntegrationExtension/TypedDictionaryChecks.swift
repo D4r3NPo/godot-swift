@@ -19,14 +19,14 @@ import Godot
     let source = Variant(untyped)
     let converted = try! source.withStorage { try Godot.Dictionary<String, Int>.decodeVariant($0) }
     precondition(try! converted.get("health") == 100)
-    precondition(!untyped.is_typed())
+    precondition(!untyped.isTyped())
     precondition(untyped.set(Variant("invalid"), Variant("text")))
     let invalid = Variant(untyped)
     do {
         let _ = try invalid.withStorage { try Godot.Dictionary<String, Int>.decodeVariant($0) }
         preconditionFailure("Incompatible contents accepted")
     } catch {}
-    precondition(untyped.size() == 2 && !untyped.is_typed())
+    precondition(untyped.size() == 2 && !untyped.isTyped())
 
     var resources = Godot.Dictionary<StringName, TestStats>()
     weak var released: TestStats?

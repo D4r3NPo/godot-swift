@@ -12,7 +12,7 @@ set of macros for classes, properties, signals and methods.
 ```swift
 import Godot
 
-#initGodotExtension("init", types: Enemy.self)
+#initGDExtension("init", types: Enemy.self)
 
 @Godot class Enemy: Node3D {
     @Export var health: Int = 100
@@ -24,7 +24,7 @@ import Godot
         health_changed.emit(health)
         if health == 0 {
             died.emit()
-            queue_free()
+            queueFree()
         }
     }
 }

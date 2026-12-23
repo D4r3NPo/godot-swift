@@ -67,7 +67,7 @@ public struct Signal<each T: GodotValue>: Copyable {
 
     @discardableResult
     @GodotMainActor public func connect(flags: Object.ConnectFlags = [], _ callback: @escaping (repeat each T) -> Void) -> Godot.Error {
-        guard let name else { return .ERR_INVALID_PARAMETER }
+        guard let name else { return .errInvalidParameter }
         return owner.connect(name, flags: flags, callback)
     }
     @GodotMainActor public func emit(_ values: repeat each T) {

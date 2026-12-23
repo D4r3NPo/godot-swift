@@ -32,11 +32,11 @@ import CGodot
         }
     }
     private static func matches(_ dictionary: borrowing GodotDictionary) -> Bool {
-        dictionary.get_typed_key_builtin() == Int64(Key.godotVariantType.rawValue) &&
-        dictionary.get_typed_value_builtin() == Int64(Value.godotVariantType.rawValue) &&
-        dictionary.get_typed_key_class_name().matchesClassName(Key.godotTypeName) &&
-        dictionary.get_typed_value_class_name().matchesClassName(Value.godotTypeName) &&
-        noScript(dictionary.get_typed_key_script()) && noScript(dictionary.get_typed_value_script())
+        dictionary.getTypedKeyBuiltin() == Int64(Key.godotVariantType.rawValue) &&
+        dictionary.getTypedValueBuiltin() == Int64(Value.godotVariantType.rawValue) &&
+        dictionary.getTypedKeyClassName().matchesClassName(Key.godotTypeName) &&
+        dictionary.getTypedValueClassName().matchesClassName(Value.godotTypeName) &&
+        noScript(dictionary.getTypedKeyScript()) && noScript(dictionary.getTypedValueScript())
     }
     public var count: Int64 { storage.size() }
     public borrowing func has(_ key: borrowing Key) -> Bool { storage.has(GodotVariant(key)) }
@@ -61,7 +61,7 @@ import CGodot
     public static var godotPropertyHint: UInt32 { 38 }
     private static func hint<T: GodotValue & ~Copyable>(_ type: T.Type) -> String {
         if T.self == GodotVariant.self { return "Variant" }
-        return T.godotTypeName ?? Godot.type_string(Int64(T.godotVariantType.rawValue)).asSwiftString()
+        return T.godotTypeName ?? Godot.typeString(Int64(T.godotVariantType.rawValue)).asSwiftString()
     }
     public static var godotHintString: String { hint(Key.self) + ";" + hint(Value.self) }
     public static func decodeVariant(_ source: UnsafeRawPointer) throws -> Self {

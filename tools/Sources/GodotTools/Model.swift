@@ -254,3 +254,17 @@ final class APIModel {
     }
     func varargParameters(_ args:[Item])throws->String { let prefix=try parameters(args);return (prefix.isEmpty ? "":prefix+", ")+"arguments: borrowing VariantArguments" }
 }
+
+// Keep the leading underscore of engine virtuals.
+func swiftMemberName(_ name: String) -> String {
+    guard name.contains("_") else { return name }
+    let prefix = name.prefix(while: { $0 == "_" })
+    let words = name.dropFirst(prefix.count).split(separator: "_")
+    return String(prefix) + String(words.first ?? "") + words.dropFirst().map {
+        $0.prefix(1).uppercased() + $0.dropFirst()
+    }.joined()
+}
+
+func swiftConstantName(_ name: String) -> String {
+    swiftMemberName(name.lowercased())
+}

@@ -20,7 +20,7 @@ public enum GDScriptAsync {
         guard SceneDriver.activate() else { throw .hostUnavailable }
         if Task.isCancelled { throw .cancelled }
         guard bridge.handle != nil, target.handle != nil, timeout > .zero else { throw .rejected }
-        let bridgeID = bridge.get_instance_id()
+        let bridgeID = bridge.getInstanceId()
         let request: Int64
         do {
             var args = VariantArguments(capacity: 3)
@@ -32,7 +32,7 @@ public enum GDScriptAsync {
         } catch { throw .rejected }
         guard request >= 0 else { throw .rejected }
         defer {
-            if runtimeABIReady, let source = Godot.instance_from_id(bridgeID) {
+            if runtimeABIReady, let source = Godot.instanceFromId(bridgeID) {
                 _ = try? send(source, "swift_async_discard", request)
             }
         }
@@ -40,7 +40,7 @@ public enum GDScriptAsync {
         var status: Int64 = 0
         do {
             try await GodotFrames.until(whilePaused: true) {
-                guard let source = Godot.instance_from_id(bridgeID) else { status = -2; return true }
+                guard let source = Godot.instanceFromId(bridgeID) else { status = -2; return true }
                 do {
                     let result = try send(source, "swift_async_status", request)
                     status = try result.withStorage { try Int64.decodeVariant($0) }
@@ -54,7 +54,7 @@ public enum GDScriptAsync {
         catch { throw .hostUnavailable }
         if status == 0 { throw .timedOut }
         if status == -2 { throw .bridgeUnavailable }
-        guard status == 1, let source = Godot.instance_from_id(bridgeID) else { throw .failed }
+        guard status == 1, let source = Godot.instanceFromId(bridgeID) else { throw .failed }
         do {
             let result = try send(source, "swift_async_take", request)
             return try result.withStorage { try Value.decodeVariant($0) }

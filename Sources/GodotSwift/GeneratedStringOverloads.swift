@@ -1,7 +1,7 @@
 // Generated Swift string overloads for native names and paths.
 extension AnimatedSprite2D {
-    public func `set_animation`(_ `name`: Swift.String) {
-        self.`set_animation`(GodotStringName(`name`))
+    public func `setAnimation`(_ `name`: Swift.String) {
+        self.`setAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimatedSprite2D {
@@ -10,13 +10,13 @@ extension AnimatedSprite2D {
     }
 }
 extension AnimatedSprite2D {
-    public func `play_backwards`(_ `name`: Swift.String) {
-        self.`play_backwards`(GodotStringName(`name`))
+    public func `playBackwards`(_ `name`: Swift.String) {
+        self.`playBackwards`(GodotStringName(`name`))
     }
 }
 extension AnimatedSprite3D {
-    public func `set_animation`(_ `name`: Swift.String) {
-        self.`set_animation`(GodotStringName(`name`))
+    public func `setAnimation`(_ `name`: Swift.String) {
+        self.`setAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimatedSprite3D {
@@ -25,140 +25,140 @@ extension AnimatedSprite3D {
     }
 }
 extension AnimatedSprite3D {
-    public func `play_backwards`(_ `name`: Swift.String) {
-        self.`play_backwards`(GodotStringName(`name`))
+    public func `playBackwards`(_ `name`: Swift.String) {
+        self.`playBackwards`(GodotStringName(`name`))
     }
 }
 extension Animation {
-    public func `track_set_path`(_ `track_idx`: Int64, _ `path`: Swift.String) {
-        self.`track_set_path`(`track_idx`, GodotNodePath(GodotString(`path`)))
+    public func `trackSetPath`(_ `track_idx`: Int64, _ `path`: Swift.String) {
+        self.`trackSetPath`(`track_idx`, GodotNodePath(GodotString(`path`)))
     }
 }
 extension Animation {
-    public func `find_track`(_ `path`: Swift.String, _ `type`: Animation.TrackType) -> Int64 {
-        return self.`find_track`(GodotNodePath(GodotString(`path`)), `type`)
+    public func `findTrack`(_ `path`: Swift.String, _ `type`: Animation.TrackType) -> Int64 {
+        return self.`findTrack`(GodotNodePath(GodotString(`path`)), `type`)
     }
 }
 extension Animation {
-    public func `animation_track_insert_key`(_ `track_idx`: Int64, _ `time`: Double, _ `animation`: Swift.String) -> Int64 {
-        return self.`animation_track_insert_key`(`track_idx`, `time`, GodotStringName(`animation`))
+    public func `animationTrackInsertKey`(_ `track_idx`: Int64, _ `time`: Double, _ `animation`: Swift.String) -> Int64 {
+        return self.`animationTrackInsertKey`(`track_idx`, `time`, GodotStringName(`animation`))
     }
 }
 extension Animation {
-    public func `animation_track_set_key_animation`(_ `track_idx`: Int64, _ `key_idx`: Int64, _ `animation`: Swift.String) {
-        self.`animation_track_set_key_animation`(`track_idx`, `key_idx`, GodotStringName(`animation`))
+    public func `animationTrackSetKeyAnimation`(_ `track_idx`: Int64, _ `key_idx`: Int64, _ `animation`: Swift.String) {
+        self.`animationTrackSetKeyAnimation`(`track_idx`, `key_idx`, GodotStringName(`animation`))
     }
 }
 extension Animation {
-    public func `add_marker`(_ `name`: Swift.String, _ `time`: Double) {
-        self.`add_marker`(GodotStringName(`name`), `time`)
+    public func `addMarker`(_ `name`: Swift.String, _ `time`: Double) {
+        self.`addMarker`(GodotStringName(`name`), `time`)
     }
 }
 extension Animation {
-    public func `remove_marker`(_ `name`: Swift.String) {
-        self.`remove_marker`(GodotStringName(`name`))
+    public func `removeMarker`(_ `name`: Swift.String) {
+        self.`removeMarker`(GodotStringName(`name`))
     }
 }
 extension Animation {
-    public func `has_marker`(_ `name`: Swift.String) -> Bool {
-        return self.`has_marker`(GodotStringName(`name`))
+    public func `hasMarker`(_ `name`: Swift.String) -> Bool {
+        return self.`hasMarker`(GodotStringName(`name`))
     }
 }
 extension Animation {
-    public func `get_marker_time`(_ `name`: Swift.String) -> Double {
-        return self.`get_marker_time`(GodotStringName(`name`))
+    public func `getMarkerTime`(_ `name`: Swift.String) -> Double {
+        return self.`getMarkerTime`(GodotStringName(`name`))
     }
 }
 extension Animation {
-    public func `get_marker_color`(_ `name`: Swift.String) -> Color {
-        return self.`get_marker_color`(GodotStringName(`name`))
+    public func `getMarkerColor`(_ `name`: Swift.String) -> Color {
+        return self.`getMarkerColor`(GodotStringName(`name`))
     }
 }
 extension Animation {
-    public func `set_marker_color`(_ `name`: Swift.String, _ `color`: Color) {
-        self.`set_marker_color`(GodotStringName(`name`), `color`)
+    public func `setMarkerColor`(_ `name`: Swift.String, _ `color`: Color) {
+        self.`setMarkerColor`(GodotStringName(`name`), `color`)
     }
 }
 extension AnimationLibrary {
-    public func `add_animation`(_ `name`: Swift.String, _ `animation`: Animation?) -> Godot.Error {
-        return self.`add_animation`(GodotStringName(`name`), `animation`)
+    public func `addAnimation`(_ `name`: Swift.String, _ `animation`: Animation?) -> Godot.Error {
+        return self.`addAnimation`(GodotStringName(`name`), `animation`)
     }
 }
 extension AnimationLibrary {
-    public func `remove_animation`(_ `name`: Swift.String) {
-        self.`remove_animation`(GodotStringName(`name`))
+    public func `removeAnimation`(_ `name`: Swift.String) {
+        self.`removeAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimationLibrary {
-    public func `rename_animation`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
-        self.`rename_animation`(GodotStringName(`name`), `newname`)
+    public func `renameAnimation`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
+        self.`renameAnimation`(GodotStringName(`name`), `newname`)
     }
-    public func `rename_animation`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
-        self.`rename_animation`(`name`, GodotStringName(`newname`))
+    public func `renameAnimation`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
+        self.`renameAnimation`(`name`, GodotStringName(`newname`))
     }
-    public func `rename_animation`(_ `name`: Swift.String, _ `newname`: Swift.String) {
-        self.`rename_animation`(GodotStringName(`name`), GodotStringName(`newname`))
-    }
-}
-extension AnimationLibrary {
-    public func `has_animation`(_ `name`: Swift.String) -> Bool {
-        return self.`has_animation`(GodotStringName(`name`))
+    public func `renameAnimation`(_ `name`: Swift.String, _ `newname`: Swift.String) {
+        self.`renameAnimation`(GodotStringName(`name`), GodotStringName(`newname`))
     }
 }
 extension AnimationLibrary {
-    public func `get_animation`(_ `name`: Swift.String) -> Animation? {
-        return self.`get_animation`(GodotStringName(`name`))
+    public func `hasAnimation`(_ `name`: Swift.String) -> Bool {
+        return self.`hasAnimation`(GodotStringName(`name`))
+    }
+}
+extension AnimationLibrary {
+    public func `getAnimation`(_ `name`: Swift.String) -> Animation? {
+        return self.`getAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `add_animation_library`(_ `name`: Swift.String, _ `library`: AnimationLibrary?) -> Godot.Error {
-        return self.`add_animation_library`(GodotStringName(`name`), `library`)
+    public func `addAnimationLibrary`(_ `name`: Swift.String, _ `library`: AnimationLibrary?) -> Godot.Error {
+        return self.`addAnimationLibrary`(GodotStringName(`name`), `library`)
     }
 }
 extension AnimationMixer {
-    public func `remove_animation_library`(_ `name`: Swift.String) {
-        self.`remove_animation_library`(GodotStringName(`name`))
+    public func `removeAnimationLibrary`(_ `name`: Swift.String) {
+        self.`removeAnimationLibrary`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `rename_animation_library`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
-        self.`rename_animation_library`(GodotStringName(`name`), `newname`)
+    public func `renameAnimationLibrary`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
+        self.`renameAnimationLibrary`(GodotStringName(`name`), `newname`)
     }
-    public func `rename_animation_library`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
-        self.`rename_animation_library`(`name`, GodotStringName(`newname`))
+    public func `renameAnimationLibrary`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
+        self.`renameAnimationLibrary`(`name`, GodotStringName(`newname`))
     }
-    public func `rename_animation_library`(_ `name`: Swift.String, _ `newname`: Swift.String) {
-        self.`rename_animation_library`(GodotStringName(`name`), GodotStringName(`newname`))
-    }
-}
-extension AnimationMixer {
-    public func `has_animation_library`(_ `name`: Swift.String) -> Bool {
-        return self.`has_animation_library`(GodotStringName(`name`))
+    public func `renameAnimationLibrary`(_ `name`: Swift.String, _ `newname`: Swift.String) {
+        self.`renameAnimationLibrary`(GodotStringName(`name`), GodotStringName(`newname`))
     }
 }
 extension AnimationMixer {
-    public func `get_animation_library`(_ `name`: Swift.String) -> AnimationLibrary? {
-        return self.`get_animation_library`(GodotStringName(`name`))
+    public func `hasAnimationLibrary`(_ `name`: Swift.String) -> Bool {
+        return self.`hasAnimationLibrary`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `has_animation`(_ `name`: Swift.String) -> Bool {
-        return self.`has_animation`(GodotStringName(`name`))
+    public func `getAnimationLibrary`(_ `name`: Swift.String) -> AnimationLibrary? {
+        return self.`getAnimationLibrary`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `get_animation`(_ `name`: Swift.String) -> Animation? {
-        return self.`get_animation`(GodotStringName(`name`))
+    public func `hasAnimation`(_ `name`: Swift.String) -> Bool {
+        return self.`hasAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `set_root_node`(_ `path`: Swift.String) {
-        self.`set_root_node`(GodotNodePath(GodotString(`path`)))
+    public func `getAnimation`(_ `name`: Swift.String) -> Animation? {
+        return self.`getAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimationMixer {
-    public func `set_root_motion_track`(_ `path`: Swift.String) {
-        self.`set_root_motion_track`(GodotNodePath(GodotString(`path`)))
+    public func `setRootNode`(_ `path`: Swift.String) {
+        self.`setRootNode`(GodotNodePath(GodotString(`path`)))
+    }
+}
+extension AnimationMixer {
+    public func `setRootMotionTrack`(_ `path`: Swift.String) {
+        self.`setRootMotionTrack`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension AnimationMixer {
@@ -167,204 +167,204 @@ extension AnimationMixer {
     }
 }
 extension AnimationNode {
-    public func `set_filter_path`(_ `path`: Swift.String, _ `enable`: Bool) {
-        self.`set_filter_path`(GodotNodePath(GodotString(`path`)), `enable`)
+    public func `setFilterPath`(_ `path`: Swift.String, _ `enable`: Bool) {
+        self.`setFilterPath`(GodotNodePath(GodotString(`path`)), `enable`)
     }
 }
 extension AnimationNode {
-    public func `is_path_filtered`(_ `path`: Swift.String) -> Bool {
-        return self.`is_path_filtered`(GodotNodePath(GodotString(`path`)))
+    public func `isPathFiltered`(_ `path`: Swift.String) -> Bool {
+        return self.`isPathFiltered`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension AnimationNode {
-    public func `blend_animation`(_ `animation`: Swift.String, _ `time`: Double, _ `delta`: Double, _ `seeked`: Bool, _ `is_external_seeking`: Bool, _ `blend`: Double, _ `looped_flag`: Animation.LoopedFlag = Animation.LoopedFlag(rawValue: 0)) {
-        self.`blend_animation`(GodotStringName(`animation`), `time`, `delta`, `seeked`, `is_external_seeking`, `blend`, `looped_flag`)
+    public func `blendAnimation`(_ `animation`: Swift.String, _ `time`: Double, _ `delta`: Double, _ `seeked`: Bool, _ `is_external_seeking`: Bool, _ `blend`: Double, _ `looped_flag`: Animation.LoopedFlag = Animation.LoopedFlag(rawValue: 0)) {
+        self.`blendAnimation`(GodotStringName(`animation`), `time`, `delta`, `seeked`, `is_external_seeking`, `blend`, `looped_flag`)
     }
 }
 extension AnimationNode {
-    public func `blend_node`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `time`: Double, _ `seek`: Bool, _ `is_external_seeking`: Bool, _ `blend`: Double, _ `filter`: AnimationNode.FilterAction = AnimationNode.FilterAction(rawValue: 0), _ `sync`: Bool = true, _ `test_only`: Bool = false) -> Double {
-        return self.`blend_node`(GodotStringName(`name`), `node`, `time`, `seek`, `is_external_seeking`, `blend`, `filter`, `sync`, `test_only`)
+    public func `blendNode`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `time`: Double, _ `seek`: Bool, _ `is_external_seeking`: Bool, _ `blend`: Double, _ `filter`: AnimationNode.FilterAction = AnimationNode.FilterAction(rawValue: 0), _ `sync`: Bool = true, _ `test_only`: Bool = false) -> Double {
+        return self.`blendNode`(GodotStringName(`name`), `node`, `time`, `seek`, `is_external_seeking`, `blend`, `filter`, `sync`, `test_only`)
     }
 }
 extension AnimationNode {
-    public func `set_parameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_parameter`(GodotStringName(`name`), `value`)
+    public func `setParameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setParameter`(GodotStringName(`name`), `value`)
     }
 }
 extension AnimationNode {
-    public func `get_parameter`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_parameter`(GodotStringName(`name`))
+    public func `getParameter`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getParameter`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeAnimation {
-    public func `set_animation`(_ `name`: Swift.String) {
-        self.`set_animation`(GodotStringName(`name`))
+    public func `setAnimation`(_ `name`: Swift.String) {
+        self.`setAnimation`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace1D {
-    public func `add_blend_point`(_ `node`: AnimationRootNode?, _ `pos`: Double, _ `at_index`: Int64 = -1, _ `name`: Swift.String) {
-        self.`add_blend_point`(`node`, `pos`, `at_index`, GodotStringName(`name`))
+    public func `addBlendPoint`(_ `node`: AnimationRootNode?, _ `pos`: Double, _ `at_index`: Int64 = -1, _ `name`: Swift.String) {
+        self.`addBlendPoint`(`node`, `pos`, `at_index`, GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace1D {
-    public func `set_blend_point_name`(_ `point`: Int64, _ `name`: Swift.String) {
-        self.`set_blend_point_name`(`point`, GodotStringName(`name`))
+    public func `setBlendPointName`(_ `point`: Int64, _ `name`: Swift.String) {
+        self.`setBlendPointName`(`point`, GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace1D {
-    public func `find_blend_point_by_name`(_ `name`: Swift.String) -> Int64 {
-        return self.`find_blend_point_by_name`(GodotStringName(`name`))
+    public func `findBlendPointByName`(_ `name`: Swift.String) -> Int64 {
+        return self.`findBlendPointByName`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace2D {
-    public func `add_blend_point`(_ `node`: AnimationRootNode?, _ `pos`: Vector2, _ `at_index`: Int64 = -1, _ `name`: Swift.String) {
-        self.`add_blend_point`(`node`, `pos`, `at_index`, GodotStringName(`name`))
+    public func `addBlendPoint`(_ `node`: AnimationRootNode?, _ `pos`: Vector2, _ `at_index`: Int64 = -1, _ `name`: Swift.String) {
+        self.`addBlendPoint`(`node`, `pos`, `at_index`, GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace2D {
-    public func `set_blend_point_name`(_ `point`: Int64, _ `name`: Swift.String) {
-        self.`set_blend_point_name`(`point`, GodotStringName(`name`))
+    public func `setBlendPointName`(_ `point`: Int64, _ `name`: Swift.String) {
+        self.`setBlendPointName`(`point`, GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendSpace2D {
-    public func `find_blend_point_by_name`(_ `name`: Swift.String) -> Int64 {
-        return self.`find_blend_point_by_name`(GodotStringName(`name`))
+    public func `findBlendPointByName`(_ `name`: Swift.String) -> Int64 {
+        return self.`findBlendPointByName`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `add_node`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `position`: Vector2 = Vector2(0, 0)) {
-        self.`add_node`(GodotStringName(`name`), `node`, `position`)
+    public func `addNode`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `position`: Vector2 = Vector2(0, 0)) {
+        self.`addNode`(GodotStringName(`name`), `node`, `position`)
     }
 }
 extension AnimationNodeBlendTree {
-    public func `get_node`(_ `name`: Swift.String) -> AnimationNode? {
-        return self.`get_node`(GodotStringName(`name`))
+    public func `getNode`(_ `name`: Swift.String) -> AnimationNode? {
+        return self.`getNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `remove_node`(_ `name`: Swift.String) {
-        self.`remove_node`(GodotStringName(`name`))
+    public func `removeNode`(_ `name`: Swift.String) {
+        self.`removeNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `rename_node`(_ `name`: Swift.String, _ `new_name`: borrowing GodotStringName) {
-        self.`rename_node`(GodotStringName(`name`), `new_name`)
+    public func `renameNode`(_ `name`: Swift.String, _ `new_name`: borrowing GodotStringName) {
+        self.`renameNode`(GodotStringName(`name`), `new_name`)
     }
-    public func `rename_node`(_ `name`: borrowing GodotStringName, _ `new_name`: Swift.String) {
-        self.`rename_node`(`name`, GodotStringName(`new_name`))
+    public func `renameNode`(_ `name`: borrowing GodotStringName, _ `new_name`: Swift.String) {
+        self.`renameNode`(`name`, GodotStringName(`new_name`))
     }
-    public func `rename_node`(_ `name`: Swift.String, _ `new_name`: Swift.String) {
-        self.`rename_node`(GodotStringName(`name`), GodotStringName(`new_name`))
-    }
-}
-extension AnimationNodeBlendTree {
-    public func `has_node`(_ `name`: Swift.String) -> Bool {
-        return self.`has_node`(GodotStringName(`name`))
+    public func `renameNode`(_ `name`: Swift.String, _ `new_name`: Swift.String) {
+        self.`renameNode`(GodotStringName(`name`), GodotStringName(`new_name`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `connect_node`(_ `input_node`: Swift.String, _ `input_index`: Int64, _ `output_node`: borrowing GodotStringName) {
-        self.`connect_node`(GodotStringName(`input_node`), `input_index`, `output_node`)
-    }
-    public func `connect_node`(_ `input_node`: borrowing GodotStringName, _ `input_index`: Int64, _ `output_node`: Swift.String) {
-        self.`connect_node`(`input_node`, `input_index`, GodotStringName(`output_node`))
-    }
-    public func `connect_node`(_ `input_node`: Swift.String, _ `input_index`: Int64, _ `output_node`: Swift.String) {
-        self.`connect_node`(GodotStringName(`input_node`), `input_index`, GodotStringName(`output_node`))
+    public func `hasNode`(_ `name`: Swift.String) -> Bool {
+        return self.`hasNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `disconnect_node`(_ `input_node`: Swift.String, _ `input_index`: Int64) {
-        self.`disconnect_node`(GodotStringName(`input_node`), `input_index`)
+    public func `connectNode`(_ `input_node`: Swift.String, _ `input_index`: Int64, _ `output_node`: borrowing GodotStringName) {
+        self.`connectNode`(GodotStringName(`input_node`), `input_index`, `output_node`)
+    }
+    public func `connectNode`(_ `input_node`: borrowing GodotStringName, _ `input_index`: Int64, _ `output_node`: Swift.String) {
+        self.`connectNode`(`input_node`, `input_index`, GodotStringName(`output_node`))
+    }
+    public func `connectNode`(_ `input_node`: Swift.String, _ `input_index`: Int64, _ `output_node`: Swift.String) {
+        self.`connectNode`(GodotStringName(`input_node`), `input_index`, GodotStringName(`output_node`))
     }
 }
 extension AnimationNodeBlendTree {
-    public func `set_node_position`(_ `name`: Swift.String, _ `position`: Vector2) {
-        self.`set_node_position`(GodotStringName(`name`), `position`)
+    public func `disconnectNode`(_ `input_node`: Swift.String, _ `input_index`: Int64) {
+        self.`disconnectNode`(GodotStringName(`input_node`), `input_index`)
     }
 }
 extension AnimationNodeBlendTree {
-    public func `get_node_position`(_ `name`: Swift.String) -> Vector2 {
-        return self.`get_node_position`(GodotStringName(`name`))
+    public func `setNodePosition`(_ `name`: Swift.String, _ `position`: Vector2) {
+        self.`setNodePosition`(GodotStringName(`name`), `position`)
+    }
+}
+extension AnimationNodeBlendTree {
+    public func `getNodePosition`(_ `name`: Swift.String) -> Vector2 {
+        return self.`getNodePosition`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `add_node`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `position`: Vector2 = Vector2(0, 0)) {
-        self.`add_node`(GodotStringName(`name`), `node`, `position`)
+    public func `addNode`(_ `name`: Swift.String, _ `node`: AnimationNode?, _ `position`: Vector2 = Vector2(0, 0)) {
+        self.`addNode`(GodotStringName(`name`), `node`, `position`)
     }
 }
 extension AnimationNodeStateMachine {
-    public func `replace_node`(_ `name`: Swift.String, _ `node`: AnimationNode?) {
-        self.`replace_node`(GodotStringName(`name`), `node`)
+    public func `replaceNode`(_ `name`: Swift.String, _ `node`: AnimationNode?) {
+        self.`replaceNode`(GodotStringName(`name`), `node`)
     }
 }
 extension AnimationNodeStateMachine {
-    public func `get_node`(_ `name`: Swift.String) -> AnimationNode? {
-        return self.`get_node`(GodotStringName(`name`))
+    public func `getNode`(_ `name`: Swift.String) -> AnimationNode? {
+        return self.`getNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `remove_node`(_ `name`: Swift.String) {
-        self.`remove_node`(GodotStringName(`name`))
+    public func `removeNode`(_ `name`: Swift.String) {
+        self.`removeNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `rename_node`(_ `name`: Swift.String, _ `new_name`: borrowing GodotStringName) {
-        self.`rename_node`(GodotStringName(`name`), `new_name`)
+    public func `renameNode`(_ `name`: Swift.String, _ `new_name`: borrowing GodotStringName) {
+        self.`renameNode`(GodotStringName(`name`), `new_name`)
     }
-    public func `rename_node`(_ `name`: borrowing GodotStringName, _ `new_name`: Swift.String) {
-        self.`rename_node`(`name`, GodotStringName(`new_name`))
+    public func `renameNode`(_ `name`: borrowing GodotStringName, _ `new_name`: Swift.String) {
+        self.`renameNode`(`name`, GodotStringName(`new_name`))
     }
-    public func `rename_node`(_ `name`: Swift.String, _ `new_name`: Swift.String) {
-        self.`rename_node`(GodotStringName(`name`), GodotStringName(`new_name`))
-    }
-}
-extension AnimationNodeStateMachine {
-    public func `has_node`(_ `name`: Swift.String) -> Bool {
-        return self.`has_node`(GodotStringName(`name`))
+    public func `renameNode`(_ `name`: Swift.String, _ `new_name`: Swift.String) {
+        self.`renameNode`(GodotStringName(`name`), GodotStringName(`new_name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `set_node_position`(_ `name`: Swift.String, _ `position`: Vector2) {
-        self.`set_node_position`(GodotStringName(`name`), `position`)
+    public func `hasNode`(_ `name`: Swift.String) -> Bool {
+        return self.`hasNode`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `get_node_position`(_ `name`: Swift.String) -> Vector2 {
-        return self.`get_node_position`(GodotStringName(`name`))
+    public func `setNodePosition`(_ `name`: Swift.String, _ `position`: Vector2) {
+        self.`setNodePosition`(GodotStringName(`name`), `position`)
     }
 }
 extension AnimationNodeStateMachine {
-    public func `has_transition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName) -> Bool {
-        return self.`has_transition`(GodotStringName(`from`), `to`)
-    }
-    public func `has_transition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String) -> Bool {
-        return self.`has_transition`(`from`, GodotStringName(`to`))
-    }
-    public func `has_transition`(_ `from`: Swift.String, _ `to`: Swift.String) -> Bool {
-        return self.`has_transition`(GodotStringName(`from`), GodotStringName(`to`))
+    public func `getNodePosition`(_ `name`: Swift.String) -> Vector2 {
+        return self.`getNodePosition`(GodotStringName(`name`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `add_transition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName, _ `transition`: AnimationNodeStateMachineTransition?) {
-        self.`add_transition`(GodotStringName(`from`), `to`, `transition`)
+    public func `hasTransition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName) -> Bool {
+        return self.`hasTransition`(GodotStringName(`from`), `to`)
     }
-    public func `add_transition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String, _ `transition`: AnimationNodeStateMachineTransition?) {
-        self.`add_transition`(`from`, GodotStringName(`to`), `transition`)
+    public func `hasTransition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String) -> Bool {
+        return self.`hasTransition`(`from`, GodotStringName(`to`))
     }
-    public func `add_transition`(_ `from`: Swift.String, _ `to`: Swift.String, _ `transition`: AnimationNodeStateMachineTransition?) {
-        self.`add_transition`(GodotStringName(`from`), GodotStringName(`to`), `transition`)
+    public func `hasTransition`(_ `from`: Swift.String, _ `to`: Swift.String) -> Bool {
+        return self.`hasTransition`(GodotStringName(`from`), GodotStringName(`to`))
     }
 }
 extension AnimationNodeStateMachine {
-    public func `remove_transition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName) {
-        self.`remove_transition`(GodotStringName(`from`), `to`)
+    public func `addTransition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName, _ `transition`: AnimationNodeStateMachineTransition?) {
+        self.`addTransition`(GodotStringName(`from`), `to`, `transition`)
     }
-    public func `remove_transition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String) {
-        self.`remove_transition`(`from`, GodotStringName(`to`))
+    public func `addTransition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String, _ `transition`: AnimationNodeStateMachineTransition?) {
+        self.`addTransition`(`from`, GodotStringName(`to`), `transition`)
     }
-    public func `remove_transition`(_ `from`: Swift.String, _ `to`: Swift.String) {
-        self.`remove_transition`(GodotStringName(`from`), GodotStringName(`to`))
+    public func `addTransition`(_ `from`: Swift.String, _ `to`: Swift.String, _ `transition`: AnimationNodeStateMachineTransition?) {
+        self.`addTransition`(GodotStringName(`from`), GodotStringName(`to`), `transition`)
+    }
+}
+extension AnimationNodeStateMachine {
+    public func `removeTransition`(_ `from`: Swift.String, _ `to`: borrowing GodotStringName) {
+        self.`removeTransition`(GodotStringName(`from`), `to`)
+    }
+    public func `removeTransition`(_ `from`: borrowing GodotStringName, _ `to`: Swift.String) {
+        self.`removeTransition`(`from`, GodotStringName(`to`))
+    }
+    public func `removeTransition`(_ `from`: Swift.String, _ `to`: Swift.String) {
+        self.`removeTransition`(GodotStringName(`from`), GodotStringName(`to`))
     }
 }
 extension AnimationNodeStateMachinePlayback {
@@ -378,46 +378,46 @@ extension AnimationNodeStateMachinePlayback {
     }
 }
 extension AnimationNodeStateMachineTransition {
-    public func `set_advance_condition`(_ `name`: Swift.String) {
-        self.`set_advance_condition`(GodotStringName(`name`))
+    public func `setAdvanceCondition`(_ `name`: Swift.String) {
+        self.`setAdvanceCondition`(GodotStringName(`name`))
     }
 }
 extension AnimationPlayer {
-    public func `animation_set_next`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName) {
-        self.`animation_set_next`(GodotStringName(`animation_from`), `animation_to`)
+    public func `animationSetNext`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName) {
+        self.`animationSetNext`(GodotStringName(`animation_from`), `animation_to`)
     }
-    public func `animation_set_next`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String) {
-        self.`animation_set_next`(`animation_from`, GodotStringName(`animation_to`))
+    public func `animationSetNext`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String) {
+        self.`animationSetNext`(`animation_from`, GodotStringName(`animation_to`))
     }
-    public func `animation_set_next`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String) {
-        self.`animation_set_next`(GodotStringName(`animation_from`), GodotStringName(`animation_to`))
-    }
-}
-extension AnimationPlayer {
-    public func `animation_get_next`(_ `animation_from`: Swift.String) -> GodotStringName {
-        return self.`animation_get_next`(GodotStringName(`animation_from`))
+    public func `animationSetNext`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String) {
+        self.`animationSetNext`(GodotStringName(`animation_from`), GodotStringName(`animation_to`))
     }
 }
 extension AnimationPlayer {
-    public func `set_blend_time`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName, _ `sec`: Double) {
-        self.`set_blend_time`(GodotStringName(`animation_from`), `animation_to`, `sec`)
-    }
-    public func `set_blend_time`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String, _ `sec`: Double) {
-        self.`set_blend_time`(`animation_from`, GodotStringName(`animation_to`), `sec`)
-    }
-    public func `set_blend_time`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String, _ `sec`: Double) {
-        self.`set_blend_time`(GodotStringName(`animation_from`), GodotStringName(`animation_to`), `sec`)
+    public func `animationGetNext`(_ `animation_from`: Swift.String) -> GodotStringName {
+        return self.`animationGetNext`(GodotStringName(`animation_from`))
     }
 }
 extension AnimationPlayer {
-    public func `get_blend_time`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName) -> Double {
-        return self.`get_blend_time`(GodotStringName(`animation_from`), `animation_to`)
+    public func `setBlendTime`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName, _ `sec`: Double) {
+        self.`setBlendTime`(GodotStringName(`animation_from`), `animation_to`, `sec`)
     }
-    public func `get_blend_time`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String) -> Double {
-        return self.`get_blend_time`(`animation_from`, GodotStringName(`animation_to`))
+    public func `setBlendTime`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String, _ `sec`: Double) {
+        self.`setBlendTime`(`animation_from`, GodotStringName(`animation_to`), `sec`)
     }
-    public func `get_blend_time`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String) -> Double {
-        return self.`get_blend_time`(GodotStringName(`animation_from`), GodotStringName(`animation_to`))
+    public func `setBlendTime`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String, _ `sec`: Double) {
+        self.`setBlendTime`(GodotStringName(`animation_from`), GodotStringName(`animation_to`), `sec`)
+    }
+}
+extension AnimationPlayer {
+    public func `getBlendTime`(_ `animation_from`: Swift.String, _ `animation_to`: borrowing GodotStringName) -> Double {
+        return self.`getBlendTime`(GodotStringName(`animation_from`), `animation_to`)
+    }
+    public func `getBlendTime`(_ `animation_from`: borrowing GodotStringName, _ `animation_to`: Swift.String) -> Double {
+        return self.`getBlendTime`(`animation_from`, GodotStringName(`animation_to`))
+    }
+    public func `getBlendTime`(_ `animation_from`: Swift.String, _ `animation_to`: Swift.String) -> Double {
+        return self.`getBlendTime`(GodotStringName(`animation_from`), GodotStringName(`animation_to`))
     }
 }
 extension AnimationPlayer {
@@ -426,79 +426,79 @@ extension AnimationPlayer {
     }
 }
 extension AnimationPlayer {
-    public func `play_section_with_markers`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(GodotStringName(`name`), `start_marker`, `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(GodotStringName(`name`), `start_marker`, `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(`name`, GodotStringName(`start_marker`), `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(`name`, GodotStringName(`start_marker`), `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(GodotStringName(`name`), GodotStringName(`start_marker`), `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(GodotStringName(`name`), GodotStringName(`start_marker`), `end_marker`, `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(`name`, `start_marker`, GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(`name`, `start_marker`, GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(GodotStringName(`name`), `start_marker`, GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(GodotStringName(`name`), `start_marker`, GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(`name`, GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(`name`, GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
     }
-    public func `play_section_with_markers`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section_with_markers`(GodotStringName(`name`), GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
-    }
-}
-extension AnimationPlayer {
-    public func `play_section`(_ `name`: Swift.String, _ `start_time`: Double = -1, _ `end_time`: Double = -1, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
-        self.`play_section`(GodotStringName(`name`), `start_time`, `end_time`, `custom_blend`, `custom_speed`, `from_end`)
+    public func `playSectionWithMarkers`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSectionWithMarkers`(GodotStringName(`name`), GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`, `custom_speed`, `from_end`)
     }
 }
 extension AnimationPlayer {
-    public func `play_backwards`(_ `name`: Swift.String, _ `custom_blend`: Double = -1) {
-        self.`play_backwards`(GodotStringName(`name`), `custom_blend`)
+    public func `playSection`(_ `name`: Swift.String, _ `start_time`: Double = -1, _ `end_time`: Double = -1, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false) {
+        self.`playSection`(GodotStringName(`name`), `start_time`, `end_time`, `custom_blend`, `custom_speed`, `from_end`)
     }
 }
 extension AnimationPlayer {
-    public func `play_section_with_markers_backwards`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(GodotStringName(`name`), `start_marker`, `end_marker`, `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(`name`, GodotStringName(`start_marker`), `end_marker`, `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(GodotStringName(`name`), GodotStringName(`start_marker`), `end_marker`, `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(`name`, `start_marker`, GodotStringName(`end_marker`), `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(GodotStringName(`name`), `start_marker`, GodotStringName(`end_marker`), `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(`name`, GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`)
-    }
-    public func `play_section_with_markers_backwards`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
-        self.`play_section_with_markers_backwards`(GodotStringName(`name`), GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`)
+    public func `playBackwards`(_ `name`: Swift.String, _ `custom_blend`: Double = -1) {
+        self.`playBackwards`(GodotStringName(`name`), `custom_blend`)
     }
 }
 extension AnimationPlayer {
-    public func `play_section_backwards`(_ `name`: Swift.String, _ `start_time`: Double = -1, _ `end_time`: Double = -1, _ `custom_blend`: Double = -1) {
-        self.`play_section_backwards`(GodotStringName(`name`), `start_time`, `end_time`, `custom_blend`)
+    public func `playSectionWithMarkersBackwards`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(GodotStringName(`name`), `start_marker`, `end_marker`, `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(`name`, GodotStringName(`start_marker`), `end_marker`, `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName(""), _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(GodotStringName(`name`), GodotStringName(`start_marker`), `end_marker`, `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(`name`, `start_marker`, GodotStringName(`end_marker`), `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: Swift.String, _ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(GodotStringName(`name`), `start_marker`, GodotStringName(`end_marker`), `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: borrowing GodotStringName = GodotStringName(""), _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(`name`, GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`)
+    }
+    public func `playSectionWithMarkersBackwards`(_ `name`: Swift.String, _ `start_marker`: Swift.String, _ `end_marker`: Swift.String, _ `custom_blend`: Double = -1) {
+        self.`playSectionWithMarkersBackwards`(GodotStringName(`name`), GodotStringName(`start_marker`), GodotStringName(`end_marker`), `custom_blend`)
     }
 }
 extension AnimationPlayer {
-    public func `play_with_capture`(_ `name`: Swift.String, _ `duration`: Double = -1.0, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false, _ `trans_type`: Tween.TransitionType = Tween.TransitionType(rawValue: 0), _ `ease_type`: Tween.EaseType = Tween.EaseType(rawValue: 0)) {
-        self.`play_with_capture`(GodotStringName(`name`), `duration`, `custom_blend`, `custom_speed`, `from_end`, `trans_type`, `ease_type`)
+    public func `playSectionBackwards`(_ `name`: Swift.String, _ `start_time`: Double = -1, _ `end_time`: Double = -1, _ `custom_blend`: Double = -1) {
+        self.`playSectionBackwards`(GodotStringName(`name`), `start_time`, `end_time`, `custom_blend`)
     }
 }
 extension AnimationPlayer {
-    public func `set_current_animation`(_ `animation`: Swift.String) {
-        self.`set_current_animation`(GodotStringName(`animation`))
+    public func `playWithCapture`(_ `name`: Swift.String, _ `duration`: Double = -1.0, _ `custom_blend`: Double = -1, _ `custom_speed`: Double = 1.0, _ `from_end`: Bool = false, _ `trans_type`: Tween.TransitionType = Tween.TransitionType(rawValue: 0), _ `ease_type`: Tween.EaseType = Tween.EaseType(rawValue: 0)) {
+        self.`playWithCapture`(GodotStringName(`name`), `duration`, `custom_blend`, `custom_speed`, `from_end`, `trans_type`, `ease_type`)
     }
 }
 extension AnimationPlayer {
-    public func `set_assigned_animation`(_ `animation`: Swift.String) {
-        self.`set_assigned_animation`(GodotStringName(`animation`))
+    public func `setCurrentAnimation`(_ `animation`: Swift.String) {
+        self.`setCurrentAnimation`(GodotStringName(`animation`))
+    }
+}
+extension AnimationPlayer {
+    public func `setAssignedAnimation`(_ `animation`: Swift.String) {
+        self.`setAssignedAnimation`(GodotStringName(`animation`))
     }
 }
 extension AnimationPlayer {
@@ -507,191 +507,191 @@ extension AnimationPlayer {
     }
 }
 extension AnimationPlayer {
-    public func `set_autoplay`(_ `name`: Swift.String) {
-        self.`set_autoplay`(GodotStringName(`name`))
+    public func `setAutoplay`(_ `name`: Swift.String) {
+        self.`setAutoplay`(GodotStringName(`name`))
     }
 }
 extension AnimationPlayer {
-    public func `set_section_with_markers`(_ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName("")) {
-        self.`set_section_with_markers`(GodotStringName(`start_marker`), `end_marker`)
+    public func `setSectionWithMarkers`(_ `start_marker`: Swift.String, _ `end_marker`: borrowing GodotStringName = GodotStringName("")) {
+        self.`setSectionWithMarkers`(GodotStringName(`start_marker`), `end_marker`)
     }
-    public func `set_section_with_markers`(_ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String) {
-        self.`set_section_with_markers`(`start_marker`, GodotStringName(`end_marker`))
+    public func `setSectionWithMarkers`(_ `start_marker`: borrowing GodotStringName = GodotStringName(""), _ `end_marker`: Swift.String) {
+        self.`setSectionWithMarkers`(`start_marker`, GodotStringName(`end_marker`))
     }
-    public func `set_section_with_markers`(_ `start_marker`: Swift.String, _ `end_marker`: Swift.String) {
-        self.`set_section_with_markers`(GodotStringName(`start_marker`), GodotStringName(`end_marker`))
+    public func `setSectionWithMarkers`(_ `start_marker`: Swift.String, _ `end_marker`: Swift.String) {
+        self.`setSectionWithMarkers`(GodotStringName(`start_marker`), GodotStringName(`end_marker`))
     }
 }
 extension AnimationPlayer {
-    public func `set_root`(_ `path`: Swift.String) {
-        self.`set_root`(GodotNodePath(GodotString(`path`)))
+    public func `setRoot`(_ `path`: Swift.String) {
+        self.`setRoot`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension AnimationTree {
-    public func `set_advance_expression_base_node`(_ `path`: Swift.String) {
-        self.`set_advance_expression_base_node`(GodotNodePath(GodotString(`path`)))
+    public func `setAdvanceExpressionBaseNode`(_ `path`: Swift.String) {
+        self.`setAdvanceExpressionBaseNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension AnimationTree {
-    public func `set_animation_player`(_ `path`: Swift.String) {
-        self.`set_animation_player`(GodotNodePath(GodotString(`path`)))
+    public func `setAnimationPlayer`(_ `path`: Swift.String) {
+        self.`setAnimationPlayer`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Area2D {
-    public func `set_audio_bus_name`(_ `name`: Swift.String) {
-        self.`set_audio_bus_name`(GodotStringName(`name`))
+    public func `setAudioBusName`(_ `name`: Swift.String) {
+        self.`setAudioBusName`(GodotStringName(`name`))
     }
 }
 extension Area3D {
-    public func `set_wind_source_path`(_ `wind_source_path`: Swift.String) {
-        self.`set_wind_source_path`(GodotNodePath(GodotString(`wind_source_path`)))
+    public func `setWindSourcePath`(_ `wind_source_path`: Swift.String) {
+        self.`setWindSourcePath`(GodotNodePath(GodotString(`wind_source_path`)))
     }
 }
 extension Area3D {
-    public func `set_audio_bus_name`(_ `name`: Swift.String) {
-        self.`set_audio_bus_name`(GodotStringName(`name`))
+    public func `setAudioBusName`(_ `name`: Swift.String) {
+        self.`setAudioBusName`(GodotStringName(`name`))
     }
 }
 extension Area3D {
-    public func `set_reverb_bus_name`(_ `name`: Swift.String) {
-        self.`set_reverb_bus_name`(GodotStringName(`name`))
+    public func `setReverbBusName`(_ `name`: Swift.String) {
+        self.`setReverbBusName`(GodotStringName(`name`))
     }
 }
 extension ArrayMesh {
-    public func `add_blend_shape`(_ `name`: Swift.String) {
-        self.`add_blend_shape`(GodotStringName(`name`))
+    public func `addBlendShape`(_ `name`: Swift.String) {
+        self.`addBlendShape`(GodotStringName(`name`))
     }
 }
 extension ArrayMesh {
-    public func `set_blend_shape_name`(_ `index`: Int64, _ `name`: Swift.String) {
-        self.`set_blend_shape_name`(`index`, GodotStringName(`name`))
+    public func `setBlendShapeName`(_ `index`: Int64, _ `name`: Swift.String) {
+        self.`setBlendShapeName`(`index`, GodotStringName(`name`))
     }
 }
 extension AudioEffectCompressor {
-    public func `set_sidechain`(_ `sidechain`: Swift.String) {
-        self.`set_sidechain`(GodotStringName(`sidechain`))
+    public func `setSidechain`(_ `sidechain`: Swift.String) {
+        self.`setSidechain`(GodotStringName(`sidechain`))
     }
 }
 extension AudioServer {
-    public func `get_bus_index`(_ `bus_name`: Swift.String) -> Int64 {
-        return self.`get_bus_index`(GodotStringName(`bus_name`))
+    public func `getBusIndex`(_ `bus_name`: Swift.String) -> Int64 {
+        return self.`getBusIndex`(GodotStringName(`bus_name`))
     }
 }
 extension AudioServer {
-    public func `set_bus_send`(_ `bus_idx`: Int64, _ `send`: Swift.String) {
-        self.`set_bus_send`(`bus_idx`, GodotStringName(`send`))
+    public func `setBusSend`(_ `bus_idx`: Int64, _ `send`: Swift.String) {
+        self.`setBusSend`(`bus_idx`, GodotStringName(`send`))
     }
 }
 extension AudioStreamInteractive {
-    public func `set_clip_name`(_ `clip_index`: Int64, _ `name`: Swift.String) {
-        self.`set_clip_name`(`clip_index`, GodotStringName(`name`))
+    public func `setClipName`(_ `clip_index`: Int64, _ `name`: Swift.String) {
+        self.`setClipName`(`clip_index`, GodotStringName(`name`))
     }
 }
 extension AudioStreamPlaybackInteractive {
-    public func `switch_to_clip_by_name`(_ `clip_name`: Swift.String) {
-        self.`switch_to_clip_by_name`(GodotStringName(`clip_name`))
+    public func `switchToClipByName`(_ `clip_name`: Swift.String) {
+        self.`switchToClipByName`(GodotStringName(`clip_name`))
     }
 }
 extension AudioStreamPlaybackPolyphonic {
-    public func `play_stream`(_ `stream`: AudioStream?, _ `from_offset`: Double = 0, _ `volume_db`: Double = 0, _ `pitch_scale`: Double = 1.0, _ `playback_type`: AudioServer.PlaybackType = AudioServer.PlaybackType(rawValue: 0), _ `bus`: Swift.String) -> Int64 {
-        return self.`play_stream`(`stream`, `from_offset`, `volume_db`, `pitch_scale`, `playback_type`, GodotStringName(`bus`))
+    public func `playStream`(_ `stream`: AudioStream?, _ `from_offset`: Double = 0, _ `volume_db`: Double = 0, _ `pitch_scale`: Double = 1.0, _ `playback_type`: AudioServer.PlaybackType = AudioServer.PlaybackType(rawValue: 0), _ `bus`: Swift.String) -> Int64 {
+        return self.`playStream`(`stream`, `from_offset`, `volume_db`, `pitch_scale`, `playback_type`, GodotStringName(`bus`))
     }
 }
 extension AudioStreamPlayer {
-    public func `set_bus`(_ `bus`: Swift.String) {
-        self.`set_bus`(GodotStringName(`bus`))
+    public func `setBus`(_ `bus`: Swift.String) {
+        self.`setBus`(GodotStringName(`bus`))
     }
 }
 extension AudioStreamPlayer2D {
-    public func `set_bus`(_ `bus`: Swift.String) {
-        self.`set_bus`(GodotStringName(`bus`))
+    public func `setBus`(_ `bus`: Swift.String) {
+        self.`setBus`(GodotStringName(`bus`))
     }
 }
 extension AudioStreamPlayer3D {
-    public func `set_bus`(_ `bus`: Swift.String) {
-        self.`set_bus`(GodotStringName(`bus`))
+    public func `setBus`(_ `bus`: Swift.String) {
+        self.`setBus`(GodotStringName(`bus`))
     }
 }
 extension BoneAttachment3D {
-    public func `set_external_skeleton`(_ `external_skeleton`: Swift.String) {
-        self.`set_external_skeleton`(GodotNodePath(GodotString(`external_skeleton`)))
+    public func `setExternalSkeleton`(_ `external_skeleton`: Swift.String) {
+        self.`setExternalSkeleton`(GodotNodePath(GodotString(`external_skeleton`)))
     }
 }
 extension BoneConstraint3D {
-    public func `set_reference_node`(_ `index`: Int64, _ `node`: Swift.String) {
-        self.`set_reference_node`(`index`, GodotNodePath(GodotString(`node`)))
+    public func `setReferenceNode`(_ `index`: Int64, _ `node`: Swift.String) {
+        self.`setReferenceNode`(`index`, GodotNodePath(GodotString(`node`)))
     }
 }
 extension BoneMap {
-    public func `get_skeleton_bone_name`(_ `profile_bone_name`: Swift.String) -> GodotStringName {
-        return self.`get_skeleton_bone_name`(GodotStringName(`profile_bone_name`))
+    public func `getSkeletonBoneName`(_ `profile_bone_name`: Swift.String) -> GodotStringName {
+        return self.`getSkeletonBoneName`(GodotStringName(`profile_bone_name`))
     }
 }
 extension BoneMap {
-    public func `set_skeleton_bone_name`(_ `profile_bone_name`: Swift.String, _ `skeleton_bone_name`: borrowing GodotStringName) {
-        self.`set_skeleton_bone_name`(GodotStringName(`profile_bone_name`), `skeleton_bone_name`)
+    public func `setSkeletonBoneName`(_ `profile_bone_name`: Swift.String, _ `skeleton_bone_name`: borrowing GodotStringName) {
+        self.`setSkeletonBoneName`(GodotStringName(`profile_bone_name`), `skeleton_bone_name`)
     }
-    public func `set_skeleton_bone_name`(_ `profile_bone_name`: borrowing GodotStringName, _ `skeleton_bone_name`: Swift.String) {
-        self.`set_skeleton_bone_name`(`profile_bone_name`, GodotStringName(`skeleton_bone_name`))
+    public func `setSkeletonBoneName`(_ `profile_bone_name`: borrowing GodotStringName, _ `skeleton_bone_name`: Swift.String) {
+        self.`setSkeletonBoneName`(`profile_bone_name`, GodotStringName(`skeleton_bone_name`))
     }
-    public func `set_skeleton_bone_name`(_ `profile_bone_name`: Swift.String, _ `skeleton_bone_name`: Swift.String) {
-        self.`set_skeleton_bone_name`(GodotStringName(`profile_bone_name`), GodotStringName(`skeleton_bone_name`))
+    public func `setSkeletonBoneName`(_ `profile_bone_name`: Swift.String, _ `skeleton_bone_name`: Swift.String) {
+        self.`setSkeletonBoneName`(GodotStringName(`profile_bone_name`), GodotStringName(`skeleton_bone_name`))
     }
 }
 extension BoneMap {
-    public func `find_profile_bone_name`(_ `skeleton_bone_name`: Swift.String) -> GodotStringName {
-        return self.`find_profile_bone_name`(GodotStringName(`skeleton_bone_name`))
+    public func `findProfileBoneName`(_ `skeleton_bone_name`: Swift.String) -> GodotStringName {
+        return self.`findProfileBoneName`(GodotStringName(`skeleton_bone_name`))
     }
 }
 extension BoneSpaceAdjuster3D {
-    public func `set_bone_name`(_ `index`: Int64, _ `bone_name`: Swift.String) {
-        self.`set_bone_name`(`index`, GodotStringName(`bone_name`))
+    public func `setBoneName`(_ `index`: Int64, _ `bone_name`: Swift.String) {
+        self.`setBoneName`(`index`, GodotStringName(`bone_name`))
     }
 }
 extension CSGPolygon3D {
-    public func `set_path_node`(_ `path`: Swift.String) {
-        self.`set_path_node`(GodotNodePath(GodotString(`path`)))
+    public func `setPathNode`(_ `path`: Swift.String) {
+        self.`setPathNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension CanvasItem {
-    public func `set_instance_shader_parameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_instance_shader_parameter`(GodotStringName(`name`), `value`)
+    public func `setInstanceShaderParameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setInstanceShaderParameter`(GodotStringName(`name`), `value`)
     }
 }
 extension CanvasItem {
-    public func `get_instance_shader_parameter`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_instance_shader_parameter`(GodotStringName(`name`))
+    public func `getInstanceShaderParameter`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getInstanceShaderParameter`(GodotStringName(`name`))
     }
 }
 extension ClassDB {
-    public func `get_inheriters_from_class`(_ `class`: Swift.String) -> GodotPackedStringArray {
-        return self.`get_inheriters_from_class`(GodotStringName(`class`))
+    public func `getInheritersFromClass`(_ `class`: Swift.String) -> GodotPackedStringArray {
+        return self.`getInheritersFromClass`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public func `get_parent_class`(_ `class`: Swift.String) -> GodotStringName {
-        return self.`get_parent_class`(GodotStringName(`class`))
+    public func `getParentClass`(_ `class`: Swift.String) -> GodotStringName {
+        return self.`getParentClass`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public func `class_exists`(_ `class`: Swift.String) -> Bool {
-        return self.`class_exists`(GodotStringName(`class`))
+    public func `classExists`(_ `class`: Swift.String) -> Bool {
+        return self.`classExists`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public func `is_parent_class`(_ `class`: Swift.String, _ `inherits`: borrowing GodotStringName) -> Bool {
-        return self.`is_parent_class`(GodotStringName(`class`), `inherits`)
+    public func `isParentClass`(_ `class`: Swift.String, _ `inherits`: borrowing GodotStringName) -> Bool {
+        return self.`isParentClass`(GodotStringName(`class`), `inherits`)
     }
-    public func `is_parent_class`(_ `class`: borrowing GodotStringName, _ `inherits`: Swift.String) -> Bool {
-        return self.`is_parent_class`(`class`, GodotStringName(`inherits`))
+    public func `isParentClass`(_ `class`: borrowing GodotStringName, _ `inherits`: Swift.String) -> Bool {
+        return self.`isParentClass`(`class`, GodotStringName(`inherits`))
     }
-    public func `is_parent_class`(_ `class`: Swift.String, _ `inherits`: Swift.String) -> Bool {
-        return self.`is_parent_class`(GodotStringName(`class`), GodotStringName(`inherits`))
+    public func `isParentClass`(_ `class`: Swift.String, _ `inherits`: Swift.String) -> Bool {
+        return self.`isParentClass`(GodotStringName(`class`), GodotStringName(`inherits`))
     }
 }
 extension ClassDB {
-    public func `can_instantiate`(_ `class`: Swift.String) -> Bool {
-        return self.`can_instantiate`(GodotStringName(`class`))
+    public func `canInstantiate`(_ `class`: Swift.String) -> Bool {
+        return self.`canInstantiate`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
@@ -700,522 +700,522 @@ extension ClassDB {
     }
 }
 extension ClassDB {
-    public func `class_get_api_type`(_ `class`: Swift.String) -> ClassDB.APIType {
-        return self.`class_get_api_type`(GodotStringName(`class`))
+    public func `classGetApiType`(_ `class`: Swift.String) -> ClassDB.APIType {
+        return self.`classGetApiType`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public func `class_has_signal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> Bool {
-        return self.`class_has_signal`(GodotStringName(`class`), `signal`)
+    public func `classHasSignal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> Bool {
+        return self.`classHasSignal`(GodotStringName(`class`), `signal`)
     }
-    public func `class_has_signal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> Bool {
-        return self.`class_has_signal`(`class`, GodotStringName(`signal`))
+    public func `classHasSignal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> Bool {
+        return self.`classHasSignal`(`class`, GodotStringName(`signal`))
     }
-    public func `class_has_signal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> Bool {
-        return self.`class_has_signal`(GodotStringName(`class`), GodotStringName(`signal`))
-    }
-}
-extension ClassDB {
-    public func `class_get_signal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> GodotDictionary {
-        return self.`class_get_signal`(GodotStringName(`class`), `signal`)
-    }
-    public func `class_get_signal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> GodotDictionary {
-        return self.`class_get_signal`(`class`, GodotStringName(`signal`))
-    }
-    public func `class_get_signal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> GodotDictionary {
-        return self.`class_get_signal`(GodotStringName(`class`), GodotStringName(`signal`))
+    public func `classHasSignal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> Bool {
+        return self.`classHasSignal`(GodotStringName(`class`), GodotStringName(`signal`))
     }
 }
 extension ClassDB {
-    public func `class_get_signal_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return self.`class_get_signal_list`(GodotStringName(`class`), `no_inheritance`)
+    public func `classGetSignal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> GodotDictionary {
+        return self.`classGetSignal`(GodotStringName(`class`), `signal`)
+    }
+    public func `classGetSignal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> GodotDictionary {
+        return self.`classGetSignal`(`class`, GodotStringName(`signal`))
+    }
+    public func `classGetSignal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> GodotDictionary {
+        return self.`classGetSignal`(GodotStringName(`class`), GodotStringName(`signal`))
     }
 }
 extension ClassDB {
-    public func `class_get_property_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return self.`class_get_property_list`(GodotStringName(`class`), `no_inheritance`)
+    public func `classGetSignalList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return self.`classGetSignalList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `class_get_property_getter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
-        return self.`class_get_property_getter`(GodotStringName(`class`), `property`)
-    }
-    public func `class_get_property_getter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
-        return self.`class_get_property_getter`(`class`, GodotStringName(`property`))
-    }
-    public func `class_get_property_getter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
-        return self.`class_get_property_getter`(GodotStringName(`class`), GodotStringName(`property`))
+    public func `classGetPropertyList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return self.`classGetPropertyList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `class_get_property_setter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
-        return self.`class_get_property_setter`(GodotStringName(`class`), `property`)
+    public func `classGetPropertyGetter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
+        return self.`classGetPropertyGetter`(GodotStringName(`class`), `property`)
     }
-    public func `class_get_property_setter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
-        return self.`class_get_property_setter`(`class`, GodotStringName(`property`))
+    public func `classGetPropertyGetter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
+        return self.`classGetPropertyGetter`(`class`, GodotStringName(`property`))
     }
-    public func `class_get_property_setter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
-        return self.`class_get_property_setter`(GodotStringName(`class`), GodotStringName(`property`))
-    }
-}
-extension ClassDB {
-    public func `class_get_property`(_ `object_value`: Object, _ `property`: Swift.String) -> GodotVariant {
-        return self.`class_get_property`(`object_value`, GodotStringName(`property`))
+    public func `classGetPropertyGetter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
+        return self.`classGetPropertyGetter`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public func `class_set_property`(_ `object_value`: Object, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) -> Godot.Error {
-        return self.`class_set_property`(`object_value`, GodotStringName(`property`), `value`)
+    public func `classGetPropertySetter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
+        return self.`classGetPropertySetter`(GodotStringName(`class`), `property`)
+    }
+    public func `classGetPropertySetter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
+        return self.`classGetPropertySetter`(`class`, GodotStringName(`property`))
+    }
+    public func `classGetPropertySetter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
+        return self.`classGetPropertySetter`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public func `class_get_property_default_value`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotVariant {
-        return self.`class_get_property_default_value`(GodotStringName(`class`), `property`)
-    }
-    public func `class_get_property_default_value`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotVariant {
-        return self.`class_get_property_default_value`(`class`, GodotStringName(`property`))
-    }
-    public func `class_get_property_default_value`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotVariant {
-        return self.`class_get_property_default_value`(GodotStringName(`class`), GodotStringName(`property`))
+    public func `classGetProperty`(_ `object_value`: Object, _ `property`: Swift.String) -> GodotVariant {
+        return self.`classGetProperty`(`object_value`, GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public func `class_has_method`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_method`(GodotStringName(`class`), `method`, `no_inheritance`)
-    }
-    public func `class_has_method`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_method`(`class`, GodotStringName(`method`), `no_inheritance`)
-    }
-    public func `class_has_method`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_method`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    public func `classSetProperty`(_ `object_value`: Object, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) -> Godot.Error {
+        return self.`classSetProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension ClassDB {
-    public func `class_get_method_argument_count`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Int64 {
-        return self.`class_get_method_argument_count`(GodotStringName(`class`), `method`, `no_inheritance`)
+    public func `classGetPropertyDefaultValue`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotVariant {
+        return self.`classGetPropertyDefaultValue`(GodotStringName(`class`), `property`)
     }
-    public func `class_get_method_argument_count`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
-        return self.`class_get_method_argument_count`(`class`, GodotStringName(`method`), `no_inheritance`)
+    public func `classGetPropertyDefaultValue`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotVariant {
+        return self.`classGetPropertyDefaultValue`(`class`, GodotStringName(`property`))
     }
-    public func `class_get_method_argument_count`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
-        return self.`class_get_method_argument_count`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public func `class_get_method_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return self.`class_get_method_list`(GodotStringName(`class`), `no_inheritance`)
+    public func `classGetPropertyDefaultValue`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotVariant {
+        return self.`classGetPropertyDefaultValue`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public func `class_call_static`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`class_call_static`(GodotStringName(`class`), `method`, arguments: arguments)
+    public func `classHasMethod`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasMethod`(GodotStringName(`class`), `method`, `no_inheritance`)
     }
-    public func `class_call_static`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public func `classHasMethod`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasMethod`(`class`, GodotStringName(`method`), `no_inheritance`)
+    }
+    public func `classHasMethod`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasMethod`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public func `classGetMethodArgumentCount`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Int64 {
+        return self.`classGetMethodArgumentCount`(GodotStringName(`class`), `method`, `no_inheritance`)
+    }
+    public func `classGetMethodArgumentCount`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
+        return self.`classGetMethodArgumentCount`(`class`, GodotStringName(`method`), `no_inheritance`)
+    }
+    public func `classGetMethodArgumentCount`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
+        return self.`classGetMethodArgumentCount`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public func `classGetMethodList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return self.`classGetMethodList`(GodotStringName(`class`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public func `classCallStatic`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`classCallStatic`(GodotStringName(`class`), `method`, arguments: arguments)
+    }
+    public func `classCallStatic`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
-    public func `class_call_static`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`class_call_static`(`class`, GodotStringName(`method`), arguments: arguments)
+    public func `classCallStatic`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`classCallStatic`(`class`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `class_call_static`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public func `classCallStatic`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
-    public func `class_call_static`(_ `class`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`class_call_static`(GodotStringName(`class`), GodotStringName(`method`), arguments: arguments)
+    public func `classCallStatic`(_ `class`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`classCallStatic`(GodotStringName(`class`), GodotStringName(`method`), arguments: arguments)
     }
-    public func `class_call_static`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public func `classCallStatic`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
 }
 extension ClassDB {
-    public func `class_get_integer_constant_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return self.`class_get_integer_constant_list`(GodotStringName(`class`), `no_inheritance`)
+    public func `classGetIntegerConstantList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return self.`classGetIntegerConstantList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `class_has_integer_constant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
-        return self.`class_has_integer_constant`(GodotStringName(`class`), `name`)
+    public func `classHasIntegerConstant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
+        return self.`classHasIntegerConstant`(GodotStringName(`class`), `name`)
     }
-    public func `class_has_integer_constant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
-        return self.`class_has_integer_constant`(`class`, GodotStringName(`name`))
+    public func `classHasIntegerConstant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
+        return self.`classHasIntegerConstant`(`class`, GodotStringName(`name`))
     }
-    public func `class_has_integer_constant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Bool {
-        return self.`class_has_integer_constant`(GodotStringName(`class`), GodotStringName(`name`))
-    }
-}
-extension ClassDB {
-    public func `class_get_integer_constant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Int64 {
-        return self.`class_get_integer_constant`(GodotStringName(`class`), `name`)
-    }
-    public func `class_get_integer_constant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Int64 {
-        return self.`class_get_integer_constant`(`class`, GodotStringName(`name`))
-    }
-    public func `class_get_integer_constant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Int64 {
-        return self.`class_get_integer_constant`(GodotStringName(`class`), GodotStringName(`name`))
+    public func `classHasIntegerConstant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Bool {
+        return self.`classHasIntegerConstant`(GodotStringName(`class`), GodotStringName(`name`))
     }
 }
 extension ClassDB {
-    public func `class_has_enum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_enum`(GodotStringName(`class`), `name`, `no_inheritance`)
+    public func `classGetIntegerConstant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Int64 {
+        return self.`classGetIntegerConstant`(GodotStringName(`class`), `name`)
     }
-    public func `class_has_enum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_enum`(`class`, GodotStringName(`name`), `no_inheritance`)
+    public func `classGetIntegerConstant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Int64 {
+        return self.`classGetIntegerConstant`(`class`, GodotStringName(`name`))
     }
-    public func `class_has_enum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`class_has_enum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public func `class_get_enum_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return self.`class_get_enum_list`(GodotStringName(`class`), `no_inheritance`)
+    public func `classGetIntegerConstant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Int64 {
+        return self.`classGetIntegerConstant`(GodotStringName(`class`), GodotStringName(`name`))
     }
 }
 extension ClassDB {
-    public func `class_get_enum_constants`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return self.`class_get_enum_constants`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    public func `classHasEnum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasEnum`(GodotStringName(`class`), `name`, `no_inheritance`)
     }
-    public func `class_get_enum_constants`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return self.`class_get_enum_constants`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    public func `classHasEnum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasEnum`(`class`, GodotStringName(`name`), `no_inheritance`)
     }
-    public func `class_get_enum_constants`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return self.`class_get_enum_constants`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public func `class_get_integer_constant_enum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return self.`class_get_integer_constant_enum`(GodotStringName(`class`), `name`, `no_inheritance`)
-    }
-    public func `class_get_integer_constant_enum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return self.`class_get_integer_constant_enum`(`class`, GodotStringName(`name`), `no_inheritance`)
-    }
-    public func `class_get_integer_constant_enum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return self.`class_get_integer_constant_enum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
+    public func `classHasEnum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`classHasEnum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `is_class_enum_bitfield`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`is_class_enum_bitfield`(GodotStringName(`class`), `enum`, `no_inheritance`)
-    }
-    public func `is_class_enum_bitfield`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`is_class_enum_bitfield`(`class`, GodotStringName(`enum`), `no_inheritance`)
-    }
-    public func `is_class_enum_bitfield`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return self.`is_class_enum_bitfield`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
+    public func `classGetEnumList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return self.`classGetEnumList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `is_class_enabled`(_ `class`: Swift.String) -> Bool {
-        return self.`is_class_enabled`(GodotStringName(`class`))
+    public func `classGetEnumConstants`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return self.`classGetEnumConstants`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    }
+    public func `classGetEnumConstants`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return self.`classGetEnumConstants`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    }
+    public func `classGetEnumConstants`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return self.`classGetEnumConstants`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public func `is_class_exposed`(_ `class`: Swift.String) -> Bool {
-        return self.`is_class_exposed`(GodotStringName(`class`))
+    public func `classGetIntegerConstantEnum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return self.`classGetIntegerConstantEnum`(GodotStringName(`class`), `name`, `no_inheritance`)
+    }
+    public func `classGetIntegerConstantEnum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return self.`classGetIntegerConstantEnum`(`class`, GodotStringName(`name`), `no_inheritance`)
+    }
+    public func `classGetIntegerConstantEnum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return self.`classGetIntegerConstantEnum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public func `isClassEnumBitfield`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`isClassEnumBitfield`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    }
+    public func `isClassEnumBitfield`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`isClassEnumBitfield`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    }
+    public func `isClassEnumBitfield`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return self.`isClassEnumBitfield`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public func `isClassEnabled`(_ `class`: Swift.String) -> Bool {
+        return self.`isClassEnabled`(GodotStringName(`class`))
+    }
+}
+extension ClassDB {
+    public func `isClassExposed`(_ `class`: Swift.String) -> Bool {
+        return self.`isClassExposed`(GodotStringName(`class`))
     }
 }
 extension Control {
-    public func `set_theme_type_variation`(_ `theme_type`: Swift.String) {
-        self.`set_theme_type_variation`(GodotStringName(`theme_type`))
+    public func `setThemeTypeVariation`(_ `theme_type`: Swift.String) {
+        self.`setThemeTypeVariation`(GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `add_theme_icon_override`(_ `name`: Swift.String, _ `texture`: Texture2D) {
-        self.`add_theme_icon_override`(GodotStringName(`name`), `texture`)
+    public func `addThemeIconOverride`(_ `name`: Swift.String, _ `texture`: Texture2D) {
+        self.`addThemeIconOverride`(GodotStringName(`name`), `texture`)
     }
 }
 extension Control {
-    public func `add_theme_stylebox_override`(_ `name`: Swift.String, _ `stylebox`: StyleBox) {
-        self.`add_theme_stylebox_override`(GodotStringName(`name`), `stylebox`)
+    public func `addThemeStyleboxOverride`(_ `name`: Swift.String, _ `stylebox`: StyleBox) {
+        self.`addThemeStyleboxOverride`(GodotStringName(`name`), `stylebox`)
     }
 }
 extension Control {
-    public func `add_theme_font_override`(_ `name`: Swift.String, _ `font`: Font) {
-        self.`add_theme_font_override`(GodotStringName(`name`), `font`)
+    public func `addThemeFontOverride`(_ `name`: Swift.String, _ `font`: Font) {
+        self.`addThemeFontOverride`(GodotStringName(`name`), `font`)
     }
 }
 extension Control {
-    public func `add_theme_font_size_override`(_ `name`: Swift.String, _ `font_size`: Int64) {
-        self.`add_theme_font_size_override`(GodotStringName(`name`), `font_size`)
+    public func `addThemeFontSizeOverride`(_ `name`: Swift.String, _ `font_size`: Int64) {
+        self.`addThemeFontSizeOverride`(GodotStringName(`name`), `font_size`)
     }
 }
 extension Control {
-    public func `add_theme_color_override`(_ `name`: Swift.String, _ `color`: Color) {
-        self.`add_theme_color_override`(GodotStringName(`name`), `color`)
+    public func `addThemeColorOverride`(_ `name`: Swift.String, _ `color`: Color) {
+        self.`addThemeColorOverride`(GodotStringName(`name`), `color`)
     }
 }
 extension Control {
-    public func `add_theme_constant_override`(_ `name`: Swift.String, _ `constant`: Int64) {
-        self.`add_theme_constant_override`(GodotStringName(`name`), `constant`)
+    public func `addThemeConstantOverride`(_ `name`: Swift.String, _ `constant`: Int64) {
+        self.`addThemeConstantOverride`(GodotStringName(`name`), `constant`)
     }
 }
 extension Control {
-    public func `add_theme_sound_override`(_ `name`: Swift.String, _ `audio`: AudioStream?) {
-        self.`add_theme_sound_override`(GodotStringName(`name`), `audio`)
+    public func `addThemeSoundOverride`(_ `name`: Swift.String, _ `audio`: AudioStream?) {
+        self.`addThemeSoundOverride`(GodotStringName(`name`), `audio`)
     }
 }
 extension Control {
-    public func `remove_theme_icon_override`(_ `name`: Swift.String) {
-        self.`remove_theme_icon_override`(GodotStringName(`name`))
+    public func `removeThemeIconOverride`(_ `name`: Swift.String) {
+        self.`removeThemeIconOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_stylebox_override`(_ `name`: Swift.String) {
-        self.`remove_theme_stylebox_override`(GodotStringName(`name`))
+    public func `removeThemeStyleboxOverride`(_ `name`: Swift.String) {
+        self.`removeThemeStyleboxOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_font_override`(_ `name`: Swift.String) {
-        self.`remove_theme_font_override`(GodotStringName(`name`))
+    public func `removeThemeFontOverride`(_ `name`: Swift.String) {
+        self.`removeThemeFontOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_font_size_override`(_ `name`: Swift.String) {
-        self.`remove_theme_font_size_override`(GodotStringName(`name`))
+    public func `removeThemeFontSizeOverride`(_ `name`: Swift.String) {
+        self.`removeThemeFontSizeOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_color_override`(_ `name`: Swift.String) {
-        self.`remove_theme_color_override`(GodotStringName(`name`))
+    public func `removeThemeColorOverride`(_ `name`: Swift.String) {
+        self.`removeThemeColorOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_constant_override`(_ `name`: Swift.String) {
-        self.`remove_theme_constant_override`(GodotStringName(`name`))
+    public func `removeThemeConstantOverride`(_ `name`: Swift.String) {
+        self.`removeThemeConstantOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `remove_theme_sound_override`(_ `name`: Swift.String) {
-        self.`remove_theme_sound_override`(GodotStringName(`name`))
+    public func `removeThemeSoundOverride`(_ `name`: Swift.String) {
+        self.`removeThemeSoundOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `get_theme_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
-        return self.`get_theme_icon`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
+        return self.`getThemeIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_theme_icon`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getThemeIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_theme_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `get_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
-        return self.`get_theme_stylebox`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_theme_stylebox`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_theme_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getThemeIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `get_theme_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
-        return self.`get_theme_font`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
+        return self.`getThemeStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_theme_font`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getThemeStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_theme_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `get_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
-        return self.`get_theme_font_size`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_font_size`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getThemeStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `get_theme_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
-        return self.`get_theme_color`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
+        return self.`getThemeFont`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_theme_color`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getThemeFont`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_theme_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `get_theme_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
-        return self.`get_theme_constant`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_constant`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getThemeFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `get_theme_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
-        return self.`get_theme_sound`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+        return self.`getThemeFontSize`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_theme_sound`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeFontSize`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_theme_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `has_theme_icon_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_icon_override`(GodotStringName(`name`))
+    public func `getThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `has_theme_stylebox_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox_override`(GodotStringName(`name`))
+    public func `getThemeColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
+        return self.`getThemeColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
+        return self.`getThemeColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
+        return self.`getThemeColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `has_theme_font_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_font_override`(GodotStringName(`name`))
+    public func `getThemeConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+        return self.`getThemeConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `has_theme_font_size_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_font_size_override`(GodotStringName(`name`))
+    public func `getThemeSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
+        return self.`getThemeSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getThemeSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getThemeSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `has_theme_color_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_color_override`(GodotStringName(`name`))
+    public func `hasThemeIconOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeIconOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_constant_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_constant_override`(GodotStringName(`name`))
+    public func `hasThemeStyleboxOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeStyleboxOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_sound_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_sound_override`(GodotStringName(`name`))
+    public func `hasThemeFontOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeFontOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_icon`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_icon`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeFontSizeOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeFontSizeOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_stylebox`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeColorOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeColorOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_font`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeConstantOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeConstantOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_font_size`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font_size`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeSoundOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeSoundOverride`(GodotStringName(`name`))
     }
 }
 extension Control {
-    public func `has_theme_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_color`(GodotStringName(`name`), `theme_type`)
+    public func `hasThemeIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `has_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_color`(`name`, GodotStringName(`theme_type`))
+    public func `hasThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `has_theme_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_constant`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_constant`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `has_theme_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_sound`(GodotStringName(`name`), `theme_type`)
+    public func `hasThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `has_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_sound`(`name`, GodotStringName(`theme_type`))
+    public func `hasThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Control {
-    public func `set_translation_context`(_ `context`: Swift.String) {
-        self.`set_translation_context`(GodotStringName(`context`))
+    public func `hasThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `set_focus_neighbor`(_ `side`: Godot.Side, _ `neighbor`: Swift.String) {
-        self.`set_focus_neighbor`(`side`, GodotNodePath(GodotString(`neighbor`)))
+    public func `hasThemeFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeFont`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFont`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `set_focus_next`(_ `next`: Swift.String) {
-        self.`set_focus_next`(GodotNodePath(GodotString(`next`)))
+    public func `hasThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeFontSize`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFontSize`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Control {
-    public func `set_focus_previous`(_ `previous`: Swift.String) {
-        self.`set_focus_previous`(GodotNodePath(GodotString(`previous`)))
+    public func `hasThemeColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Control {
+    public func `hasThemeConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Control {
+    public func `hasThemeSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Control {
+    public func `setTranslationContext`(_ `context`: Swift.String) {
+        self.`setTranslationContext`(GodotStringName(`context`))
+    }
+}
+extension Control {
+    public func `setFocusNeighbor`(_ `side`: Godot.Side, _ `neighbor`: Swift.String) {
+        self.`setFocusNeighbor`(`side`, GodotNodePath(GodotString(`neighbor`)))
+    }
+}
+extension Control {
+    public func `setFocusNext`(_ `next`: Swift.String) {
+        self.`setFocusNext`(GodotNodePath(GodotString(`next`)))
+    }
+}
+extension Control {
+    public func `setFocusPrevious`(_ `previous`: Swift.String) {
+        self.`setFocusPrevious`(GodotNodePath(GodotString(`previous`)))
     }
 }
 extension EditorDock {
-    public func `set_icon_name`(_ `icon_name`: Swift.String) {
-        self.`set_icon_name`(GodotStringName(`icon_name`))
+    public func `setIconName`(_ `icon_name`: Swift.String) {
+        self.`setIconName`(GodotStringName(`icon_name`))
     }
 }
 extension EditorExportPlugin {
-    public func `get_option`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_option`(GodotStringName(`name`))
+    public func `getOption`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getOption`(GodotStringName(`name`))
     }
 }
 extension EditorExportPreset {
@@ -1224,649 +1224,649 @@ extension EditorExportPreset {
     }
 }
 extension EditorExportPreset {
-    public func `get_project_setting`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_project_setting`(GodotStringName(`name`))
+    public func `getProjectSetting`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getProjectSetting`(GodotStringName(`name`))
     }
 }
 extension EditorExportPreset {
-    public func `get_or_env`(_ `name`: Swift.String, _ `env_var`: borrowing GodotString) -> GodotVariant {
-        return self.`get_or_env`(GodotStringName(`name`), `env_var`)
+    public func `getOrEnv`(_ `name`: Swift.String, _ `env_var`: borrowing GodotString) -> GodotVariant {
+        return self.`getOrEnv`(GodotStringName(`name`), `env_var`)
     }
 }
 extension EditorExportPreset {
-    public func `get_version`(_ `name`: Swift.String, _ `windows_version`: Bool) -> GodotString {
-        return self.`get_version`(GodotStringName(`name`), `windows_version`)
+    public func `getVersion`(_ `name`: Swift.String, _ `windows_version`: Bool) -> GodotString {
+        return self.`getVersion`(GodotStringName(`name`), `windows_version`)
     }
 }
 extension EditorFeatureProfile {
-    public func `set_disable_class`(_ `class_name`: Swift.String, _ `disable`: Bool) {
-        self.`set_disable_class`(GodotStringName(`class_name`), `disable`)
+    public func `setDisableClass`(_ `class_name`: Swift.String, _ `disable`: Bool) {
+        self.`setDisableClass`(GodotStringName(`class_name`), `disable`)
     }
 }
 extension EditorFeatureProfile {
-    public func `is_class_disabled`(_ `class_name`: Swift.String) -> Bool {
-        return self.`is_class_disabled`(GodotStringName(`class_name`))
+    public func `isClassDisabled`(_ `class_name`: Swift.String) -> Bool {
+        return self.`isClassDisabled`(GodotStringName(`class_name`))
     }
 }
 extension EditorFeatureProfile {
-    public func `set_disable_class_editor`(_ `class_name`: Swift.String, _ `disable`: Bool) {
-        self.`set_disable_class_editor`(GodotStringName(`class_name`), `disable`)
+    public func `setDisableClassEditor`(_ `class_name`: Swift.String, _ `disable`: Bool) {
+        self.`setDisableClassEditor`(GodotStringName(`class_name`), `disable`)
     }
 }
 extension EditorFeatureProfile {
-    public func `is_class_editor_disabled`(_ `class_name`: Swift.String) -> Bool {
-        return self.`is_class_editor_disabled`(GodotStringName(`class_name`))
+    public func `isClassEditorDisabled`(_ `class_name`: Swift.String) -> Bool {
+        return self.`isClassEditorDisabled`(GodotStringName(`class_name`))
     }
 }
 extension EditorFeatureProfile {
-    public func `set_disable_class_property`(_ `class_name`: Swift.String, _ `property`: borrowing GodotStringName, _ `disable`: Bool) {
-        self.`set_disable_class_property`(GodotStringName(`class_name`), `property`, `disable`)
+    public func `setDisableClassProperty`(_ `class_name`: Swift.String, _ `property`: borrowing GodotStringName, _ `disable`: Bool) {
+        self.`setDisableClassProperty`(GodotStringName(`class_name`), `property`, `disable`)
     }
-    public func `set_disable_class_property`(_ `class_name`: borrowing GodotStringName, _ `property`: Swift.String, _ `disable`: Bool) {
-        self.`set_disable_class_property`(`class_name`, GodotStringName(`property`), `disable`)
+    public func `setDisableClassProperty`(_ `class_name`: borrowing GodotStringName, _ `property`: Swift.String, _ `disable`: Bool) {
+        self.`setDisableClassProperty`(`class_name`, GodotStringName(`property`), `disable`)
     }
-    public func `set_disable_class_property`(_ `class_name`: Swift.String, _ `property`: Swift.String, _ `disable`: Bool) {
-        self.`set_disable_class_property`(GodotStringName(`class_name`), GodotStringName(`property`), `disable`)
+    public func `setDisableClassProperty`(_ `class_name`: Swift.String, _ `property`: Swift.String, _ `disable`: Bool) {
+        self.`setDisableClassProperty`(GodotStringName(`class_name`), GodotStringName(`property`), `disable`)
     }
 }
 extension EditorFeatureProfile {
-    public func `is_class_property_disabled`(_ `class_name`: Swift.String, _ `property`: borrowing GodotStringName) -> Bool {
-        return self.`is_class_property_disabled`(GodotStringName(`class_name`), `property`)
+    public func `isClassPropertyDisabled`(_ `class_name`: Swift.String, _ `property`: borrowing GodotStringName) -> Bool {
+        return self.`isClassPropertyDisabled`(GodotStringName(`class_name`), `property`)
     }
-    public func `is_class_property_disabled`(_ `class_name`: borrowing GodotStringName, _ `property`: Swift.String) -> Bool {
-        return self.`is_class_property_disabled`(`class_name`, GodotStringName(`property`))
+    public func `isClassPropertyDisabled`(_ `class_name`: borrowing GodotStringName, _ `property`: Swift.String) -> Bool {
+        return self.`isClassPropertyDisabled`(`class_name`, GodotStringName(`property`))
     }
-    public func `is_class_property_disabled`(_ `class_name`: Swift.String, _ `property`: Swift.String) -> Bool {
-        return self.`is_class_property_disabled`(GodotStringName(`class_name`), GodotStringName(`property`))
+    public func `isClassPropertyDisabled`(_ `class_name`: Swift.String, _ `property`: Swift.String) -> Bool {
+        return self.`isClassPropertyDisabled`(GodotStringName(`class_name`), GodotStringName(`property`))
     }
 }
 extension EditorInterface {
-    public func `popup_create_dialog`(_ `callback`: borrowing GodotCallable, _ `base_type`: Swift.String, _ `current_type`: borrowing GodotString = GodotString(""), _ `dialog_title`: borrowing GodotString = GodotString(""), _ `type_blocklist`: borrowing GodotArrayOf<GodotStringName> = GodotArrayOf<GodotStringName>()) {
-        self.`popup_create_dialog`(`callback`, GodotStringName(`base_type`), `current_type`, `dialog_title`, `type_blocklist`)
+    public func `popupCreateDialog`(_ `callback`: borrowing GodotCallable, _ `base_type`: Swift.String, _ `current_type`: borrowing GodotString = GodotString(""), _ `dialog_title`: borrowing GodotString = GodotString(""), _ `type_blocklist`: borrowing GodotArrayOf<GodotStringName> = GodotArrayOf<GodotStringName>()) {
+        self.`popupCreateDialog`(`callback`, GodotStringName(`base_type`), `current_type`, `dialog_title`, `type_blocklist`)
     }
 }
 extension EditorProperty {
-    public func `set_object_and_property`(_ `object_value`: Object?, _ `property`: Swift.String) {
-        self.`set_object_and_property`(`object_value`, GodotStringName(`property`))
+    public func `setObjectAndProperty`(_ `object_value`: Object?, _ `property`: Swift.String) {
+        self.`setObjectAndProperty`(`object_value`, GodotStringName(`property`))
     }
 }
 extension EditorProperty {
-    public func `emit_changed`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant, _ `field`: borrowing GodotStringName = GodotStringName(""), _ `changing`: Bool = false) {
-        self.`emit_changed`(GodotStringName(`property`), `value`, `field`, `changing`)
+    public func `emitChanged`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant, _ `field`: borrowing GodotStringName = GodotStringName(""), _ `changing`: Bool = false) {
+        self.`emitChanged`(GodotStringName(`property`), `value`, `field`, `changing`)
     }
-    public func `emit_changed`(_ `property`: borrowing GodotStringName, _ `value`: borrowing GodotVariant, _ `field`: Swift.String, _ `changing`: Bool = false) {
-        self.`emit_changed`(`property`, `value`, GodotStringName(`field`), `changing`)
+    public func `emitChanged`(_ `property`: borrowing GodotStringName, _ `value`: borrowing GodotVariant, _ `field`: Swift.String, _ `changing`: Bool = false) {
+        self.`emitChanged`(`property`, `value`, GodotStringName(`field`), `changing`)
     }
-    public func `emit_changed`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant, _ `field`: Swift.String, _ `changing`: Bool = false) {
-        self.`emit_changed`(GodotStringName(`property`), `value`, GodotStringName(`field`), `changing`)
-    }
-}
-extension EditorResourcePreview {
-    public func `queue_resource_preview`(_ `path`: borrowing GodotString, _ `receiver`: Object?, _ `receiver_func`: Swift.String, _ `userdata`: borrowing GodotVariant) {
-        self.`queue_resource_preview`(`path`, `receiver`, GodotStringName(`receiver_func`), `userdata`)
+    public func `emitChanged`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant, _ `field`: Swift.String, _ `changing`: Bool = false) {
+        self.`emitChanged`(GodotStringName(`property`), `value`, GodotStringName(`field`), `changing`)
     }
 }
 extension EditorResourcePreview {
-    public func `queue_edited_resource_preview`(_ `resource`: Resource?, _ `receiver`: Object?, _ `receiver_func`: Swift.String, _ `userdata`: borrowing GodotVariant) {
-        self.`queue_edited_resource_preview`(`resource`, `receiver`, GodotStringName(`receiver_func`), `userdata`)
+    public func `queueResourcePreview`(_ `path`: borrowing GodotString, _ `receiver`: Object?, _ `receiver_func`: Swift.String, _ `userdata`: borrowing GodotVariant) {
+        self.`queueResourcePreview`(`path`, `receiver`, GodotStringName(`receiver_func`), `userdata`)
+    }
+}
+extension EditorResourcePreview {
+    public func `queueEditedResourcePreview`(_ `resource`: Resource?, _ `receiver`: Object?, _ `receiver_func`: Swift.String, _ `userdata`: borrowing GodotVariant) {
+        self.`queueEditedResourcePreview`(`resource`, `receiver`, GodotStringName(`receiver_func`), `userdata`)
     }
 }
 extension EditorScenePostImportPlugin {
-    public func `get_option_value`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_option_value`(GodotStringName(`name`))
+    public func `getOptionValue`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getOptionValue`(GodotStringName(`name`))
     }
 }
 extension EditorSettings {
-    public func `set_initial_value`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant, _ `update_current`: Bool) {
-        self.`set_initial_value`(GodotStringName(`name`), `value`, `update_current`)
+    public func `setInitialValue`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant, _ `update_current`: Bool) {
+        self.`setInitialValue`(GodotStringName(`name`), `value`, `update_current`)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_do_method`(_ `object_value`: Object?, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`add_do_method`(`object_value`, GodotStringName(`method`), arguments: arguments)
+    public func `addDoMethod`(_ `object_value`: Object?, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`addDoMethod`(`object_value`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `add_do_method`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `addDoMethod`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`add_do_method`(`object_value`, `method`, arguments: arguments)
+        try self.`addDoMethod`(`object_value`, `method`, arguments: arguments)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_undo_method`(_ `object_value`: Object?, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`add_undo_method`(`object_value`, GodotStringName(`method`), arguments: arguments)
+    public func `addUndoMethod`(_ `object_value`: Object?, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`addUndoMethod`(`object_value`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `add_undo_method`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `addUndoMethod`<each T: GodotValue>(_ `object_value`: Object?, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`add_undo_method`(`object_value`, `method`, arguments: arguments)
+        try self.`addUndoMethod`(`object_value`, `method`, arguments: arguments)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_do_property`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`add_do_property`(`object_value`, GodotStringName(`property`), `value`)
+    public func `addDoProperty`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`addDoProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension EditorUndoRedoManager {
-    public func `add_undo_property`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`add_undo_property`(`object_value`, GodotStringName(`property`), `value`)
+    public func `addUndoProperty`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`addUndoProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension Engine {
-    public func `has_singleton`(_ `name`: Swift.String) -> Bool {
-        return self.`has_singleton`(GodotStringName(`name`))
+    public func `hasSingleton`(_ `name`: Swift.String) -> Bool {
+        return self.`hasSingleton`(GodotStringName(`name`))
     }
 }
 extension Engine {
-    public func `get_singleton`(_ `name`: Swift.String) -> Object? {
-        return self.`get_singleton`(GodotStringName(`name`))
+    public func `getSingleton`(_ `name`: Swift.String) -> Object? {
+        return self.`getSingleton`(GodotStringName(`name`))
     }
 }
 extension Engine {
-    public func `register_singleton`(_ `name`: Swift.String, _ `instance`: Object) {
-        self.`register_singleton`(GodotStringName(`name`), `instance`)
+    public func `registerSingleton`(_ `name`: Swift.String, _ `instance`: Object) {
+        self.`registerSingleton`(GodotStringName(`name`), `instance`)
     }
 }
 extension Engine {
-    public func `unregister_singleton`(_ `name`: Swift.String) {
-        self.`unregister_singleton`(GodotStringName(`name`))
+    public func `unregisterSingleton`(_ `name`: Swift.String) {
+        self.`unregisterSingleton`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `register_profiler`(_ `name`: Swift.String, _ `profiler`: EngineProfiler?) {
-        self.`register_profiler`(GodotStringName(`name`), `profiler`)
+    public func `registerProfiler`(_ `name`: Swift.String, _ `profiler`: EngineProfiler?) {
+        self.`registerProfiler`(GodotStringName(`name`), `profiler`)
     }
 }
 extension EngineDebugger {
-    public func `unregister_profiler`(_ `name`: Swift.String) {
-        self.`unregister_profiler`(GodotStringName(`name`))
+    public func `unregisterProfiler`(_ `name`: Swift.String) {
+        self.`unregisterProfiler`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `is_profiling`(_ `name`: Swift.String) -> Bool {
-        return self.`is_profiling`(GodotStringName(`name`))
+    public func `isProfiling`(_ `name`: Swift.String) -> Bool {
+        return self.`isProfiling`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `has_profiler`(_ `name`: Swift.String) -> Bool {
-        return self.`has_profiler`(GodotStringName(`name`))
+    public func `hasProfiler`(_ `name`: Swift.String) -> Bool {
+        return self.`hasProfiler`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `profiler_add_frame_data`(_ `name`: Swift.String, _ `data`: borrowing GodotArray) {
-        self.`profiler_add_frame_data`(GodotStringName(`name`), `data`)
+    public func `profilerAddFrameData`(_ `name`: Swift.String, _ `data`: borrowing GodotArray) {
+        self.`profilerAddFrameData`(GodotStringName(`name`), `data`)
     }
 }
 extension EngineDebugger {
-    public func `profiler_enable`(_ `name`: Swift.String, _ `enable`: Bool, _ `arguments_value`: borrowing GodotArray = GodotArray()) {
-        self.`profiler_enable`(GodotStringName(`name`), `enable`, `arguments_value`)
+    public func `profilerEnable`(_ `name`: Swift.String, _ `enable`: Bool, _ `arguments_value`: borrowing GodotArray = GodotArray()) {
+        self.`profilerEnable`(GodotStringName(`name`), `enable`, `arguments_value`)
     }
 }
 extension EngineDebugger {
-    public func `register_message_capture`(_ `name`: Swift.String, _ `callable`: borrowing GodotCallable) {
-        self.`register_message_capture`(GodotStringName(`name`), `callable`)
+    public func `registerMessageCapture`(_ `name`: Swift.String, _ `callable`: borrowing GodotCallable) {
+        self.`registerMessageCapture`(GodotStringName(`name`), `callable`)
     }
 }
 extension EngineDebugger {
-    public func `unregister_message_capture`(_ `name`: Swift.String) {
-        self.`unregister_message_capture`(GodotStringName(`name`))
+    public func `unregisterMessageCapture`(_ `name`: Swift.String) {
+        self.`unregisterMessageCapture`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `has_capture`(_ `name`: Swift.String) -> Bool {
-        return self.`has_capture`(GodotStringName(`name`))
+    public func `hasCapture`(_ `name`: Swift.String) -> Bool {
+        return self.`hasCapture`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public func `is_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) -> Bool {
-        return self.`is_breakpoint`(`line`, GodotStringName(`source`))
+    public func `isBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) -> Bool {
+        return self.`isBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension EngineDebugger {
-    public func `insert_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
-        self.`insert_breakpoint`(`line`, GodotStringName(`source`))
+    public func `insertBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
+        self.`insertBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension EngineDebugger {
-    public func `remove_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
-        self.`remove_breakpoint`(`line`, GodotStringName(`source`))
+    public func `removeBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
+        self.`removeBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension GLTFAnimation {
-    public func `get_additional_data`(_ `extension_name`: Swift.String) -> GodotVariant {
-        return self.`get_additional_data`(GodotStringName(`extension_name`))
+    public func `getAdditionalData`(_ `extension_name`: Swift.String) -> GodotVariant {
+        return self.`getAdditionalData`(GodotStringName(`extension_name`))
     }
 }
 extension GLTFAnimation {
-    public func `set_additional_data`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
-        self.`set_additional_data`(GodotStringName(`extension_name`), `additional_data`)
+    public func `setAdditionalData`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
+        self.`setAdditionalData`(GodotStringName(`extension_name`), `additional_data`)
     }
 }
 extension GLTFDocument {
-    public static func `export_object_model_property`(_ `state`: GLTFState?, _ `node_path`: Swift.String, _ `godot_node`: Node?, _ `gltf_node_index`: Int64) -> GLTFObjectModelProperty? {
-        return Self.`export_object_model_property`(`state`, GodotNodePath(GodotString(`node_path`)), `godot_node`, `gltf_node_index`)
+    public static func `exportObjectModelProperty`(_ `state`: GLTFState?, _ `node_path`: Swift.String, _ `godot_node`: Node?, _ `gltf_node_index`: Int64) -> GLTFObjectModelProperty? {
+        return Self.`exportObjectModelProperty`(`state`, GodotNodePath(GodotString(`node_path`)), `godot_node`, `gltf_node_index`)
     }
 }
 extension GLTFLight {
-    public func `get_additional_data`(_ `extension_name`: Swift.String) -> GodotVariant {
-        return self.`get_additional_data`(GodotStringName(`extension_name`))
+    public func `getAdditionalData`(_ `extension_name`: Swift.String) -> GodotVariant {
+        return self.`getAdditionalData`(GodotStringName(`extension_name`))
     }
 }
 extension GLTFLight {
-    public func `set_additional_data`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
-        self.`set_additional_data`(GodotStringName(`extension_name`), `additional_data`)
+    public func `setAdditionalData`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
+        self.`setAdditionalData`(GodotStringName(`extension_name`), `additional_data`)
     }
 }
 extension GLTFMesh {
-    public func `get_additional_data`(_ `extension_name`: Swift.String) -> GodotVariant {
-        return self.`get_additional_data`(GodotStringName(`extension_name`))
+    public func `getAdditionalData`(_ `extension_name`: Swift.String) -> GodotVariant {
+        return self.`getAdditionalData`(GodotStringName(`extension_name`))
     }
 }
 extension GLTFMesh {
-    public func `set_additional_data`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
-        self.`set_additional_data`(GodotStringName(`extension_name`), `additional_data`)
+    public func `setAdditionalData`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
+        self.`setAdditionalData`(GodotStringName(`extension_name`), `additional_data`)
     }
 }
 extension GLTFNode {
-    public func `get_additional_data`(_ `extension_name`: Swift.String) -> GodotVariant {
-        return self.`get_additional_data`(GodotStringName(`extension_name`))
+    public func `getAdditionalData`(_ `extension_name`: Swift.String) -> GodotVariant {
+        return self.`getAdditionalData`(GodotStringName(`extension_name`))
     }
 }
 extension GLTFNode {
-    public func `set_additional_data`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
-        self.`set_additional_data`(GodotStringName(`extension_name`), `additional_data`)
+    public func `setAdditionalData`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
+        self.`setAdditionalData`(GodotStringName(`extension_name`), `additional_data`)
     }
 }
 extension GLTFObjectModelProperty {
-    public func `append_node_path`(_ `node_path`: Swift.String) {
-        self.`append_node_path`(GodotNodePath(GodotString(`node_path`)))
+    public func `appendNodePath`(_ `node_path`: Swift.String) {
+        self.`appendNodePath`(GodotNodePath(GodotString(`node_path`)))
     }
 }
 extension GLTFObjectModelProperty {
-    public func `append_path_to_property`(_ `node_path`: Swift.String, _ `prop_name`: borrowing GodotStringName) {
-        self.`append_path_to_property`(GodotNodePath(GodotString(`node_path`)), `prop_name`)
+    public func `appendPathToProperty`(_ `node_path`: Swift.String, _ `prop_name`: borrowing GodotStringName) {
+        self.`appendPathToProperty`(GodotNodePath(GodotString(`node_path`)), `prop_name`)
     }
-    public func `append_path_to_property`(_ `node_path`: borrowing GodotNodePath, _ `prop_name`: Swift.String) {
-        self.`append_path_to_property`(`node_path`, GodotStringName(`prop_name`))
+    public func `appendPathToProperty`(_ `node_path`: borrowing GodotNodePath, _ `prop_name`: Swift.String) {
+        self.`appendPathToProperty`(`node_path`, GodotStringName(`prop_name`))
     }
-    public func `append_path_to_property`(_ `node_path`: Swift.String, _ `prop_name`: Swift.String) {
-        self.`append_path_to_property`(GodotNodePath(GodotString(`node_path`)), GodotStringName(`prop_name`))
-    }
-}
-extension GLTFState {
-    public func `get_additional_data`(_ `extension_name`: Swift.String) -> GodotVariant {
-        return self.`get_additional_data`(GodotStringName(`extension_name`))
+    public func `appendPathToProperty`(_ `node_path`: Swift.String, _ `prop_name`: Swift.String) {
+        self.`appendPathToProperty`(GodotNodePath(GodotString(`node_path`)), GodotStringName(`prop_name`))
     }
 }
 extension GLTFState {
-    public func `set_additional_data`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
-        self.`set_additional_data`(GodotStringName(`extension_name`), `additional_data`)
+    public func `getAdditionalData`(_ `extension_name`: Swift.String) -> GodotVariant {
+        return self.`getAdditionalData`(GodotStringName(`extension_name`))
+    }
+}
+extension GLTFState {
+    public func `setAdditionalData`(_ `extension_name`: Swift.String, _ `additional_data`: borrowing GodotVariant) {
+        self.`setAdditionalData`(GodotStringName(`extension_name`), `additional_data`)
     }
 }
 extension GPUParticles2D {
-    public func `set_sub_emitter`(_ `path`: Swift.String) {
-        self.`set_sub_emitter`(GodotNodePath(GodotString(`path`)))
+    public func `setSubEmitter`(_ `path`: Swift.String) {
+        self.`setSubEmitter`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension GPUParticles3D {
-    public func `set_sub_emitter`(_ `path`: Swift.String) {
-        self.`set_sub_emitter`(GodotNodePath(GodotString(`path`)))
+    public func `setSubEmitter`(_ `path`: Swift.String) {
+        self.`setSubEmitter`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension GeometryInstance3D {
-    public func `set_instance_shader_parameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_instance_shader_parameter`(GodotStringName(`name`), `value`)
+    public func `setInstanceShaderParameter`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setInstanceShaderParameter`(GodotStringName(`name`), `value`)
     }
 }
 extension GeometryInstance3D {
-    public func `get_instance_shader_parameter`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_instance_shader_parameter`(GodotStringName(`name`))
+    public func `getInstanceShaderParameter`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getInstanceShaderParameter`(GodotStringName(`name`))
     }
 }
 extension GraphEdit {
-    public func `connect_node`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
-        return self.`connect_node`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`, `keep_alive`)
+    public func `connectNode`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
+        return self.`connectNode`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`, `keep_alive`)
     }
-    public func `connect_node`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
-        return self.`connect_node`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`, `keep_alive`)
+    public func `connectNode`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
+        return self.`connectNode`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`, `keep_alive`)
     }
-    public func `connect_node`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
-        return self.`connect_node`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`, `keep_alive`)
-    }
-}
-extension GraphEdit {
-    public func `is_node_connected`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) -> Bool {
-        return self.`is_node_connected`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`)
-    }
-    public func `is_node_connected`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) -> Bool {
-        return self.`is_node_connected`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`)
-    }
-    public func `is_node_connected`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) -> Bool {
-        return self.`is_node_connected`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`)
+    public func `connectNode`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `keep_alive`: Bool = false) -> Godot.Error {
+        return self.`connectNode`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`, `keep_alive`)
     }
 }
 extension GraphEdit {
-    public func `disconnect_node`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) {
-        self.`disconnect_node`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`)
+    public func `isNodeConnected`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) -> Bool {
+        return self.`isNodeConnected`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`)
     }
-    public func `disconnect_node`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) {
-        self.`disconnect_node`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`)
+    public func `isNodeConnected`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) -> Bool {
+        return self.`isNodeConnected`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`)
     }
-    public func `disconnect_node`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) {
-        self.`disconnect_node`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`)
-    }
-}
-extension GraphEdit {
-    public func `set_connection_activity`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64, _ `amount`: Double) {
-        self.`set_connection_activity`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`, `amount`)
-    }
-    public func `set_connection_activity`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `amount`: Double) {
-        self.`set_connection_activity`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`, `amount`)
-    }
-    public func `set_connection_activity`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `amount`: Double) {
-        self.`set_connection_activity`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`, `amount`)
+    public func `isNodeConnected`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) -> Bool {
+        return self.`isNodeConnected`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`)
     }
 }
 extension GraphEdit {
-    public func `get_connection_count`(_ `from_node`: Swift.String, _ `from_port`: Int64) -> Int64 {
-        return self.`get_connection_count`(GodotStringName(`from_node`), `from_port`)
+    public func `disconnectNode`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64) {
+        self.`disconnectNode`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`)
+    }
+    public func `disconnectNode`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) {
+        self.`disconnectNode`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`)
+    }
+    public func `disconnectNode`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64) {
+        self.`disconnectNode`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`)
     }
 }
 extension GraphEdit {
-    public func `get_connection_list_from_node`(_ `node`: Swift.String) -> GodotArrayOf<GodotDictionary> {
-        return self.`get_connection_list_from_node`(GodotStringName(`node`))
+    public func `setConnectionActivity`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: borrowing GodotStringName, _ `to_port`: Int64, _ `amount`: Double) {
+        self.`setConnectionActivity`(GodotStringName(`from_node`), `from_port`, `to_node`, `to_port`, `amount`)
+    }
+    public func `setConnectionActivity`(_ `from_node`: borrowing GodotStringName, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `amount`: Double) {
+        self.`setConnectionActivity`(`from_node`, `from_port`, GodotStringName(`to_node`), `to_port`, `amount`)
+    }
+    public func `setConnectionActivity`(_ `from_node`: Swift.String, _ `from_port`: Int64, _ `to_node`: Swift.String, _ `to_port`: Int64, _ `amount`: Double) {
+        self.`setConnectionActivity`(GodotStringName(`from_node`), `from_port`, GodotStringName(`to_node`), `to_port`, `amount`)
     }
 }
 extension GraphEdit {
-    public func `attach_graph_element_to_frame`(_ `element`: Swift.String, _ `frame`: borrowing GodotStringName) {
-        self.`attach_graph_element_to_frame`(GodotStringName(`element`), `frame`)
-    }
-    public func `attach_graph_element_to_frame`(_ `element`: borrowing GodotStringName, _ `frame`: Swift.String) {
-        self.`attach_graph_element_to_frame`(`element`, GodotStringName(`frame`))
-    }
-    public func `attach_graph_element_to_frame`(_ `element`: Swift.String, _ `frame`: Swift.String) {
-        self.`attach_graph_element_to_frame`(GodotStringName(`element`), GodotStringName(`frame`))
+    public func `getConnectionCount`(_ `from_node`: Swift.String, _ `from_port`: Int64) -> Int64 {
+        return self.`getConnectionCount`(GodotStringName(`from_node`), `from_port`)
     }
 }
 extension GraphEdit {
-    public func `detach_graph_element_from_frame`(_ `element`: Swift.String) {
-        self.`detach_graph_element_from_frame`(GodotStringName(`element`))
+    public func `getConnectionListFromNode`(_ `node`: Swift.String) -> GodotArrayOf<GodotDictionary> {
+        return self.`getConnectionListFromNode`(GodotStringName(`node`))
     }
 }
 extension GraphEdit {
-    public func `get_element_frame`(_ `element`: Swift.String) -> GraphFrame? {
-        return self.`get_element_frame`(GodotStringName(`element`))
+    public func `attachGraphElementToFrame`(_ `element`: Swift.String, _ `frame`: borrowing GodotStringName) {
+        self.`attachGraphElementToFrame`(GodotStringName(`element`), `frame`)
+    }
+    public func `attachGraphElementToFrame`(_ `element`: borrowing GodotStringName, _ `frame`: Swift.String) {
+        self.`attachGraphElementToFrame`(`element`, GodotStringName(`frame`))
+    }
+    public func `attachGraphElementToFrame`(_ `element`: Swift.String, _ `frame`: Swift.String) {
+        self.`attachGraphElementToFrame`(GodotStringName(`element`), GodotStringName(`frame`))
     }
 }
 extension GraphEdit {
-    public func `get_attached_nodes_of_frame`(_ `frame`: Swift.String) -> GodotArrayOf<GodotStringName> {
-        return self.`get_attached_nodes_of_frame`(GodotStringName(`frame`))
+    public func `detachGraphElementFromFrame`(_ `element`: Swift.String) {
+        self.`detachGraphElementFromFrame`(GodotStringName(`element`))
+    }
+}
+extension GraphEdit {
+    public func `getElementFrame`(_ `element`: Swift.String) -> GraphFrame? {
+        return self.`getElementFrame`(GodotStringName(`element`))
+    }
+}
+extension GraphEdit {
+    public func `getAttachedNodesOfFrame`(_ `frame`: Swift.String) -> GodotArrayOf<GodotStringName> {
+        return self.`getAttachedNodesOfFrame`(GodotStringName(`frame`))
     }
 }
 extension ImporterMeshInstance3D {
-    public func `set_skeleton_path`(_ `skeleton_path`: Swift.String) {
-        self.`set_skeleton_path`(GodotNodePath(GodotString(`skeleton_path`)))
+    public func `setSkeletonPath`(_ `skeleton_path`: Swift.String) {
+        self.`setSkeletonPath`(GodotNodePath(GodotString(`skeleton_path`)))
     }
 }
 extension Input {
-    public func `is_action_pressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_pressed`(GodotStringName(`action`), `exact_match`)
+    public func `isActionPressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionPressed`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public func `is_action_just_pressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_just_pressed`(GodotStringName(`action`), `exact_match`)
+    public func `isActionJustPressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionJustPressed`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public func `is_action_just_released`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_just_released`(GodotStringName(`action`), `exact_match`)
+    public func `isActionJustReleased`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionJustReleased`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public func `is_action_just_pressed_by_event`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_just_pressed_by_event`(GodotStringName(`action`), `event`, `exact_match`)
+    public func `isActionJustPressedByEvent`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionJustPressedByEvent`(GodotStringName(`action`), `event`, `exact_match`)
     }
 }
 extension Input {
-    public func `is_action_just_released_by_event`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_just_released_by_event`(GodotStringName(`action`), `event`, `exact_match`)
+    public func `isActionJustReleasedByEvent`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionJustReleasedByEvent`(GodotStringName(`action`), `event`, `exact_match`)
     }
 }
 extension Input {
-    public func `get_action_strength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
-        return self.`get_action_strength`(GodotStringName(`action`), `exact_match`)
+    public func `getActionStrength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
+        return self.`getActionStrength`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public func `get_action_raw_strength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
-        return self.`get_action_raw_strength`(GodotStringName(`action`), `exact_match`)
+    public func `getActionRawStrength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
+        return self.`getActionRawStrength`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public func `get_axis`(_ `negative_action`: Swift.String, _ `positive_action`: borrowing GodotStringName) -> Double {
-        return self.`get_axis`(GodotStringName(`negative_action`), `positive_action`)
+    public func `getAxis`(_ `negative_action`: Swift.String, _ `positive_action`: borrowing GodotStringName) -> Double {
+        return self.`getAxis`(GodotStringName(`negative_action`), `positive_action`)
     }
-    public func `get_axis`(_ `negative_action`: borrowing GodotStringName, _ `positive_action`: Swift.String) -> Double {
-        return self.`get_axis`(`negative_action`, GodotStringName(`positive_action`))
+    public func `getAxis`(_ `negative_action`: borrowing GodotStringName, _ `positive_action`: Swift.String) -> Double {
+        return self.`getAxis`(`negative_action`, GodotStringName(`positive_action`))
     }
-    public func `get_axis`(_ `negative_action`: Swift.String, _ `positive_action`: Swift.String) -> Double {
-        return self.`get_axis`(GodotStringName(`negative_action`), GodotStringName(`positive_action`))
-    }
-}
-extension Input {
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    public func `getAxis`(_ `negative_action`: Swift.String, _ `positive_action`: Swift.String) -> Double {
+        return self.`getAxis`(GodotStringName(`negative_action`), GodotStringName(`positive_action`))
     }
 }
 extension Input {
-    public func `action_press`(_ `action`: Swift.String, _ `strength`: Double = 1.0) {
-        self.`action_press`(GodotStringName(`action`), `strength`)
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
     }
 }
 extension Input {
-    public func `action_release`(_ `action`: Swift.String) {
-        self.`action_release`(GodotStringName(`action`))
+    public func `actionPress`(_ `action`: Swift.String, _ `strength`: Double = 1.0) {
+        self.`actionPress`(GodotStringName(`action`), `strength`)
+    }
+}
+extension Input {
+    public func `actionRelease`(_ `action`: Swift.String) {
+        self.`actionRelease`(GodotStringName(`action`))
     }
 }
 extension InputEvent {
-    public func `is_action`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action`(GodotStringName(`action`), `exact_match`)
+    public func `isAction`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isAction`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension InputEvent {
-    public func `is_action_pressed`(_ `action`: Swift.String, _ `allow_echo`: Bool = false, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_pressed`(GodotStringName(`action`), `allow_echo`, `exact_match`)
+    public func `isActionPressed`(_ `action`: Swift.String, _ `allow_echo`: Bool = false, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionPressed`(GodotStringName(`action`), `allow_echo`, `exact_match`)
     }
 }
 extension InputEvent {
-    public func `is_action_released`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`is_action_released`(GodotStringName(`action`), `exact_match`)
+    public func `isActionReleased`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`isActionReleased`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension InputEvent {
-    public func `get_action_strength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
-        return self.`get_action_strength`(GodotStringName(`action`), `exact_match`)
+    public func `getActionStrength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
+        return self.`getActionStrength`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension InputEventAction {
-    public func `set_action`(_ `action`: Swift.String) {
-        self.`set_action`(GodotStringName(`action`))
+    public func `setAction`(_ `action`: Swift.String) {
+        self.`setAction`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `has_action`(_ `action`: Swift.String) -> Bool {
-        return self.`has_action`(GodotStringName(`action`))
+    public func `hasAction`(_ `action`: Swift.String) -> Bool {
+        return self.`hasAction`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `add_action`(_ `action`: Swift.String, _ `deadzone`: Double = 0.2) {
-        self.`add_action`(GodotStringName(`action`), `deadzone`)
+    public func `addAction`(_ `action`: Swift.String, _ `deadzone`: Double = 0.2) {
+        self.`addAction`(GodotStringName(`action`), `deadzone`)
     }
 }
 extension InputMap {
-    public func `erase_action`(_ `action`: Swift.String) {
-        self.`erase_action`(GodotStringName(`action`))
+    public func `eraseAction`(_ `action`: Swift.String) {
+        self.`eraseAction`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `get_action_description`(_ `action`: Swift.String) -> GodotString {
-        return self.`get_action_description`(GodotStringName(`action`))
+    public func `getActionDescription`(_ `action`: Swift.String) -> GodotString {
+        return self.`getActionDescription`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `action_set_deadzone`(_ `action`: Swift.String, _ `deadzone`: Double) {
-        self.`action_set_deadzone`(GodotStringName(`action`), `deadzone`)
+    public func `actionSetDeadzone`(_ `action`: Swift.String, _ `deadzone`: Double) {
+        self.`actionSetDeadzone`(GodotStringName(`action`), `deadzone`)
     }
 }
 extension InputMap {
-    public func `action_get_deadzone`(_ `action`: Swift.String) -> Double {
-        return self.`action_get_deadzone`(GodotStringName(`action`))
+    public func `actionGetDeadzone`(_ `action`: Swift.String) -> Double {
+        return self.`actionGetDeadzone`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `action_add_event`(_ `action`: Swift.String, _ `event`: InputEvent) {
-        self.`action_add_event`(GodotStringName(`action`), `event`)
+    public func `actionAddEvent`(_ `action`: Swift.String, _ `event`: InputEvent) {
+        self.`actionAddEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public func `action_has_event`(_ `action`: Swift.String, _ `event`: InputEvent) -> Bool {
-        return self.`action_has_event`(GodotStringName(`action`), `event`)
+    public func `actionHasEvent`(_ `action`: Swift.String, _ `event`: InputEvent) -> Bool {
+        return self.`actionHasEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public func `action_erase_event`(_ `action`: Swift.String, _ `event`: InputEvent) {
-        self.`action_erase_event`(GodotStringName(`action`), `event`)
+    public func `actionEraseEvent`(_ `action`: Swift.String, _ `event`: InputEvent) {
+        self.`actionEraseEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public func `action_erase_events`(_ `action`: Swift.String) {
-        self.`action_erase_events`(GodotStringName(`action`))
+    public func `actionEraseEvents`(_ `action`: Swift.String) {
+        self.`actionEraseEvents`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `action_get_events`(_ `action`: Swift.String) -> GodotArrayOf<InputEvent> {
-        return self.`action_get_events`(GodotStringName(`action`))
+    public func `actionGetEvents`(_ `action`: Swift.String) -> GodotArrayOf<InputEvent> {
+        return self.`actionGetEvents`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public func `event_is_action`(_ `event`: InputEvent, _ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return self.`event_is_action`(`event`, GodotStringName(`action`), `exact_match`)
+    public func `eventIsAction`(_ `event`: InputEvent, _ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return self.`eventIsAction`(`event`, GodotStringName(`action`), `exact_match`)
     }
 }
 extension IterateIK3D {
-    public func `set_target_node`(_ `index`: Int64, _ `target_node`: Swift.String) {
-        self.`set_target_node`(`index`, GodotNodePath(GodotString(`target_node`)))
+    public func `setTargetNode`(_ `index`: Int64, _ `target_node`: Swift.String) {
+        self.`setTargetNode`(`index`, GodotNodePath(GodotString(`target_node`)))
     }
 }
 extension JNISingleton {
-    public func `has_java_method`(_ `method`: Swift.String) -> Bool {
-        return self.`has_java_method`(GodotStringName(`method`))
+    public func `hasJavaMethod`(_ `method`: Swift.String) -> Bool {
+        return self.`hasJavaMethod`(GodotStringName(`method`))
     }
 }
 extension JavaClass {
-    public func `has_java_method`(_ `method`: Swift.String) -> Bool {
-        return self.`has_java_method`(GodotStringName(`method`))
+    public func `hasJavaMethod`(_ `method`: Swift.String) -> Bool {
+        return self.`hasJavaMethod`(GodotStringName(`method`))
     }
 }
 extension JavaObject {
-    public func `has_java_method`(_ `method`: Swift.String) -> Bool {
-        return self.`has_java_method`(GodotStringName(`method`))
+    public func `hasJavaMethod`(_ `method`: Swift.String) -> Bool {
+        return self.`hasJavaMethod`(GodotStringName(`method`))
     }
 }
 extension Joint2D {
-    public func `set_node_a`(_ `node`: Swift.String) {
-        self.`set_node_a`(GodotNodePath(GodotString(`node`)))
+    public func `setNodeA`(_ `node`: Swift.String) {
+        self.`setNodeA`(GodotNodePath(GodotString(`node`)))
     }
 }
 extension Joint2D {
-    public func `set_node_b`(_ `node`: Swift.String) {
-        self.`set_node_b`(GodotNodePath(GodotString(`node`)))
+    public func `setNodeB`(_ `node`: Swift.String) {
+        self.`setNodeB`(GodotNodePath(GodotString(`node`)))
     }
 }
 extension Joint3D {
-    public func `set_node_a`(_ `node`: Swift.String) {
-        self.`set_node_a`(GodotNodePath(GodotString(`node`)))
+    public func `setNodeA`(_ `node`: Swift.String) {
+        self.`setNodeA`(GodotNodePath(GodotString(`node`)))
     }
 }
 extension Joint3D {
-    public func `set_node_b`(_ `node`: Swift.String) {
-        self.`set_node_b`(GodotNodePath(GodotString(`node`)))
+    public func `setNodeB`(_ `node`: Swift.String) {
+        self.`setNodeB`(GodotNodePath(GodotString(`node`)))
     }
 }
 extension LightmapGIData {
-    public func `add_user`(_ `path`: Swift.String, _ `uv_scale`: Rect2, _ `slice_index`: Int64, _ `sub_instance`: Int64) {
-        self.`add_user`(GodotNodePath(GodotString(`path`)), `uv_scale`, `slice_index`, `sub_instance`)
+    public func `addUser`(_ `path`: Swift.String, _ `uv_scale`: Rect2, _ `slice_index`: Int64, _ `sub_instance`: Int64) {
+        self.`addUser`(GodotNodePath(GodotString(`path`)), `uv_scale`, `slice_index`, `sub_instance`)
     }
 }
 extension LookAtModifier3D {
-    public func `set_target_node`(_ `target_node`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_node`)))
+    public func `setTargetNode`(_ `target_node`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_node`)))
     }
 }
 extension LookAtModifier3D {
-    public func `set_origin_external_node`(_ `external_node`: Swift.String) {
-        self.`set_origin_external_node`(GodotNodePath(GodotString(`external_node`)))
+    public func `setOriginExternalNode`(_ `external_node`: Swift.String) {
+        self.`setOriginExternalNode`(GodotNodePath(GodotString(`external_node`)))
     }
 }
 extension MeshInstance3D {
-    public func `set_skeleton_path`(_ `skeleton_path`: Swift.String) {
-        self.`set_skeleton_path`(GodotNodePath(GodotString(`skeleton_path`)))
+    public func `setSkeletonPath`(_ `skeleton_path`: Swift.String) {
+        self.`setSkeletonPath`(GodotNodePath(GodotString(`skeleton_path`)))
     }
 }
 extension MeshInstance3D {
-    public func `find_blend_shape_by_name`(_ `name`: Swift.String) -> Int64 {
-        return self.`find_blend_shape_by_name`(GodotStringName(`name`))
+    public func `findBlendShapeByName`(_ `name`: Swift.String) -> Int64 {
+        return self.`findBlendShapeByName`(GodotStringName(`name`))
     }
 }
 extension MeshLibrary {
-    public func `set_item_category`(_ `id`: Int64, _ `category`: Swift.String) {
-        self.`set_item_category`(`id`, GodotStringName(`category`))
+    public func `setItemCategory`(_ `id`: Int64, _ `category`: Swift.String) {
+        self.`setItemCategory`(`id`, GodotStringName(`category`))
     }
 }
 extension MultiplayerAPI {
@@ -1875,83 +1875,83 @@ extension MultiplayerAPI {
     }
 }
 extension MultiplayerAPI {
-    public static func `set_default_interface`(_ `interface_name`: Swift.String) {
-        Self.`set_default_interface`(GodotStringName(`interface_name`))
+    public static func `setDefaultInterface`(_ `interface_name`: Swift.String) {
+        Self.`setDefaultInterface`(GodotStringName(`interface_name`))
     }
 }
 extension MultiplayerSpawner {
-    public func `set_spawn_path`(_ `path`: Swift.String) {
-        self.`set_spawn_path`(GodotNodePath(GodotString(`path`)))
+    public func `setSpawnPath`(_ `path`: Swift.String) {
+        self.`setSpawnPath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension MultiplayerSynchronizer {
-    public func `set_root_path`(_ `path`: Swift.String) {
-        self.`set_root_path`(GodotNodePath(GodotString(`path`)))
+    public func `setRootPath`(_ `path`: Swift.String) {
+        self.`setRootPath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension NavigationMesh {
-    public func `set_source_group_name`(_ `mask`: Swift.String) {
-        self.`set_source_group_name`(GodotStringName(`mask`))
+    public func `setSourceGroupName`(_ `mask`: Swift.String) {
+        self.`setSourceGroupName`(GodotStringName(`mask`))
     }
 }
 extension NavigationPolygon {
-    public func `set_source_geometry_group_name`(_ `group_name`: Swift.String) {
-        self.`set_source_geometry_group_name`(GodotStringName(`group_name`))
+    public func `setSourceGeometryGroupName`(_ `group_name`: Swift.String) {
+        self.`setSourceGeometryGroupName`(GodotStringName(`group_name`))
     }
 }
 extension Node {
-    public func `set_name`(_ `name`: Swift.String) {
-        self.`set_name`(GodotStringName(`name`))
+    public func `setName`(_ `name`: Swift.String) {
+        self.`setName`(GodotStringName(`name`))
     }
 }
 extension Node {
-    public func `has_node`(_ `path`: Swift.String) -> Bool {
-        return self.`has_node`(GodotNodePath(GodotString(`path`)))
+    public func `hasNode`(_ `path`: Swift.String) -> Bool {
+        return self.`hasNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Node {
-    public func `get_node`(_ `path`: Swift.String) -> Node? {
-        return self.`get_node`(GodotNodePath(GodotString(`path`)))
+    public func `getNode`(_ `path`: Swift.String) -> Node? {
+        return self.`getNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Node {
-    public func `get_node_or_null`(_ `path`: Swift.String) -> Node? {
-        return self.`get_node_or_null`(GodotNodePath(GodotString(`path`)))
+    public func `getNodeOrNull`(_ `path`: Swift.String) -> Node? {
+        return self.`getNodeOrNull`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Node {
-    public func `has_node_and_resource`(_ `path`: Swift.String) -> Bool {
-        return self.`has_node_and_resource`(GodotNodePath(GodotString(`path`)))
+    public func `hasNodeAndResource`(_ `path`: Swift.String) -> Bool {
+        return self.`hasNodeAndResource`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Node {
-    public func `get_node_and_resource`(_ `path`: Swift.String) -> GodotArray {
-        return self.`get_node_and_resource`(GodotNodePath(GodotString(`path`)))
+    public func `getNodeAndResource`(_ `path`: Swift.String) -> GodotArray {
+        return self.`getNodeAndResource`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Node {
-    public func `add_to_group`(_ `group`: Swift.String, _ `persistent`: Bool = false) {
-        self.`add_to_group`(GodotStringName(`group`), `persistent`)
+    public func `addToGroup`(_ `group`: Swift.String, _ `persistent`: Bool = false) {
+        self.`addToGroup`(GodotStringName(`group`), `persistent`)
     }
 }
 extension Node {
-    public func `remove_from_group`(_ `group`: Swift.String) {
-        self.`remove_from_group`(GodotStringName(`group`))
+    public func `removeFromGroup`(_ `group`: Swift.String) {
+        self.`removeFromGroup`(GodotStringName(`group`))
     }
 }
 extension Node {
-    public func `is_in_group`(_ `group`: Swift.String) -> Bool {
-        return self.`is_in_group`(GodotStringName(`group`))
+    public func `isInGroup`(_ `group`: Swift.String) -> Bool {
+        return self.`isInGroup`(GodotStringName(`group`))
     }
 }
 extension Node {
-    public func `propagate_call`(_ `method`: Swift.String, _ `args`: borrowing GodotArray = GodotArray(), _ `parent_first`: Bool = false) {
-        self.`propagate_call`(GodotStringName(`method`), `args`, `parent_first`)
+    public func `propagateCall`(_ `method`: Swift.String, _ `args`: borrowing GodotArray = GodotArray(), _ `parent_first`: Bool = false) {
+        self.`propagateCall`(GodotStringName(`method`), `args`, `parent_first`)
     }
 }
 extension Node {
-    public func `rpc_config`(_ `method`: Swift.String, _ `config`: borrowing GodotVariant) {
-        self.`rpc_config`(GodotStringName(`method`), `config`)
+    public func `rpcConfig`(_ `method`: Swift.String, _ `config`: borrowing GodotVariant) {
+        self.`rpcConfig`(GodotStringName(`method`), `config`)
     }
 }
 extension Node {
@@ -1960,14 +1960,14 @@ extension Node {
     }
 }
 extension Node {
-    public func `atr_n`(_ `message`: borrowing GodotString, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
-        return self.`atr_n`(`message`, GodotStringName(`plural_message`), `n`, `context`)
+    public func `atrN`(_ `message`: borrowing GodotString, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
+        return self.`atrN`(`message`, GodotStringName(`plural_message`), `n`, `context`)
     }
-    public func `atr_n`(_ `message`: borrowing GodotString, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`atr_n`(`message`, `plural_message`, `n`, GodotStringName(`context`))
+    public func `atrN`(_ `message`: borrowing GodotString, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`atrN`(`message`, `plural_message`, `n`, GodotStringName(`context`))
     }
-    public func `atr_n`(_ `message`: borrowing GodotString, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`atr_n`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
+    public func `atrN`(_ `message`: borrowing GodotString, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`atrN`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
 }
 extension Node {
@@ -1983,59 +1983,59 @@ extension Node {
     }
 }
 extension Node {
-    public func `rpc_id`(_ `peer_id`: Int64, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> Godot.Error {
-        return try self.`rpc_id`(`peer_id`, GodotStringName(`method`), arguments: arguments)
+    public func `rpcId`(_ `peer_id`: Int64, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> Godot.Error {
+        return try self.`rpcId`(`peer_id`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `rpc_id`<each T: GodotValue>(_ `peer_id`: Int64, _ `method`: Swift.String, _ values: repeat each T) throws -> Godot.Error {
+    public func `rpcId`<each T: GodotValue>(_ `peer_id`: Int64, _ `method`: Swift.String, _ values: repeat each T) throws -> Godot.Error {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`rpc_id`(`peer_id`, `method`, arguments: arguments)
+        return try self.`rpcId`(`peer_id`, `method`, arguments: arguments)
     }
 }
 extension Node {
-    public func `call_deferred_thread_group`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`call_deferred_thread_group`(GodotStringName(`method`), arguments: arguments)
+    public func `callDeferredThreadGroup`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`callDeferredThreadGroup`(GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_deferred_thread_group`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public func `callDeferredThreadGroup`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_deferred_thread_group`(`method`, arguments: arguments)
+        return try self.`callDeferredThreadGroup`(`method`, arguments: arguments)
     }
 }
 extension Node {
-    public func `set_deferred_thread_group`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_deferred_thread_group`(GodotStringName(`property`), `value`)
+    public func `setDeferredThreadGroup`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setDeferredThreadGroup`(GodotStringName(`property`), `value`)
     }
 }
 extension Node {
-    public func `call_thread_safe`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`call_thread_safe`(GodotStringName(`method`), arguments: arguments)
+    public func `callThreadSafe`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`callThreadSafe`(GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_thread_safe`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public func `callThreadSafe`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_thread_safe`(`method`, arguments: arguments)
+        return try self.`callThreadSafe`(`method`, arguments: arguments)
     }
 }
 extension Node {
-    public func `set_thread_safe`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_thread_safe`(GodotStringName(`property`), `value`)
+    public func `setThreadSafe`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setThreadSafe`(GodotStringName(`property`), `value`)
     }
 }
 extension Node3D {
-    public func `set_visibility_parent`(_ `path`: Swift.String) {
-        self.`set_visibility_parent`(GodotNodePath(GodotString(`path`)))
+    public func `setVisibilityParent`(_ `path`: Swift.String) {
+        self.`setVisibilityParent`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension Object {
-    public func `is_class`(_ `class`: Swift.String) -> Bool {
-        return self.`is_class`(GodotStringName(`class`))
+    public func `isClass`(_ `class`: Swift.String) -> Bool {
+        return self.`isClass`(GodotStringName(`class`))
     }
 }
 extension Object {
@@ -2049,65 +2049,65 @@ extension Object {
     }
 }
 extension Object {
-    public func `set_indexed`(_ `property_path`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_indexed`(GodotNodePath(GodotString(`property_path`)), `value`)
+    public func `setIndexed`(_ `property_path`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setIndexed`(GodotNodePath(GodotString(`property_path`)), `value`)
     }
 }
 extension Object {
-    public func `get_indexed`(_ `property_path`: Swift.String) -> GodotVariant {
-        return self.`get_indexed`(GodotNodePath(GodotString(`property_path`)))
+    public func `getIndexed`(_ `property_path`: Swift.String) -> GodotVariant {
+        return self.`getIndexed`(GodotNodePath(GodotString(`property_path`)))
     }
 }
 extension Object {
-    public func `property_can_revert`(_ `property`: Swift.String) -> Bool {
-        return self.`property_can_revert`(GodotStringName(`property`))
+    public func `propertyCanRevert`(_ `property`: Swift.String) -> Bool {
+        return self.`propertyCanRevert`(GodotStringName(`property`))
     }
 }
 extension Object {
-    public func `property_get_revert`(_ `property`: Swift.String) -> GodotVariant {
-        return self.`property_get_revert`(GodotStringName(`property`))
+    public func `propertyGetRevert`(_ `property`: Swift.String) -> GodotVariant {
+        return self.`propertyGetRevert`(GodotStringName(`property`))
     }
 }
 extension Object {
-    public func `set_meta`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_meta`(GodotStringName(`name`), `value`)
+    public func `setMeta`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setMeta`(GodotStringName(`name`), `value`)
     }
 }
 extension Object {
-    public func `remove_meta`(_ `name`: Swift.String) {
-        self.`remove_meta`(GodotStringName(`name`))
+    public func `removeMeta`(_ `name`: Swift.String) {
+        self.`removeMeta`(GodotStringName(`name`))
     }
 }
 extension Object {
-    public func `get_meta`(_ `name`: Swift.String, _ `default`: borrowing GodotVariant = GodotVariant()) -> GodotVariant {
-        return self.`get_meta`(GodotStringName(`name`), `default`)
+    public func `getMeta`(_ `name`: Swift.String, _ `default`: borrowing GodotVariant = GodotVariant()) -> GodotVariant {
+        return self.`getMeta`(GodotStringName(`name`), `default`)
     }
 }
 extension Object {
-    public func `has_meta`(_ `name`: Swift.String) -> Bool {
-        return self.`has_meta`(GodotStringName(`name`))
+    public func `hasMeta`(_ `name`: Swift.String) -> Bool {
+        return self.`hasMeta`(GodotStringName(`name`))
     }
 }
 extension Object {
-    public func `has_user_signal`(_ `signal`: Swift.String) -> Bool {
-        return self.`has_user_signal`(GodotStringName(`signal`))
+    public func `hasUserSignal`(_ `signal`: Swift.String) -> Bool {
+        return self.`hasUserSignal`(GodotStringName(`signal`))
     }
 }
 extension Object {
-    public func `remove_user_signal`(_ `signal`: Swift.String) {
-        self.`remove_user_signal`(GodotStringName(`signal`))
+    public func `removeUserSignal`(_ `signal`: Swift.String) {
+        self.`removeUserSignal`(GodotStringName(`signal`))
     }
 }
 extension Object {
-    @discardableResult public func `emit_signal`(_ `signal`: Swift.String, arguments: borrowing VariantArguments) throws -> Godot.Error {
-        return try self.`emit_signal`(GodotStringName(`signal`), arguments: arguments)
+    @discardableResult public func `emitSignal`(_ `signal`: Swift.String, arguments: borrowing VariantArguments) throws -> Godot.Error {
+        return try self.`emitSignal`(GodotStringName(`signal`), arguments: arguments)
     }
-    @discardableResult public func `emit_signal`<each T: GodotValue>(_ `signal`: Swift.String, _ values: repeat each T) throws -> Godot.Error {
+    @discardableResult public func `emitSignal`<each T: GodotValue>(_ `signal`: Swift.String, _ values: repeat each T) throws -> Godot.Error {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`emit_signal`(`signal`, arguments: arguments)
+        return try self.`emitSignal`(`signal`, arguments: arguments)
     }
 }
 extension Object {
@@ -2120,20 +2120,20 @@ extension Object {
     }
 }
 extension Object {
-    public func `call_deferred`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try self.`call_deferred`(GodotStringName(`method`), arguments: arguments)
+    public func `callDeferred`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try self.`callDeferred`(GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_deferred`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public func `callDeferred`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try self.`call_deferred`(`method`, arguments: arguments)
+        return try self.`callDeferred`(`method`, arguments: arguments)
     }
 }
 extension Object {
-    public func `set_deferred`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_deferred`(GodotStringName(`property`), `value`)
+    public func `setDeferred`(_ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setDeferred`(GodotStringName(`property`), `value`)
     }
 }
 extension Object {
@@ -2142,23 +2142,23 @@ extension Object {
     }
 }
 extension Object {
-    public func `has_method`(_ `method`: Swift.String) -> Bool {
-        return self.`has_method`(GodotStringName(`method`))
+    public func `hasMethod`(_ `method`: Swift.String) -> Bool {
+        return self.`hasMethod`(GodotStringName(`method`))
     }
 }
 extension Object {
-    public func `get_method_argument_count`(_ `method`: Swift.String) -> Int64 {
-        return self.`get_method_argument_count`(GodotStringName(`method`))
+    public func `getMethodArgumentCount`(_ `method`: Swift.String) -> Int64 {
+        return self.`getMethodArgumentCount`(GodotStringName(`method`))
     }
 }
 extension Object {
-    public func `has_signal`(_ `signal`: Swift.String) -> Bool {
-        return self.`has_signal`(GodotStringName(`signal`))
+    public func `hasSignal`(_ `signal`: Swift.String) -> Bool {
+        return self.`hasSignal`(GodotStringName(`signal`))
     }
 }
 extension Object {
-    public func `get_signal_connection_list`(_ `signal`: Swift.String) -> GodotArrayOf<GodotDictionary> {
-        return self.`get_signal_connection_list`(GodotStringName(`signal`))
+    public func `getSignalConnectionList`(_ `signal`: Swift.String) -> GodotArrayOf<GodotDictionary> {
+        return self.`getSignalConnectionList`(GodotStringName(`signal`))
     }
 }
 extension Object {
@@ -2172,13 +2172,13 @@ extension Object {
     }
 }
 extension Object {
-    public func `is_connected`(_ `signal`: Swift.String, _ `callable`: borrowing GodotCallable) -> Bool {
-        return self.`is_connected`(GodotStringName(`signal`), `callable`)
+    public func `isConnected`(_ `signal`: Swift.String, _ `callable`: borrowing GodotCallable) -> Bool {
+        return self.`isConnected`(GodotStringName(`signal`), `callable`)
     }
 }
 extension Object {
-    public func `has_connections`(_ `signal`: Swift.String) -> Bool {
-        return self.`has_connections`(GodotStringName(`signal`))
+    public func `hasConnections`(_ `signal`: Swift.String) -> Bool {
+        return self.`hasConnections`(GodotStringName(`signal`))
     }
 }
 extension Object {
@@ -2193,824 +2193,824 @@ extension Object {
     }
 }
 extension Object {
-    public func `tr_n`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
-        return self.`tr_n`(GodotStringName(`message`), `plural_message`, `n`, `context`)
+    public func `trN`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
+        return self.`trN`(GodotStringName(`message`), `plural_message`, `n`, `context`)
     }
-    public func `tr_n`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
-        return self.`tr_n`(`message`, GodotStringName(`plural_message`), `n`, `context`)
+    public func `trN`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
+        return self.`trN`(`message`, GodotStringName(`plural_message`), `n`, `context`)
     }
-    public func `tr_n`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
-        return self.`tr_n`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
+    public func `trN`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotString {
+        return self.`trN`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
     }
-    public func `tr_n`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`tr_n`(`message`, `plural_message`, `n`, GodotStringName(`context`))
+    public func `trN`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`trN`(`message`, `plural_message`, `n`, GodotStringName(`context`))
     }
-    public func `tr_n`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`tr_n`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
+    public func `trN`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`trN`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
     }
-    public func `tr_n`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`tr_n`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
+    public func `trN`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`trN`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
-    public func `tr_n`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
-        return self.`tr_n`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
+    public func `trN`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotString {
+        return self.`trN`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
 }
 extension Object {
-    public func `set_translation_domain`(_ `domain`: Swift.String) {
-        self.`set_translation_domain`(GodotStringName(`domain`))
+    public func `setTranslationDomain`(_ `domain`: Swift.String) {
+        self.`setTranslationDomain`(GodotStringName(`domain`))
     }
 }
 extension OpenXRHand {
-    public func `set_hand_skeleton`(_ `hand_skeleton`: Swift.String) {
-        self.`set_hand_skeleton`(GodotNodePath(GodotString(`hand_skeleton`)))
+    public func `setHandSkeleton`(_ `hand_skeleton`: Swift.String) {
+        self.`setHandSkeleton`(GodotNodePath(GodotString(`hand_skeleton`)))
     }
 }
 extension Performance {
-    public func `add_custom_monitor`(_ `id`: Swift.String, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
-        self.`add_custom_monitor`(GodotStringName(`id`), `callable`, `arguments_value`, `type`)
+    public func `addCustomMonitor`(_ `id`: Swift.String, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
+        self.`addCustomMonitor`(GodotStringName(`id`), `callable`, `arguments_value`, `type`)
     }
 }
 extension Performance {
-    public func `remove_custom_monitor`(_ `id`: Swift.String) {
-        self.`remove_custom_monitor`(GodotStringName(`id`))
+    public func `removeCustomMonitor`(_ `id`: Swift.String) {
+        self.`removeCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension Performance {
-    public func `has_custom_monitor`(_ `id`: Swift.String) -> Bool {
-        return self.`has_custom_monitor`(GodotStringName(`id`))
+    public func `hasCustomMonitor`(_ `id`: Swift.String) -> Bool {
+        return self.`hasCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension Performance {
-    public func `get_custom_monitor`(_ `id`: Swift.String) -> GodotVariant {
-        return self.`get_custom_monitor`(GodotStringName(`id`))
+    public func `getCustomMonitor`(_ `id`: Swift.String) -> GodotVariant {
+        return self.`getCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension PhysicalBone2D {
-    public func `set_bone2d_nodepath`(_ `nodepath`: Swift.String) {
-        self.`set_bone2d_nodepath`(GodotNodePath(GodotString(`nodepath`)))
+    public func `setBone2dNodepath`(_ `nodepath`: Swift.String) {
+        self.`setBone2dNodepath`(GodotNodePath(GodotString(`nodepath`)))
     }
 }
 extension Polygon2D {
-    public func `add_bone`(_ `path`: Swift.String, _ `weights`: borrowing GodotPackedFloat32Array) {
-        self.`add_bone`(GodotNodePath(GodotString(`path`)), `weights`)
+    public func `addBone`(_ `path`: Swift.String, _ `weights`: borrowing GodotPackedFloat32Array) {
+        self.`addBone`(GodotNodePath(GodotString(`path`)), `weights`)
     }
 }
 extension Polygon2D {
-    public func `set_bone_path`(_ `index`: Int64, _ `path`: Swift.String) {
-        self.`set_bone_path`(`index`, GodotNodePath(GodotString(`path`)))
+    public func `setBonePath`(_ `index`: Int64, _ `path`: Swift.String) {
+        self.`setBonePath`(`index`, GodotNodePath(GodotString(`path`)))
     }
 }
 extension Polygon2D {
-    public func `set_skeleton`(_ `skeleton`: Swift.String) {
-        self.`set_skeleton`(GodotNodePath(GodotString(`skeleton`)))
+    public func `setSkeleton`(_ `skeleton`: Swift.String) {
+        self.`setSkeleton`(GodotNodePath(GodotString(`skeleton`)))
     }
 }
 extension ProjectSettings {
-    public func `get_setting_with_override`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_setting_with_override`(GodotStringName(`name`))
+    public func `getSettingWithOverride`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getSettingWithOverride`(GodotStringName(`name`))
     }
 }
 extension ProjectSettings {
-    public func `get_setting_with_override_and_custom_features`(_ `name`: Swift.String, _ `features`: borrowing GodotPackedStringArray) -> GodotVariant {
-        return self.`get_setting_with_override_and_custom_features`(GodotStringName(`name`), `features`)
+    public func `getSettingWithOverrideAndCustomFeatures`(_ `name`: Swift.String, _ `features`: borrowing GodotPackedStringArray) -> GodotVariant {
+        return self.`getSettingWithOverrideAndCustomFeatures`(GodotStringName(`name`), `features`)
     }
 }
 extension RDShaderFile {
-    public func `set_bytecode`(_ `bytecode`: RDShaderSPIRV?, _ `version`: Swift.String) {
-        self.`set_bytecode`(`bytecode`, GodotStringName(`version`))
+    public func `setBytecode`(_ `bytecode`: RDShaderSPIRV?, _ `version`: Swift.String) {
+        self.`setBytecode`(`bytecode`, GodotStringName(`version`))
     }
 }
 extension RDShaderFile {
-    public func `get_spirv`(_ `version`: Swift.String) -> RDShaderSPIRV? {
-        return self.`get_spirv`(GodotStringName(`version`))
+    public func `getSpirv`(_ `version`: Swift.String) -> RDShaderSPIRV? {
+        return self.`getSpirv`(GodotStringName(`version`))
     }
 }
 extension RemoteTransform2D {
-    public func `set_remote_node`(_ `path`: Swift.String) {
-        self.`set_remote_node`(GodotNodePath(GodotString(`path`)))
+    public func `setRemoteNode`(_ `path`: Swift.String) {
+        self.`setRemoteNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension RemoteTransform3D {
-    public func `set_remote_node`(_ `path`: Swift.String) {
-        self.`set_remote_node`(GodotNodePath(GodotString(`path`)))
+    public func `setRemoteNode`(_ `path`: Swift.String) {
+        self.`setRemoteNode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension RenderSceneBuffersRD {
-    public func `has_texture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
-        return self.`has_texture`(GodotStringName(`context`), `name`)
+    public func `hasTexture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
+        return self.`hasTexture`(GodotStringName(`context`), `name`)
     }
-    public func `has_texture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
-        return self.`has_texture`(`context`, GodotStringName(`name`))
+    public func `hasTexture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
+        return self.`hasTexture`(`context`, GodotStringName(`name`))
     }
-    public func `has_texture`(_ `context`: Swift.String, _ `name`: Swift.String) -> Bool {
-        return self.`has_texture`(GodotStringName(`context`), GodotStringName(`name`))
-    }
-}
-extension RenderSceneBuffersRD {
-    public func `create_texture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
-        return self.`create_texture`(GodotStringName(`context`), `name`, `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
-    }
-    public func `create_texture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
-        return self.`create_texture`(`context`, GodotStringName(`name`), `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
-    }
-    public func `create_texture`(_ `context`: Swift.String, _ `name`: Swift.String, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
-        return self.`create_texture`(GodotStringName(`context`), GodotStringName(`name`), `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
+    public func `hasTexture`(_ `context`: Swift.String, _ `name`: Swift.String) -> Bool {
+        return self.`hasTexture`(GodotStringName(`context`), GodotStringName(`name`))
     }
 }
 extension RenderSceneBuffersRD {
-    public func `create_texture_from_format`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
-        return self.`create_texture_from_format`(GodotStringName(`context`), `name`, `format`, `view`, `unique`)
+    public func `createTexture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
+        return self.`createTexture`(GodotStringName(`context`), `name`, `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
     }
-    public func `create_texture_from_format`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
-        return self.`create_texture_from_format`(`context`, GodotStringName(`name`), `format`, `view`, `unique`)
+    public func `createTexture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
+        return self.`createTexture`(`context`, GodotStringName(`name`), `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
     }
-    public func `create_texture_from_format`(_ `context`: Swift.String, _ `name`: Swift.String, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
-        return self.`create_texture_from_format`(GodotStringName(`context`), GodotStringName(`name`), `format`, `view`, `unique`)
-    }
-}
-extension RenderSceneBuffersRD {
-    public func `create_texture_view`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(GodotStringName(`context`), `name`, `view_name`, `view`)
-    }
-    public func `create_texture_view`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(`context`, GodotStringName(`name`), `view_name`, `view`)
-    }
-    public func `create_texture_view`(_ `context`: Swift.String, _ `name`: Swift.String, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(GodotStringName(`context`), GodotStringName(`name`), `view_name`, `view`)
-    }
-    public func `create_texture_view`(_ `context`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(`context`, `name`, GodotStringName(`view_name`), `view`)
-    }
-    public func `create_texture_view`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(GodotStringName(`context`), `name`, GodotStringName(`view_name`), `view`)
-    }
-    public func `create_texture_view`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(`context`, GodotStringName(`name`), GodotStringName(`view_name`), `view`)
-    }
-    public func `create_texture_view`(_ `context`: Swift.String, _ `name`: Swift.String, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`create_texture_view`(GodotStringName(`context`), GodotStringName(`name`), GodotStringName(`view_name`), `view`)
+    public func `createTexture`(_ `context`: Swift.String, _ `name`: Swift.String, _ `data_format`: RenderingDevice.DataFormat, _ `usage_bits`: Int64, _ `texture_samples`: RenderingDevice.TextureSamples, _ `size`: Vector2i, _ `layers`: Int64, _ `mipmaps`: Int64, _ `unique`: Bool, _ `discardable`: Bool) -> GodotRID {
+        return self.`createTexture`(GodotStringName(`context`), GodotStringName(`name`), `data_format`, `usage_bits`, `texture_samples`, `size`, `layers`, `mipmaps`, `unique`, `discardable`)
     }
 }
 extension RenderSceneBuffersRD {
-    public func `get_texture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> GodotRID {
-        return self.`get_texture`(GodotStringName(`context`), `name`)
+    public func `createTextureFromFormat`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
+        return self.`createTextureFromFormat`(GodotStringName(`context`), `name`, `format`, `view`, `unique`)
     }
-    public func `get_texture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> GodotRID {
-        return self.`get_texture`(`context`, GodotStringName(`name`))
+    public func `createTextureFromFormat`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
+        return self.`createTextureFromFormat`(`context`, GodotStringName(`name`), `format`, `view`, `unique`)
     }
-    public func `get_texture`(_ `context`: Swift.String, _ `name`: Swift.String) -> GodotRID {
-        return self.`get_texture`(GodotStringName(`context`), GodotStringName(`name`))
-    }
-}
-extension RenderSceneBuffersRD {
-    public func `get_texture_format`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> RDTextureFormat? {
-        return self.`get_texture_format`(GodotStringName(`context`), `name`)
-    }
-    public func `get_texture_format`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> RDTextureFormat? {
-        return self.`get_texture_format`(`context`, GodotStringName(`name`))
-    }
-    public func `get_texture_format`(_ `context`: Swift.String, _ `name`: Swift.String) -> RDTextureFormat? {
-        return self.`get_texture_format`(GodotStringName(`context`), GodotStringName(`name`))
+    public func `createTextureFromFormat`(_ `context`: Swift.String, _ `name`: Swift.String, _ `format`: RDTextureFormat?, _ `view`: RDTextureView?, _ `unique`: Bool) -> GodotRID {
+        return self.`createTextureFromFormat`(GodotStringName(`context`), GodotStringName(`name`), `format`, `view`, `unique`)
     }
 }
 extension RenderSceneBuffersRD {
-    public func `get_texture_slice`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
-        return self.`get_texture_slice`(GodotStringName(`context`), `name`, `layer`, `mipmap`, `layers`, `mipmaps`)
+    public func `createTextureView`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(GodotStringName(`context`), `name`, `view_name`, `view`)
     }
-    public func `get_texture_slice`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
-        return self.`get_texture_slice`(`context`, GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`)
+    public func `createTextureView`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(`context`, GodotStringName(`name`), `view_name`, `view`)
     }
-    public func `get_texture_slice`(_ `context`: Swift.String, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
-        return self.`get_texture_slice`(GodotStringName(`context`), GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`)
+    public func `createTextureView`(_ `context`: Swift.String, _ `name`: Swift.String, _ `view_name`: borrowing GodotStringName, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(GodotStringName(`context`), GodotStringName(`name`), `view_name`, `view`)
     }
-}
-extension RenderSceneBuffersRD {
-    public func `get_texture_slice_view`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`get_texture_slice_view`(GodotStringName(`context`), `name`, `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    public func `createTextureView`(_ `context`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(`context`, `name`, GodotStringName(`view_name`), `view`)
     }
-    public func `get_texture_slice_view`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`get_texture_slice_view`(`context`, GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    public func `createTextureView`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(GodotStringName(`context`), `name`, GodotStringName(`view_name`), `view`)
     }
-    public func `get_texture_slice_view`(_ `context`: Swift.String, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
-        return self.`get_texture_slice_view`(GodotStringName(`context`), GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    public func `createTextureView`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(`context`, GodotStringName(`name`), GodotStringName(`view_name`), `view`)
     }
-}
-extension RenderSceneBuffersRD {
-    public func `get_texture_slice_size`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `mipmap`: Int64) -> Vector2i {
-        return self.`get_texture_slice_size`(GodotStringName(`context`), `name`, `mipmap`)
-    }
-    public func `get_texture_slice_size`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `mipmap`: Int64) -> Vector2i {
-        return self.`get_texture_slice_size`(`context`, GodotStringName(`name`), `mipmap`)
-    }
-    public func `get_texture_slice_size`(_ `context`: Swift.String, _ `name`: Swift.String, _ `mipmap`: Int64) -> Vector2i {
-        return self.`get_texture_slice_size`(GodotStringName(`context`), GodotStringName(`name`), `mipmap`)
+    public func `createTextureView`(_ `context`: Swift.String, _ `name`: Swift.String, _ `view_name`: Swift.String, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`createTextureView`(GodotStringName(`context`), GodotStringName(`name`), GodotStringName(`view_name`), `view`)
     }
 }
 extension RenderSceneBuffersRD {
-    public func `clear_context`(_ `context`: Swift.String) {
-        self.`clear_context`(GodotStringName(`context`))
+    public func `getTexture`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> GodotRID {
+        return self.`getTexture`(GodotStringName(`context`), `name`)
+    }
+    public func `getTexture`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> GodotRID {
+        return self.`getTexture`(`context`, GodotStringName(`name`))
+    }
+    public func `getTexture`(_ `context`: Swift.String, _ `name`: Swift.String) -> GodotRID {
+        return self.`getTexture`(GodotStringName(`context`), GodotStringName(`name`))
+    }
+}
+extension RenderSceneBuffersRD {
+    public func `getTextureFormat`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName) -> RDTextureFormat? {
+        return self.`getTextureFormat`(GodotStringName(`context`), `name`)
+    }
+    public func `getTextureFormat`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String) -> RDTextureFormat? {
+        return self.`getTextureFormat`(`context`, GodotStringName(`name`))
+    }
+    public func `getTextureFormat`(_ `context`: Swift.String, _ `name`: Swift.String) -> RDTextureFormat? {
+        return self.`getTextureFormat`(GodotStringName(`context`), GodotStringName(`name`))
+    }
+}
+extension RenderSceneBuffersRD {
+    public func `getTextureSlice`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
+        return self.`getTextureSlice`(GodotStringName(`context`), `name`, `layer`, `mipmap`, `layers`, `mipmaps`)
+    }
+    public func `getTextureSlice`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
+        return self.`getTextureSlice`(`context`, GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`)
+    }
+    public func `getTextureSlice`(_ `context`: Swift.String, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64) -> GodotRID {
+        return self.`getTextureSlice`(GodotStringName(`context`), GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`)
+    }
+}
+extension RenderSceneBuffersRD {
+    public func `getTextureSliceView`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`getTextureSliceView`(GodotStringName(`context`), `name`, `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    }
+    public func `getTextureSliceView`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`getTextureSliceView`(`context`, GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    }
+    public func `getTextureSliceView`(_ `context`: Swift.String, _ `name`: Swift.String, _ `layer`: Int64, _ `mipmap`: Int64, _ `layers`: Int64, _ `mipmaps`: Int64, _ `view`: RDTextureView?) -> GodotRID {
+        return self.`getTextureSliceView`(GodotStringName(`context`), GodotStringName(`name`), `layer`, `mipmap`, `layers`, `mipmaps`, `view`)
+    }
+}
+extension RenderSceneBuffersRD {
+    public func `getTextureSliceSize`(_ `context`: Swift.String, _ `name`: borrowing GodotStringName, _ `mipmap`: Int64) -> Vector2i {
+        return self.`getTextureSliceSize`(GodotStringName(`context`), `name`, `mipmap`)
+    }
+    public func `getTextureSliceSize`(_ `context`: borrowing GodotStringName, _ `name`: Swift.String, _ `mipmap`: Int64) -> Vector2i {
+        return self.`getTextureSliceSize`(`context`, GodotStringName(`name`), `mipmap`)
+    }
+    public func `getTextureSliceSize`(_ `context`: Swift.String, _ `name`: Swift.String, _ `mipmap`: Int64) -> Vector2i {
+        return self.`getTextureSliceSize`(GodotStringName(`context`), GodotStringName(`name`), `mipmap`)
+    }
+}
+extension RenderSceneBuffersRD {
+    public func `clearContext`(_ `context`: Swift.String) {
+        self.`clearContext`(GodotStringName(`context`))
     }
 }
 extension RenderingServer {
-    public func `shader_get_parameter_default`(_ `shader`: GodotRID, _ `name`: Swift.String) -> GodotVariant {
-        return self.`shader_get_parameter_default`(`shader`, GodotStringName(`name`))
+    public func `shaderGetParameterDefault`(_ `shader`: GodotRID, _ `name`: Swift.String) -> GodotVariant {
+        return self.`shaderGetParameterDefault`(`shader`, GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public func `shader_set_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
-        self.`shader_set_default_texture_parameter`(`shader`, GodotStringName(`name`), `texture`, `index`)
+    public func `shaderSetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
+        self.`shaderSetDefaultTextureParameter`(`shader`, GodotStringName(`name`), `texture`, `index`)
     }
 }
 extension RenderingServer {
-    public func `shader_get_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `index`: Int64 = 0) -> GodotRID {
-        return self.`shader_get_default_texture_parameter`(`shader`, GodotStringName(`name`), `index`)
+    public func `shaderGetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `index`: Int64 = 0) -> GodotRID {
+        return self.`shaderGetDefaultTextureParameter`(`shader`, GodotStringName(`name`), `index`)
     }
 }
 extension RenderingServer {
-    public func `material_set_param`(_ `material`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`material_set_param`(`material`, GodotStringName(`parameter`), `value`)
+    public func `materialSetParam`(_ `material`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`materialSetParam`(`material`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public func `material_get_param`(_ `material`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return self.`material_get_param`(`material`, GodotStringName(`parameter`))
+    public func `materialGetParam`(_ `material`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return self.`materialGetParam`(`material`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public func `instance_geometry_set_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`instance_geometry_set_shader_parameter`(`instance`, GodotStringName(`parameter`), `value`)
+    public func `instanceGeometrySetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`instanceGeometrySetShaderParameter`(`instance`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public func `instance_geometry_get_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return self.`instance_geometry_get_shader_parameter`(`instance`, GodotStringName(`parameter`))
+    public func `instanceGeometryGetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return self.`instanceGeometryGetShaderParameter`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public func `instance_geometry_get_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return self.`instance_geometry_get_shader_parameter_default_value`(`instance`, GodotStringName(`parameter`))
+    public func `instanceGeometryGetShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return self.`instanceGeometryGetShaderParameterDefaultValue`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public func `canvas_item_set_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`canvas_item_set_instance_shader_parameter`(`instance`, GodotStringName(`parameter`), `value`)
+    public func `canvasItemSetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`canvasItemSetInstanceShaderParameter`(`instance`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public func `canvas_item_get_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return self.`canvas_item_get_instance_shader_parameter`(`instance`, GodotStringName(`parameter`))
+    public func `canvasItemGetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return self.`canvasItemGetInstanceShaderParameter`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public func `canvas_item_get_instance_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return self.`canvas_item_get_instance_shader_parameter_default_value`(`instance`, GodotStringName(`parameter`))
+    public func `canvasItemGetInstanceShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return self.`canvasItemGetInstanceShaderParameterDefaultValue`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_add`(_ `name`: Swift.String, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
-        self.`global_shader_parameter_add`(GodotStringName(`name`), `type`, `default_value`)
+    public func `globalShaderParameterAdd`(_ `name`: Swift.String, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
+        self.`globalShaderParameterAdd`(GodotStringName(`name`), `type`, `default_value`)
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_remove`(_ `name`: Swift.String) {
-        self.`global_shader_parameter_remove`(GodotStringName(`name`))
+    public func `globalShaderParameterRemove`(_ `name`: Swift.String) {
+        self.`globalShaderParameterRemove`(GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_set`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`global_shader_parameter_set`(GodotStringName(`name`), `value`)
+    public func `globalShaderParameterSet`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`globalShaderParameterSet`(GodotStringName(`name`), `value`)
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_set_override`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`global_shader_parameter_set_override`(GodotStringName(`name`), `value`)
+    public func `globalShaderParameterSetOverride`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`globalShaderParameterSetOverride`(GodotStringName(`name`), `value`)
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_get`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`global_shader_parameter_get`(GodotStringName(`name`))
+    public func `globalShaderParameterGet`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`globalShaderParameterGet`(GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public func `global_shader_parameter_get_type`(_ `name`: Swift.String) -> RenderingServer.GlobalShaderParameterType {
-        return self.`global_shader_parameter_get_type`(GodotStringName(`name`))
+    public func `globalShaderParameterGetType`(_ `name`: Swift.String) -> RenderingServer.GlobalShaderParameterType {
+        return self.`globalShaderParameterGetType`(GodotStringName(`name`))
     }
 }
 extension ResourcePreloader {
-    public func `add_resource`(_ `name`: Swift.String, _ `resource`: Resource?) {
-        self.`add_resource`(GodotStringName(`name`), `resource`)
+    public func `addResource`(_ `name`: Swift.String, _ `resource`: Resource?) {
+        self.`addResource`(GodotStringName(`name`), `resource`)
     }
 }
 extension ResourcePreloader {
-    public func `remove_resource`(_ `name`: Swift.String) {
-        self.`remove_resource`(GodotStringName(`name`))
+    public func `removeResource`(_ `name`: Swift.String) {
+        self.`removeResource`(GodotStringName(`name`))
     }
 }
 extension ResourcePreloader {
-    public func `rename_resource`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
-        self.`rename_resource`(GodotStringName(`name`), `newname`)
+    public func `renameResource`(_ `name`: Swift.String, _ `newname`: borrowing GodotStringName) {
+        self.`renameResource`(GodotStringName(`name`), `newname`)
     }
-    public func `rename_resource`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
-        self.`rename_resource`(`name`, GodotStringName(`newname`))
+    public func `renameResource`(_ `name`: borrowing GodotStringName, _ `newname`: Swift.String) {
+        self.`renameResource`(`name`, GodotStringName(`newname`))
     }
-    public func `rename_resource`(_ `name`: Swift.String, _ `newname`: Swift.String) {
-        self.`rename_resource`(GodotStringName(`name`), GodotStringName(`newname`))
-    }
-}
-extension ResourcePreloader {
-    public func `has_resource`(_ `name`: Swift.String) -> Bool {
-        return self.`has_resource`(GodotStringName(`name`))
+    public func `renameResource`(_ `name`: Swift.String, _ `newname`: Swift.String) {
+        self.`renameResource`(GodotStringName(`name`), GodotStringName(`newname`))
     }
 }
 extension ResourcePreloader {
-    public func `get_resource`(_ `name`: Swift.String) -> Resource? {
-        return self.`get_resource`(GodotStringName(`name`))
+    public func `hasResource`(_ `name`: Swift.String) -> Bool {
+        return self.`hasResource`(GodotStringName(`name`))
+    }
+}
+extension ResourcePreloader {
+    public func `getResource`(_ `name`: Swift.String) -> Resource? {
+        return self.`getResource`(GodotStringName(`name`))
     }
 }
 extension RootMotionView {
-    public func `set_animation_path`(_ `path`: Swift.String) {
-        self.`set_animation_path`(GodotNodePath(GodotString(`path`)))
+    public func `setAnimationPath`(_ `path`: Swift.String) {
+        self.`setAnimationPath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneMultiplayer {
-    public func `set_root_path`(_ `path`: Swift.String) {
-        self.`set_root_path`(GodotNodePath(GodotString(`path`)))
+    public func `setRootPath`(_ `path`: Swift.String) {
+        self.`setRootPath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `add_property`(_ `path`: Swift.String, _ `index`: Int64 = -1) {
-        self.`add_property`(GodotNodePath(GodotString(`path`)), `index`)
+    public func `addProperty`(_ `path`: Swift.String, _ `index`: Int64 = -1) {
+        self.`addProperty`(GodotNodePath(GodotString(`path`)), `index`)
     }
 }
 extension SceneReplicationConfig {
-    public func `has_property`(_ `path`: Swift.String) -> Bool {
-        return self.`has_property`(GodotNodePath(GodotString(`path`)))
+    public func `hasProperty`(_ `path`: Swift.String) -> Bool {
+        return self.`hasProperty`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `remove_property`(_ `path`: Swift.String) {
-        self.`remove_property`(GodotNodePath(GodotString(`path`)))
+    public func `removeProperty`(_ `path`: Swift.String) {
+        self.`removeProperty`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_get_index`(_ `path`: Swift.String) -> Int64 {
-        return self.`property_get_index`(GodotNodePath(GodotString(`path`)))
+    public func `propertyGetIndex`(_ `path`: Swift.String) -> Int64 {
+        return self.`propertyGetIndex`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_get_spawn`(_ `path`: Swift.String) -> Bool {
-        return self.`property_get_spawn`(GodotNodePath(GodotString(`path`)))
+    public func `propertyGetSpawn`(_ `path`: Swift.String) -> Bool {
+        return self.`propertyGetSpawn`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_set_spawn`(_ `path`: Swift.String, _ `enabled`: Bool) {
-        self.`property_set_spawn`(GodotNodePath(GodotString(`path`)), `enabled`)
+    public func `propertySetSpawn`(_ `path`: Swift.String, _ `enabled`: Bool) {
+        self.`propertySetSpawn`(GodotNodePath(GodotString(`path`)), `enabled`)
     }
 }
 extension SceneReplicationConfig {
-    public func `property_get_replication_mode`(_ `path`: Swift.String) -> SceneReplicationConfig.ReplicationMode {
-        return self.`property_get_replication_mode`(GodotNodePath(GodotString(`path`)))
+    public func `propertyGetReplicationMode`(_ `path`: Swift.String) -> SceneReplicationConfig.ReplicationMode {
+        return self.`propertyGetReplicationMode`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_set_replication_mode`(_ `path`: Swift.String, _ `mode`: SceneReplicationConfig.ReplicationMode) {
-        self.`property_set_replication_mode`(GodotNodePath(GodotString(`path`)), `mode`)
+    public func `propertySetReplicationMode`(_ `path`: Swift.String, _ `mode`: SceneReplicationConfig.ReplicationMode) {
+        self.`propertySetReplicationMode`(GodotNodePath(GodotString(`path`)), `mode`)
     }
 }
 extension SceneReplicationConfig {
-    public func `property_get_sync`(_ `path`: Swift.String) -> Bool {
-        return self.`property_get_sync`(GodotNodePath(GodotString(`path`)))
+    public func `propertyGetSync`(_ `path`: Swift.String) -> Bool {
+        return self.`propertyGetSync`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_set_sync`(_ `path`: Swift.String, _ `enabled`: Bool) {
-        self.`property_set_sync`(GodotNodePath(GodotString(`path`)), `enabled`)
+    public func `propertySetSync`(_ `path`: Swift.String, _ `enabled`: Bool) {
+        self.`propertySetSync`(GodotNodePath(GodotString(`path`)), `enabled`)
     }
 }
 extension SceneReplicationConfig {
-    public func `property_get_watch`(_ `path`: Swift.String) -> Bool {
-        return self.`property_get_watch`(GodotNodePath(GodotString(`path`)))
+    public func `propertyGetWatch`(_ `path`: Swift.String) -> Bool {
+        return self.`propertyGetWatch`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension SceneReplicationConfig {
-    public func `property_set_watch`(_ `path`: Swift.String, _ `enabled`: Bool) {
-        self.`property_set_watch`(GodotNodePath(GodotString(`path`)), `enabled`)
+    public func `propertySetWatch`(_ `path`: Swift.String, _ `enabled`: Bool) {
+        self.`propertySetWatch`(GodotNodePath(GodotString(`path`)), `enabled`)
     }
 }
 extension SceneTree {
-    public func `has_group`(_ `name`: Swift.String) -> Bool {
-        return self.`has_group`(GodotStringName(`name`))
+    public func `hasGroup`(_ `name`: Swift.String) -> Bool {
+        return self.`hasGroup`(GodotStringName(`name`))
     }
 }
 extension SceneTree {
-    public func `call_group_flags`(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws {
-        try self.`call_group_flags`(`flags`, GodotStringName(`group`), `method`, arguments: arguments)
+    public func `callGroupFlags`(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws {
+        try self.`callGroupFlags`(`flags`, GodotStringName(`group`), `method`, arguments: arguments)
     }
-    public func `call_group_flags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `callGroupFlags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group_flags`(`flags`, `group`, `method`, arguments: arguments)
+        try self.`callGroupFlags`(`flags`, `group`, `method`, arguments: arguments)
     }
-    public func `call_group_flags`(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`call_group_flags`(`flags`, `group`, GodotStringName(`method`), arguments: arguments)
+    public func `callGroupFlags`(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`callGroupFlags`(`flags`, `group`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_group_flags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `callGroupFlags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group_flags`(`flags`, `group`, `method`, arguments: arguments)
+        try self.`callGroupFlags`(`flags`, `group`, `method`, arguments: arguments)
     }
-    public func `call_group_flags`(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`call_group_flags`(`flags`, GodotStringName(`group`), GodotStringName(`method`), arguments: arguments)
+    public func `callGroupFlags`(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`callGroupFlags`(`flags`, GodotStringName(`group`), GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_group_flags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `callGroupFlags`<each T: GodotValue>(_ `flags`: Int64, _ `group`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group_flags`(`flags`, `group`, `method`, arguments: arguments)
+        try self.`callGroupFlags`(`flags`, `group`, `method`, arguments: arguments)
     }
 }
 extension SceneTree {
-    public func `notify_group_flags`(_ `call_flags`: Int64, _ `group`: Swift.String, _ `notification`: Int64) {
-        self.`notify_group_flags`(`call_flags`, GodotStringName(`group`), `notification`)
+    public func `notifyGroupFlags`(_ `call_flags`: Int64, _ `group`: Swift.String, _ `notification`: Int64) {
+        self.`notifyGroupFlags`(`call_flags`, GodotStringName(`group`), `notification`)
     }
 }
 extension SceneTree {
-    public func `set_group_flags`(_ `call_flags`: Int64, _ `group`: Swift.String, _ `property`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
-        self.`set_group_flags`(`call_flags`, GodotStringName(`group`), `property`, `value`)
+    public func `setGroupFlags`(_ `call_flags`: Int64, _ `group`: Swift.String, _ `property`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
+        self.`setGroupFlags`(`call_flags`, GodotStringName(`group`), `property`, `value`)
     }
 }
 extension SceneTree {
-    public func `call_group`(_ `group`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws {
-        try self.`call_group`(GodotStringName(`group`), `method`, arguments: arguments)
+    public func `callGroup`(_ `group`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws {
+        try self.`callGroup`(GodotStringName(`group`), `method`, arguments: arguments)
     }
-    public func `call_group`<each T: GodotValue>(_ `group`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
+    public func `callGroup`<each T: GodotValue>(_ `group`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group`(`group`, `method`, arguments: arguments)
+        try self.`callGroup`(`group`, `method`, arguments: arguments)
     }
-    public func `call_group`(_ `group`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`call_group`(`group`, GodotStringName(`method`), arguments: arguments)
+    public func `callGroup`(_ `group`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`callGroup`(`group`, GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_group`<each T: GodotValue>(_ `group`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `callGroup`<each T: GodotValue>(_ `group`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group`(`group`, `method`, arguments: arguments)
+        try self.`callGroup`(`group`, `method`, arguments: arguments)
     }
-    public func `call_group`(_ `group`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`call_group`(GodotStringName(`group`), GodotStringName(`method`), arguments: arguments)
+    public func `callGroup`(_ `group`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`callGroup`(GodotStringName(`group`), GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_group`<each T: GodotValue>(_ `group`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `callGroup`<each T: GodotValue>(_ `group`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_group`(`group`, `method`, arguments: arguments)
+        try self.`callGroup`(`group`, `method`, arguments: arguments)
     }
 }
 extension SceneTree {
-    public func `notify_group`(_ `group`: Swift.String, _ `notification`: Int64) {
-        self.`notify_group`(GodotStringName(`group`), `notification`)
+    public func `notifyGroup`(_ `group`: Swift.String, _ `notification`: Int64) {
+        self.`notifyGroup`(GodotStringName(`group`), `notification`)
     }
 }
 extension SceneTree {
-    public func `set_group`(_ `group`: Swift.String, _ `property`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
-        self.`set_group`(GodotStringName(`group`), `property`, `value`)
+    public func `setGroup`(_ `group`: Swift.String, _ `property`: borrowing GodotString, _ `value`: borrowing GodotVariant) {
+        self.`setGroup`(GodotStringName(`group`), `property`, `value`)
     }
 }
 extension SceneTree {
-    public func `get_nodes_in_group`(_ `group`: Swift.String) -> GodotArrayOf<Node> {
-        return self.`get_nodes_in_group`(GodotStringName(`group`))
+    public func `getNodesInGroup`(_ `group`: Swift.String) -> GodotArrayOf<Node> {
+        return self.`getNodesInGroup`(GodotStringName(`group`))
     }
 }
 extension SceneTree {
-    public func `get_first_node_in_group`(_ `group`: Swift.String) -> Node? {
-        return self.`get_first_node_in_group`(GodotStringName(`group`))
+    public func `getFirstNodeInGroup`(_ `group`: Swift.String) -> Node? {
+        return self.`getFirstNodeInGroup`(GodotStringName(`group`))
     }
 }
 extension SceneTree {
-    public func `get_node_count_in_group`(_ `group`: Swift.String) -> Int64 {
-        return self.`get_node_count_in_group`(GodotStringName(`group`))
+    public func `getNodeCountInGroup`(_ `group`: Swift.String) -> Int64 {
+        return self.`getNodeCountInGroup`(GodotStringName(`group`))
     }
 }
 extension SceneTree {
-    public func `set_multiplayer`(_ `multiplayer`: MultiplayerAPI?, _ `root_path`: Swift.String) {
-        self.`set_multiplayer`(`multiplayer`, GodotNodePath(GodotString(`root_path`)))
+    public func `setMultiplayer`(_ `multiplayer`: MultiplayerAPI?, _ `root_path`: Swift.String) {
+        self.`setMultiplayer`(`multiplayer`, GodotNodePath(GodotString(`root_path`)))
     }
 }
 extension SceneTree {
-    public func `get_multiplayer`(_ `for_path`: Swift.String) -> MultiplayerAPI {
-        return self.`get_multiplayer`(GodotNodePath(GodotString(`for_path`)))
+    public func `getMultiplayer`(_ `for_path`: Swift.String) -> MultiplayerAPI {
+        return self.`getMultiplayer`(GodotNodePath(GodotString(`for_path`)))
     }
 }
 extension Script {
-    public func `has_script_method`(_ `method_name`: Swift.String) -> Bool {
-        return self.`has_script_method`(GodotStringName(`method_name`))
+    public func `hasScriptMethod`(_ `method_name`: Swift.String) -> Bool {
+        return self.`hasScriptMethod`(GodotStringName(`method_name`))
     }
 }
 extension Script {
-    public func `has_script_signal`(_ `signal_name`: Swift.String) -> Bool {
-        return self.`has_script_signal`(GodotStringName(`signal_name`))
+    public func `hasScriptSignal`(_ `signal_name`: Swift.String) -> Bool {
+        return self.`hasScriptSignal`(GodotStringName(`signal_name`))
     }
 }
 extension Script {
-    public func `get_property_default_value`(_ `property`: Swift.String) -> GodotVariant {
-        return self.`get_property_default_value`(GodotStringName(`property`))
+    public func `getPropertyDefaultValue`(_ `property`: Swift.String) -> GodotVariant {
+        return self.`getPropertyDefaultValue`(GodotStringName(`property`))
     }
 }
 extension Shader {
-    public func `set_default_texture_parameter`(_ `name`: Swift.String, _ `texture`: Texture?, _ `index`: Int64 = 0) {
-        self.`set_default_texture_parameter`(GodotStringName(`name`), `texture`, `index`)
+    public func `setDefaultTextureParameter`(_ `name`: Swift.String, _ `texture`: Texture?, _ `index`: Int64 = 0) {
+        self.`setDefaultTextureParameter`(GodotStringName(`name`), `texture`, `index`)
     }
 }
 extension Shader {
-    public func `get_default_texture_parameter`(_ `name`: Swift.String, _ `index`: Int64 = 0) -> Texture? {
-        return self.`get_default_texture_parameter`(GodotStringName(`name`), `index`)
+    public func `getDefaultTextureParameter`(_ `name`: Swift.String, _ `index`: Int64 = 0) -> Texture? {
+        return self.`getDefaultTextureParameter`(GodotStringName(`name`), `index`)
     }
 }
 extension ShaderMaterial {
-    public func `set_shader_parameter`(_ `param`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_shader_parameter`(GodotStringName(`param`), `value`)
+    public func `setShaderParameter`(_ `param`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setShaderParameter`(GodotStringName(`param`), `value`)
     }
 }
 extension ShaderMaterial {
-    public func `get_shader_parameter`(_ `param`: Swift.String) -> GodotVariant {
-        return self.`get_shader_parameter`(GodotStringName(`param`))
+    public func `getShaderParameter`(_ `param`: Swift.String) -> GodotVariant {
+        return self.`getShaderParameter`(GodotStringName(`param`))
     }
 }
 extension Skeleton3D {
-    public func `get_bone_meta`(_ `bone_idx`: Int64, _ `key`: Swift.String) -> GodotVariant {
-        return self.`get_bone_meta`(`bone_idx`, GodotStringName(`key`))
+    public func `getBoneMeta`(_ `bone_idx`: Int64, _ `key`: Swift.String) -> GodotVariant {
+        return self.`getBoneMeta`(`bone_idx`, GodotStringName(`key`))
     }
 }
 extension Skeleton3D {
-    public func `has_bone_meta`(_ `bone_idx`: Int64, _ `key`: Swift.String) -> Bool {
-        return self.`has_bone_meta`(`bone_idx`, GodotStringName(`key`))
+    public func `hasBoneMeta`(_ `bone_idx`: Int64, _ `key`: Swift.String) -> Bool {
+        return self.`hasBoneMeta`(`bone_idx`, GodotStringName(`key`))
     }
 }
 extension Skeleton3D {
-    public func `set_bone_meta`(_ `bone_idx`: Int64, _ `key`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_bone_meta`(`bone_idx`, GodotStringName(`key`), `value`)
+    public func `setBoneMeta`(_ `bone_idx`: Int64, _ `key`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setBoneMeta`(`bone_idx`, GodotStringName(`key`), `value`)
     }
 }
 extension SkeletonIK3D {
-    public func `set_root_bone`(_ `root_bone`: Swift.String) {
-        self.`set_root_bone`(GodotStringName(`root_bone`))
+    public func `setRootBone`(_ `root_bone`: Swift.String) {
+        self.`setRootBone`(GodotStringName(`root_bone`))
     }
 }
 extension SkeletonIK3D {
-    public func `set_tip_bone`(_ `tip_bone`: Swift.String) {
-        self.`set_tip_bone`(GodotStringName(`tip_bone`))
+    public func `setTipBone`(_ `tip_bone`: Swift.String) {
+        self.`setTipBone`(GodotStringName(`tip_bone`))
     }
 }
 extension SkeletonIK3D {
-    public func `set_target_node`(_ `node`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`node`)))
+    public func `setTargetNode`(_ `node`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`node`)))
     }
 }
 extension SkeletonModification2DCCDIK {
-    public func `set_target_node`(_ `target_nodepath`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_nodepath`)))
+    public func `setTargetNode`(_ `target_nodepath`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_nodepath`)))
     }
 }
 extension SkeletonModification2DCCDIK {
-    public func `set_tip_node`(_ `tip_nodepath`: Swift.String) {
-        self.`set_tip_node`(GodotNodePath(GodotString(`tip_nodepath`)))
+    public func `setTipNode`(_ `tip_nodepath`: Swift.String) {
+        self.`setTipNode`(GodotNodePath(GodotString(`tip_nodepath`)))
     }
 }
 extension SkeletonModification2DCCDIK {
-    public func `set_ccdik_joint_bone2d_node`(_ `joint_idx`: Int64, _ `bone2d_nodepath`: Swift.String) {
-        self.`set_ccdik_joint_bone2d_node`(`joint_idx`, GodotNodePath(GodotString(`bone2d_nodepath`)))
+    public func `setCcdikJointBone2dNode`(_ `joint_idx`: Int64, _ `bone2d_nodepath`: Swift.String) {
+        self.`setCcdikJointBone2dNode`(`joint_idx`, GodotNodePath(GodotString(`bone2d_nodepath`)))
     }
 }
 extension SkeletonModification2DFABRIK {
-    public func `set_target_node`(_ `target_nodepath`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_nodepath`)))
+    public func `setTargetNode`(_ `target_nodepath`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_nodepath`)))
     }
 }
 extension SkeletonModification2DFABRIK {
-    public func `set_fabrik_joint_bone2d_node`(_ `joint_idx`: Int64, _ `bone2d_nodepath`: Swift.String) {
-        self.`set_fabrik_joint_bone2d_node`(`joint_idx`, GodotNodePath(GodotString(`bone2d_nodepath`)))
+    public func `setFabrikJointBone2dNode`(_ `joint_idx`: Int64, _ `bone2d_nodepath`: Swift.String) {
+        self.`setFabrikJointBone2dNode`(`joint_idx`, GodotNodePath(GodotString(`bone2d_nodepath`)))
     }
 }
 extension SkeletonModification2DJiggle {
-    public func `set_target_node`(_ `target_nodepath`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_nodepath`)))
+    public func `setTargetNode`(_ `target_nodepath`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_nodepath`)))
     }
 }
 extension SkeletonModification2DJiggle {
-    public func `set_jiggle_joint_bone2d_node`(_ `joint_idx`: Int64, _ `bone2d_node`: Swift.String) {
-        self.`set_jiggle_joint_bone2d_node`(`joint_idx`, GodotNodePath(GodotString(`bone2d_node`)))
+    public func `setJiggleJointBone2dNode`(_ `joint_idx`: Int64, _ `bone2d_node`: Swift.String) {
+        self.`setJiggleJointBone2dNode`(`joint_idx`, GodotNodePath(GodotString(`bone2d_node`)))
     }
 }
 extension SkeletonModification2DLookAt {
-    public func `set_bone2d_node`(_ `bone2d_nodepath`: Swift.String) {
-        self.`set_bone2d_node`(GodotNodePath(GodotString(`bone2d_nodepath`)))
+    public func `setBone2dNode`(_ `bone2d_nodepath`: Swift.String) {
+        self.`setBone2dNode`(GodotNodePath(GodotString(`bone2d_nodepath`)))
     }
 }
 extension SkeletonModification2DLookAt {
-    public func `set_target_node`(_ `target_nodepath`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_nodepath`)))
+    public func `setTargetNode`(_ `target_nodepath`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_nodepath`)))
     }
 }
 extension SkeletonModification2DPhysicalBones {
-    public func `set_physical_bone_node`(_ `joint_idx`: Int64, _ `physicalbone2d_node`: Swift.String) {
-        self.`set_physical_bone_node`(`joint_idx`, GodotNodePath(GodotString(`physicalbone2d_node`)))
+    public func `setPhysicalBoneNode`(_ `joint_idx`: Int64, _ `physicalbone2d_node`: Swift.String) {
+        self.`setPhysicalBoneNode`(`joint_idx`, GodotNodePath(GodotString(`physicalbone2d_node`)))
     }
 }
 extension SkeletonModification2DTwoBoneIK {
-    public func `set_target_node`(_ `target_nodepath`: Swift.String) {
-        self.`set_target_node`(GodotNodePath(GodotString(`target_nodepath`)))
+    public func `setTargetNode`(_ `target_nodepath`: Swift.String) {
+        self.`setTargetNode`(GodotNodePath(GodotString(`target_nodepath`)))
     }
 }
 extension SkeletonModification2DTwoBoneIK {
-    public func `set_joint_one_bone2d_node`(_ `bone2d_node`: Swift.String) {
-        self.`set_joint_one_bone2d_node`(GodotNodePath(GodotString(`bone2d_node`)))
+    public func `setJointOneBone2dNode`(_ `bone2d_node`: Swift.String) {
+        self.`setJointOneBone2dNode`(GodotNodePath(GodotString(`bone2d_node`)))
     }
 }
 extension SkeletonModification2DTwoBoneIK {
-    public func `set_joint_two_bone2d_node`(_ `bone2d_node`: Swift.String) {
-        self.`set_joint_two_bone2d_node`(GodotNodePath(GodotString(`bone2d_node`)))
+    public func `setJointTwoBone2dNode`(_ `bone2d_node`: Swift.String) {
+        self.`setJointTwoBone2dNode`(GodotNodePath(GodotString(`bone2d_node`)))
     }
 }
 extension SkeletonProfile {
-    public func `set_root_bone`(_ `bone_name`: Swift.String) {
-        self.`set_root_bone`(GodotStringName(`bone_name`))
+    public func `setRootBone`(_ `bone_name`: Swift.String) {
+        self.`setRootBone`(GodotStringName(`bone_name`))
     }
 }
 extension SkeletonProfile {
-    public func `set_scale_base_bone`(_ `bone_name`: Swift.String) {
-        self.`set_scale_base_bone`(GodotStringName(`bone_name`))
+    public func `setScaleBaseBone`(_ `bone_name`: Swift.String) {
+        self.`setScaleBaseBone`(GodotStringName(`bone_name`))
     }
 }
 extension SkeletonProfile {
-    public func `set_group_name`(_ `group_idx`: Int64, _ `group_name`: Swift.String) {
-        self.`set_group_name`(`group_idx`, GodotStringName(`group_name`))
+    public func `setGroupName`(_ `group_idx`: Int64, _ `group_name`: Swift.String) {
+        self.`setGroupName`(`group_idx`, GodotStringName(`group_name`))
     }
 }
 extension SkeletonProfile {
-    public func `find_bone`(_ `bone_name`: Swift.String) -> Int64 {
-        return self.`find_bone`(GodotStringName(`bone_name`))
+    public func `findBone`(_ `bone_name`: Swift.String) -> Int64 {
+        return self.`findBone`(GodotStringName(`bone_name`))
     }
 }
 extension SkeletonProfile {
-    public func `set_bone_name`(_ `bone_idx`: Int64, _ `bone_name`: Swift.String) {
-        self.`set_bone_name`(`bone_idx`, GodotStringName(`bone_name`))
+    public func `setBoneName`(_ `bone_idx`: Int64, _ `bone_name`: Swift.String) {
+        self.`setBoneName`(`bone_idx`, GodotStringName(`bone_name`))
     }
 }
 extension SkeletonProfile {
-    public func `set_bone_parent`(_ `bone_idx`: Int64, _ `bone_parent`: Swift.String) {
-        self.`set_bone_parent`(`bone_idx`, GodotStringName(`bone_parent`))
+    public func `setBoneParent`(_ `bone_idx`: Int64, _ `bone_parent`: Swift.String) {
+        self.`setBoneParent`(`bone_idx`, GodotStringName(`bone_parent`))
     }
 }
 extension SkeletonProfile {
-    public func `set_bone_tail`(_ `bone_idx`: Int64, _ `bone_tail`: Swift.String) {
-        self.`set_bone_tail`(`bone_idx`, GodotStringName(`bone_tail`))
+    public func `setBoneTail`(_ `bone_idx`: Int64, _ `bone_tail`: Swift.String) {
+        self.`setBoneTail`(`bone_idx`, GodotStringName(`bone_tail`))
     }
 }
 extension SkeletonProfile {
-    public func `set_group`(_ `bone_idx`: Int64, _ `group`: Swift.String) {
-        self.`set_group`(`bone_idx`, GodotStringName(`group`))
+    public func `setGroup`(_ `bone_idx`: Int64, _ `group`: Swift.String) {
+        self.`setGroup`(`bone_idx`, GodotStringName(`group`))
     }
 }
 extension Skin {
-    public func `set_bind_name`(_ `bind_index`: Int64, _ `name`: Swift.String) {
-        self.`set_bind_name`(`bind_index`, GodotStringName(`name`))
+    public func `setBindName`(_ `bind_index`: Int64, _ `name`: Swift.String) {
+        self.`setBindName`(`bind_index`, GodotStringName(`name`))
     }
 }
 extension SoftBody3D {
-    public func `set_parent_collision_ignore`(_ `parent_collision_ignore`: Swift.String) {
-        self.`set_parent_collision_ignore`(GodotNodePath(GodotString(`parent_collision_ignore`)))
+    public func `setParentCollisionIgnore`(_ `parent_collision_ignore`: Swift.String) {
+        self.`setParentCollisionIgnore`(GodotNodePath(GodotString(`parent_collision_ignore`)))
     }
 }
 extension SoftBody3D {
-    public func `set_point_pinned`(_ `point_index`: Int64, _ `pinned`: Bool, _ `attachment_path`: Swift.String, _ `insert_at`: Int64 = -1) {
-        self.`set_point_pinned`(`point_index`, `pinned`, GodotNodePath(GodotString(`attachment_path`)), `insert_at`)
+    public func `setPointPinned`(_ `point_index`: Int64, _ `pinned`: Bool, _ `attachment_path`: Swift.String, _ `insert_at`: Int64 = -1) {
+        self.`setPointPinned`(`point_index`, `pinned`, GodotNodePath(GodotString(`attachment_path`)), `insert_at`)
     }
 }
 extension SplineIK3D {
-    public func `set_path_3d`(_ `index`: Int64, _ `path_3d`: Swift.String) {
-        self.`set_path_3d`(`index`, GodotNodePath(GodotString(`path_3d`)))
+    public func `setPath3d`(_ `index`: Int64, _ `path_3d`: Swift.String) {
+        self.`setPath3d`(`index`, GodotNodePath(GodotString(`path_3d`)))
     }
 }
 extension SpringBoneSimulator3D {
-    public func `set_center_node`(_ `index`: Int64, _ `node_path`: Swift.String) {
-        self.`set_center_node`(`index`, GodotNodePath(GodotString(`node_path`)))
+    public func `setCenterNode`(_ `index`: Int64, _ `node_path`: Swift.String) {
+        self.`setCenterNode`(`index`, GodotNodePath(GodotString(`node_path`)))
     }
 }
 extension SpringBoneSimulator3D {
-    public func `set_exclude_collision_path`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: Swift.String) {
-        self.`set_exclude_collision_path`(`index`, `collision`, GodotNodePath(GodotString(`node_path`)))
+    public func `setExcludeCollisionPath`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: Swift.String) {
+        self.`setExcludeCollisionPath`(`index`, `collision`, GodotNodePath(GodotString(`node_path`)))
     }
 }
 extension SpringBoneSimulator3D {
-    public func `set_collision_path`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: Swift.String) {
-        self.`set_collision_path`(`index`, `collision`, GodotNodePath(GodotString(`node_path`)))
+    public func `setCollisionPath`(_ `index`: Int64, _ `collision`: Int64, _ `node_path`: Swift.String) {
+        self.`setCollisionPath`(`index`, `collision`, GodotNodePath(GodotString(`node_path`)))
     }
 }
 extension SpriteFrames {
-    public func `add_animation`(_ `anim`: Swift.String) {
-        self.`add_animation`(GodotStringName(`anim`))
+    public func `addAnimation`(_ `anim`: Swift.String) {
+        self.`addAnimation`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `has_animation`(_ `anim`: Swift.String) -> Bool {
-        return self.`has_animation`(GodotStringName(`anim`))
+    public func `hasAnimation`(_ `anim`: Swift.String) -> Bool {
+        return self.`hasAnimation`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `duplicate_animation`(_ `anim_from`: Swift.String, _ `anim_to`: borrowing GodotStringName) {
-        self.`duplicate_animation`(GodotStringName(`anim_from`), `anim_to`)
+    public func `duplicateAnimation`(_ `anim_from`: Swift.String, _ `anim_to`: borrowing GodotStringName) {
+        self.`duplicateAnimation`(GodotStringName(`anim_from`), `anim_to`)
     }
-    public func `duplicate_animation`(_ `anim_from`: borrowing GodotStringName, _ `anim_to`: Swift.String) {
-        self.`duplicate_animation`(`anim_from`, GodotStringName(`anim_to`))
+    public func `duplicateAnimation`(_ `anim_from`: borrowing GodotStringName, _ `anim_to`: Swift.String) {
+        self.`duplicateAnimation`(`anim_from`, GodotStringName(`anim_to`))
     }
-    public func `duplicate_animation`(_ `anim_from`: Swift.String, _ `anim_to`: Swift.String) {
-        self.`duplicate_animation`(GodotStringName(`anim_from`), GodotStringName(`anim_to`))
-    }
-}
-extension SpriteFrames {
-    public func `remove_animation`(_ `anim`: Swift.String) {
-        self.`remove_animation`(GodotStringName(`anim`))
+    public func `duplicateAnimation`(_ `anim_from`: Swift.String, _ `anim_to`: Swift.String) {
+        self.`duplicateAnimation`(GodotStringName(`anim_from`), GodotStringName(`anim_to`))
     }
 }
 extension SpriteFrames {
-    public func `rename_animation`(_ `anim`: Swift.String, _ `newname`: borrowing GodotStringName) {
-        self.`rename_animation`(GodotStringName(`anim`), `newname`)
-    }
-    public func `rename_animation`(_ `anim`: borrowing GodotStringName, _ `newname`: Swift.String) {
-        self.`rename_animation`(`anim`, GodotStringName(`newname`))
-    }
-    public func `rename_animation`(_ `anim`: Swift.String, _ `newname`: Swift.String) {
-        self.`rename_animation`(GodotStringName(`anim`), GodotStringName(`newname`))
+    public func `removeAnimation`(_ `anim`: Swift.String) {
+        self.`removeAnimation`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `set_animation_speed`(_ `anim`: Swift.String, _ `fps`: Double) {
-        self.`set_animation_speed`(GodotStringName(`anim`), `fps`)
+    public func `renameAnimation`(_ `anim`: Swift.String, _ `newname`: borrowing GodotStringName) {
+        self.`renameAnimation`(GodotStringName(`anim`), `newname`)
+    }
+    public func `renameAnimation`(_ `anim`: borrowing GodotStringName, _ `newname`: Swift.String) {
+        self.`renameAnimation`(`anim`, GodotStringName(`newname`))
+    }
+    public func `renameAnimation`(_ `anim`: Swift.String, _ `newname`: Swift.String) {
+        self.`renameAnimation`(GodotStringName(`anim`), GodotStringName(`newname`))
     }
 }
 extension SpriteFrames {
-    public func `get_animation_speed`(_ `anim`: Swift.String) -> Double {
-        return self.`get_animation_speed`(GodotStringName(`anim`))
+    public func `setAnimationSpeed`(_ `anim`: Swift.String, _ `fps`: Double) {
+        self.`setAnimationSpeed`(GodotStringName(`anim`), `fps`)
     }
 }
 extension SpriteFrames {
-    public func `set_animation_loop`(_ `anim`: Swift.String, _ `loop`: Bool) {
-        self.`set_animation_loop`(GodotStringName(`anim`), `loop`)
+    public func `getAnimationSpeed`(_ `anim`: Swift.String) -> Double {
+        return self.`getAnimationSpeed`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `get_animation_loop`(_ `anim`: Swift.String) -> Bool {
-        return self.`get_animation_loop`(GodotStringName(`anim`))
+    public func `setAnimationLoop`(_ `anim`: Swift.String, _ `loop`: Bool) {
+        self.`setAnimationLoop`(GodotStringName(`anim`), `loop`)
     }
 }
 extension SpriteFrames {
-    public func `set_animation_loop_mode`(_ `anim`: Swift.String, _ `loop_mode`: SpriteFrames.LoopMode) {
-        self.`set_animation_loop_mode`(GodotStringName(`anim`), `loop_mode`)
+    public func `getAnimationLoop`(_ `anim`: Swift.String) -> Bool {
+        return self.`getAnimationLoop`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `get_animation_loop_mode`(_ `anim`: Swift.String) -> SpriteFrames.LoopMode {
-        return self.`get_animation_loop_mode`(GodotStringName(`anim`))
+    public func `setAnimationLoopMode`(_ `anim`: Swift.String, _ `loop_mode`: SpriteFrames.LoopMode) {
+        self.`setAnimationLoopMode`(GodotStringName(`anim`), `loop_mode`)
     }
 }
 extension SpriteFrames {
-    public func `add_frame`(_ `anim`: Swift.String, _ `texture`: Texture2D?, _ `duration`: Double = 1.0, _ `at_position`: Int64 = -1) {
-        self.`add_frame`(GodotStringName(`anim`), `texture`, `duration`, `at_position`)
+    public func `getAnimationLoopMode`(_ `anim`: Swift.String) -> SpriteFrames.LoopMode {
+        return self.`getAnimationLoopMode`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `set_frame`(_ `anim`: Swift.String, _ `idx`: Int64, _ `texture`: Texture2D?, _ `duration`: Double = 1.0) {
-        self.`set_frame`(GodotStringName(`anim`), `idx`, `texture`, `duration`)
+    public func `addFrame`(_ `anim`: Swift.String, _ `texture`: Texture2D?, _ `duration`: Double = 1.0, _ `at_position`: Int64 = -1) {
+        self.`addFrame`(GodotStringName(`anim`), `texture`, `duration`, `at_position`)
     }
 }
 extension SpriteFrames {
-    public func `remove_frame`(_ `anim`: Swift.String, _ `idx`: Int64) {
-        self.`remove_frame`(GodotStringName(`anim`), `idx`)
+    public func `setFrame`(_ `anim`: Swift.String, _ `idx`: Int64, _ `texture`: Texture2D?, _ `duration`: Double = 1.0) {
+        self.`setFrame`(GodotStringName(`anim`), `idx`, `texture`, `duration`)
     }
 }
 extension SpriteFrames {
-    public func `get_frame_count`(_ `anim`: Swift.String) -> Int64 {
-        return self.`get_frame_count`(GodotStringName(`anim`))
+    public func `removeFrame`(_ `anim`: Swift.String, _ `idx`: Int64) {
+        self.`removeFrame`(GodotStringName(`anim`), `idx`)
     }
 }
 extension SpriteFrames {
-    public func `get_frame_texture`(_ `anim`: Swift.String, _ `idx`: Int64) -> Texture2D? {
-        return self.`get_frame_texture`(GodotStringName(`anim`), `idx`)
+    public func `getFrameCount`(_ `anim`: Swift.String) -> Int64 {
+        return self.`getFrameCount`(GodotStringName(`anim`))
     }
 }
 extension SpriteFrames {
-    public func `get_frame_duration`(_ `anim`: Swift.String, _ `idx`: Int64) -> Double {
-        return self.`get_frame_duration`(GodotStringName(`anim`), `idx`)
+    public func `getFrameTexture`(_ `anim`: Swift.String, _ `idx`: Int64) -> Texture2D? {
+        return self.`getFrameTexture`(GodotStringName(`anim`), `idx`)
+    }
+}
+extension SpriteFrames {
+    public func `getFrameDuration`(_ `anim`: Swift.String, _ `idx`: Int64) -> Double {
+        return self.`getFrameDuration`(GodotStringName(`anim`), `idx`)
     }
 }
 extension SpriteFrames {
@@ -3019,681 +3019,681 @@ extension SpriteFrames {
     }
 }
 extension StatusIndicator {
-    public func `set_menu`(_ `menu`: Swift.String) {
-        self.`set_menu`(GodotNodePath(GodotString(`menu`)))
+    public func `setMenu`(_ `menu`: Swift.String) {
+        self.`setMenu`(GodotNodePath(GodotString(`menu`)))
     }
 }
 extension Theme {
-    public func `set_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `texture`: Texture2D?) {
-        self.`set_icon`(GodotStringName(`name`), `theme_type`, `texture`)
+    public func `setIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `texture`: Texture2D?) {
+        self.`setIcon`(GodotStringName(`name`), `theme_type`, `texture`)
     }
-    public func `set_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `texture`: Texture2D?) {
-        self.`set_icon`(`name`, GodotStringName(`theme_type`), `texture`)
+    public func `setIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `texture`: Texture2D?) {
+        self.`setIcon`(`name`, GodotStringName(`theme_type`), `texture`)
     }
-    public func `set_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `texture`: Texture2D?) {
-        self.`set_icon`(GodotStringName(`name`), GodotStringName(`theme_type`), `texture`)
-    }
-}
-extension Theme {
-    public func `get_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Texture2D? {
-        return self.`get_icon`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_icon`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `setIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `texture`: Texture2D?) {
+        self.`setIcon`(GodotStringName(`name`), GodotStringName(`theme_type`), `texture`)
     }
 }
 extension Theme {
-    public func `has_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_icon`(GodotStringName(`name`), `theme_type`)
+    public func `getIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Texture2D? {
+        return self.`getIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `has_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_icon`(`name`, GodotStringName(`theme_type`))
+    public func `getIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `has_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `rename_icon`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_icon`(GodotStringName(`old_name`), `name`, `theme_type`)
-    }
-    public func `rename_icon`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_icon`(`old_name`, GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_icon`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_icon`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_icon`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_icon`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_icon`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_icon`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_icon`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_icon`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_icon`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_icon`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_icon`(GodotStringName(`name`), `theme_type`)
+    public func `hasIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_icon`(`name`, GodotStringName(`theme_type`))
+    public func `hasIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `texture`: StyleBox?) {
-        self.`set_stylebox`(GodotStringName(`name`), `theme_type`, `texture`)
-    }
-    public func `set_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `texture`: StyleBox?) {
-        self.`set_stylebox`(`name`, GodotStringName(`theme_type`), `texture`)
-    }
-    public func `set_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `texture`: StyleBox?) {
-        self.`set_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`), `texture`)
+    public func `hasIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> StyleBox? {
-        return self.`get_stylebox`(GodotStringName(`name`), `theme_type`)
+    public func `renameIcon`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameIcon`(GodotStringName(`old_name`), `name`, `theme_type`)
     }
-    public func `get_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_stylebox`(`name`, GodotStringName(`theme_type`))
+    public func `renameIcon`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameIcon`(`old_name`, GodotStringName(`name`), `theme_type`)
     }
-    public func `get_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameIcon`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameIcon`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
     }
-}
-extension Theme {
-    public func `has_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_stylebox`(GodotStringName(`name`), `theme_type`)
+    public func `renameIcon`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameIcon`(`old_name`, `name`, GodotStringName(`theme_type`))
     }
-    public func `has_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_stylebox`(`name`, GodotStringName(`theme_type`))
+    public func `renameIcon`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameIcon`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
     }
-    public func `has_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameIcon`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameIcon`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
     }
-}
-extension Theme {
-    public func `rename_stylebox`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_stylebox`(GodotStringName(`old_name`), `name`, `theme_type`)
-    }
-    public func `rename_stylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_stylebox`(`old_name`, GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_stylebox`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_stylebox`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_stylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_stylebox`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_stylebox`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_stylebox`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_stylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_stylebox`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_stylebox`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_stylebox`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameIcon`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameIcon`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_stylebox`(GodotStringName(`name`), `theme_type`)
+    public func `clearIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_stylebox`(`name`, GodotStringName(`theme_type`))
+    public func `clearIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `font`: Font?) {
-        self.`set_font`(GodotStringName(`name`), `theme_type`, `font`)
-    }
-    public func `set_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `font`: Font?) {
-        self.`set_font`(`name`, GodotStringName(`theme_type`), `font`)
-    }
-    public func `set_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `font`: Font?) {
-        self.`set_font`(GodotStringName(`name`), GodotStringName(`theme_type`), `font`)
+    public func `clearIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Font? {
-        return self.`get_font`(GodotStringName(`name`), `theme_type`)
+    public func `setStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `texture`: StyleBox?) {
+        self.`setStylebox`(GodotStringName(`name`), `theme_type`, `texture`)
     }
-    public func `get_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_font`(`name`, GodotStringName(`theme_type`))
+    public func `setStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `texture`: StyleBox?) {
+        self.`setStylebox`(`name`, GodotStringName(`theme_type`), `texture`)
     }
-    public func `get_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `has_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_font`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_font`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `setStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `texture`: StyleBox?) {
+        self.`setStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`), `texture`)
     }
 }
 extension Theme {
-    public func `rename_font`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font`(GodotStringName(`old_name`), `name`, `theme_type`)
+    public func `getStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> StyleBox? {
+        return self.`getStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `rename_font`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font`(`old_name`, GodotStringName(`name`), `theme_type`)
+    public func `getStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `rename_font`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_font`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_font`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_font`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_font`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_font`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_font`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_font`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_font`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_font`(GodotStringName(`name`), `theme_type`)
+    public func `hasStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_font`(`name`, GodotStringName(`theme_type`))
+    public func `hasStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `font_size`: Int64) {
-        self.`set_font_size`(GodotStringName(`name`), `theme_type`, `font_size`)
-    }
-    public func `set_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `font_size`: Int64) {
-        self.`set_font_size`(`name`, GodotStringName(`theme_type`), `font_size`)
-    }
-    public func `set_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `font_size`: Int64) {
-        self.`set_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`), `font_size`)
+    public func `hasStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Int64 {
-        return self.`get_font_size`(GodotStringName(`name`), `theme_type`)
+    public func `renameStylebox`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameStylebox`(GodotStringName(`old_name`), `name`, `theme_type`)
     }
-    public func `get_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_font_size`(`name`, GodotStringName(`theme_type`))
+    public func `renameStylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameStylebox`(`old_name`, GodotStringName(`name`), `theme_type`)
     }
-    public func `get_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameStylebox`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameStylebox`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
     }
-}
-extension Theme {
-    public func `has_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_font_size`(GodotStringName(`name`), `theme_type`)
+    public func `renameStylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameStylebox`(`old_name`, `name`, GodotStringName(`theme_type`))
     }
-    public func `has_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_font_size`(`name`, GodotStringName(`theme_type`))
+    public func `renameStylebox`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameStylebox`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
     }
-    public func `has_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameStylebox`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameStylebox`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
     }
-}
-extension Theme {
-    public func `rename_font_size`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font_size`(GodotStringName(`old_name`), `name`, `theme_type`)
-    }
-    public func `rename_font_size`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font_size`(`old_name`, GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_font_size`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_font_size`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_font_size`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_font_size`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_font_size`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_font_size`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_font_size`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_font_size`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_font_size`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_font_size`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameStylebox`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameStylebox`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_font_size`(GodotStringName(`name`), `theme_type`)
+    public func `clearStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_font_size`(`name`, GodotStringName(`theme_type`))
+    public func `clearStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `color`: Color) {
-        self.`set_color`(GodotStringName(`name`), `theme_type`, `color`)
-    }
-    public func `set_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `color`: Color) {
-        self.`set_color`(`name`, GodotStringName(`theme_type`), `color`)
-    }
-    public func `set_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `color`: Color) {
-        self.`set_color`(GodotStringName(`name`), GodotStringName(`theme_type`), `color`)
+    public func `clearStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Color {
-        return self.`get_color`(GodotStringName(`name`), `theme_type`)
+    public func `setFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `font`: Font?) {
+        self.`setFont`(GodotStringName(`name`), `theme_type`, `font`)
     }
-    public func `get_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_color`(`name`, GodotStringName(`theme_type`))
+    public func `setFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `font`: Font?) {
+        self.`setFont`(`name`, GodotStringName(`theme_type`), `font`)
     }
-    public func `get_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `has_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_color`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_color`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `setFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `font`: Font?) {
+        self.`setFont`(GodotStringName(`name`), GodotStringName(`theme_type`), `font`)
     }
 }
 extension Theme {
-    public func `rename_color`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_color`(GodotStringName(`old_name`), `name`, `theme_type`)
+    public func `getFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Font? {
+        return self.`getFont`(GodotStringName(`name`), `theme_type`)
     }
-    public func `rename_color`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_color`(`old_name`, GodotStringName(`name`), `theme_type`)
+    public func `getFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getFont`(`name`, GodotStringName(`theme_type`))
     }
-    public func `rename_color`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_color`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_color`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_color`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_color`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_color`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_color`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_color`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_color`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_color`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_color`(GodotStringName(`name`), `theme_type`)
+    public func `hasFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasFont`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_color`(`name`, GodotStringName(`theme_type`))
+    public func `hasFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasFont`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `constant`: Int64) {
-        self.`set_constant`(GodotStringName(`name`), `theme_type`, `constant`)
-    }
-    public func `set_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `constant`: Int64) {
-        self.`set_constant`(`name`, GodotStringName(`theme_type`), `constant`)
-    }
-    public func `set_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `constant`: Int64) {
-        self.`set_constant`(GodotStringName(`name`), GodotStringName(`theme_type`), `constant`)
+    public func `hasFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Int64 {
-        return self.`get_constant`(GodotStringName(`name`), `theme_type`)
+    public func `renameFont`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFont`(GodotStringName(`old_name`), `name`, `theme_type`)
     }
-    public func `get_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_constant`(`name`, GodotStringName(`theme_type`))
+    public func `renameFont`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFont`(`old_name`, GodotStringName(`name`), `theme_type`)
     }
-    public func `get_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFont`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFont`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
     }
-}
-extension Theme {
-    public func `has_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_constant`(GodotStringName(`name`), `theme_type`)
+    public func `renameFont`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameFont`(`old_name`, `name`, GodotStringName(`theme_type`))
     }
-    public func `has_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_constant`(`name`, GodotStringName(`theme_type`))
+    public func `renameFont`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameFont`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
     }
-    public func `has_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFont`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameFont`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
     }
-}
-extension Theme {
-    public func `rename_constant`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_constant`(GodotStringName(`old_name`), `name`, `theme_type`)
-    }
-    public func `rename_constant`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_constant`(`old_name`, GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_constant`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_constant`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_constant`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_constant`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_constant`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_constant`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_constant`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_constant`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_constant`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_constant`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFont`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameFont`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_constant`(GodotStringName(`name`), `theme_type`)
+    public func `clearFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearFont`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_constant`(`name`, GodotStringName(`theme_type`))
+    public func `clearFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearFont`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `sound`: AudioStream?) {
-        self.`set_sound`(GodotStringName(`name`), `theme_type`, `sound`)
-    }
-    public func `set_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `sound`: AudioStream?) {
-        self.`set_sound`(`name`, GodotStringName(`theme_type`), `sound`)
-    }
-    public func `set_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `sound`: AudioStream?) {
-        self.`set_sound`(GodotStringName(`name`), GodotStringName(`theme_type`), `sound`)
+    public func `clearFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> AudioStream? {
-        return self.`get_sound`(GodotStringName(`name`), `theme_type`)
+    public func `setFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `font_size`: Int64) {
+        self.`setFontSize`(GodotStringName(`name`), `theme_type`, `font_size`)
     }
-    public func `get_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_sound`(`name`, GodotStringName(`theme_type`))
+    public func `setFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `font_size`: Int64) {
+        self.`setFontSize`(`name`, GodotStringName(`theme_type`), `font_size`)
     }
-    public func `get_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `has_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_sound`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_sound`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `setFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `font_size`: Int64) {
+        self.`setFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`), `font_size`)
     }
 }
 extension Theme {
-    public func `rename_sound`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_sound`(GodotStringName(`old_name`), `name`, `theme_type`)
+    public func `getFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Int64 {
+        return self.`getFontSize`(GodotStringName(`name`), `theme_type`)
     }
-    public func `rename_sound`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_sound`(`old_name`, GodotStringName(`name`), `theme_type`)
+    public func `getFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getFontSize`(`name`, GodotStringName(`theme_type`))
     }
-    public func `rename_sound`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_sound`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_sound`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_sound`(`old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_sound`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_sound`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_sound`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_sound`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_sound`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_sound`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_sound`(GodotStringName(`name`), `theme_type`)
+    public func `hasFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasFontSize`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_sound`(`name`, GodotStringName(`theme_type`))
+    public func `hasFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasFontSize`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
-        self.`set_theme_item`(`data_type`, GodotStringName(`name`), `theme_type`, `value`)
-    }
-    public func `set_theme_item`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_theme_item`(`data_type`, `name`, GodotStringName(`theme_type`), `value`)
-    }
-    public func `set_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_theme_item`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`), `value`)
+    public func `hasFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> GodotVariant {
-        return self.`get_theme_item`(`data_type`, GodotStringName(`name`), `theme_type`)
+    public func `renameFontSize`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFontSize`(GodotStringName(`old_name`), `name`, `theme_type`)
     }
-    public func `get_theme_item`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> GodotVariant {
-        return self.`get_theme_item`(`data_type`, `name`, GodotStringName(`theme_type`))
+    public func `renameFontSize`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFontSize`(`old_name`, GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) -> GodotVariant {
-        return self.`get_theme_item`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFontSize`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameFontSize`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
     }
-}
-extension Theme {
-    public func `has_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
-        return self.`has_theme_item`(`data_type`, GodotStringName(`name`), `theme_type`)
+    public func `renameFontSize`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameFontSize`(`old_name`, `name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_item`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_item`(`data_type`, `name`, GodotStringName(`theme_type`))
+    public func `renameFontSize`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameFontSize`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_item`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFontSize`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameFontSize`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
     }
-}
-extension Theme {
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_theme_item`(`data_type`, GodotStringName(`old_name`), `name`, `theme_type`)
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_theme_item`(`data_type`, `old_name`, GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_theme_item`(`data_type`, GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_theme_item`(`data_type`, `old_name`, `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_theme_item`(`data_type`, GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_theme_item`(`data_type`, `old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-    public func `rename_theme_item`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_theme_item`(`data_type`, GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `renameFontSize`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameFontSize`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `clear_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`clear_theme_item`(`data_type`, GodotStringName(`name`), `theme_type`)
+    public func `clearFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearFontSize`(GodotStringName(`name`), `theme_type`)
     }
-    public func `clear_theme_item`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`clear_theme_item`(`data_type`, `name`, GodotStringName(`theme_type`))
+    public func `clearFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearFontSize`(`name`, GodotStringName(`theme_type`))
     }
-    public func `clear_theme_item`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`clear_theme_item`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Theme {
-    public func `set_type_variation`(_ `theme_type`: Swift.String, _ `base_type`: borrowing GodotStringName) {
-        self.`set_type_variation`(GodotStringName(`theme_type`), `base_type`)
-    }
-    public func `set_type_variation`(_ `theme_type`: borrowing GodotStringName, _ `base_type`: Swift.String) {
-        self.`set_type_variation`(`theme_type`, GodotStringName(`base_type`))
-    }
-    public func `set_type_variation`(_ `theme_type`: Swift.String, _ `base_type`: Swift.String) {
-        self.`set_type_variation`(GodotStringName(`theme_type`), GodotStringName(`base_type`))
+    public func `clearFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `is_type_variation`(_ `theme_type`: Swift.String, _ `base_type`: borrowing GodotStringName) -> Bool {
-        return self.`is_type_variation`(GodotStringName(`theme_type`), `base_type`)
+    public func `setColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `color`: Color) {
+        self.`setColor`(GodotStringName(`name`), `theme_type`, `color`)
     }
-    public func `is_type_variation`(_ `theme_type`: borrowing GodotStringName, _ `base_type`: Swift.String) -> Bool {
-        return self.`is_type_variation`(`theme_type`, GodotStringName(`base_type`))
+    public func `setColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `color`: Color) {
+        self.`setColor`(`name`, GodotStringName(`theme_type`), `color`)
     }
-    public func `is_type_variation`(_ `theme_type`: Swift.String, _ `base_type`: Swift.String) -> Bool {
-        return self.`is_type_variation`(GodotStringName(`theme_type`), GodotStringName(`base_type`))
-    }
-}
-extension Theme {
-    public func `clear_type_variation`(_ `theme_type`: Swift.String) {
-        self.`clear_type_variation`(GodotStringName(`theme_type`))
+    public func `setColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `color`: Color) {
+        self.`setColor`(GodotStringName(`name`), GodotStringName(`theme_type`), `color`)
     }
 }
 extension Theme {
-    public func `get_type_variation_base`(_ `theme_type`: Swift.String) -> GodotStringName {
-        return self.`get_type_variation_base`(GodotStringName(`theme_type`))
+    public func `getColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Color {
+        return self.`getColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
+        return self.`getColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
+        return self.`getColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `get_type_variation_list`(_ `base_type`: Swift.String) -> GodotPackedStringArray {
-        return self.`get_type_variation_list`(GodotStringName(`base_type`))
+    public func `hasColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `add_type`(_ `theme_type`: Swift.String) {
-        self.`add_type`(GodotStringName(`theme_type`))
+    public func `renameColor`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameColor`(GodotStringName(`old_name`), `name`, `theme_type`)
+    }
+    public func `renameColor`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameColor`(`old_name`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameColor`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameColor`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameColor`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameColor`(`old_name`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameColor`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameColor`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameColor`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameColor`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+    public func `renameColor`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameColor`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `remove_type`(_ `theme_type`: Swift.String) {
-        self.`remove_type`(GodotStringName(`theme_type`))
+    public func `clearColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `clearColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `clearColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Theme {
-    public func `rename_type`(_ `old_theme_type`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
-        self.`rename_type`(GodotStringName(`old_theme_type`), `theme_type`)
+    public func `setConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `constant`: Int64) {
+        self.`setConstant`(GodotStringName(`name`), `theme_type`, `constant`)
     }
-    public func `rename_type`(_ `old_theme_type`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
-        self.`rename_type`(`old_theme_type`, GodotStringName(`theme_type`))
+    public func `setConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `constant`: Int64) {
+        self.`setConstant`(`name`, GodotStringName(`theme_type`), `constant`)
     }
-    public func `rename_type`(_ `old_theme_type`: Swift.String, _ `theme_type`: Swift.String) {
-        self.`rename_type`(GodotStringName(`old_theme_type`), GodotStringName(`theme_type`))
+    public func `setConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `constant`: Int64) {
+        self.`setConstant`(GodotStringName(`name`), GodotStringName(`theme_type`), `constant`)
+    }
+}
+extension Theme {
+    public func `getConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Int64 {
+        return self.`getConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `hasConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `renameConstant`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameConstant`(GodotStringName(`old_name`), `name`, `theme_type`)
+    }
+    public func `renameConstant`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameConstant`(`old_name`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameConstant`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameConstant`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameConstant`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameConstant`(`old_name`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameConstant`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameConstant`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameConstant`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameConstant`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+    public func `renameConstant`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameConstant`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `clearConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `clearConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `clearConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `setSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `sound`: AudioStream?) {
+        self.`setSound`(GodotStringName(`name`), `theme_type`, `sound`)
+    }
+    public func `setSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `sound`: AudioStream?) {
+        self.`setSound`(`name`, GodotStringName(`theme_type`), `sound`)
+    }
+    public func `setSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String, _ `sound`: AudioStream?) {
+        self.`setSound`(GodotStringName(`name`), GodotStringName(`theme_type`), `sound`)
+    }
+}
+extension Theme {
+    public func `getSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> AudioStream? {
+        return self.`getSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `hasSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `renameSound`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameSound`(GodotStringName(`old_name`), `name`, `theme_type`)
+    }
+    public func `renameSound`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameSound`(`old_name`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameSound`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameSound`(GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameSound`(_ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameSound`(`old_name`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameSound`(_ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameSound`(GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameSound`(_ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameSound`(`old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+    public func `renameSound`(_ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameSound`(GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `clearSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `clearSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `clearSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `setThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName, _ `value`: borrowing GodotVariant) {
+        self.`setThemeItem`(`data_type`, GodotStringName(`name`), `theme_type`, `value`)
+    }
+    public func `setThemeItem`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setThemeItem`(`data_type`, `name`, GodotStringName(`theme_type`), `value`)
+    }
+    public func `setThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setThemeItem`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`), `value`)
+    }
+}
+extension Theme {
+    public func `getThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> GodotVariant {
+        return self.`getThemeItem`(`data_type`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeItem`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> GodotVariant {
+        return self.`getThemeItem`(`data_type`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) -> GodotVariant {
+        return self.`getThemeItem`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `hasThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) -> Bool {
+        return self.`hasThemeItem`(`data_type`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeItem`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeItem`(`data_type`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeItem`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameThemeItem`(`data_type`, GodotStringName(`old_name`), `name`, `theme_type`)
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameThemeItem`(`data_type`, `old_name`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameThemeItem`(`data_type`, GodotStringName(`old_name`), GodotStringName(`name`), `theme_type`)
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameThemeItem`(`data_type`, `old_name`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameThemeItem`(`data_type`, GodotStringName(`old_name`), `name`, GodotStringName(`theme_type`))
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: borrowing GodotStringName, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameThemeItem`(`data_type`, `old_name`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+    public func `renameThemeItem`(_ `data_type`: Theme.DataType, _ `old_name`: Swift.String, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameThemeItem`(`data_type`, GodotStringName(`old_name`), GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `clearThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`clearThemeItem`(`data_type`, GodotStringName(`name`), `theme_type`)
+    }
+    public func `clearThemeItem`(_ `data_type`: Theme.DataType, _ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`clearThemeItem`(`data_type`, `name`, GodotStringName(`theme_type`))
+    }
+    public func `clearThemeItem`(_ `data_type`: Theme.DataType, _ `name`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`clearThemeItem`(`data_type`, GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `setTypeVariation`(_ `theme_type`: Swift.String, _ `base_type`: borrowing GodotStringName) {
+        self.`setTypeVariation`(GodotStringName(`theme_type`), `base_type`)
+    }
+    public func `setTypeVariation`(_ `theme_type`: borrowing GodotStringName, _ `base_type`: Swift.String) {
+        self.`setTypeVariation`(`theme_type`, GodotStringName(`base_type`))
+    }
+    public func `setTypeVariation`(_ `theme_type`: Swift.String, _ `base_type`: Swift.String) {
+        self.`setTypeVariation`(GodotStringName(`theme_type`), GodotStringName(`base_type`))
+    }
+}
+extension Theme {
+    public func `isTypeVariation`(_ `theme_type`: Swift.String, _ `base_type`: borrowing GodotStringName) -> Bool {
+        return self.`isTypeVariation`(GodotStringName(`theme_type`), `base_type`)
+    }
+    public func `isTypeVariation`(_ `theme_type`: borrowing GodotStringName, _ `base_type`: Swift.String) -> Bool {
+        return self.`isTypeVariation`(`theme_type`, GodotStringName(`base_type`))
+    }
+    public func `isTypeVariation`(_ `theme_type`: Swift.String, _ `base_type`: Swift.String) -> Bool {
+        return self.`isTypeVariation`(GodotStringName(`theme_type`), GodotStringName(`base_type`))
+    }
+}
+extension Theme {
+    public func `clearTypeVariation`(_ `theme_type`: Swift.String) {
+        self.`clearTypeVariation`(GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `getTypeVariationBase`(_ `theme_type`: Swift.String) -> GodotStringName {
+        return self.`getTypeVariationBase`(GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `getTypeVariationList`(_ `base_type`: Swift.String) -> GodotPackedStringArray {
+        return self.`getTypeVariationList`(GodotStringName(`base_type`))
+    }
+}
+extension Theme {
+    public func `addType`(_ `theme_type`: Swift.String) {
+        self.`addType`(GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `removeType`(_ `theme_type`: Swift.String) {
+        self.`removeType`(GodotStringName(`theme_type`))
+    }
+}
+extension Theme {
+    public func `renameType`(_ `old_theme_type`: Swift.String, _ `theme_type`: borrowing GodotStringName) {
+        self.`renameType`(GodotStringName(`old_theme_type`), `theme_type`)
+    }
+    public func `renameType`(_ `old_theme_type`: borrowing GodotStringName, _ `theme_type`: Swift.String) {
+        self.`renameType`(`old_theme_type`, GodotStringName(`theme_type`))
+    }
+    public func `renameType`(_ `old_theme_type`: Swift.String, _ `theme_type`: Swift.String) {
+        self.`renameType`(GodotStringName(`old_theme_type`), GodotStringName(`theme_type`))
     }
 }
 extension Translation {
-    public func `add_message`(_ `src_message`: Swift.String, _ `xlated_message`: borrowing GodotStringName, _ `context`: borrowing GodotStringName = GodotStringName("")) {
-        self.`add_message`(GodotStringName(`src_message`), `xlated_message`, `context`)
+    public func `addMessage`(_ `src_message`: Swift.String, _ `xlated_message`: borrowing GodotStringName, _ `context`: borrowing GodotStringName = GodotStringName("")) {
+        self.`addMessage`(GodotStringName(`src_message`), `xlated_message`, `context`)
     }
-    public func `add_message`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
-        self.`add_message`(`src_message`, GodotStringName(`xlated_message`), `context`)
+    public func `addMessage`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
+        self.`addMessage`(`src_message`, GodotStringName(`xlated_message`), `context`)
     }
-    public func `add_message`(_ `src_message`: Swift.String, _ `xlated_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
-        self.`add_message`(GodotStringName(`src_message`), GodotStringName(`xlated_message`), `context`)
+    public func `addMessage`(_ `src_message`: Swift.String, _ `xlated_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
+        self.`addMessage`(GodotStringName(`src_message`), GodotStringName(`xlated_message`), `context`)
     }
-    public func `add_message`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: borrowing GodotStringName, _ `context`: Swift.String) {
-        self.`add_message`(`src_message`, `xlated_message`, GodotStringName(`context`))
+    public func `addMessage`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: borrowing GodotStringName, _ `context`: Swift.String) {
+        self.`addMessage`(`src_message`, `xlated_message`, GodotStringName(`context`))
     }
-    public func `add_message`(_ `src_message`: Swift.String, _ `xlated_message`: borrowing GodotStringName, _ `context`: Swift.String) {
-        self.`add_message`(GodotStringName(`src_message`), `xlated_message`, GodotStringName(`context`))
+    public func `addMessage`(_ `src_message`: Swift.String, _ `xlated_message`: borrowing GodotStringName, _ `context`: Swift.String) {
+        self.`addMessage`(GodotStringName(`src_message`), `xlated_message`, GodotStringName(`context`))
     }
-    public func `add_message`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: Swift.String, _ `context`: Swift.String) {
-        self.`add_message`(`src_message`, GodotStringName(`xlated_message`), GodotStringName(`context`))
+    public func `addMessage`(_ `src_message`: borrowing GodotStringName, _ `xlated_message`: Swift.String, _ `context`: Swift.String) {
+        self.`addMessage`(`src_message`, GodotStringName(`xlated_message`), GodotStringName(`context`))
     }
-    public func `add_message`(_ `src_message`: Swift.String, _ `xlated_message`: Swift.String, _ `context`: Swift.String) {
-        self.`add_message`(GodotStringName(`src_message`), GodotStringName(`xlated_message`), GodotStringName(`context`))
-    }
-}
-extension Translation {
-    public func `add_plural_message`(_ `src_message`: Swift.String, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: borrowing GodotStringName = GodotStringName("")) {
-        self.`add_plural_message`(GodotStringName(`src_message`), `xlated_messages`, `context`)
-    }
-    public func `add_plural_message`(_ `src_message`: borrowing GodotStringName, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: Swift.String) {
-        self.`add_plural_message`(`src_message`, `xlated_messages`, GodotStringName(`context`))
-    }
-    public func `add_plural_message`(_ `src_message`: Swift.String, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: Swift.String) {
-        self.`add_plural_message`(GodotStringName(`src_message`), `xlated_messages`, GodotStringName(`context`))
+    public func `addMessage`(_ `src_message`: Swift.String, _ `xlated_message`: Swift.String, _ `context`: Swift.String) {
+        self.`addMessage`(GodotStringName(`src_message`), GodotStringName(`xlated_message`), GodotStringName(`context`))
     }
 }
 extension Translation {
-    public func `get_message`(_ `src_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`get_message`(GodotStringName(`src_message`), `context`)
+    public func `addPluralMessage`(_ `src_message`: Swift.String, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: borrowing GodotStringName = GodotStringName("")) {
+        self.`addPluralMessage`(GodotStringName(`src_message`), `xlated_messages`, `context`)
     }
-    public func `get_message`(_ `src_message`: borrowing GodotStringName, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_message`(`src_message`, GodotStringName(`context`))
+    public func `addPluralMessage`(_ `src_message`: borrowing GodotStringName, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: Swift.String) {
+        self.`addPluralMessage`(`src_message`, `xlated_messages`, GodotStringName(`context`))
     }
-    public func `get_message`(_ `src_message`: Swift.String, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_message`(GodotStringName(`src_message`), GodotStringName(`context`))
-    }
-}
-extension Translation {
-    public func `get_plural_message`(_ `src_message`: Swift.String, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`get_plural_message`(GodotStringName(`src_message`), `src_plural_message`, `n`, `context`)
-    }
-    public func `get_plural_message`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`get_plural_message`(`src_message`, GodotStringName(`src_plural_message`), `n`, `context`)
-    }
-    public func `get_plural_message`(_ `src_message`: Swift.String, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`get_plural_message`(GodotStringName(`src_message`), GodotStringName(`src_plural_message`), `n`, `context`)
-    }
-    public func `get_plural_message`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_plural_message`(`src_message`, `src_plural_message`, `n`, GodotStringName(`context`))
-    }
-    public func `get_plural_message`(_ `src_message`: Swift.String, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_plural_message`(GodotStringName(`src_message`), `src_plural_message`, `n`, GodotStringName(`context`))
-    }
-    public func `get_plural_message`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_plural_message`(`src_message`, GodotStringName(`src_plural_message`), `n`, GodotStringName(`context`))
-    }
-    public func `get_plural_message`(_ `src_message`: Swift.String, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`get_plural_message`(GodotStringName(`src_message`), GodotStringName(`src_plural_message`), `n`, GodotStringName(`context`))
+    public func `addPluralMessage`(_ `src_message`: Swift.String, _ `xlated_messages`: borrowing GodotPackedStringArray, _ `context`: Swift.String) {
+        self.`addPluralMessage`(GodotStringName(`src_message`), `xlated_messages`, GodotStringName(`context`))
     }
 }
 extension Translation {
-    public func `erase_message`(_ `src_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
-        self.`erase_message`(GodotStringName(`src_message`), `context`)
+    public func `getMessage`(_ `src_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`getMessage`(GodotStringName(`src_message`), `context`)
     }
-    public func `erase_message`(_ `src_message`: borrowing GodotStringName, _ `context`: Swift.String) {
-        self.`erase_message`(`src_message`, GodotStringName(`context`))
+    public func `getMessage`(_ `src_message`: borrowing GodotStringName, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getMessage`(`src_message`, GodotStringName(`context`))
     }
-    public func `erase_message`(_ `src_message`: Swift.String, _ `context`: Swift.String) {
-        self.`erase_message`(GodotStringName(`src_message`), GodotStringName(`context`))
+    public func `getMessage`(_ `src_message`: Swift.String, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getMessage`(GodotStringName(`src_message`), GodotStringName(`context`))
+    }
+}
+extension Translation {
+    public func `getPluralMessage`(_ `src_message`: Swift.String, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`getPluralMessage`(GodotStringName(`src_message`), `src_plural_message`, `n`, `context`)
+    }
+    public func `getPluralMessage`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`getPluralMessage`(`src_message`, GodotStringName(`src_plural_message`), `n`, `context`)
+    }
+    public func `getPluralMessage`(_ `src_message`: Swift.String, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`getPluralMessage`(GodotStringName(`src_message`), GodotStringName(`src_plural_message`), `n`, `context`)
+    }
+    public func `getPluralMessage`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getPluralMessage`(`src_message`, `src_plural_message`, `n`, GodotStringName(`context`))
+    }
+    public func `getPluralMessage`(_ `src_message`: Swift.String, _ `src_plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getPluralMessage`(GodotStringName(`src_message`), `src_plural_message`, `n`, GodotStringName(`context`))
+    }
+    public func `getPluralMessage`(_ `src_message`: borrowing GodotStringName, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getPluralMessage`(`src_message`, GodotStringName(`src_plural_message`), `n`, GodotStringName(`context`))
+    }
+    public func `getPluralMessage`(_ `src_message`: Swift.String, _ `src_plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`getPluralMessage`(GodotStringName(`src_message`), GodotStringName(`src_plural_message`), `n`, GodotStringName(`context`))
+    }
+}
+extension Translation {
+    public func `eraseMessage`(_ `src_message`: Swift.String, _ `context`: borrowing GodotStringName = GodotStringName("")) {
+        self.`eraseMessage`(GodotStringName(`src_message`), `context`)
+    }
+    public func `eraseMessage`(_ `src_message`: borrowing GodotStringName, _ `context`: Swift.String) {
+        self.`eraseMessage`(`src_message`, GodotStringName(`context`))
+    }
+    public func `eraseMessage`(_ `src_message`: Swift.String, _ `context`: Swift.String) {
+        self.`eraseMessage`(GodotStringName(`src_message`), GodotStringName(`context`))
     }
 }
 extension TranslationDomain {
@@ -3708,26 +3708,26 @@ extension TranslationDomain {
     }
 }
 extension TranslationDomain {
-    public func `translate_plural`(_ `message`: Swift.String, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), `message_plural`, `n`, `context`)
+    public func `translatePlural`(_ `message`: Swift.String, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), `message_plural`, `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(`message`, GodotStringName(`message_plural`), `n`, `context`)
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(`message`, GodotStringName(`message_plural`), `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), GodotStringName(`message_plural`), `n`, `context`)
+    public func `translatePlural`(_ `message`: Swift.String, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), GodotStringName(`message_plural`), `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(`message`, `message_plural`, `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(`message`, `message_plural`, `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), `message_plural`, `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: Swift.String, _ `message_plural`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), `message_plural`, `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(`message`, GodotStringName(`message_plural`), `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(`message`, GodotStringName(`message_plural`), `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), GodotStringName(`message_plural`), `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: Swift.String, _ `message_plural`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), GodotStringName(`message_plural`), `n`, GodotStringName(`context`))
     }
 }
 extension TranslationDomain {
@@ -3747,41 +3747,41 @@ extension TranslationServer {
     }
 }
 extension TranslationServer {
-    public func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), `plural_message`, `n`, `context`)
+    public func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), `plural_message`, `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(`message`, GodotStringName(`plural_message`), `n`, `context`)
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(`message`, GodotStringName(`plural_message`), `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
+    public func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(`message`, `plural_message`, `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(`message`, `plural_message`, `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
+    public func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
-    public func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return self.`translate_plural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
-    }
-}
-extension TranslationServer {
-    public func `has_domain`(_ `domain`: Swift.String) -> Bool {
-        return self.`has_domain`(GodotStringName(`domain`))
+    public func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return self.`translatePlural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
 }
 extension TranslationServer {
-    public func `get_or_add_domain`(_ `domain`: Swift.String) -> TranslationDomain? {
-        return self.`get_or_add_domain`(GodotStringName(`domain`))
+    public func `hasDomain`(_ `domain`: Swift.String) -> Bool {
+        return self.`hasDomain`(GodotStringName(`domain`))
     }
 }
 extension TranslationServer {
-    public func `remove_domain`(_ `domain`: Swift.String) {
-        self.`remove_domain`(GodotStringName(`domain`))
+    public func `getOrAddDomain`(_ `domain`: Swift.String) -> TranslationDomain? {
+        return self.`getOrAddDomain`(GodotStringName(`domain`))
+    }
+}
+extension TranslationServer {
+    public func `removeDomain`(_ `domain`: Swift.String) {
+        self.`removeDomain`(GodotStringName(`domain`))
     }
 }
 extension TranslationServer {
@@ -3790,489 +3790,489 @@ extension TranslationServer {
     }
 }
 extension TreeItem {
-    public func `set_custom_draw`(_ `column`: Int64, _ `object_value`: Object?, _ `callback`: Swift.String) {
-        self.`set_custom_draw`(`column`, `object_value`, GodotStringName(`callback`))
+    public func `setCustomDraw`(_ `column`: Int64, _ `object_value`: Object?, _ `callback`: Swift.String) {
+        self.`setCustomDraw`(`column`, `object_value`, GodotStringName(`callback`))
     }
 }
 extension TreeItem {
-    public func `call_recursive`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
-        try self.`call_recursive`(GodotStringName(`method`), arguments: arguments)
+    public func `callRecursive`(_ `method`: Swift.String, arguments: borrowing VariantArguments) throws {
+        try self.`callRecursive`(GodotStringName(`method`), arguments: arguments)
     }
-    public func `call_recursive`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws {
+    public func `callRecursive`<each T: GodotValue>(_ `method`: Swift.String, _ values: repeat each T) throws {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        try self.`call_recursive`(`method`, arguments: arguments)
+        try self.`callRecursive`(`method`, arguments: arguments)
     }
 }
 extension Tween {
-    public func `tween_property`(_ `object_value`: Object, _ `property`: Swift.String, _ `final_val`: borrowing GodotVariant, _ `duration`: Double) -> PropertyTweener {
-        return self.`tween_property`(`object_value`, GodotNodePath(GodotString(`property`)), `final_val`, `duration`)
+    public func `tweenProperty`(_ `object_value`: Object, _ `property`: Swift.String, _ `final_val`: borrowing GodotVariant, _ `duration`: Double) -> PropertyTweener {
+        return self.`tweenProperty`(`object_value`, GodotNodePath(GodotString(`property`)), `final_val`, `duration`)
     }
 }
 extension TwoBoneIK3D {
-    public func `set_target_node`(_ `index`: Int64, _ `target_node`: Swift.String) {
-        self.`set_target_node`(`index`, GodotNodePath(GodotString(`target_node`)))
+    public func `setTargetNode`(_ `index`: Int64, _ `target_node`: Swift.String) {
+        self.`setTargetNode`(`index`, GodotNodePath(GodotString(`target_node`)))
     }
 }
 extension TwoBoneIK3D {
-    public func `set_pole_node`(_ `index`: Int64, _ `pole_node`: Swift.String) {
-        self.`set_pole_node`(`index`, GodotNodePath(GodotString(`pole_node`)))
+    public func `setPoleNode`(_ `index`: Int64, _ `pole_node`: Swift.String) {
+        self.`setPoleNode`(`index`, GodotNodePath(GodotString(`pole_node`)))
     }
 }
 extension UndoRedo {
-    public func `add_do_property`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`add_do_property`(`object_value`, GodotStringName(`property`), `value`)
+    public func `addDoProperty`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`addDoProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension UndoRedo {
-    public func `add_undo_property`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`add_undo_property`(`object_value`, GodotStringName(`property`), `value`)
+    public func `addUndoProperty`(_ `object_value`: Object?, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`addUndoProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension VideoStreamPlayer {
-    public func `set_bus`(_ `bus`: Swift.String) {
-        self.`set_bus`(GodotStringName(`bus`))
+    public func `setBus`(_ `bus`: Swift.String) {
+        self.`setBus`(GodotStringName(`bus`))
     }
 }
 extension ViewportTexture {
-    public func `set_viewport_path_in_scene`(_ `path`: Swift.String) {
-        self.`set_viewport_path_in_scene`(GodotNodePath(GodotString(`path`)))
+    public func `setViewportPathInScene`(_ `path`: Swift.String) {
+        self.`setViewportPathInScene`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension VirtualJoystick {
-    public func `set_action_left`(_ `action`: Swift.String) {
-        self.`set_action_left`(GodotStringName(`action`))
+    public func `setActionLeft`(_ `action`: Swift.String) {
+        self.`setActionLeft`(GodotStringName(`action`))
     }
 }
 extension VirtualJoystick {
-    public func `set_action_right`(_ `action`: Swift.String) {
-        self.`set_action_right`(GodotStringName(`action`))
+    public func `setActionRight`(_ `action`: Swift.String) {
+        self.`setActionRight`(GodotStringName(`action`))
     }
 }
 extension VirtualJoystick {
-    public func `set_action_up`(_ `action`: Swift.String) {
-        self.`set_action_up`(GodotStringName(`action`))
+    public func `setActionUp`(_ `action`: Swift.String) {
+        self.`setActionUp`(GodotStringName(`action`))
     }
 }
 extension VirtualJoystick {
-    public func `set_action_down`(_ `action`: Swift.String) {
-        self.`set_action_down`(GodotStringName(`action`))
+    public func `setActionDown`(_ `action`: Swift.String) {
+        self.`setActionDown`(GodotStringName(`action`))
     }
 }
 extension VisibleOnScreenEnabler2D {
-    public func `set_enable_node_path`(_ `path`: Swift.String) {
-        self.`set_enable_node_path`(GodotNodePath(GodotString(`path`)))
+    public func `setEnableNodePath`(_ `path`: Swift.String) {
+        self.`setEnableNodePath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension VisibleOnScreenEnabler3D {
-    public func `set_enable_node_path`(_ `path`: Swift.String) {
-        self.`set_enable_node_path`(GodotNodePath(GodotString(`path`)))
+    public func `setEnableNodePath`(_ `path`: Swift.String) {
+        self.`setEnableNodePath`(GodotNodePath(GodotString(`path`)))
     }
 }
 extension VisualShader {
-    public func `replace_node`(_ `type`: VisualShader.ValueType, _ `id`: Int64, _ `new_class`: Swift.String) {
-        self.`replace_node`(`type`, `id`, GodotStringName(`new_class`))
+    public func `replaceNode`(_ `type`: VisualShader.ValueType, _ `id`: Int64, _ `new_class`: Swift.String) {
+        self.`replaceNode`(`type`, `id`, GodotStringName(`new_class`))
     }
 }
 extension VisualShaderGroup {
-    public func `replace_node`(_ `id`: Int64, _ `new_class`: Swift.String) {
-        self.`replace_node`(`id`, GodotStringName(`new_class`))
+    public func `replaceNode`(_ `id`: Int64, _ `new_class`: Swift.String) {
+        self.`replaceNode`(`id`, GodotStringName(`new_class`))
     }
 }
 extension WebRTCPeerConnection {
-    public static func `set_default_extension`(_ `extension_class`: Swift.String) {
-        Self.`set_default_extension`(GodotStringName(`extension_class`))
+    public static func `setDefaultExtension`(_ `extension_class`: Swift.String) {
+        Self.`setDefaultExtension`(GodotStringName(`extension_class`))
     }
 }
 extension Window {
-    public func `set_theme_type_variation`(_ `theme_type`: Swift.String) {
-        self.`set_theme_type_variation`(GodotStringName(`theme_type`))
+    public func `setThemeTypeVariation`(_ `theme_type`: Swift.String) {
+        self.`setThemeTypeVariation`(GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `add_theme_icon_override`(_ `name`: Swift.String, _ `texture`: Texture2D?) {
-        self.`add_theme_icon_override`(GodotStringName(`name`), `texture`)
+    public func `addThemeIconOverride`(_ `name`: Swift.String, _ `texture`: Texture2D?) {
+        self.`addThemeIconOverride`(GodotStringName(`name`), `texture`)
     }
 }
 extension Window {
-    public func `add_theme_stylebox_override`(_ `name`: Swift.String, _ `stylebox`: StyleBox?) {
-        self.`add_theme_stylebox_override`(GodotStringName(`name`), `stylebox`)
+    public func `addThemeStyleboxOverride`(_ `name`: Swift.String, _ `stylebox`: StyleBox?) {
+        self.`addThemeStyleboxOverride`(GodotStringName(`name`), `stylebox`)
     }
 }
 extension Window {
-    public func `add_theme_font_override`(_ `name`: Swift.String, _ `font`: Font?) {
-        self.`add_theme_font_override`(GodotStringName(`name`), `font`)
+    public func `addThemeFontOverride`(_ `name`: Swift.String, _ `font`: Font?) {
+        self.`addThemeFontOverride`(GodotStringName(`name`), `font`)
     }
 }
 extension Window {
-    public func `add_theme_font_size_override`(_ `name`: Swift.String, _ `font_size`: Int64) {
-        self.`add_theme_font_size_override`(GodotStringName(`name`), `font_size`)
+    public func `addThemeFontSizeOverride`(_ `name`: Swift.String, _ `font_size`: Int64) {
+        self.`addThemeFontSizeOverride`(GodotStringName(`name`), `font_size`)
     }
 }
 extension Window {
-    public func `add_theme_color_override`(_ `name`: Swift.String, _ `color`: Color) {
-        self.`add_theme_color_override`(GodotStringName(`name`), `color`)
+    public func `addThemeColorOverride`(_ `name`: Swift.String, _ `color`: Color) {
+        self.`addThemeColorOverride`(GodotStringName(`name`), `color`)
     }
 }
 extension Window {
-    public func `add_theme_constant_override`(_ `name`: Swift.String, _ `constant`: Int64) {
-        self.`add_theme_constant_override`(GodotStringName(`name`), `constant`)
+    public func `addThemeConstantOverride`(_ `name`: Swift.String, _ `constant`: Int64) {
+        self.`addThemeConstantOverride`(GodotStringName(`name`), `constant`)
     }
 }
 extension Window {
-    public func `add_theme_sound_override`(_ `name`: Swift.String, _ `sound`: AudioStream?) {
-        self.`add_theme_sound_override`(GodotStringName(`name`), `sound`)
+    public func `addThemeSoundOverride`(_ `name`: Swift.String, _ `sound`: AudioStream?) {
+        self.`addThemeSoundOverride`(GodotStringName(`name`), `sound`)
     }
 }
 extension Window {
-    public func `remove_theme_icon_override`(_ `name`: Swift.String) {
-        self.`remove_theme_icon_override`(GodotStringName(`name`))
+    public func `removeThemeIconOverride`(_ `name`: Swift.String) {
+        self.`removeThemeIconOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_stylebox_override`(_ `name`: Swift.String) {
-        self.`remove_theme_stylebox_override`(GodotStringName(`name`))
+    public func `removeThemeStyleboxOverride`(_ `name`: Swift.String) {
+        self.`removeThemeStyleboxOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_font_override`(_ `name`: Swift.String) {
-        self.`remove_theme_font_override`(GodotStringName(`name`))
+    public func `removeThemeFontOverride`(_ `name`: Swift.String) {
+        self.`removeThemeFontOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_font_size_override`(_ `name`: Swift.String) {
-        self.`remove_theme_font_size_override`(GodotStringName(`name`))
+    public func `removeThemeFontSizeOverride`(_ `name`: Swift.String) {
+        self.`removeThemeFontSizeOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_color_override`(_ `name`: Swift.String) {
-        self.`remove_theme_color_override`(GodotStringName(`name`))
+    public func `removeThemeColorOverride`(_ `name`: Swift.String) {
+        self.`removeThemeColorOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_constant_override`(_ `name`: Swift.String) {
-        self.`remove_theme_constant_override`(GodotStringName(`name`))
+    public func `removeThemeConstantOverride`(_ `name`: Swift.String) {
+        self.`removeThemeConstantOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `remove_theme_sound_override`(_ `name`: Swift.String) {
-        self.`remove_theme_sound_override`(GodotStringName(`name`))
+    public func `removeThemeSoundOverride`(_ `name`: Swift.String) {
+        self.`removeThemeSoundOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `get_theme_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
-        return self.`get_theme_icon`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Texture2D? {
+        return self.`getThemeIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_theme_icon`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getThemeIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
-        return self.`get_theme_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Window {
-    public func `get_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
-        return self.`get_theme_stylebox`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_theme_stylebox`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
-        return self.`get_theme_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Texture2D? {
+        return self.`getThemeIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `get_theme_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
-        return self.`get_theme_font`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> StyleBox? {
+        return self.`getThemeStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_theme_font`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getThemeStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
-        return self.`get_theme_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Window {
-    public func `get_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
-        return self.`get_theme_font_size`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_font_size`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> StyleBox? {
+        return self.`getThemeStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `get_theme_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
-        return self.`get_theme_color`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Font? {
+        return self.`getThemeFont`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_theme_color`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getThemeFont`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
-        return self.`get_theme_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Window {
-    public func `get_theme_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
-        return self.`get_theme_constant`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `get_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_constant`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `get_theme_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
-        return self.`get_theme_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `getThemeFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Font? {
+        return self.`getThemeFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `get_theme_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
-        return self.`get_theme_sound`(GodotStringName(`name`), `theme_type`)
+    public func `getThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+        return self.`getThemeFontSize`(GodotStringName(`name`), `theme_type`)
     }
-    public func `get_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_theme_sound`(`name`, GodotStringName(`theme_type`))
+    public func `getThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeFontSize`(`name`, GodotStringName(`theme_type`))
     }
-    public func `get_theme_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
-        return self.`get_theme_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Window {
-    public func `has_theme_icon_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_icon_override`(GodotStringName(`name`))
+    public func `getThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `has_theme_stylebox_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox_override`(GodotStringName(`name`))
+    public func `getThemeColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Color {
+        return self.`getThemeColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Color {
+        return self.`getThemeColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Color {
+        return self.`getThemeColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `has_theme_font_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_font_override`(GodotStringName(`name`))
+    public func `getThemeConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Int64 {
+        return self.`getThemeConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Int64 {
+        return self.`getThemeConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `has_theme_font_size_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_font_size_override`(GodotStringName(`name`))
+    public func `getThemeSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> AudioStream? {
+        return self.`getThemeSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `getThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getThemeSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `getThemeSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> AudioStream? {
+        return self.`getThemeSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `has_theme_color_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_color_override`(GodotStringName(`name`))
+    public func `hasThemeIconOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeIconOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_constant_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_constant_override`(GodotStringName(`name`))
+    public func `hasThemeStyleboxOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeStyleboxOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_sound_override`(_ `name`: Swift.String) -> Bool {
-        return self.`has_theme_sound_override`(GodotStringName(`name`))
+    public func `hasThemeFontOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeFontOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_icon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_icon`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_icon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_icon`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_icon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_icon`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeFontSizeOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeFontSizeOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_stylebox`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_stylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_stylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_stylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeColorOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeColorOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_font`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_font`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_font`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_font`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeConstantOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeConstantOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_font_size`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_font_size`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font_size`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_font_size`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_font_size`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeSoundOverride`(_ `name`: Swift.String) -> Bool {
+        return self.`hasThemeSoundOverride`(GodotStringName(`name`))
     }
 }
 extension Window {
-    public func `has_theme_color`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_color`(GodotStringName(`name`), `theme_type`)
+    public func `hasThemeIcon`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeIcon`(GodotStringName(`name`), `theme_type`)
     }
-    public func `has_theme_color`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_color`(`name`, GodotStringName(`theme_type`))
+    public func `hasThemeIcon`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeIcon`(`name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_color`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_color`(GodotStringName(`name`), GodotStringName(`theme_type`))
-    }
-}
-extension Window {
-    public func `has_theme_constant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_constant`(GodotStringName(`name`), `theme_type`)
-    }
-    public func `has_theme_constant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_constant`(`name`, GodotStringName(`theme_type`))
-    }
-    public func `has_theme_constant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_constant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeIcon`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeIcon`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension Window {
-    public func `has_theme_sound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
-        return self.`has_theme_sound`(GodotStringName(`name`), `theme_type`)
+    public func `hasThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeStylebox`(GodotStringName(`name`), `theme_type`)
     }
-    public func `has_theme_sound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_sound`(`name`, GodotStringName(`theme_type`))
+    public func `hasThemeStylebox`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeStylebox`(`name`, GodotStringName(`theme_type`))
     }
-    public func `has_theme_sound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
-        return self.`has_theme_sound`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    public func `hasThemeStylebox`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeStylebox`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Window {
+    public func `hasThemeFont`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeFont`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeFont`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFont`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeFont`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFont`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Window {
+    public func `hasThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeFontSize`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeFontSize`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFontSize`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeFontSize`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeFontSize`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Window {
+    public func `hasThemeColor`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeColor`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeColor`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeColor`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeColor`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeColor`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Window {
+    public func `hasThemeConstant`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeConstant`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeConstant`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeConstant`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeConstant`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeConstant`(GodotStringName(`name`), GodotStringName(`theme_type`))
+    }
+}
+extension Window {
+    public func `hasThemeSound`(_ `name`: Swift.String, _ `theme_type`: borrowing GodotStringName = GodotStringName("")) -> Bool {
+        return self.`hasThemeSound`(GodotStringName(`name`), `theme_type`)
+    }
+    public func `hasThemeSound`(_ `name`: borrowing GodotStringName, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeSound`(`name`, GodotStringName(`theme_type`))
+    }
+    public func `hasThemeSound`(_ `name`: Swift.String, _ `theme_type`: Swift.String) -> Bool {
+        return self.`hasThemeSound`(GodotStringName(`name`), GodotStringName(`theme_type`))
     }
 }
 extension XRBodyModifier3D {
-    public func `set_body_tracker`(_ `tracker_name`: Swift.String) {
-        self.`set_body_tracker`(GodotStringName(`tracker_name`))
+    public func `setBodyTracker`(_ `tracker_name`: Swift.String) {
+        self.`setBodyTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRCamera3D {
-    public func `set_tracker`(_ `tracker_name`: Swift.String) {
-        self.`set_tracker`(GodotStringName(`tracker_name`))
+    public func `setTracker`(_ `tracker_name`: Swift.String) {
+        self.`setTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRController3D {
-    public func `is_button_pressed`(_ `name`: Swift.String) -> Bool {
-        return self.`is_button_pressed`(GodotStringName(`name`))
+    public func `isButtonPressed`(_ `name`: Swift.String) -> Bool {
+        return self.`isButtonPressed`(GodotStringName(`name`))
     }
 }
 extension XRController3D {
-    public func `get_input`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_input`(GodotStringName(`name`))
+    public func `getInput`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getInput`(GodotStringName(`name`))
     }
 }
 extension XRController3D {
-    public func `get_float`(_ `name`: Swift.String) -> Double {
-        return self.`get_float`(GodotStringName(`name`))
+    public func `getFloat`(_ `name`: Swift.String) -> Double {
+        return self.`getFloat`(GodotStringName(`name`))
     }
 }
 extension XRController3D {
-    public func `get_vector2`(_ `name`: Swift.String) -> Vector2 {
-        return self.`get_vector2`(GodotStringName(`name`))
+    public func `getVector2`(_ `name`: Swift.String) -> Vector2 {
+        return self.`getVector2`(GodotStringName(`name`))
     }
 }
 extension XRFaceModifier3D {
-    public func `set_face_tracker`(_ `tracker_name`: Swift.String) {
-        self.`set_face_tracker`(GodotStringName(`tracker_name`))
+    public func `setFaceTracker`(_ `tracker_name`: Swift.String) {
+        self.`setFaceTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRFaceModifier3D {
-    public func `set_target`(_ `target`: Swift.String) {
-        self.`set_target`(GodotNodePath(GodotString(`target`)))
+    public func `setTarget`(_ `target`: Swift.String) {
+        self.`setTarget`(GodotNodePath(GodotString(`target`)))
     }
 }
 extension XRHandModifier3D {
-    public func `set_hand_tracker`(_ `tracker_name`: Swift.String) {
-        self.`set_hand_tracker`(GodotStringName(`tracker_name`))
+    public func `setHandTracker`(_ `tracker_name`: Swift.String) {
+        self.`setHandTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRInterface {
-    public func `trigger_haptic_pulse`(_ `action_name`: borrowing GodotString, _ `tracker_name`: Swift.String, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
-        self.`trigger_haptic_pulse`(`action_name`, GodotStringName(`tracker_name`), `frequency`, `amplitude`, `duration_sec`, `delay_sec`)
+    public func `triggerHapticPulse`(_ `action_name`: borrowing GodotString, _ `tracker_name`: Swift.String, _ `frequency`: Double, _ `amplitude`: Double, _ `duration_sec`: Double, _ `delay_sec`: Double) {
+        self.`triggerHapticPulse`(`action_name`, GodotStringName(`tracker_name`), `frequency`, `amplitude`, `duration_sec`, `delay_sec`)
     }
 }
 extension XRInterface {
-    public func `get_camera_projections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
-        return self.`get_camera_projections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
+    public func `getCameraProjections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
+        return self.`getCameraProjections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
     }
 }
 extension XRInterface {
-    public func `get_camera_offsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
-        return self.`get_camera_offsets`(GodotStringName(`tracker_name`))
+    public func `getCameraOffsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
+        return self.`getCameraOffsets`(GodotStringName(`tracker_name`))
     }
 }
 extension XRNode3D {
-    public func `set_tracker`(_ `tracker_name`: Swift.String) {
-        self.`set_tracker`(GodotStringName(`tracker_name`))
+    public func `setTracker`(_ `tracker_name`: Swift.String) {
+        self.`setTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRNode3D {
-    public func `set_pose_name`(_ `pose`: Swift.String) {
-        self.`set_pose_name`(GodotStringName(`pose`))
+    public func `setPoseName`(_ `pose`: Swift.String) {
+        self.`setPoseName`(GodotStringName(`pose`))
     }
 }
 extension XRPose {
-    public func `set_name`(_ `name`: Swift.String) {
-        self.`set_name`(GodotStringName(`name`))
+    public func `setName`(_ `name`: Swift.String) {
+        self.`setName`(GodotStringName(`name`))
     }
 }
 extension XRPositionalTracker {
-    public func `has_pose`(_ `name`: Swift.String) -> Bool {
-        return self.`has_pose`(GodotStringName(`name`))
+    public func `hasPose`(_ `name`: Swift.String) -> Bool {
+        return self.`hasPose`(GodotStringName(`name`))
     }
 }
 extension XRPositionalTracker {
-    public func `get_pose`(_ `name`: Swift.String) -> XRPose? {
-        return self.`get_pose`(GodotStringName(`name`))
+    public func `getPose`(_ `name`: Swift.String) -> XRPose? {
+        return self.`getPose`(GodotStringName(`name`))
     }
 }
 extension XRPositionalTracker {
-    public func `invalidate_pose`(_ `name`: Swift.String) {
-        self.`invalidate_pose`(GodotStringName(`name`))
+    public func `invalidatePose`(_ `name`: Swift.String) {
+        self.`invalidatePose`(GodotStringName(`name`))
     }
 }
 extension XRPositionalTracker {
-    public func `set_pose`(_ `name`: Swift.String, _ `transform`: Transform3D, _ `linear_velocity`: Vector3, _ `angular_velocity`: Vector3, _ `tracking_confidence`: XRPose.TrackingConfidence) {
-        self.`set_pose`(GodotStringName(`name`), `transform`, `linear_velocity`, `angular_velocity`, `tracking_confidence`)
+    public func `setPose`(_ `name`: Swift.String, _ `transform`: Transform3D, _ `linear_velocity`: Vector3, _ `angular_velocity`: Vector3, _ `tracking_confidence`: XRPose.TrackingConfidence) {
+        self.`setPose`(GodotStringName(`name`), `transform`, `linear_velocity`, `angular_velocity`, `tracking_confidence`)
     }
 }
 extension XRPositionalTracker {
-    public func `get_input`(_ `name`: Swift.String) -> GodotVariant {
-        return self.`get_input`(GodotStringName(`name`))
+    public func `getInput`(_ `name`: Swift.String) -> GodotVariant {
+        return self.`getInput`(GodotStringName(`name`))
     }
 }
 extension XRPositionalTracker {
-    public func `set_input`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        self.`set_input`(GodotStringName(`name`), `value`)
+    public func `setInput`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        self.`setInput`(GodotStringName(`name`), `value`)
     }
 }
 extension XRServer {
-    public func `get_tracker`(_ `tracker_name`: Swift.String) -> XRTracker? {
-        return self.`get_tracker`(GodotStringName(`tracker_name`))
+    public func `getTracker`(_ `tracker_name`: Swift.String) -> XRTracker? {
+        return self.`getTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRServer {
-    public func `get_camera_projections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
-        return self.`get_camera_projections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
+    public func `getCameraProjections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
+        return self.`getCameraProjections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
     }
 }
 extension XRServer {
-    public func `get_camera_offsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
-        return self.`get_camera_offsets`(GodotStringName(`tracker_name`))
+    public func `getCameraOffsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
+        return self.`getCameraOffsets`(GodotStringName(`tracker_name`))
     }
 }
 extension XRTracker {
-    public func `set_tracker_name`(_ `name`: Swift.String) {
-        self.`set_tracker_name`(GodotStringName(`name`))
+    public func `setTrackerName`(_ `name`: Swift.String) {
+        self.`setTrackerName`(GodotStringName(`name`))
     }
 }
 extension GodotNodePath {
@@ -4310,84 +4310,84 @@ extension GodotArray {
     }
 }
 extension Performance {
-    public static func `add_custom_monitor`(_ `id`: Swift.String, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
-        Self.`add_custom_monitor`(GodotStringName(`id`), `callable`, `arguments_value`, `type`)
+    public static func `addCustomMonitor`(_ `id`: Swift.String, _ `callable`: borrowing GodotCallable, _ `arguments_value`: borrowing GodotArray = GodotArray(), _ `type`: Performance.MonitorType = Performance.MonitorType(rawValue: 0)) {
+        Self.`addCustomMonitor`(GodotStringName(`id`), `callable`, `arguments_value`, `type`)
     }
 }
 extension Performance {
-    public static func `remove_custom_monitor`(_ `id`: Swift.String) {
-        Self.`remove_custom_monitor`(GodotStringName(`id`))
+    public static func `removeCustomMonitor`(_ `id`: Swift.String) {
+        Self.`removeCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension Performance {
-    public static func `has_custom_monitor`(_ `id`: Swift.String) -> Bool {
-        return Self.`has_custom_monitor`(GodotStringName(`id`))
+    public static func `hasCustomMonitor`(_ `id`: Swift.String) -> Bool {
+        return Self.`hasCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension Performance {
-    public static func `get_custom_monitor`(_ `id`: Swift.String) -> GodotVariant {
-        return Self.`get_custom_monitor`(GodotStringName(`id`))
+    public static func `getCustomMonitor`(_ `id`: Swift.String) -> GodotVariant {
+        return Self.`getCustomMonitor`(GodotStringName(`id`))
     }
 }
 extension Engine {
-    public static func `has_singleton`(_ `name`: Swift.String) -> Bool {
-        return Self.`has_singleton`(GodotStringName(`name`))
+    public static func `hasSingleton`(_ `name`: Swift.String) -> Bool {
+        return Self.`hasSingleton`(GodotStringName(`name`))
     }
 }
 extension Engine {
-    public static func `get_singleton`(_ `name`: Swift.String) -> Object? {
-        return Self.`get_singleton`(GodotStringName(`name`))
+    public static func `getSingleton`(_ `name`: Swift.String) -> Object? {
+        return Self.`getSingleton`(GodotStringName(`name`))
     }
 }
 extension Engine {
-    public static func `register_singleton`(_ `name`: Swift.String, _ `instance`: Object) {
-        Self.`register_singleton`(GodotStringName(`name`), `instance`)
+    public static func `registerSingleton`(_ `name`: Swift.String, _ `instance`: Object) {
+        Self.`registerSingleton`(GodotStringName(`name`), `instance`)
     }
 }
 extension Engine {
-    public static func `unregister_singleton`(_ `name`: Swift.String) {
-        Self.`unregister_singleton`(GodotStringName(`name`))
+    public static func `unregisterSingleton`(_ `name`: Swift.String) {
+        Self.`unregisterSingleton`(GodotStringName(`name`))
     }
 }
 extension ProjectSettings {
-    public static func `get_setting_with_override`(_ `name`: Swift.String) -> GodotVariant {
-        return Self.`get_setting_with_override`(GodotStringName(`name`))
+    public static func `getSettingWithOverride`(_ `name`: Swift.String) -> GodotVariant {
+        return Self.`getSettingWithOverride`(GodotStringName(`name`))
     }
 }
 extension ProjectSettings {
-    public static func `get_setting_with_override_and_custom_features`(_ `name`: Swift.String, _ `features`: borrowing GodotPackedStringArray) -> GodotVariant {
-        return Self.`get_setting_with_override_and_custom_features`(GodotStringName(`name`), `features`)
+    public static func `getSettingWithOverrideAndCustomFeatures`(_ `name`: Swift.String, _ `features`: borrowing GodotPackedStringArray) -> GodotVariant {
+        return Self.`getSettingWithOverrideAndCustomFeatures`(GodotStringName(`name`), `features`)
     }
 }
 extension ClassDB {
-    public static func `get_inheriters_from_class`(_ `class`: Swift.String) -> GodotPackedStringArray {
-        return Self.`get_inheriters_from_class`(GodotStringName(`class`))
+    public static func `getInheritersFromClass`(_ `class`: Swift.String) -> GodotPackedStringArray {
+        return Self.`getInheritersFromClass`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public static func `get_parent_class`(_ `class`: Swift.String) -> GodotStringName {
-        return Self.`get_parent_class`(GodotStringName(`class`))
+    public static func `getParentClass`(_ `class`: Swift.String) -> GodotStringName {
+        return Self.`getParentClass`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public static func `class_exists`(_ `class`: Swift.String) -> Bool {
-        return Self.`class_exists`(GodotStringName(`class`))
+    public static func `classExists`(_ `class`: Swift.String) -> Bool {
+        return Self.`classExists`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public static func `is_parent_class`(_ `class`: Swift.String, _ `inherits`: borrowing GodotStringName) -> Bool {
-        return Self.`is_parent_class`(GodotStringName(`class`), `inherits`)
+    public static func `isParentClass`(_ `class`: Swift.String, _ `inherits`: borrowing GodotStringName) -> Bool {
+        return Self.`isParentClass`(GodotStringName(`class`), `inherits`)
     }
-    public static func `is_parent_class`(_ `class`: borrowing GodotStringName, _ `inherits`: Swift.String) -> Bool {
-        return Self.`is_parent_class`(`class`, GodotStringName(`inherits`))
+    public static func `isParentClass`(_ `class`: borrowing GodotStringName, _ `inherits`: Swift.String) -> Bool {
+        return Self.`isParentClass`(`class`, GodotStringName(`inherits`))
     }
-    public static func `is_parent_class`(_ `class`: Swift.String, _ `inherits`: Swift.String) -> Bool {
-        return Self.`is_parent_class`(GodotStringName(`class`), GodotStringName(`inherits`))
+    public static func `isParentClass`(_ `class`: Swift.String, _ `inherits`: Swift.String) -> Bool {
+        return Self.`isParentClass`(GodotStringName(`class`), GodotStringName(`inherits`))
     }
 }
 extension ClassDB {
-    public static func `can_instantiate`(_ `class`: Swift.String) -> Bool {
-        return Self.`can_instantiate`(GodotStringName(`class`))
+    public static func `canInstantiate`(_ `class`: Swift.String) -> Bool {
+        return Self.`canInstantiate`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
@@ -4396,228 +4396,228 @@ extension ClassDB {
     }
 }
 extension ClassDB {
-    public static func `class_get_api_type`(_ `class`: Swift.String) -> ClassDB.APIType {
-        return Self.`class_get_api_type`(GodotStringName(`class`))
+    public static func `classGetApiType`(_ `class`: Swift.String) -> ClassDB.APIType {
+        return Self.`classGetApiType`(GodotStringName(`class`))
     }
 }
 extension ClassDB {
-    public static func `class_has_signal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> Bool {
-        return Self.`class_has_signal`(GodotStringName(`class`), `signal`)
+    public static func `classHasSignal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> Bool {
+        return Self.`classHasSignal`(GodotStringName(`class`), `signal`)
     }
-    public static func `class_has_signal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> Bool {
-        return Self.`class_has_signal`(`class`, GodotStringName(`signal`))
+    public static func `classHasSignal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> Bool {
+        return Self.`classHasSignal`(`class`, GodotStringName(`signal`))
     }
-    public static func `class_has_signal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> Bool {
-        return Self.`class_has_signal`(GodotStringName(`class`), GodotStringName(`signal`))
-    }
-}
-extension ClassDB {
-    public static func `class_get_signal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> GodotDictionary {
-        return Self.`class_get_signal`(GodotStringName(`class`), `signal`)
-    }
-    public static func `class_get_signal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> GodotDictionary {
-        return Self.`class_get_signal`(`class`, GodotStringName(`signal`))
-    }
-    public static func `class_get_signal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> GodotDictionary {
-        return Self.`class_get_signal`(GodotStringName(`class`), GodotStringName(`signal`))
+    public static func `classHasSignal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> Bool {
+        return Self.`classHasSignal`(GodotStringName(`class`), GodotStringName(`signal`))
     }
 }
 extension ClassDB {
-    public static func `class_get_signal_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return Self.`class_get_signal_list`(GodotStringName(`class`), `no_inheritance`)
+    public static func `classGetSignal`(_ `class`: Swift.String, _ `signal`: borrowing GodotStringName) -> GodotDictionary {
+        return Self.`classGetSignal`(GodotStringName(`class`), `signal`)
+    }
+    public static func `classGetSignal`(_ `class`: borrowing GodotStringName, _ `signal`: Swift.String) -> GodotDictionary {
+        return Self.`classGetSignal`(`class`, GodotStringName(`signal`))
+    }
+    public static func `classGetSignal`(_ `class`: Swift.String, _ `signal`: Swift.String) -> GodotDictionary {
+        return Self.`classGetSignal`(GodotStringName(`class`), GodotStringName(`signal`))
     }
 }
 extension ClassDB {
-    public static func `class_get_property_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return Self.`class_get_property_list`(GodotStringName(`class`), `no_inheritance`)
+    public static func `classGetSignalList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return Self.`classGetSignalList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `class_get_property_getter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
-        return Self.`class_get_property_getter`(GodotStringName(`class`), `property`)
-    }
-    public static func `class_get_property_getter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
-        return Self.`class_get_property_getter`(`class`, GodotStringName(`property`))
-    }
-    public static func `class_get_property_getter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
-        return Self.`class_get_property_getter`(GodotStringName(`class`), GodotStringName(`property`))
+    public static func `classGetPropertyList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return Self.`classGetPropertyList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `class_get_property_setter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
-        return Self.`class_get_property_setter`(GodotStringName(`class`), `property`)
+    public static func `classGetPropertyGetter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
+        return Self.`classGetPropertyGetter`(GodotStringName(`class`), `property`)
     }
-    public static func `class_get_property_setter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
-        return Self.`class_get_property_setter`(`class`, GodotStringName(`property`))
+    public static func `classGetPropertyGetter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
+        return Self.`classGetPropertyGetter`(`class`, GodotStringName(`property`))
     }
-    public static func `class_get_property_setter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
-        return Self.`class_get_property_setter`(GodotStringName(`class`), GodotStringName(`property`))
-    }
-}
-extension ClassDB {
-    public static func `class_get_property`(_ `object_value`: Object, _ `property`: Swift.String) -> GodotVariant {
-        return Self.`class_get_property`(`object_value`, GodotStringName(`property`))
+    public static func `classGetPropertyGetter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
+        return Self.`classGetPropertyGetter`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public static func `class_set_property`(_ `object_value`: Object, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) -> Godot.Error {
-        return Self.`class_set_property`(`object_value`, GodotStringName(`property`), `value`)
+    public static func `classGetPropertySetter`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotStringName {
+        return Self.`classGetPropertySetter`(GodotStringName(`class`), `property`)
+    }
+    public static func `classGetPropertySetter`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotStringName {
+        return Self.`classGetPropertySetter`(`class`, GodotStringName(`property`))
+    }
+    public static func `classGetPropertySetter`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotStringName {
+        return Self.`classGetPropertySetter`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public static func `class_get_property_default_value`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotVariant {
-        return Self.`class_get_property_default_value`(GodotStringName(`class`), `property`)
-    }
-    public static func `class_get_property_default_value`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotVariant {
-        return Self.`class_get_property_default_value`(`class`, GodotStringName(`property`))
-    }
-    public static func `class_get_property_default_value`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotVariant {
-        return Self.`class_get_property_default_value`(GodotStringName(`class`), GodotStringName(`property`))
+    public static func `classGetProperty`(_ `object_value`: Object, _ `property`: Swift.String) -> GodotVariant {
+        return Self.`classGetProperty`(`object_value`, GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public static func `class_has_method`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_method`(GodotStringName(`class`), `method`, `no_inheritance`)
-    }
-    public static func `class_has_method`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_method`(`class`, GodotStringName(`method`), `no_inheritance`)
-    }
-    public static func `class_has_method`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_method`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    public static func `classSetProperty`(_ `object_value`: Object, _ `property`: Swift.String, _ `value`: borrowing GodotVariant) -> Godot.Error {
+        return Self.`classSetProperty`(`object_value`, GodotStringName(`property`), `value`)
     }
 }
 extension ClassDB {
-    public static func `class_get_method_argument_count`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Int64 {
-        return Self.`class_get_method_argument_count`(GodotStringName(`class`), `method`, `no_inheritance`)
+    public static func `classGetPropertyDefaultValue`(_ `class`: Swift.String, _ `property`: borrowing GodotStringName) -> GodotVariant {
+        return Self.`classGetPropertyDefaultValue`(GodotStringName(`class`), `property`)
     }
-    public static func `class_get_method_argument_count`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
-        return Self.`class_get_method_argument_count`(`class`, GodotStringName(`method`), `no_inheritance`)
+    public static func `classGetPropertyDefaultValue`(_ `class`: borrowing GodotStringName, _ `property`: Swift.String) -> GodotVariant {
+        return Self.`classGetPropertyDefaultValue`(`class`, GodotStringName(`property`))
     }
-    public static func `class_get_method_argument_count`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
-        return Self.`class_get_method_argument_count`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public static func `class_get_method_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
-        return Self.`class_get_method_list`(GodotStringName(`class`), `no_inheritance`)
+    public static func `classGetPropertyDefaultValue`(_ `class`: Swift.String, _ `property`: Swift.String) -> GodotVariant {
+        return Self.`classGetPropertyDefaultValue`(GodotStringName(`class`), GodotStringName(`property`))
     }
 }
 extension ClassDB {
-    public static func `class_call_static`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try Self.`class_call_static`(GodotStringName(`class`), `method`, arguments: arguments)
+    public static func `classHasMethod`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasMethod`(GodotStringName(`class`), `method`, `no_inheritance`)
     }
-    public static func `class_call_static`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
+    public static func `classHasMethod`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasMethod`(`class`, GodotStringName(`method`), `no_inheritance`)
+    }
+    public static func `classHasMethod`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasMethod`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public static func `classGetMethodArgumentCount`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Int64 {
+        return Self.`classGetMethodArgumentCount`(GodotStringName(`class`), `method`, `no_inheritance`)
+    }
+    public static func `classGetMethodArgumentCount`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
+        return Self.`classGetMethodArgumentCount`(`class`, GodotStringName(`method`), `no_inheritance`)
+    }
+    public static func `classGetMethodArgumentCount`(_ `class`: Swift.String, _ `method`: Swift.String, _ `no_inheritance`: Bool = false) -> Int64 {
+        return Self.`classGetMethodArgumentCount`(GodotStringName(`class`), GodotStringName(`method`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public static func `classGetMethodList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotArrayOf<GodotDictionary> {
+        return Self.`classGetMethodList`(GodotStringName(`class`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public static func `classCallStatic`(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try Self.`classCallStatic`(GodotStringName(`class`), `method`, arguments: arguments)
+    }
+    public static func `classCallStatic`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: borrowing GodotStringName, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try Self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try Self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
-    public static func `class_call_static`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try Self.`class_call_static`(`class`, GodotStringName(`method`), arguments: arguments)
+    public static func `classCallStatic`(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try Self.`classCallStatic`(`class`, GodotStringName(`method`), arguments: arguments)
     }
-    public static func `class_call_static`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public static func `classCallStatic`<each T: GodotValue>(_ `class`: borrowing GodotStringName, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try Self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try Self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
-    public static func `class_call_static`(_ `class`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
-        return try Self.`class_call_static`(GodotStringName(`class`), GodotStringName(`method`), arguments: arguments)
+    public static func `classCallStatic`(_ `class`: Swift.String, _ `method`: Swift.String, arguments: borrowing VariantArguments) throws -> GodotVariant {
+        return try Self.`classCallStatic`(GodotStringName(`class`), GodotStringName(`method`), arguments: arguments)
     }
-    public static func `class_call_static`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
+    public static func `classCallStatic`<each T: GodotValue>(_ `class`: Swift.String, _ `method`: Swift.String, _ values: repeat each T) throws -> GodotVariant {
         var count = 0
         for _ in repeat each values { count += 1 }
         var arguments = VariantArguments(capacity: count)
         for value in repeat each values { arguments.append(value) }
-        return try Self.`class_call_static`(`class`, `method`, arguments: arguments)
+        return try Self.`classCallStatic`(`class`, `method`, arguments: arguments)
     }
 }
 extension ClassDB {
-    public static func `class_get_integer_constant_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return Self.`class_get_integer_constant_list`(GodotStringName(`class`), `no_inheritance`)
+    public static func `classGetIntegerConstantList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return Self.`classGetIntegerConstantList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `class_has_integer_constant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
-        return Self.`class_has_integer_constant`(GodotStringName(`class`), `name`)
+    public static func `classHasIntegerConstant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Bool {
+        return Self.`classHasIntegerConstant`(GodotStringName(`class`), `name`)
     }
-    public static func `class_has_integer_constant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
-        return Self.`class_has_integer_constant`(`class`, GodotStringName(`name`))
+    public static func `classHasIntegerConstant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Bool {
+        return Self.`classHasIntegerConstant`(`class`, GodotStringName(`name`))
     }
-    public static func `class_has_integer_constant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Bool {
-        return Self.`class_has_integer_constant`(GodotStringName(`class`), GodotStringName(`name`))
-    }
-}
-extension ClassDB {
-    public static func `class_get_integer_constant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Int64 {
-        return Self.`class_get_integer_constant`(GodotStringName(`class`), `name`)
-    }
-    public static func `class_get_integer_constant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Int64 {
-        return Self.`class_get_integer_constant`(`class`, GodotStringName(`name`))
-    }
-    public static func `class_get_integer_constant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Int64 {
-        return Self.`class_get_integer_constant`(GodotStringName(`class`), GodotStringName(`name`))
+    public static func `classHasIntegerConstant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Bool {
+        return Self.`classHasIntegerConstant`(GodotStringName(`class`), GodotStringName(`name`))
     }
 }
 extension ClassDB {
-    public static func `class_has_enum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_enum`(GodotStringName(`class`), `name`, `no_inheritance`)
+    public static func `classGetIntegerConstant`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName) -> Int64 {
+        return Self.`classGetIntegerConstant`(GodotStringName(`class`), `name`)
     }
-    public static func `class_has_enum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_enum`(`class`, GodotStringName(`name`), `no_inheritance`)
+    public static func `classGetIntegerConstant`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String) -> Int64 {
+        return Self.`classGetIntegerConstant`(`class`, GodotStringName(`name`))
     }
-    public static func `class_has_enum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`class_has_enum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public static func `class_get_enum_list`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return Self.`class_get_enum_list`(GodotStringName(`class`), `no_inheritance`)
+    public static func `classGetIntegerConstant`(_ `class`: Swift.String, _ `name`: Swift.String) -> Int64 {
+        return Self.`classGetIntegerConstant`(GodotStringName(`class`), GodotStringName(`name`))
     }
 }
 extension ClassDB {
-    public static func `class_get_enum_constants`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return Self.`class_get_enum_constants`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    public static func `classHasEnum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasEnum`(GodotStringName(`class`), `name`, `no_inheritance`)
     }
-    public static func `class_get_enum_constants`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return Self.`class_get_enum_constants`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    public static func `classHasEnum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasEnum`(`class`, GodotStringName(`name`), `no_inheritance`)
     }
-    public static func `class_get_enum_constants`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
-        return Self.`class_get_enum_constants`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
-    }
-}
-extension ClassDB {
-    public static func `class_get_integer_constant_enum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return Self.`class_get_integer_constant_enum`(GodotStringName(`class`), `name`, `no_inheritance`)
-    }
-    public static func `class_get_integer_constant_enum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return Self.`class_get_integer_constant_enum`(`class`, GodotStringName(`name`), `no_inheritance`)
-    }
-    public static func `class_get_integer_constant_enum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
-        return Self.`class_get_integer_constant_enum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
+    public static func `classHasEnum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`classHasEnum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `is_class_enum_bitfield`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`is_class_enum_bitfield`(GodotStringName(`class`), `enum`, `no_inheritance`)
-    }
-    public static func `is_class_enum_bitfield`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`is_class_enum_bitfield`(`class`, GodotStringName(`enum`), `no_inheritance`)
-    }
-    public static func `is_class_enum_bitfield`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
-        return Self.`is_class_enum_bitfield`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
+    public static func `classGetEnumList`(_ `class`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return Self.`classGetEnumList`(GodotStringName(`class`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `is_class_enabled`(_ `class`: Swift.String) -> Bool {
-        return Self.`is_class_enabled`(GodotStringName(`class`))
+    public static func `classGetEnumConstants`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return Self.`classGetEnumConstants`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    }
+    public static func `classGetEnumConstants`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return Self.`classGetEnumConstants`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    }
+    public static func `classGetEnumConstants`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotPackedStringArray {
+        return Self.`classGetEnumConstants`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
     }
 }
 extension ClassDB {
-    public static func `is_class_exposed`(_ `class`: Swift.String) -> Bool {
-        return Self.`is_class_exposed`(GodotStringName(`class`))
+    public static func `classGetIntegerConstantEnum`(_ `class`: Swift.String, _ `name`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return Self.`classGetIntegerConstantEnum`(GodotStringName(`class`), `name`, `no_inheritance`)
+    }
+    public static func `classGetIntegerConstantEnum`(_ `class`: borrowing GodotStringName, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return Self.`classGetIntegerConstantEnum`(`class`, GodotStringName(`name`), `no_inheritance`)
+    }
+    public static func `classGetIntegerConstantEnum`(_ `class`: Swift.String, _ `name`: Swift.String, _ `no_inheritance`: Bool = false) -> GodotStringName {
+        return Self.`classGetIntegerConstantEnum`(GodotStringName(`class`), GodotStringName(`name`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public static func `isClassEnumBitfield`(_ `class`: Swift.String, _ `enum`: borrowing GodotStringName, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`isClassEnumBitfield`(GodotStringName(`class`), `enum`, `no_inheritance`)
+    }
+    public static func `isClassEnumBitfield`(_ `class`: borrowing GodotStringName, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`isClassEnumBitfield`(`class`, GodotStringName(`enum`), `no_inheritance`)
+    }
+    public static func `isClassEnumBitfield`(_ `class`: Swift.String, _ `enum`: Swift.String, _ `no_inheritance`: Bool = false) -> Bool {
+        return Self.`isClassEnumBitfield`(GodotStringName(`class`), GodotStringName(`enum`), `no_inheritance`)
+    }
+}
+extension ClassDB {
+    public static func `isClassEnabled`(_ `class`: Swift.String) -> Bool {
+        return Self.`isClassEnabled`(GodotStringName(`class`))
+    }
+}
+extension ClassDB {
+    public static func `isClassExposed`(_ `class`: Swift.String) -> Bool {
+        return Self.`isClassExposed`(GodotStringName(`class`))
     }
 }
 extension TranslationServer {
@@ -4632,41 +4632,41 @@ extension TranslationServer {
     }
 }
 extension TranslationServer {
-    public static func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return Self.`translate_plural`(GodotStringName(`message`), `plural_message`, `n`, `context`)
+    public static func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return Self.`translatePlural`(GodotStringName(`message`), `plural_message`, `n`, `context`)
     }
-    public static func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return Self.`translate_plural`(`message`, GodotStringName(`plural_message`), `n`, `context`)
+    public static func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return Self.`translatePlural`(`message`, GodotStringName(`plural_message`), `n`, `context`)
     }
-    public static func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
-        return Self.`translate_plural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
+    public static func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: borrowing GodotStringName = GodotStringName("")) -> GodotStringName {
+        return Self.`translatePlural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, `context`)
     }
-    public static func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return Self.`translate_plural`(`message`, `plural_message`, `n`, GodotStringName(`context`))
+    public static func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return Self.`translatePlural`(`message`, `plural_message`, `n`, GodotStringName(`context`))
     }
-    public static func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return Self.`translate_plural`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
+    public static func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: borrowing GodotStringName, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return Self.`translatePlural`(GodotStringName(`message`), `plural_message`, `n`, GodotStringName(`context`))
     }
-    public static func `translate_plural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return Self.`translate_plural`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
+    public static func `translatePlural`(_ `message`: borrowing GodotStringName, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return Self.`translatePlural`(`message`, GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
-    public static func `translate_plural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
-        return Self.`translate_plural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
-    }
-}
-extension TranslationServer {
-    public static func `has_domain`(_ `domain`: Swift.String) -> Bool {
-        return Self.`has_domain`(GodotStringName(`domain`))
+    public static func `translatePlural`(_ `message`: Swift.String, _ `plural_message`: Swift.String, _ `n`: Int64, _ `context`: Swift.String) -> GodotStringName {
+        return Self.`translatePlural`(GodotStringName(`message`), GodotStringName(`plural_message`), `n`, GodotStringName(`context`))
     }
 }
 extension TranslationServer {
-    public static func `get_or_add_domain`(_ `domain`: Swift.String) -> TranslationDomain? {
-        return Self.`get_or_add_domain`(GodotStringName(`domain`))
+    public static func `hasDomain`(_ `domain`: Swift.String) -> Bool {
+        return Self.`hasDomain`(GodotStringName(`domain`))
     }
 }
 extension TranslationServer {
-    public static func `remove_domain`(_ `domain`: Swift.String) {
-        Self.`remove_domain`(GodotStringName(`domain`))
+    public static func `getOrAddDomain`(_ `domain`: Swift.String) -> TranslationDomain? {
+        return Self.`getOrAddDomain`(GodotStringName(`domain`))
+    }
+}
+extension TranslationServer {
+    public static func `removeDomain`(_ `domain`: Swift.String) {
+        Self.`removeDomain`(GodotStringName(`domain`))
     }
 }
 extension TranslationServer {
@@ -4675,340 +4675,340 @@ extension TranslationServer {
     }
 }
 extension Input {
-    public static func `is_action_pressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`is_action_pressed`(GodotStringName(`action`), `exact_match`)
+    public static func `isActionPressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`isActionPressed`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public static func `is_action_just_pressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`is_action_just_pressed`(GodotStringName(`action`), `exact_match`)
+    public static func `isActionJustPressed`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`isActionJustPressed`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public static func `is_action_just_released`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`is_action_just_released`(GodotStringName(`action`), `exact_match`)
+    public static func `isActionJustReleased`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`isActionJustReleased`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public static func `is_action_just_pressed_by_event`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`is_action_just_pressed_by_event`(GodotStringName(`action`), `event`, `exact_match`)
+    public static func `isActionJustPressedByEvent`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`isActionJustPressedByEvent`(GodotStringName(`action`), `event`, `exact_match`)
     }
 }
 extension Input {
-    public static func `is_action_just_released_by_event`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`is_action_just_released_by_event`(GodotStringName(`action`), `event`, `exact_match`)
+    public static func `isActionJustReleasedByEvent`(_ `action`: Swift.String, _ `event`: InputEvent, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`isActionJustReleasedByEvent`(GodotStringName(`action`), `event`, `exact_match`)
     }
 }
 extension Input {
-    public static func `get_action_strength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
-        return Self.`get_action_strength`(GodotStringName(`action`), `exact_match`)
+    public static func `getActionStrength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
+        return Self.`getActionStrength`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public static func `get_action_raw_strength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
-        return Self.`get_action_raw_strength`(GodotStringName(`action`), `exact_match`)
+    public static func `getActionRawStrength`(_ `action`: Swift.String, _ `exact_match`: Bool = false) -> Double {
+        return Self.`getActionRawStrength`(GodotStringName(`action`), `exact_match`)
     }
 }
 extension Input {
-    public static func `get_axis`(_ `negative_action`: Swift.String, _ `positive_action`: borrowing GodotStringName) -> Double {
-        return Self.`get_axis`(GodotStringName(`negative_action`), `positive_action`)
+    public static func `getAxis`(_ `negative_action`: Swift.String, _ `positive_action`: borrowing GodotStringName) -> Double {
+        return Self.`getAxis`(GodotStringName(`negative_action`), `positive_action`)
     }
-    public static func `get_axis`(_ `negative_action`: borrowing GodotStringName, _ `positive_action`: Swift.String) -> Double {
-        return Self.`get_axis`(`negative_action`, GodotStringName(`positive_action`))
+    public static func `getAxis`(_ `negative_action`: borrowing GodotStringName, _ `positive_action`: Swift.String) -> Double {
+        return Self.`getAxis`(`negative_action`, GodotStringName(`positive_action`))
     }
-    public static func `get_axis`(_ `negative_action`: Swift.String, _ `positive_action`: Swift.String) -> Double {
-        return Self.`get_axis`(GodotStringName(`negative_action`), GodotStringName(`positive_action`))
-    }
-}
-extension Input {
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
-    }
-    public static func `get_vector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
-        return Self.`get_vector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    public static func `getAxis`(_ `negative_action`: Swift.String, _ `positive_action`: Swift.String) -> Double {
+        return Self.`getAxis`(GodotStringName(`negative_action`), GodotStringName(`positive_action`))
     }
 }
 extension Input {
-    public static func `action_press`(_ `action`: Swift.String, _ `strength`: Double = 1.0) {
-        Self.`action_press`(GodotStringName(`action`), `strength`)
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: borrowing GodotStringName, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), `positive_y`, `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), `positive_x`, `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: borrowing GodotStringName, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), `negative_y`, GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: borrowing GodotStringName, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), `positive_x`, GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: borrowing GodotStringName, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(`negative_x`, GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
+    }
+    public static func `getVector`(_ `negative_x`: Swift.String, _ `positive_x`: Swift.String, _ `negative_y`: Swift.String, _ `positive_y`: Swift.String, _ `deadzone`: Double = -1.0) -> Vector2 {
+        return Self.`getVector`(GodotStringName(`negative_x`), GodotStringName(`positive_x`), GodotStringName(`negative_y`), GodotStringName(`positive_y`), `deadzone`)
     }
 }
 extension Input {
-    public static func `action_release`(_ `action`: Swift.String) {
-        Self.`action_release`(GodotStringName(`action`))
+    public static func `actionPress`(_ `action`: Swift.String, _ `strength`: Double = 1.0) {
+        Self.`actionPress`(GodotStringName(`action`), `strength`)
+    }
+}
+extension Input {
+    public static func `actionRelease`(_ `action`: Swift.String) {
+        Self.`actionRelease`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `has_action`(_ `action`: Swift.String) -> Bool {
-        return Self.`has_action`(GodotStringName(`action`))
+    public static func `hasAction`(_ `action`: Swift.String) -> Bool {
+        return Self.`hasAction`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `add_action`(_ `action`: Swift.String, _ `deadzone`: Double = 0.2) {
-        Self.`add_action`(GodotStringName(`action`), `deadzone`)
+    public static func `addAction`(_ `action`: Swift.String, _ `deadzone`: Double = 0.2) {
+        Self.`addAction`(GodotStringName(`action`), `deadzone`)
     }
 }
 extension InputMap {
-    public static func `erase_action`(_ `action`: Swift.String) {
-        Self.`erase_action`(GodotStringName(`action`))
+    public static func `eraseAction`(_ `action`: Swift.String) {
+        Self.`eraseAction`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `get_action_description`(_ `action`: Swift.String) -> GodotString {
-        return Self.`get_action_description`(GodotStringName(`action`))
+    public static func `getActionDescription`(_ `action`: Swift.String) -> GodotString {
+        return Self.`getActionDescription`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `action_set_deadzone`(_ `action`: Swift.String, _ `deadzone`: Double) {
-        Self.`action_set_deadzone`(GodotStringName(`action`), `deadzone`)
+    public static func `actionSetDeadzone`(_ `action`: Swift.String, _ `deadzone`: Double) {
+        Self.`actionSetDeadzone`(GodotStringName(`action`), `deadzone`)
     }
 }
 extension InputMap {
-    public static func `action_get_deadzone`(_ `action`: Swift.String) -> Double {
-        return Self.`action_get_deadzone`(GodotStringName(`action`))
+    public static func `actionGetDeadzone`(_ `action`: Swift.String) -> Double {
+        return Self.`actionGetDeadzone`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `action_add_event`(_ `action`: Swift.String, _ `event`: InputEvent) {
-        Self.`action_add_event`(GodotStringName(`action`), `event`)
+    public static func `actionAddEvent`(_ `action`: Swift.String, _ `event`: InputEvent) {
+        Self.`actionAddEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public static func `action_has_event`(_ `action`: Swift.String, _ `event`: InputEvent) -> Bool {
-        return Self.`action_has_event`(GodotStringName(`action`), `event`)
+    public static func `actionHasEvent`(_ `action`: Swift.String, _ `event`: InputEvent) -> Bool {
+        return Self.`actionHasEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public static func `action_erase_event`(_ `action`: Swift.String, _ `event`: InputEvent) {
-        Self.`action_erase_event`(GodotStringName(`action`), `event`)
+    public static func `actionEraseEvent`(_ `action`: Swift.String, _ `event`: InputEvent) {
+        Self.`actionEraseEvent`(GodotStringName(`action`), `event`)
     }
 }
 extension InputMap {
-    public static func `action_erase_events`(_ `action`: Swift.String) {
-        Self.`action_erase_events`(GodotStringName(`action`))
+    public static func `actionEraseEvents`(_ `action`: Swift.String) {
+        Self.`actionEraseEvents`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `action_get_events`(_ `action`: Swift.String) -> GodotArrayOf<InputEvent> {
-        return Self.`action_get_events`(GodotStringName(`action`))
+    public static func `actionGetEvents`(_ `action`: Swift.String) -> GodotArrayOf<InputEvent> {
+        return Self.`actionGetEvents`(GodotStringName(`action`))
     }
 }
 extension InputMap {
-    public static func `event_is_action`(_ `event`: InputEvent, _ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
-        return Self.`event_is_action`(`event`, GodotStringName(`action`), `exact_match`)
+    public static func `eventIsAction`(_ `event`: InputEvent, _ `action`: Swift.String, _ `exact_match`: Bool = false) -> Bool {
+        return Self.`eventIsAction`(`event`, GodotStringName(`action`), `exact_match`)
     }
 }
 extension EngineDebugger {
-    public static func `register_profiler`(_ `name`: Swift.String, _ `profiler`: EngineProfiler?) {
-        Self.`register_profiler`(GodotStringName(`name`), `profiler`)
+    public static func `registerProfiler`(_ `name`: Swift.String, _ `profiler`: EngineProfiler?) {
+        Self.`registerProfiler`(GodotStringName(`name`), `profiler`)
     }
 }
 extension EngineDebugger {
-    public static func `unregister_profiler`(_ `name`: Swift.String) {
-        Self.`unregister_profiler`(GodotStringName(`name`))
+    public static func `unregisterProfiler`(_ `name`: Swift.String) {
+        Self.`unregisterProfiler`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public static func `is_profiling`(_ `name`: Swift.String) -> Bool {
-        return Self.`is_profiling`(GodotStringName(`name`))
+    public static func `isProfiling`(_ `name`: Swift.String) -> Bool {
+        return Self.`isProfiling`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public static func `has_profiler`(_ `name`: Swift.String) -> Bool {
-        return Self.`has_profiler`(GodotStringName(`name`))
+    public static func `hasProfiler`(_ `name`: Swift.String) -> Bool {
+        return Self.`hasProfiler`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public static func `profiler_add_frame_data`(_ `name`: Swift.String, _ `data`: borrowing GodotArray) {
-        Self.`profiler_add_frame_data`(GodotStringName(`name`), `data`)
+    public static func `profilerAddFrameData`(_ `name`: Swift.String, _ `data`: borrowing GodotArray) {
+        Self.`profilerAddFrameData`(GodotStringName(`name`), `data`)
     }
 }
 extension EngineDebugger {
-    public static func `profiler_enable`(_ `name`: Swift.String, _ `enable`: Bool, _ `arguments_value`: borrowing GodotArray = GodotArray()) {
-        Self.`profiler_enable`(GodotStringName(`name`), `enable`, `arguments_value`)
+    public static func `profilerEnable`(_ `name`: Swift.String, _ `enable`: Bool, _ `arguments_value`: borrowing GodotArray = GodotArray()) {
+        Self.`profilerEnable`(GodotStringName(`name`), `enable`, `arguments_value`)
     }
 }
 extension EngineDebugger {
-    public static func `register_message_capture`(_ `name`: Swift.String, _ `callable`: borrowing GodotCallable) {
-        Self.`register_message_capture`(GodotStringName(`name`), `callable`)
+    public static func `registerMessageCapture`(_ `name`: Swift.String, _ `callable`: borrowing GodotCallable) {
+        Self.`registerMessageCapture`(GodotStringName(`name`), `callable`)
     }
 }
 extension EngineDebugger {
-    public static func `unregister_message_capture`(_ `name`: Swift.String) {
-        Self.`unregister_message_capture`(GodotStringName(`name`))
+    public static func `unregisterMessageCapture`(_ `name`: Swift.String) {
+        Self.`unregisterMessageCapture`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public static func `has_capture`(_ `name`: Swift.String) -> Bool {
-        return Self.`has_capture`(GodotStringName(`name`))
+    public static func `hasCapture`(_ `name`: Swift.String) -> Bool {
+        return Self.`hasCapture`(GodotStringName(`name`))
     }
 }
 extension EngineDebugger {
-    public static func `is_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) -> Bool {
-        return Self.`is_breakpoint`(`line`, GodotStringName(`source`))
+    public static func `isBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) -> Bool {
+        return Self.`isBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension EngineDebugger {
-    public static func `insert_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
-        Self.`insert_breakpoint`(`line`, GodotStringName(`source`))
+    public static func `insertBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
+        Self.`insertBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension EngineDebugger {
-    public static func `remove_breakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
-        Self.`remove_breakpoint`(`line`, GodotStringName(`source`))
+    public static func `removeBreakpoint`(_ `line`: Int64, _ `source`: Swift.String) {
+        Self.`removeBreakpoint`(`line`, GodotStringName(`source`))
     }
 }
 extension EditorInterface {
-    public static func `popup_create_dialog`(_ `callback`: borrowing GodotCallable, _ `base_type`: Swift.String, _ `current_type`: borrowing GodotString = GodotString(""), _ `dialog_title`: borrowing GodotString = GodotString(""), _ `type_blocklist`: borrowing GodotArrayOf<GodotStringName> = GodotArrayOf<GodotStringName>()) {
-        Self.`popup_create_dialog`(`callback`, GodotStringName(`base_type`), `current_type`, `dialog_title`, `type_blocklist`)
+    public static func `popupCreateDialog`(_ `callback`: borrowing GodotCallable, _ `base_type`: Swift.String, _ `current_type`: borrowing GodotString = GodotString(""), _ `dialog_title`: borrowing GodotString = GodotString(""), _ `type_blocklist`: borrowing GodotArrayOf<GodotStringName> = GodotArrayOf<GodotStringName>()) {
+        Self.`popupCreateDialog`(`callback`, GodotStringName(`base_type`), `current_type`, `dialog_title`, `type_blocklist`)
     }
 }
 extension AudioServer {
-    public static func `get_bus_index`(_ `bus_name`: Swift.String) -> Int64 {
-        return Self.`get_bus_index`(GodotStringName(`bus_name`))
+    public static func `getBusIndex`(_ `bus_name`: Swift.String) -> Int64 {
+        return Self.`getBusIndex`(GodotStringName(`bus_name`))
     }
 }
 extension AudioServer {
-    public static func `set_bus_send`(_ `bus_idx`: Int64, _ `send`: Swift.String) {
-        Self.`set_bus_send`(`bus_idx`, GodotStringName(`send`))
+    public static func `setBusSend`(_ `bus_idx`: Int64, _ `send`: Swift.String) {
+        Self.`setBusSend`(`bus_idx`, GodotStringName(`send`))
     }
 }
 extension RenderingServer {
-    public static func `shader_get_parameter_default`(_ `shader`: GodotRID, _ `name`: Swift.String) -> GodotVariant {
-        return Self.`shader_get_parameter_default`(`shader`, GodotStringName(`name`))
+    public static func `shaderGetParameterDefault`(_ `shader`: GodotRID, _ `name`: Swift.String) -> GodotVariant {
+        return Self.`shaderGetParameterDefault`(`shader`, GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public static func `shader_set_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
-        Self.`shader_set_default_texture_parameter`(`shader`, GodotStringName(`name`), `texture`, `index`)
+    public static func `shaderSetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `texture`: GodotRID, _ `index`: Int64 = 0) {
+        Self.`shaderSetDefaultTextureParameter`(`shader`, GodotStringName(`name`), `texture`, `index`)
     }
 }
 extension RenderingServer {
-    public static func `shader_get_default_texture_parameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `index`: Int64 = 0) -> GodotRID {
-        return Self.`shader_get_default_texture_parameter`(`shader`, GodotStringName(`name`), `index`)
+    public static func `shaderGetDefaultTextureParameter`(_ `shader`: GodotRID, _ `name`: Swift.String, _ `index`: Int64 = 0) -> GodotRID {
+        return Self.`shaderGetDefaultTextureParameter`(`shader`, GodotStringName(`name`), `index`)
     }
 }
 extension RenderingServer {
-    public static func `material_set_param`(_ `material`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        Self.`material_set_param`(`material`, GodotStringName(`parameter`), `value`)
+    public static func `materialSetParam`(_ `material`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        Self.`materialSetParam`(`material`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public static func `material_get_param`(_ `material`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return Self.`material_get_param`(`material`, GodotStringName(`parameter`))
+    public static func `materialGetParam`(_ `material`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return Self.`materialGetParam`(`material`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public static func `instance_geometry_set_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        Self.`instance_geometry_set_shader_parameter`(`instance`, GodotStringName(`parameter`), `value`)
+    public static func `instanceGeometrySetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        Self.`instanceGeometrySetShaderParameter`(`instance`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public static func `instance_geometry_get_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return Self.`instance_geometry_get_shader_parameter`(`instance`, GodotStringName(`parameter`))
+    public static func `instanceGeometryGetShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return Self.`instanceGeometryGetShaderParameter`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public static func `instance_geometry_get_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return Self.`instance_geometry_get_shader_parameter_default_value`(`instance`, GodotStringName(`parameter`))
+    public static func `instanceGeometryGetShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return Self.`instanceGeometryGetShaderParameterDefaultValue`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public static func `canvas_item_set_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
-        Self.`canvas_item_set_instance_shader_parameter`(`instance`, GodotStringName(`parameter`), `value`)
+    public static func `canvasItemSetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String, _ `value`: borrowing GodotVariant) {
+        Self.`canvasItemSetInstanceShaderParameter`(`instance`, GodotStringName(`parameter`), `value`)
     }
 }
 extension RenderingServer {
-    public static func `canvas_item_get_instance_shader_parameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return Self.`canvas_item_get_instance_shader_parameter`(`instance`, GodotStringName(`parameter`))
+    public static func `canvasItemGetInstanceShaderParameter`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return Self.`canvasItemGetInstanceShaderParameter`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public static func `canvas_item_get_instance_shader_parameter_default_value`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
-        return Self.`canvas_item_get_instance_shader_parameter_default_value`(`instance`, GodotStringName(`parameter`))
+    public static func `canvasItemGetInstanceShaderParameterDefaultValue`(_ `instance`: GodotRID, _ `parameter`: Swift.String) -> GodotVariant {
+        return Self.`canvasItemGetInstanceShaderParameterDefaultValue`(`instance`, GodotStringName(`parameter`))
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_add`(_ `name`: Swift.String, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
-        Self.`global_shader_parameter_add`(GodotStringName(`name`), `type`, `default_value`)
+    public static func `globalShaderParameterAdd`(_ `name`: Swift.String, _ `type`: RenderingServer.GlobalShaderParameterType, _ `default_value`: borrowing GodotVariant) {
+        Self.`globalShaderParameterAdd`(GodotStringName(`name`), `type`, `default_value`)
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_remove`(_ `name`: Swift.String) {
-        Self.`global_shader_parameter_remove`(GodotStringName(`name`))
+    public static func `globalShaderParameterRemove`(_ `name`: Swift.String) {
+        Self.`globalShaderParameterRemove`(GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_set`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        Self.`global_shader_parameter_set`(GodotStringName(`name`), `value`)
+    public static func `globalShaderParameterSet`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        Self.`globalShaderParameterSet`(GodotStringName(`name`), `value`)
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_set_override`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
-        Self.`global_shader_parameter_set_override`(GodotStringName(`name`), `value`)
+    public static func `globalShaderParameterSetOverride`(_ `name`: Swift.String, _ `value`: borrowing GodotVariant) {
+        Self.`globalShaderParameterSetOverride`(GodotStringName(`name`), `value`)
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_get`(_ `name`: Swift.String) -> GodotVariant {
-        return Self.`global_shader_parameter_get`(GodotStringName(`name`))
+    public static func `globalShaderParameterGet`(_ `name`: Swift.String) -> GodotVariant {
+        return Self.`globalShaderParameterGet`(GodotStringName(`name`))
     }
 }
 extension RenderingServer {
-    public static func `global_shader_parameter_get_type`(_ `name`: Swift.String) -> RenderingServer.GlobalShaderParameterType {
-        return Self.`global_shader_parameter_get_type`(GodotStringName(`name`))
+    public static func `globalShaderParameterGetType`(_ `name`: Swift.String) -> RenderingServer.GlobalShaderParameterType {
+        return Self.`globalShaderParameterGetType`(GodotStringName(`name`))
     }
 }
 extension XRServer {
-    public static func `get_tracker`(_ `tracker_name`: Swift.String) -> XRTracker? {
-        return Self.`get_tracker`(GodotStringName(`tracker_name`))
+    public static func `getTracker`(_ `tracker_name`: Swift.String) -> XRTracker? {
+        return Self.`getTracker`(GodotStringName(`tracker_name`))
     }
 }
 extension XRServer {
-    public static func `get_camera_projections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
-        return Self.`get_camera_projections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
+    public static func `getCameraProjections`(_ `tracker_name`: Swift.String, _ `aspect`: Double, _ `near`: Double, _ `far`: Double) -> GodotArrayOf<Projection> {
+        return Self.`getCameraProjections`(GodotStringName(`tracker_name`), `aspect`, `near`, `far`)
     }
 }
 extension XRServer {
-    public static func `get_camera_offsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
-        return Self.`get_camera_offsets`(GodotStringName(`tracker_name`))
+    public static func `getCameraOffsets`(_ `tracker_name`: Swift.String) -> GodotArrayOf<Transform3D> {
+        return Self.`getCameraOffsets`(GodotStringName(`tracker_name`))
     }
 }
