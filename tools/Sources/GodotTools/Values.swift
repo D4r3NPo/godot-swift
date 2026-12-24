@@ -56,12 +56,14 @@ func generateValues(_ model:APIModel)throws->[String:String] {
     var values=["// Generated native values from extension_api.json.","import CGodot"]
     for cls in classes {
         let n=string(cls,"name"),sn=model.names[n]!,destructor=flag(cls,"has_destructor")
+        let docs = swiftDocumentation(cls, indent: "")
+        if !docs.isEmpty { values.append(String(docs.dropLast())) }
         if model.pod.contains(n) {
             values.append("@frozen public struct \(sn) {")
             for member in items(cls["members"]).filter({model.offsets[n]?[string($0,"name")] != nil}).sorted(by:{int(model.offsets[n]?[string($0,"name")]?["offset"])<int(model.offsets[n]?[string($1,"name")]?["offset"])}) {
                 let type=string(member,"type"),meta=string(model.offsets[n]![string(member,"name")]!,"meta")
                 let target=["float":"Float","double":"Double","int32":"Int32","int64":"Int64"][meta] ?? model.names[type] ?? type
-                values.append("    public var `\(string(member,"name"))`: \(target)")
+                values.append(swiftDocumentation(member) + "    public var `\(string(member,"name"))`: \(target)")
             }
             values += ["    internal init(initializing body: (UnsafeMutableRawPointer) -> Void) {","        self.init()","        withUnsafeMutablePointer(to: &self) { body(UnsafeMutableRawPointer($0)) }","    }","    public func withStorage<R: ~Copyable>(_ body: (UnsafeRawPointer) -> R) -> R { withUnsafePointer(to: self) { body(UnsafeRawPointer($0)) } }"]
         } else {
@@ -259,7 +261,7 @@ func generateOperators(_ model:APIModel)throws->(String,Int) {
             let field=string(member,"name"),type=string(member,"type")
             if model.offsets[n]==nil || model.offsets[n]?[field] != nil { continue }
             let getter=try model.bridge([],type,"withStorage { NativeMembers.\(n)_\(field)_get($0, RESULT) }"),setter=try model.bridge([["type":type]],nil,"withMutableStorage { NativeMembers.\(n)_\(field)_set($0, p0) }")
-            output += ["extension \(try model.swiftType(n)) {","    public var `\(swiftMemberName(field))`: \(try model.swiftType(type)) {","        get {"]+getter.map{"            "+$0}+["        }","        set {","            let value0 = newValue"]+setter.map{"            "+$0}+["        }","    }","}"]
+            output += ["extension \(try model.swiftType(n)) {",swiftDocumentation(member) + "    public var `\(swiftMemberName(field))`: \(try model.swiftType(type)) {","        get {"]+getter.map{"            "+$0}+["        }","        set {","            let value0 = newValue"]+setter.map{"            "+$0}+["        }","    }","}"]
         }
     }
     output.append("private enum NativeMembers {")

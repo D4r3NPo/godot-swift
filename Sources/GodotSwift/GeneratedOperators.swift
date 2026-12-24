@@ -5569,6 +5569,7 @@ private enum NativeOperators {
     nonisolated(unsafe) static let op548 = api.variant_get_ptr_operator_evaluator!(GDEXTENSION_VARIANT_OP_ADD, GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY, GDEXTENSION_VARIANT_TYPE_PACKED_VECTOR4_ARRAY)!
 }
 extension Rect2 {
+    /// The ending point. This is usually the bottom-right corner of the rectangle, and is equivalent to `position + size`. Setting this point affects the `size`.
     public var `end`: Vector2 {
         get {
             return withUnsafeTemporaryAllocation(of: Vector2.self, capacity: 1) { result in
@@ -5585,6 +5586,7 @@ extension Rect2 {
     }
 }
 extension Rect2i {
+    /// The ending point. This is usually the bottom-right corner of the rectangle, and is equivalent to `position + size`. Setting this point affects the `size`.
     public var `end`: Vector2i {
         get {
             return withUnsafeTemporaryAllocation(of: Vector2i.self, capacity: 1) { result in
@@ -5601,6 +5603,7 @@ extension Rect2i {
     }
 }
 extension Plane {
+    /// The X component of the plane's `normal` vector.
     public var `x`: Double {
         get {
             var result: Double = 0
@@ -5617,6 +5620,7 @@ extension Plane {
     }
 }
 extension Plane {
+    /// The Y component of the plane's `normal` vector.
     public var `y`: Double {
         get {
             var result: Double = 0
@@ -5633,6 +5637,7 @@ extension Plane {
     }
 }
 extension Plane {
+    /// The Z component of the plane's `normal` vector.
     public var `z`: Double {
         get {
             var result: Double = 0
@@ -5649,6 +5654,7 @@ extension Plane {
     }
 }
 extension AABB {
+    /// The ending point. This is usually the corner on the top-right and back of the bounding box, and is equivalent to `position + size`. Setting this point affects the `size`.
     public var `end`: Vector3 {
         get {
             return withUnsafeTemporaryAllocation(of: Vector3.self, capacity: 1) { result in
@@ -5665,6 +5671,7 @@ extension AABB {
     }
 }
 extension Color {
+    /// Wrapper for `r` that uses the range 0 to 255, instead of 0 to 1.
     public var `r8`: Int64 {
         get {
             var result: Int64 = 0
@@ -5681,6 +5688,7 @@ extension Color {
     }
 }
 extension Color {
+    /// Wrapper for `g` that uses the range 0 to 255, instead of 0 to 1.
     public var `g8`: Int64 {
         get {
             var result: Int64 = 0
@@ -5697,6 +5705,7 @@ extension Color {
     }
 }
 extension Color {
+    /// Wrapper for `b` that uses the range 0 to 255, instead of 0 to 1.
     public var `b8`: Int64 {
         get {
             var result: Int64 = 0
@@ -5713,6 +5722,7 @@ extension Color {
     }
 }
 extension Color {
+    /// Wrapper for `a` that uses the range 0 to 255, instead of 0 to 1.
     public var `a8`: Int64 {
         get {
             var result: Int64 = 0
@@ -5729,6 +5739,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The HSV hue of this color, on the range 0 to 1.
     public var `h`: Double {
         get {
             var result: Double = 0
@@ -5745,6 +5756,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The HSV saturation of this color, on the range 0 to 1.
     public var `s`: Double {
         get {
             var result: Double = 0
@@ -5761,6 +5773,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The HSV value (brightness) of this color, on the range 0 to 1.
     public var `v`: Double {
         get {
             var result: Double = 0
@@ -5777,6 +5790,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The OKHSL hue of this color, on the range 0 to 1.
     public var `okHslH`: Double {
         get {
             var result: Double = 0
@@ -5793,6 +5807,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The OKHSL saturation of this color, on the range 0 to 1.
     public var `okHslS`: Double {
         get {
             var result: Double = 0
@@ -5809,6 +5824,7 @@ extension Color {
     }
 }
 extension Color {
+    /// The OKHSL lightness of this color, on the range 0 to 1.
     public var `okHslL`: Double {
         get {
             var result: Double = 0

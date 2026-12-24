@@ -13,7 +13,7 @@
     "version_status" : "dev"
   },
   "inputs" : {
-    "extension_api.json" : "f85c5875c9487618b4d0bbe0e9cd6cefb56d98d3f9a7ef9b1425a3bd8857bcf1",
+    "extension_api.json" : "ceebdf637d83bf2a152e3b696fc4422ac2fcb04d93b91523174a36f3524f5442",
     "gdextension_interface.json" : "24bf12720a6fdef3f9d270c792c5abe9ef5f645d67335615383d7e42d77143f3"
   },
   "interface_functions" : 179,

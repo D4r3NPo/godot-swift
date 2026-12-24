@@ -2,14 +2,31 @@
 import CGodot
 public let godotAPIVersion = "Godot Engine v4.8.dev.custom_build"
 public let godotVariantSize = 24
+/// A 2D vector using floating-point coordinates.
+///
+/// A 2-element structure that can be used to represent 2D coordinates or any other pair of numeric values.
+/// It uses floating-point coordinates. By default, these floating-point values use 32-bit precision, unlike `float` which is always 64-bit. If double precision is needed, compile the engine with the option `precision=double`.
+/// See `Vector2i` for its integer counterpart.
+/// **Note:** In a boolean context, a Vector2 will evaluate to `false` if it's equal to `Vector2(0, 0)`. Otherwise, a Vector2 will always evaluate to `true`.
 @frozen public struct Vector2: Equatable, Sendable {
+    /// The vector's X component. Also accessible by using the index position `[0]`.
     public var x: Float
+    /// The vector's Y component. Also accessible by using the index position `[1]`.
     public var y: Float
     @inlinable public init(_ x: Float = 0, _ y: Float = 0) { self.x = x; self.y = y }
 }
+/// A 3D vector using floating-point coordinates.
+///
+/// A 3-element structure that can be used to represent 3D coordinates or any other triplet of numeric values.
+/// It uses floating-point coordinates. By default, these floating-point values use 32-bit precision, unlike `float` which is always 64-bit. If double precision is needed, compile the engine with the option `precision=double`.
+/// See `Vector3i` for its integer counterpart.
+/// **Note:** In a boolean context, a Vector3 will evaluate to `false` if it's equal to `Vector3(0, 0, 0)`. Otherwise, a Vector3 will always evaluate to `true`.
 @frozen public struct Vector3: Equatable, Sendable {
+    /// The vector's X component. Also accessible by using the index position `[0]`.
     public var x: Float
+    /// The vector's Y component. Also accessible by using the index position `[1]`.
     public var y: Float
+    /// The vector's Z component. Also accessible by using the index position `[2]`.
     public var z: Float
     @inlinable public init(_ x: Float = 0, _ y: Float = 0, _ z: Float = 0) { self.x = x; self.y = y; self.z = z }
 }

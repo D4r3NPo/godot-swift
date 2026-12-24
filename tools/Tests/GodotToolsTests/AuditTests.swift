@@ -20,6 +20,14 @@ final class AuditTests {
         #expect(!(flag(try audit(before,changed(before)),"compatible")))
     }
     @Test
+    func testBuiltinDocumentationDoesNotChangeABI() throws {
+        var before = fixture(), after = fixture()
+        before["builtin_classes"] = [["name": "Vector2", "members": [["name": "x", "type": "float", "description": "X axis."]]]]
+        after["builtin_classes"] = [["name": "Vector2", "members": [["name": "x", "type": "float"]]]]
+        #expect(flag(try audit(before, after), "compatible"))
+    }
+
+    @Test
     func testInheritedMethod()throws {
         var before=fixture(),classes=items(before["classes"])
         classes[0]["inherits"]="Base";classes.append(["name":"Base","methods":[]]);before["classes"]=classes

@@ -6,6 +6,35 @@ import Foundation
 final class GeneratorTests {
     let root=URL(fileURLWithPath:#filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
     @Test
+    func testInterfaceDocumentation() throws {
+        let model = try APIModel(root: root, api: readJSON(root.appendingPathComponent("api/extension_api.json")),
+                                 interface: readJSON(root.appendingPathComponent("api/gdextension_interface.json")))
+        let header = try #require(generateCore(model)["Sources/CGodot/include/godot_abi.h"])
+        let docs = """
+            /// Allocates memory.
+            ///
+            /// - Parameter p_bytes: The amount of memory to allocate in bytes.
+            /// - Returns: A pointer to the allocated memory, or NULL if unsuccessful.
+            /// - Since: Godot 4.1
+            /// - Deprecated in Godot 4.6. Does not allow explicitly requesting padding. Use `mem_alloc2` instead.
+            GS_mem_alloc mem_alloc;
+        """
+        #expect(header.contains(docs))
+    }
+
+    @Test
+    func testSwiftDocumentation() {
+        let docs = swiftDocumentation([
+            "brief_description": "A [Node].",
+            "description": "Use [method Node.add_child] and [member global_position].\n[code skip-lint][url][/code]\n[gdscript]\nadd_child(child)\n[/gdscript]"
+        ])
+        #expect(docs.hasPrefix("    /// A `Node`.\n    ///\n    /// Use `Node.addChild` and `globalPosition`."))
+        #expect(docs.contains("    /// `[url]`"))
+        #expect(docs.contains("    /// ```gdscript\n    /// add_child(child)\n    /// ```"))
+        #expect(swiftDocumentation([:]).isEmpty)
+    }
+
+    @Test
     func testActiveAPIDefaults()throws {
         do {
             let api=try readJSON(root.appendingPathComponent("api/extension_api.json")),classes=Set(items(api["classes"]).map{string($0,"name")})
@@ -99,7 +128,8 @@ extension GeneratorTests {
         let returned=try model.bridge([],"Vector4","CALL(RESULT)").joined(separator:"\n")
         #expect(returned.contains("withUnsafeTemporaryAllocation(of: Vector4.self"))
         #expect(!(returned.contains("Vector4()")))
-        let overloads=try EngineGenerator(model).ergonomicVarargs(owner:"Godot",name:"print",args:[],ret:nil,modifier:"static ",throwing:false).joined(separator:"\n")
+        let overloads=try EngineGenerator(model).ergonomicVarargs(docs:"    /// Print.\n", owner:"Godot",name:"print",args:[],ret:nil,modifier:"static ",throwing:false).joined(separator:"\n")
+        #expect(overloads.contains("    /// Print.\n    public static func `print`"))
         #expect(overloads.contains("<each T: GodotValue>"))
         #expect(overloads.contains("_ values: repeat each T"))
         #expect(overloads.contains("for value in repeat each values"))
@@ -112,6 +142,9 @@ extension GeneratorTests {
         do {
             let files=try generateAll(root:root,apiDirectory:root.appendingPathComponent("api"))
             let engine=files.filter{$0.key.contains("GeneratedEngineAPI")}.sorted{$0.key<$1.key}.map(\.value).joined(separator:"\n")
+            #expect(engine.contains("/// Base class for all GUI containers."))
+            #expect(engine.contains("/// Position, relative to the node's parent. See also `globalPosition`.\n    @inlinable\n    public var `position`"))
+            #expect(engine.contains("/// Position, relative to the node's parent. See also `globalPosition`.\n    @inlinable @inline(__always) public func `getPosition`"))
             #expect(engine.contains("@inlinable @inline(__always) public func `getPosition`() -> Vector2"))
             #expect(engine.contains("withUnsafeTemporaryAllocation(of: Vector2.self"))
             #expect(files["Sources/GodotSwift/GeneratedBuiltinAPI.swift"]!.contains("self.init(initializing:"))

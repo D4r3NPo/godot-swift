@@ -1,6 +1,6 @@
 extension EngineGenerator {
     func addStringOverload(
-        owner: String, name: String, args: [Item], modifier: String,
+        docs: String, owner: String, name: String, args: [Item], modifier: String,
         returns: String, vararg: Bool = false, resultAttribute: String = ""
     ) throws {
         let indices = args.indices.filter { ["StringName", "NodePath"].contains(string(args[$0], "type")) }
@@ -8,7 +8,7 @@ extension EngineGenerator {
         stringOverloads.append("extension \(owner) {")
         for mask in 1..<(1 << indices.count) {
             let converted = Set(indices.enumerated().compactMap { mask & (1 << $0.offset) == 0 ? nil : $0.element })
-            try appendStringOverload(owner: owner, name: name, args: args, modifier: modifier,
+            try appendStringOverload(docs: docs, owner: owner, name: name, args: args, modifier: modifier,
                                      returns: returns, vararg: vararg, resultAttribute: resultAttribute,
                                      converted: converted)
         }
@@ -16,7 +16,7 @@ extension EngineGenerator {
     }
 
     private func appendStringOverload(
-        owner: String, name: String, args: [Item], modifier: String, returns: String,
+        docs: String, owner: String, name: String, args: [Item], modifier: String, returns: String,
         vararg: Bool, resultAttribute: String, converted: Set<Int>
     ) throws {
         // Converted parameters are required in this overload. Other overloads cover omitted defaults.
@@ -32,7 +32,7 @@ extension EngineGenerator {
         if name == "init" {
             let modifier = owner == "GodotArray" ? "convenience " : ""
             stringOverloads += [
-                "    \(resultAttribute)public \(modifier)init(\(fixed)) {",
+                docs + "    \(resultAttribute)public \(modifier)init(\(fixed)) {",
                 "        self.init(\(values.joined(separator: ", ")))",
                 "    }",
             ]
@@ -40,7 +40,7 @@ extension EngineGenerator {
         }
         let receiver = modifier.contains("static") ? "Self" : "self"
         let result = returns.isEmpty ? "" : "return "
-        let declaration = "    \(resultAttribute)public \(modifier)func `\(swiftMemberName(name))`"
+        let declaration = docs + "    \(resultAttribute)public \(modifier)func `\(swiftMemberName(name))`"
         if vararg {
             // Object.call already has a hand-written String entry point.
             if owner != "Object" || name != "call" {

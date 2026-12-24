@@ -104,7 +104,7 @@ func activateAPI(root:URL,options:Options)throws {
     defer { try? FileManager.default.removeItem(at:temporary) }
     let source: URL
     if let godot=options.values["--godot"] {
-        try command([godot,"--headless","--dump-extension-api","--dump-gdextension-interface-json"],at:temporary,timeout:90)
+        try command([godot,"--headless","--dump-extension-api-with-docs","--dump-gdextension-interface-json"],at:temporary,timeout:90)
         source=temporary
     } else { source=URL(fileURLWithPath:options.values["--api-dir"]!) }
     let api=try readJSON(source.appendingPathComponent("extension_api.json"))

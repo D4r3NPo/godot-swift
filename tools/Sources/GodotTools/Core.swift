@@ -11,10 +11,37 @@ func readJSON(_ path: URL) throws -> Item {
     guard let result = try JSONSerialization.jsonObject(with: Data(contentsOf: path)) as? Item else { throw Failure("Expected JSON object: \(path.path)") }
     return result
 }
+func functionDocumentation(_ item: Item, indent: String = "") -> String {
+    var docs = item["description"] as? [String] ?? []
+    var details: [String] = []
+    for arg in items(item["arguments"]) {
+        if let name = arg["name"] as? String, let description = arg["description"] as? [String] {
+            details.append("- Parameter \(name): " + description.joined(separator: " "))
+        }
+    }
+    if let result = item["return_value"] as? Item, let description = result["description"] as? [String] {
+        details.append("- Returns: " + description.joined(separator: " "))
+    }
+    if let since = item["since"] as? String {
+        details.append("- Since: Godot \(since)")
+    }
+    if let deprecated = item["deprecated"] as? Item {
+        var note = "- Deprecated in Godot \(string(deprecated,"since"))."
+        if let message = deprecated["message"] as? String { note += " " + message }
+        if let replacement = deprecated["replace_with"] as? String { note += " Use `\(replacement)` instead." }
+        details.append(note)
+    }
+    if let see = item["see"] as? [String] {
+        details.append("- SeeAlso: " + see.joined(separator: ", "))
+    }
+    if !docs.isEmpty && !details.isEmpty { docs.append("") }
+    return (docs + details).map { indent + "///" + ($0.isEmpty ? "" : " " + $0) + "\n" }.joined()
+}
+
 func function(_ item: Item, _ name: String) -> String {
     let args = items(item["arguments"]).enumerated().map { index, arg in string(arg,"type") + " " + (arg["name"] as? String ?? "p\(index)") }.joined(separator: ", ")
     let result = (item["return_value"] as? Item)?["type"] as? String ?? "void"
-    return "typedef \(result) (*\(name))(\(args.isEmpty ? "void" : args));"
+    return functionDocumentation(item) + "typedef \(result) (*\(name))(\(args.isEmpty ? "void" : args));"
 }
 let required: Set<String> = Set("""
 get_godot_version string_new_with_utf8_chars string_to_utf8_chars variant_get_ptr_builtin_method variant_get_ptr_indexed_getter string_name_new_with_utf8_chars variant_get_ptr_destructor variant_get_ptr_constructor get_variant_from_type_constructor get_variant_to_type_constructor variant_call variant_new_copy variant_destroy variant_get_type object_destroy object_get_instance_id object_get_instance_from_id object_get_class_name classdb_get_class_tag object_cast_to variant_new_nil object_get_instance_binding object_set_instance_binding object_free_instance_binding object_set_instance callable_custom_create2 classdb_construct_object2 classdb_get_method_bind object_method_bind_call object_method_bind_ptrcall classdb_register_extension_class5 variant_evaluate variant_get_ptr_getter variant_get_ptr_setter array_set_typed dictionary_set_typed variant_get_constant_value get_native_struct_size variant_can_convert_strict ref_get_object ref_set_object global_get_singleton variant_get_ptr_utility_function variant_get_ptr_operator_evaluator classdb_register_extension_class_signal classdb_register_extension_class_property classdb_register_extension_class_method classdb_unregister_extension_class
@@ -47,7 +74,7 @@ func generateCore(_ model: APIModel) throws -> [String: String] {
     let functions = items(interface["interface"])
     guard required.isSubset(of: Set(functions.map { string($0,"name") })) else { throw Failure("Required interface functions missing") }
     header += functions.map { function($0,"GS_" + string($0,"name")) }
-    header.append("typedef struct {\n" + functions.map { "    GS_\(string($0,"name")) \(string($0,"name"));" }.joined(separator: "\n") + "\n} GSInterface;")
+    header.append("typedef struct {\n" + functions.map { functionDocumentation($0, indent: "    ") + "    GS_\(string($0,"name")) \(string($0,"name"));" }.joined(separator: "\n") + "\n} GSInterface;")
     header += helperDeclarations.components(separatedBy: "\n")
     for size in items(layout["sizes"]) {
         let count = (size["size"] as! NSNumber).intValue
@@ -69,8 +96,12 @@ func generateCore(_ model: APIModel) throws -> [String: String] {
     let apiHeader = api["header"] as! Item
     var swift = ["// Generated from extension_api.json. Do not edit.", "import CGodot", "public let godotAPIVersion = \"\(string(apiHeader,"version_full_name"))\"", "public let godotVariantSize = \(sizes["Variant"]!)"]
     for (name,axes) in [("Vector2",["x","y"]),("Vector3",["x","y","z"])] {
-        swift.append("@frozen public struct \(name): Equatable, Sendable {")
-        swift += axes.map { "    public var \($0): Float" }
+        let cls = builtins[name]!
+        swift.append(swiftDocumentation(cls, indent: "") + "@frozen public struct \(name): Equatable, Sendable {")
+        swift += axes.map { axis in
+            let member = items(cls["members"]).first { string($0,"name") == axis }
+            return swiftDocumentation(member ?? [:]) + "    public var \(axis): Float"
+        }
         swift += ["    @inlinable public init(" + axes.map { "_ \($0): Float = 0" }.joined(separator:", ") + ") { " + axes.map { "self.\($0) = \($0)" }.joined(separator:"; ") + " }", "}"]
     }
     let deferred = try method("call_deferred",builtins["Callable"]!)

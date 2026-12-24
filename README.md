@@ -44,6 +44,10 @@ Licensed under [MIT](LICENSE).
 
 ## Acknowledgements
 
+Swift Quick Help adapts the [Godot class reference](https://docs.godotengine.org/en/stable/classes/)
+by the Godot Engine contributors. To preserve documentation when importing a
+local API dump, generate it with `godot --headless --dump-extension-api-with-docs --dump-gdextension-interface-json`.
+
 [SwiftGodot](https://github.com/migueldeicaza/SwiftGodot) is another project
 providing Swift bindings for Godot. Thanks to Miguel de Icaza and the SwiftGodot
 contributors for their work bringing Swift to the Godot community.

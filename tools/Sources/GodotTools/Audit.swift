@@ -45,8 +45,10 @@ func audit(_ expected:Item,_ actual:Item,interface:Item?=nil,hostInterface:Item?
         for method in items(cls["methods"]) {
             if let other=methods[string(method,"name")],equalJSON(method["hash"],other["hash"]) {} else { issues.append("Changed builtin method "+name+"."+string(method,"name")) }
         }
+        // Host dumps used by the audit can omit class reference text.
+        func signature(_ item: Item) -> Item { item.filter { $0.key != "description" } }
         for key in ["members","operators"] {
-            for item in items(cls[key]) where !items(host[key]).contains(where:{equalJSON(item,$0)}) { issues.append("Changed builtin \(key) \(name): "+(try jsonText(item)).trimmingCharacters(in:.whitespacesAndNewlines)) }
+            for item in items(cls[key]) where !items(host[key]).contains(where: { equalJSON(signature(item), signature($0)) }) { issues.append("Changed builtin \(key) \(name): "+(try jsonText(item)).trimmingCharacters(in:.whitespacesAndNewlines)) }
         }
     }
     for (key,contents) in [("builtin_class_sizes","sizes"),("builtin_class_member_offsets","classes")] {

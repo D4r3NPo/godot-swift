@@ -42,6 +42,13 @@ public struct GodotVariant: ~Copyable {
     deinit { withUnsafePointer(to: storage) { api.variant_destroy!(UnsafeMutableRawPointer(mutating: $0)) } }
 }
 
+// GENERATED DOCS String
+/// A built-in type for strings.
+///
+/// This is the built-in string Variant type (and the one used by GDScript). Strings may contain any number of Unicode characters, and expose methods useful for manipulating and generating strings. Strings are reference-counted and use a copy-on-write approach (every modification to a string returns a new `String`), so passing them around is cheap in resources.
+/// Some string methods have corresponding variations. Variations suffixed with `n` (`countn`, `findn`, `replacen`, etc.) are **case-insensitive** (they make no distinction between uppercase and lowercase letters). Method variations prefixed with `r` (`rfind`, `rsplit`, etc.) are reversed, and start from the end of the string, instead of the beginning.
+/// To convert any `Variant` to or from a string, see `@GlobalScope.str`, `@GlobalScope.strToVar`, and `@GlobalScope.varToStr`.
+/// **Note:** In a boolean context, a string will evaluate to `false` if it is empty (`""`). Otherwise, a string will always evaluate to `true`.
 public struct GodotString: ~Copyable {
     private var storage = GSStringStorage()
     public init(_ text: String) {
@@ -88,6 +95,15 @@ extension Color {
     }
 }
 
+// GENERATED DOCS StringName
+/// A built-in type for unique strings.
+///
+/// `StringName`s are immutable strings designed for general-purpose representation of unique names (also called "string interning"). Two `StringName`s with the same value are the same object. Comparing them is extremely fast compared to regular `String`s.
+/// You will usually pass a `String` to methods expecting a `StringName` and it will be automatically converted (often at compile time), but in rare cases you can construct a `StringName` ahead of time with the `StringName` constructor or, in GDScript, the literal syntax `&"example"`. Manually constructing a `StringName` allows you to control when the conversion from `String` occurs or to use the literal and prevent conversions entirely.
+/// See also `NodePath`, which is a similar concept specifically designed to store pre-parsed scene tree paths.
+/// All of `String`'s methods are available in this class too. They convert the `StringName` into a string, and they also return a string. This is highly inefficient and should only be used if the string is desired.
+/// **Note:** In C#, an explicit conversion to `System.String` is required to use the methods listed on this page. Use the `ToString()` method to cast a `StringName` to a string, and then use the equivalent methods in `System.String` or `StringExtensions`.
+/// **Note:** In a boolean context, a `StringName` will evaluate to `false` if it is empty (`StringName("")`). Otherwise, a `StringName` will always evaluate to `true`.
 public struct GodotStringName: ~Copyable {
     private var storage = GSStringNameStorage()
     public init(_ text: String) {
